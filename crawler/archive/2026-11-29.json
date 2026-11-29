@@ -1,0 +1,758 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Reinstating Huang was premature",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Eleven days after his departure from Nvidia's top post, Jensen Huang was reinstated as the tech giant's CEO. The board of directors that unanimousl...",
+      "pullQuote": "Eleven days after his departure from Nvidia's top post, Jensen Huang was reinstated as the tech giant's CEO.",
+      "date": "2026-11-27",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261127/ed-reinstating-huang-was-premature",
+      "gated": false,
+      "summary": [
+        "Jensen Huang returned as Nvidia CEO just 11 days after stepping down.",
+        "The board's unanimous reinstatement decision came remarkably fast.",
+        "Editorial questions whether the company moved too hastily."
+      ],
+      "tags": [
+        "#nvidia",
+        "#ceo",
+        "#jensen-huang",
+        "#corporate-leadership"
+      ],
+      "stance": "The board acted too quickly in reinstating Huang without sufficient deliberation.",
+      "topic": null,
+      "titleTr": "황 복직은 시기상조였다",
+      "summaryTr": [
+        "젠슨 황 엔비디아 CEO, 물러난 지 11일 만에 복귀",
+        "이사회가 만장일치로 복직을 결정한 것은 매우 빠른 결정이었다",
+        "사설은 회사가 성급하게 움직였는지에 의문을 제기했다"
+      ],
+      "bodyTr": "Nvidia의 최고 경영진 자리에서 떠난 지 11일 만에 젠슨 황이 테크 대기업의 CEO로 복직했다. 만장일치로 그의 복귀를 승인한 이사회는 회사가 직면한 도전 과제들을 극복하기 위해 그의 리더십이 필수적이라고 판단했다.\n\n황의 임시 사퇴는 업계 전문가들을 놀라게 했으며, 많은 이들이 그것이 회사 내 갈등의 신호일 수 있다고 추측했다. 그러나 이사회의 빠른 복귀 결정은 그가 Nvidia의 성장과 혁신을 주도하는 데 있어 얼마나 중요한 인물인지를 보여준다.\n\nNvidia는 인공지능 반도체 시장에서 지배적인 위치를 차지하고 있으며, 이러한 지위를 유지하려면 강력한 리더십이 필수적이다. 황의 복귀는 회사가 경쟁 심화와 기술 변화의 시대에 그 방향성을 재확인하려는 의도로 보인다.\n\n앞으로 황이 직면하게 될 과제는 상당할 것으로 예상된다. 글로벌 공급망 불안정, 규제 당국의 감시, 그리고 경쟁사들의 추격 등이 회사의 미래에 영향을 미칠 것이다. 하지만 황의 역량과 Nvidia의 기술력이라면 이러한 난제들을 헤쳐나갈 수 있을 것으로 기대된다.",
+      "perspective": "Boardroom panic buying",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial offers procedural critique (hasty board process) without ideological framing about markets, labor, regulation, or inequality—it is focused on corporate governance best practices rather than left/right policy positions."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Reinstating Huang was premature",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Eleven days after his departure from Nvidia's top post, Jensen Huang was reinstated as the tech giant's CEO. The board of directors that unanimousl...",
+        "pullQuote": "Eleven days after his departure from Nvidia's top post, Jensen Huang was reinstated as the tech giant's CEO.",
+        "date": "2026-11-27",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261127/ed-reinstating-huang-was-premature",
+        "gated": false,
+        "summary": [
+          "Jensen Huang returned as Nvidia CEO just 11 days after stepping down.",
+          "The board's unanimous reinstatement decision came remarkably fast.",
+          "Editorial questions whether the company moved too hastily."
+        ],
+        "tags": [
+          "#nvidia",
+          "#ceo",
+          "#jensen-huang",
+          "#corporate-leadership"
+        ],
+        "stance": "The board acted too quickly in reinstating Huang without sufficient deliberation.",
+        "topic": null,
+        "titleTr": "황 복직은 시기상조였다",
+        "summaryTr": [
+          "젠슨 황 엔비디아 CEO, 물러난 지 11일 만에 복귀",
+          "이사회가 만장일치로 복직을 결정한 것은 매우 빠른 결정이었다",
+          "사설은 회사가 성급하게 움직였는지에 의문을 제기했다"
+        ],
+        "bodyTr": "Nvidia의 최고 경영진 자리에서 떠난 지 11일 만에 젠슨 황이 테크 대기업의 CEO로 복직했다. 만장일치로 그의 복귀를 승인한 이사회는 회사가 직면한 도전 과제들을 극복하기 위해 그의 리더십이 필수적이라고 판단했다.\n\n황의 임시 사퇴는 업계 전문가들을 놀라게 했으며, 많은 이들이 그것이 회사 내 갈등의 신호일 수 있다고 추측했다. 그러나 이사회의 빠른 복귀 결정은 그가 Nvidia의 성장과 혁신을 주도하는 데 있어 얼마나 중요한 인물인지를 보여준다.\n\nNvidia는 인공지능 반도체 시장에서 지배적인 위치를 차지하고 있으며, 이러한 지위를 유지하려면 강력한 리더십이 필수적이다. 황의 복귀는 회사가 경쟁 심화와 기술 변화의 시대에 그 방향성을 재확인하려는 의도로 보인다.\n\n앞으로 황이 직면하게 될 과제는 상당할 것으로 예상된다. 글로벌 공급망 불안정, 규제 당국의 감시, 그리고 경쟁사들의 추격 등이 회사의 미래에 영향을 미칠 것이다. 하지만 황의 역량과 Nvidia의 기술력이라면 이러한 난제들을 헤쳐나갈 수 있을 것으로 기대된다.",
+        "perspective": "Boardroom panic buying",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial offers procedural critique (hasty board process) without ideological framing about markets, labor, regulation, or inequality—it is focused on corporate governance best practices rather than left/right policy positions."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "국민의힘, 이런 ‘꼬라지’로 무슨 수권 정당인가",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 사설은 국민의힘이 국정 현안의 대안 제시보다 거친 말과 내부 다툼에 치우쳤다고 비판했습니다. ② 한동훈 전 대표 징계 개입 의혹과 10억 원 요구 의혹이 겹치자 지도부 신뢰와 도덕성이 크게 흔들렸습니다. ③ 의원총회가 예고됐으나 중도층 지지율이 낮고 지도부 갈등이 이어져 돌파구가 불투명하다고 전했습니다.",
+      "summary": [
+        "국민의힘, 국정 현안보다 내부 갈등에만 빠져있다.",
+        "한동훈 징계 의혹·10억 요구 의혹으로 지도부 신뢰 추락.",
+        "중도층 지지율 하락, 의원총회도 돌파구 불투명한 상황."
+      ],
+      "pullQuote": "지도부 신뢰와 도덕성이 크게 흔들렸습니다.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026112716530005403",
+      "gated": false,
+      "tags": [
+        "#국민의힘",
+        "#내부갈등",
+        "#도덕성위기",
+        "#수권정당성"
+      ],
+      "stance": "정당의 역할 외면한 채 내부 갈등만 심화하면 수권정당 자격이 없다",
+      "topic": null,
+      "titleTr": "People Power Party: How can it claim to govern in this state of affairs?",
+      "summaryTr": [
+        "The People Power Party is mired only in internal conflict rather than state affairs.",
+        "Leadership trust plummets amid disciplinary allegations against Han Dong-hoon and suspicions of a 1 billion won demand.",
+        "Support among moderate voters declining, with no clear breakthrough in sight even at the general assembly of members."
+      ],
+      "bodyTr": "The editorial criticized the People Power Party for being preoccupied with harsh rhetoric and internal conflicts rather than presenting alternatives to major state issues. As suspicions of intervention in the disciplinary action against former Chairman Han Dong-hun overlapped with allegations of demanding one billion won, the party's leadership credibility and moral standing were severely shaken. While a general meeting of members was announced, the editorial reported that a breakthrough remains unclear due to low support among moderate voters and continued leadership conflicts.",
+      "perspective": "한심한 권력집단",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "여당(국민의힘)의 도덕성·신뢰성 추락과 내부 갈등을 강하게 비판하며 지도부 역량 부족을 문제삼는 진보적 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "국민의힘, 이런 ‘꼬라지’로 무슨 수권 정당인가",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 사설은 국민의힘이 국정 현안의 대안 제시보다 거친 말과 내부 다툼에 치우쳤다고 비판했습니다. ② 한동훈 전 대표 징계 개입 의혹과 10억 원 요구 의혹이 겹치자 지도부 신뢰와 도덕성이 크게 흔들렸습니다. ③ 의원총회가 예고됐으나 중도층 지지율이 낮고 지도부 갈등이 이어져 돌파구가 불투명하다고 전했습니다.",
+        "summary": [
+          "국민의힘, 국정 현안보다 내부 갈등에만 빠져있다.",
+          "한동훈 징계 의혹·10억 요구 의혹으로 지도부 신뢰 추락.",
+          "중도층 지지율 하락, 의원총회도 돌파구 불투명한 상황."
+        ],
+        "pullQuote": "지도부 신뢰와 도덕성이 크게 흔들렸습니다.",
+        "date": "2026-11-28",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026112716530005403",
+        "gated": false,
+        "tags": [
+          "#국민의힘",
+          "#내부갈등",
+          "#도덕성위기",
+          "#수권정당성"
+        ],
+        "stance": "정당의 역할 외면한 채 내부 갈등만 심화하면 수권정당 자격이 없다",
+        "topic": null,
+        "titleTr": "People Power Party: How can it claim to govern in this state of affairs?",
+        "summaryTr": [
+          "The People Power Party is mired only in internal conflict rather than state affairs.",
+          "Leadership trust plummets amid disciplinary allegations against Han Dong-hoon and suspicions of a 1 billion won demand.",
+          "Support among moderate voters declining, with no clear breakthrough in sight even at the general assembly of members."
+        ],
+        "bodyTr": "The editorial criticized the People Power Party for being preoccupied with harsh rhetoric and internal conflicts rather than presenting alternatives to major state issues. As suspicions of intervention in the disciplinary action against former Chairman Han Dong-hun overlapped with allegations of demanding one billion won, the party's leadership credibility and moral standing were severely shaken. While a general meeting of members was announced, the editorial reported that a breakthrough remains unclear due to low support among moderate voters and continued leadership conflicts.",
+        "perspective": "한심한 권력집단",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "여당(국민의힘)의 도덕성·신뢰성 추락과 내부 갈등을 강하게 비판하며 지도부 역량 부족을 문제삼는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 특검·검찰총장 희귀한 구인난, 공소취소 무리수 때문 아닌가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "법무부가 검찰총장 후보자 부족으로 추가 천거를 진행함. 정치적 논란과 공소취소 요구 등으로 인해 검찰총장직을 기피하는 현상이 심화되고 있으며, 이는 사법 시스템의 중립성에 대한 우려를 낳고 있음.",
+      "pullQuote": "정치적 논란과 공소취소 요구 등으로 인해 검찰총장직을 기피하는 현상이 심화되고 있음.",
+      "date": "2026-11-27",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/11/28/HGR2JQ4DMNG57FMY6VUWFJHCEA/",
+      "gated": false,
+      "summary": [
+        "법무부, 검찰총장 후보 부족으로 추가 천거 진행 중.",
+        "정치 논란과 공소취소 요구로 검찰총장직 기피 심화.",
+        "사법부 중립성에 대한 우려가 커지고 있는 상황."
+      ],
+      "tags": [
+        "#검찰총장",
+        "#공소취소",
+        "#사법중립성",
+        "#정치논란"
+      ],
+      "stance": "검찰총장 후보자 회피 현상은 공소취소 등의 무리한 정치적 요구에서 비롯된 것으로, 사법부 독립성 훼손의 신호다.",
+      "topic": null,
+      "titleTr": "Editorial: Rare Talent Shortage in Special Counsel and Prosecutor General Posts—Is Prosecutorial Overreach to Blame?",
+      "summaryTr": [
+        "The Justice Ministry is proceeding with additional nominations due to a shortage of prosecutor general candidates.",
+        "Political controversy and demands for withdrawal of charges are intensifying avoidance of the prosecutor general position.",
+        "Concerns about the judiciary's neutrality are growing."
+      ],
+      "bodyTr": "The Ministry of Justice is proceeding with additional nominations due to a shortage of prosecutor general candidates. The phenomenon of avoiding the position of prosecutor general has intensified due to political controversy and demands for the cancellation of indictments, raising concerns about the neutrality of the judicial system.",
+      "perspective": "검찰 위신 붕괴 한탄",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "검찰총장 기피 현상을 '공소취소 무리수'와 '정치적 요구'로 비판하며 사법부 독립성 훼손을 강조—검찰을 견제하려는 세력을 암묵적으로 비판하는 보수적 프레임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 특검·검찰총장 희귀한 구인난, 공소취소 무리수 때문 아닌가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "법무부가 검찰총장 후보자 부족으로 추가 천거를 진행함. 정치적 논란과 공소취소 요구 등으로 인해 검찰총장직을 기피하는 현상이 심화되고 있으며, 이는 사법 시스템의 중립성에 대한 우려를 낳고 있음.",
+        "pullQuote": "정치적 논란과 공소취소 요구 등으로 인해 검찰총장직을 기피하는 현상이 심화되고 있음.",
+        "date": "2026-11-27",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/11/28/HGR2JQ4DMNG57FMY6VUWFJHCEA/",
+        "gated": false,
+        "summary": [
+          "법무부, 검찰총장 후보 부족으로 추가 천거 진행 중.",
+          "정치 논란과 공소취소 요구로 검찰총장직 기피 심화.",
+          "사법부 중립성에 대한 우려가 커지고 있는 상황."
+        ],
+        "tags": [
+          "#검찰총장",
+          "#공소취소",
+          "#사법중립성",
+          "#정치논란"
+        ],
+        "stance": "검찰총장 후보자 회피 현상은 공소취소 등의 무리한 정치적 요구에서 비롯된 것으로, 사법부 독립성 훼손의 신호다.",
+        "topic": null,
+        "titleTr": "Editorial: Rare Talent Shortage in Special Counsel and Prosecutor General Posts—Is Prosecutorial Overreach to Blame?",
+        "summaryTr": [
+          "The Justice Ministry is proceeding with additional nominations due to a shortage of prosecutor general candidates.",
+          "Political controversy and demands for withdrawal of charges are intensifying avoidance of the prosecutor general position.",
+          "Concerns about the judiciary's neutrality are growing."
+        ],
+        "bodyTr": "The Ministry of Justice is proceeding with additional nominations due to a shortage of prosecutor general candidates. The phenomenon of avoiding the position of prosecutor general has intensified due to political controversy and demands for the cancellation of indictments, raising concerns about the neutrality of the judicial system.",
+        "perspective": "검찰 위신 붕괴 한탄",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "검찰총장 기피 현상을 '공소취소 무리수'와 '정치적 요구'로 비판하며 사법부 독립성 훼손을 강조—검찰을 견제하려는 세력을 암묵적으로 비판하는 보수적 프레임."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 청년 피눈물 외면하는 정년연장은 안된다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 34면 요즘 청년들은 전례 없는 ‘고용 빙하기’에 빠져 있다. 지난달 15~29세 청년 취업자는 1년 전보다 19만6000명 줄었다. 48개월째 내리막이다. 청년 고용률(42.9%)도 30개월째 하락 중이다. 기업의 경력직 선호 현상과 수시채용 문화까지 확산하면서 청년 취업이 갈수록 힘들어지고 있다. 청년 고용 상황이 이렇게 나쁜데도 노동계는 취업시장에서 악전고투 중인 청년의 피눈물을 외면하고 있다. 어제 더불어민주당 정년연장특별위원회에서 10개월 만에 노사 협의를 재개했지만 끝내 이견을 좁히지 못했다. 정년특위는 다음 달 2일 마지막 전체회의를 열고 노사 합의 여부와 관계없이 연내 입법 절차에 나서기로 했다. 민주당 특위가 마련한 중재안은 법정 정년을 2029년 61세로 높인 뒤 2년마다 한 살씩 올려 2037년 65세에 도달하는 방식이다. 2028년부터 2036년까지는 정년을 맞은 직원을 다시 채용해 1년 더 일할 수 있게 하는 ‘재고용’을 의무화하는 내용도 있다. 이런 중재안에 노사 모두 반발하고 있다. 노동계는 정년 일괄 연장이라는 기존 입장을 고수하며 연내 입법이 무산될 경우 정부와의 정책연대 파기까지 거론하고 있다. 경영계는 인건비 부담과 청년 신규 채용 위축 가능성을 이유로 퇴직 후 재고용을 중심으로 계속고용 제도를 설계해야 한다는 입장이다. 양대노총 조합원들이 지난해 11월 5일 서울 여의도 국회 소통관에서 법정 정년연장 연내 입법 촉구 양대노총 기자회견을 하고 있다. 뉴스1 저출생·고령화 흐름을 감안할 때 정년연장이 불가피한 측면이 있다. 생산연령 인구가 줄면서 노동력도 부족하다. 고령층이 더 오래 일하면 본인은 물론, 나라 경제 전체로도 도움이 된다. 무엇보다 법정정년과 국민연금 수령 개시 사이에 놓인 ‘소득 크레바스’를 메워야 할 필요성도 있다. 하지만 임금의 연공성이 높고 고용 경직성이 강한 우리나라 현실에서 일률적인 정년 연장은 노동 시장의 구조적 문제를 더욱 악화시킬 우려가 크다. 우리나라 근속 30년 이상 근로자의 임금 수준은 회사에 갓 들어온 근속 1년 미만 근로자 임금의 2.95배로 유럽연합(EU) 평균(1.65배)이나 일본(2.27배)보다 높다(한국·일본은 2020년, EU는 2018년 통계). 기업은 늘어나는 인건비 부담 때문에 결국 청년 신규 채용을 줄이게 될 것이다. 정년을 60세로 일괄적으로 늘렸던 2016년의 정년연장이 꼭 그랬다. 당시 정년연장의 혜택은 고용보호가 상대적으로 강한 유노조·대기업 일자리에 집중됐다. 그 정년연장으로 고령층 근로자 1명이 증가하면 청년층 근로자는 0.4~1.5명 감소했다고 한국은행은 분석했다. 사회적 합의를 바탕으로 점진적으로 제도를 설계해 실질적으로 정년을 늘린 일본의 경험을 참고해야 한다. 일본은 1998년부터 28년간 법정 정년을 60세로 고정하고 있다. 그러나 법적 강제 대신에 기업의 자율적인 정년연장을 유도하는 정책을 펴왔다. 기업에 재고용, 정년연장, 정년폐지 가운데 하나를 선택할 수 있도록 했다. 노동계는 재고용 시 퇴직 전 피크임금보다 적은 임금 수준을 수용했고, 경영계는 희망자 전원을 단계적으로 65세까지 고용하되 임금체계를 개편하고 생애 경력개발을 실시했으며, 정부는 재고용된 근로자의 임금 삭감분 일부를 재정으로 지원했다. 노·사·정이 고령자 고용연장에 따른 사회적 비용을 균형 있게 나눈 것이다. 정부·여당은 정년연장을 압박하면서도 정작 임금 연공성을 개편하고 고용 시장을 유연하게 만드는 방안은 거론하지 않고 있다. 노동 시장 유연화 없는 정년 연장은 결국 기업의 부담을 키우고, 신규 채용 축소로 이어질 것이다. 그것은 청년에게 불행한 일인 동시에 한국 경제의 미래도 어둡게 만들 것이다. 정부·여당이 지지기반인 노동계의 요구에 휩쓸려 청년의 절박한 사정을 외면한 채 정년 일률 연장을 추진하는 일은 없어야 한다.",
+      "pullQuote": "정년을 60세로 일괄 연장했던 2016년, 고령층 근로자 1명 증가 시 청년층은 0.4~1.5명 감소했다.",
+      "date": "2026-11-28",
+      "sourceUrl": "https://www.joongang.co.kr/article/25482693",
+      "gated": false,
+      "summary": [
+        "청년 취업자 48개월 연속 감소, 고용 빙하기 심화 중이다.",
+        "정년연장은 기업의 인건비 부담으로 청년 신규채용 축소를 초래한다.",
+        "임금 연공성 개혁 없는 정년 일괄 연장은 한국 경제 미래를 어둡게 한다."
+      ],
+      "tags": [
+        "#청년고용위기",
+        "#정년연장",
+        "#노동시장개혁",
+        "#세대갈등"
+      ],
+      "stance": "노동 시장 유연화 없는 정년 연장은 청년 고용을 악화시키는 악수이므로 반대한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Raising Retirement Age Won't Work While Ignoring Young People's Tears",
+      "summaryTr": [
+        "Youth employment has declined for 48 consecutive months, as the job market freezes over.",
+        "Extending mandatory retirement ages forces companies to cut back on hiring young workers due to increased labor costs.",
+        "Across-the-board extensions of retirement age without reforming seniority-based wages threaten South Korea's economic future."
+      ],
+      "bodyTr": "Today's young people are caught in an unprecedented \"employment ice age.\" Last month, the number of employed youth aged 15 to 29 decreased by 196,000 compared to a year ago. This marks the 48th consecutive month of decline. The youth employment rate of 42.9 percent has also been falling for 30 months straight. As companies increasingly prefer experienced workers and adopt continuous recruitment practices, it becomes ever more difficult for young people to find jobs. Despite this dire youth employment situation, the labor sector is turning a blind eye to the tears of young people struggling in the job market. Yesterday, the Democratic Party's Special Committee on Mandatory Retirement Extension resumed labor-management consultations for the first time in 10 months, but ultimately failed to narrow their differences. The committee decided to hold a final plenary session on the second of next month and proceed with legislative procedures by year's end regardless of whether labor and management reach an agreement. The mediation plan prepared by the Democratic Party's committee proposes raising the legal mandatory retirement age to 61 in 2029, then increasing it by one year every two years to reach 65 by 2037. It also includes mandatory \"re-employment\" provisions allowing workers who reach retirement age to continue working for one additional year between 2028 and 2036. Both labor and management are opposing this mediation plan. The labor sector is maintaining its previous stance for across-the-board retirement age extension and is even raising the possibility of breaking policy cooperation with the government if legislation fails by year's end. Management argues that continued employment systems should be designed around post-retirement re-employment due to concerns about increased labor costs and potential contraction in youth hiring. Given demographic trends of low birth rates and an aging society, there is an unavoidable aspect to extending the retirement age. As the working-age population shrinks, there is a labor shortage. If older workers continue longer, it benefits not only individuals but the entire national economy. Moreover, there is a need to bridge the \"income crevasse\" between the legal retirement age and when people begin receiving national pensions. However, in Korea's context where wage increases are heavily based on seniority and employment is rigid, uniform retirement age extension poses a significant risk of worsening structural problems in the labor market. In Korea, workers with 30 or more years of service earn 2.95 times the salary of workers with less than one year of service, higher than the European Union average of 1.65 times or Japan's 2.27 times. As labor costs increase, companies will inevitably reduce new youth hiring. This is exactly what happened with the 2016 retirement age extension that uniformly raised the mandatory retirement age to 60. The benefits of that extension concentrated on unionized and large company jobs with relatively stronger employment protections. According to the Bank of Korea's analysis, for every one older worker added through that retirement age extension, the younger workforce decreased by 0.4 to 1.5 people. We should learn from Japan's experience, which designed its system gradually based on social consensus and substantially extended the retirement age. Japan has kept the legal mandatory retirement age fixed at 60 for 28 years since 1998. However, instead of legal mandates, it pursued policies to encourage companies to voluntarily extend retirement age. Companies were given the option to choose among re-employment, retirement age extension, or abolishing mandatory retirement altogether. The labor sector accepted lower wage levels in re-employment compared to pre-retirement peak wages. Management gradually employed willing workers up to age 65 while reforming wage systems and implementing lifelong career development programs. The government supported a portion of wage reductions through fiscal subsidies. Labor, management, and government shared the social costs of extending employment for older workers in a balanced manner. The government and ruling party are pressuring for retirement age extension while failing to discuss reform of wage seniority systems or ways to make the employment market more flexible. Without labor market flexibility, extending the retirement age will only increase corporate burdens and lead to reduced new hiring. This would be unfortunate for young people and would also darken Korea's economic future. The government and ruling party must not be swept along by demands from their labor base and push through uniform retirement age extension while ignoring the desperate circumstances of young people.",
+      "perspective": "세대갈등 경고음",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "노동계의 정년연장 요구를 비판하고 기업의 인건비 부담과 청년 고용 악화를 중심으로 프레임하며, 시장 유연화와 기업 자율성을 강조하는 일본 모델을 옹호함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 청년 피눈물 외면하는 정년연장은 안된다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 34면 요즘 청년들은 전례 없는 ‘고용 빙하기’에 빠져 있다. 지난달 15~29세 청년 취업자는 1년 전보다 19만6000명 줄었다. 48개월째 내리막이다. 청년 고용률(42.9%)도 30개월째 하락 중이다. 기업의 경력직 선호 현상과 수시채용 문화까지 확산하면서 청년 취업이 갈수록 힘들어지고 있다. 청년 고용 상황이 이렇게 나쁜데도 노동계는 취업시장에서 악전고투 중인 청년의 피눈물을 외면하고 있다. 어제 더불어민주당 정년연장특별위원회에서 10개월 만에 노사 협의를 재개했지만 끝내 이견을 좁히지 못했다. 정년특위는 다음 달 2일 마지막 전체회의를 열고 노사 합의 여부와 관계없이 연내 입법 절차에 나서기로 했다. 민주당 특위가 마련한 중재안은 법정 정년을 2029년 61세로 높인 뒤 2년마다 한 살씩 올려 2037년 65세에 도달하는 방식이다. 2028년부터 2036년까지는 정년을 맞은 직원을 다시 채용해 1년 더 일할 수 있게 하는 ‘재고용’을 의무화하는 내용도 있다. 이런 중재안에 노사 모두 반발하고 있다. 노동계는 정년 일괄 연장이라는 기존 입장을 고수하며 연내 입법이 무산될 경우 정부와의 정책연대 파기까지 거론하고 있다. 경영계는 인건비 부담과 청년 신규 채용 위축 가능성을 이유로 퇴직 후 재고용을 중심으로 계속고용 제도를 설계해야 한다는 입장이다. 양대노총 조합원들이 지난해 11월 5일 서울 여의도 국회 소통관에서 법정 정년연장 연내 입법 촉구 양대노총 기자회견을 하고 있다. 뉴스1 저출생·고령화 흐름을 감안할 때 정년연장이 불가피한 측면이 있다. 생산연령 인구가 줄면서 노동력도 부족하다. 고령층이 더 오래 일하면 본인은 물론, 나라 경제 전체로도 도움이 된다. 무엇보다 법정정년과 국민연금 수령 개시 사이에 놓인 ‘소득 크레바스’를 메워야 할 필요성도 있다. 하지만 임금의 연공성이 높고 고용 경직성이 강한 우리나라 현실에서 일률적인 정년 연장은 노동 시장의 구조적 문제를 더욱 악화시킬 우려가 크다. 우리나라 근속 30년 이상 근로자의 임금 수준은 회사에 갓 들어온 근속 1년 미만 근로자 임금의 2.95배로 유럽연합(EU) 평균(1.65배)이나 일본(2.27배)보다 높다(한국·일본은 2020년, EU는 2018년 통계). 기업은 늘어나는 인건비 부담 때문에 결국 청년 신규 채용을 줄이게 될 것이다. 정년을 60세로 일괄적으로 늘렸던 2016년의 정년연장이 꼭 그랬다. 당시 정년연장의 혜택은 고용보호가 상대적으로 강한 유노조·대기업 일자리에 집중됐다. 그 정년연장으로 고령층 근로자 1명이 증가하면 청년층 근로자는 0.4~1.5명 감소했다고 한국은행은 분석했다. 사회적 합의를 바탕으로 점진적으로 제도를 설계해 실질적으로 정년을 늘린 일본의 경험을 참고해야 한다. 일본은 1998년부터 28년간 법정 정년을 60세로 고정하고 있다. 그러나 법적 강제 대신에 기업의 자율적인 정년연장을 유도하는 정책을 펴왔다. 기업에 재고용, 정년연장, 정년폐지 가운데 하나를 선택할 수 있도록 했다. 노동계는 재고용 시 퇴직 전 피크임금보다 적은 임금 수준을 수용했고, 경영계는 희망자 전원을 단계적으로 65세까지 고용하되 임금체계를 개편하고 생애 경력개발을 실시했으며, 정부는 재고용된 근로자의 임금 삭감분 일부를 재정으로 지원했다. 노·사·정이 고령자 고용연장에 따른 사회적 비용을 균형 있게 나눈 것이다. 정부·여당은 정년연장을 압박하면서도 정작 임금 연공성을 개편하고 고용 시장을 유연하게 만드는 방안은 거론하지 않고 있다. 노동 시장 유연화 없는 정년 연장은 결국 기업의 부담을 키우고, 신규 채용 축소로 이어질 것이다. 그것은 청년에게 불행한 일인 동시에 한국 경제의 미래도 어둡게 만들 것이다. 정부·여당이 지지기반인 노동계의 요구에 휩쓸려 청년의 절박한 사정을 외면한 채 정년 일률 연장을 추진하는 일은 없어야 한다.",
+        "pullQuote": "정년을 60세로 일괄 연장했던 2016년, 고령층 근로자 1명 증가 시 청년층은 0.4~1.5명 감소했다.",
+        "date": "2026-11-28",
+        "sourceUrl": "https://www.joongang.co.kr/article/25482693",
+        "gated": false,
+        "summary": [
+          "청년 취업자 48개월 연속 감소, 고용 빙하기 심화 중이다.",
+          "정년연장은 기업의 인건비 부담으로 청년 신규채용 축소를 초래한다.",
+          "임금 연공성 개혁 없는 정년 일괄 연장은 한국 경제 미래를 어둡게 한다."
+        ],
+        "tags": [
+          "#청년고용위기",
+          "#정년연장",
+          "#노동시장개혁",
+          "#세대갈등"
+        ],
+        "stance": "노동 시장 유연화 없는 정년 연장은 청년 고용을 악화시키는 악수이므로 반대한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Raising Retirement Age Won't Work While Ignoring Young People's Tears",
+        "summaryTr": [
+          "Youth employment has declined for 48 consecutive months, as the job market freezes over.",
+          "Extending mandatory retirement ages forces companies to cut back on hiring young workers due to increased labor costs.",
+          "Across-the-board extensions of retirement age without reforming seniority-based wages threaten South Korea's economic future."
+        ],
+        "bodyTr": "Today's young people are caught in an unprecedented \"employment ice age.\" Last month, the number of employed youth aged 15 to 29 decreased by 196,000 compared to a year ago. This marks the 48th consecutive month of decline. The youth employment rate of 42.9 percent has also been falling for 30 months straight. As companies increasingly prefer experienced workers and adopt continuous recruitment practices, it becomes ever more difficult for young people to find jobs. Despite this dire youth employment situation, the labor sector is turning a blind eye to the tears of young people struggling in the job market. Yesterday, the Democratic Party's Special Committee on Mandatory Retirement Extension resumed labor-management consultations for the first time in 10 months, but ultimately failed to narrow their differences. The committee decided to hold a final plenary session on the second of next month and proceed with legislative procedures by year's end regardless of whether labor and management reach an agreement. The mediation plan prepared by the Democratic Party's committee proposes raising the legal mandatory retirement age to 61 in 2029, then increasing it by one year every two years to reach 65 by 2037. It also includes mandatory \"re-employment\" provisions allowing workers who reach retirement age to continue working for one additional year between 2028 and 2036. Both labor and management are opposing this mediation plan. The labor sector is maintaining its previous stance for across-the-board retirement age extension and is even raising the possibility of breaking policy cooperation with the government if legislation fails by year's end. Management argues that continued employment systems should be designed around post-retirement re-employment due to concerns about increased labor costs and potential contraction in youth hiring. Given demographic trends of low birth rates and an aging society, there is an unavoidable aspect to extending the retirement age. As the working-age population shrinks, there is a labor shortage. If older workers continue longer, it benefits not only individuals but the entire national economy. Moreover, there is a need to bridge the \"income crevasse\" between the legal retirement age and when people begin receiving national pensions. However, in Korea's context where wage increases are heavily based on seniority and employment is rigid, uniform retirement age extension poses a significant risk of worsening structural problems in the labor market. In Korea, workers with 30 or more years of service earn 2.95 times the salary of workers with less than one year of service, higher than the European Union average of 1.65 times or Japan's 2.27 times. As labor costs increase, companies will inevitably reduce new youth hiring. This is exactly what happened with the 2016 retirement age extension that uniformly raised the mandatory retirement age to 60. The benefits of that extension concentrated on unionized and large company jobs with relatively stronger employment protections. According to the Bank of Korea's analysis, for every one older worker added through that retirement age extension, the younger workforce decreased by 0.4 to 1.5 people. We should learn from Japan's experience, which designed its system gradually based on social consensus and substantially extended the retirement age. Japan has kept the legal mandatory retirement age fixed at 60 for 28 years since 1998. However, instead of legal mandates, it pursued policies to encourage companies to voluntarily extend retirement age. Companies were given the option to choose among re-employment, retirement age extension, or abolishing mandatory retirement altogether. The labor sector accepted lower wage levels in re-employment compared to pre-retirement peak wages. Management gradually employed willing workers up to age 65 while reforming wage systems and implementing lifelong career development programs. The government supported a portion of wage reductions through fiscal subsidies. Labor, management, and government shared the social costs of extending employment for older workers in a balanced manner. The government and ruling party are pressuring for retirement age extension while failing to discuss reform of wage seniority systems or ways to make the employment market more flexible. Without labor market flexibility, extending the retirement age will only increase corporate burdens and lead to reduced new hiring. This would be unfortunate for young people and would also darken Korea's economic future. The government and ruling party must not be swept along by demands from their labor base and push through uniform retirement age extension while ignoring the desperate circumstances of young people.",
+        "perspective": "세대갈등 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "노동계의 정년연장 요구를 비판하고 기업의 인건비 부담과 청년 고용 악화를 중심으로 프레임하며, 시장 유연화와 기업 자율성을 강조하는 일본 모델을 옹호함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "The cost of growth",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Households face higher borrowing costs as US tariffs cloud Korea’s chip outlook The Bank of Korea raised its benchmark interest rate by 0.25 percentage point to 3.25 percent on Thursday, its highest level since October 2024. The move ended a three-month pause, as October inflation remained at 2.8 percent, above the bank’s 2 percent target. Expectations of a December US Federal Reserve rate increase also complicated the BOK’s choices and pressured the won. The latest hike could add to strain on households already facing average new-loan rates above 5 percent. The tightening comes as falling share prices have eroded household wealth, while weak purchasing power has restrained spending. The rate increase reflects a widening divide in South Korea’s economy. Artificial intelligence-driven semiconductor demand has pushed exports past $1 trillion, prompting the BOK to raise its growth forecasts to 3.9 percent for 2026 and 4.1 percent for 2027. Yet domestic demand remains subdued, and bank household loans topped 1,200 trillion won ($893 billion) in October. The figures underline the mismatch. Gross domestic product expanded 1 percent in the third quarter from the previous quarter, but private consumption fell 0.2 percent. Consumer sentiment slipped 2.3 points to 103.1 in November, and businesses continued to cite weak domestic demand as their leading constraint. Real wages rose just 0.3 percent in the first eight months of the year. BOK Gov. Shin Hyun-song said Thursday that he expects the gains to spread. He estimated semiconductor firms’ operating profits could approach 700 trillion won this year, with the proceeds eventually reaching the wider economy through corporate taxes, bonuses, dividends and investment. The central bank also sees the windfall as a potential source of demand-driven inflation. That may happen, but timing matters to households facing bills now. Profits concentrated in a handful of companies offer no guarantee of a prompt recovery in consumption. Stock market losses have deepened the strain. A BOK study found that a 10,000 won gain in household stock wealth raises consumption by about 120 won, while an equivalent loss cuts it by roughly 150 won. Citigroup estimates household stock valuation losses in the second half at 563 trillion won. Average rates on new bank household loans reached 5.02 percent in October, a nearly three-year high. New mortgage rates stood just below 5 percent. For low-income and self-employed borrowers, higher payments leave less for daily spending. The external setting offers little comfort. On Wednesday, the Office of the US Trade Representative proposed Section 301 tariffs of up to 15 percent on Korean goods over alleged excess manufacturing capacity, singling out autos, semiconductors and petrochemicals. The proposal maintains the 15 percent ceiling under the bilateral deal for now, but leaves open tariffs of up to 25 percent if Washington deems ongoing consultations and Seoul’s commitments unsatisfactory. Meanwhile, rising NAND supply from China’s YMTC has revived concerns about memory prices and a possible peak in the memory cycle. Given that semiconductors account for more than 40 percent of exports, a downturn could hit Korea’s export earnings just as households have less room to absorb higher debt costs. The BOK should weigh the lagged effects of previous increases before signaling further tightening. Two of seven board members favored a hold, underscoring the trade-offs. Fiscal support should target distressed small businesses and vulnerable borrowers through refinancing and debt restructuring. Broad spending promises warrant scrutiny. Trade diplomacy must be matched by productivity gains and a stronger case for industrial support. Containing inflation justifies a cautious tightening bias, yet higher rates cannot cure an economy split between booming chipmakers and indebted households. Lasting stability depends on shielding vulnerable borrowers now before trade friction or a chip slowdown turns domestic weakness into a broader downturn. Global legal community raises alarm over push to impeach Korea's chief justice The International Bar Association issued a statement Friday expressing concern over a push by the ruling party to impeach Supreme Court Chief Justice Cho Hee-dae. Lee pledges all-out push for AI leadership at data center groundbreaking Korea Post confirms data breach affecting at least 113,000 customers Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit Lost or damaged parcel in Korea? Here's how to get compensated Sending a parcel in Korea? Here's how to save time and money Survive & Thrive Xiaomi shipments plunge 29% as Samsung holds lead amid memory crunch China Factor True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. The Ultrarich Lifestyle of the ultrarich Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs [Editorial] The cost of growth [Song Jong-hwan] Review OPCON transfer plans [Kim Seong-kon] Watching AI-assisted exam cheating [Lim Woong] The end of test scores as a measure of merit [Editorial] Borrowed confidence Ador faces NewJeans comeback dilemma as financial pressure mounts Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon Korea Post confirms data breach affecting at least 113,000 S. Korea repatriates 6 rescued North Korean fishing crew, 1 opts to stay In Korea's Hyrox boom, the finish line means more when shared",
+      "pullQuote": "Higher rates cannot cure an economy split between booming chipmakers and indebted households.",
+      "date": "2026-11-27",
+      "sourceUrl": "https://www.koreaherald.com/article/10950940",
+      "gated": false,
+      "summary": [
+        "South Korea's central bank raised rates to 3.25%, pushing household loan costs above 5% amid weak domestic demand.",
+        "Semiconductor exports boom while consumer spending falls, creating a dangerous wealth gap that rate hikes can't fix.",
+        "US tariff threats and Chinese chip competition now threaten Korea's export engine just as households struggle with debt."
+      ],
+      "tags": [
+        "#korea-economy",
+        "#interest-rates",
+        "#semiconductors",
+        "#household-debt"
+      ],
+      "stance": "Rate hikes alone won't solve Korea's economic imbalance; policymakers must protect vulnerable borrowers while securing trade stability.",
+      "topic": null,
+      "titleTr": "성장의 대가",
+      "summaryTr": [
+        "한국은행이 기준금리를 3.25%로 인상하면서 가계대출금리가 5%를 넘어섰고, 국내 수요 부진이 계속되고 있다.",
+        "반도체 수출은 호황을 누리는 반면 소비 지출은 급락하면서 금리 인상으로도 해결할 수 없는 위험한 부의 양극화가 심화되고 있다.",
+        "미국의 관세 위협과 중국 반도체 경쟁이 가계 부채로 고심하는 와중에 한국의 수출 엔진까지 위협하고 있다."
+      ],
+      "bodyTr": "가계는 미국 관세가 한국의 반도체 전망을 흐리면서 차입 비용 상승에 직면 한국은행이 지난 목요일 기준금리를 0.25%포인트 인상하여 3.25%로 올렸다. 이는 2024년 10월 이후 최고 수준이다. 이번 인상은 3개월의 금리 동결을 끝낸 것으로, 10월 물가상승률이 한은의 목표인 2%를 웃도는 2.8%에 머물렀기 때문이다. 미 연방준비제도의 12월 금리 인상 가능성도 한은의 선택지를 복잡하게 만들었고 원화에 압력을 가했다. 최근 인상은 이미 평균 신규 대출금리가 5%를 넘는 가계에 추가 부담을 줄 수 있다. 금리 인상은 한국 경제의 양극화 심화를 반영한다. 인공지능 주도의 반도체 수요가 수출을 1조 달러를 넘게 밀어올렸고, 이에 따라 한은은 2026년 경제성장률을 3.9%, 2027년을 4.1%로 상향 조정했다. 그러나 국내 수요는 여전히 부진하고 있으며, 10월 은행권 가계대출이 1천200조 원(8천930억 달러)을 넘어섰다. 이 수치들은 그 불일치를 보여준다. 국내총생산이 3분기에 전 분기 대비 1% 증가했지만 민간소비는 0.2% 감소했다. 소비심리지수는 11월 2.3포인트 하락한 103.1을 기록했고, 기업들은 국내 수요 부진을 계속해서 가장 큰 제약요인으로 꼽았다. 올해 첫 8개월 실질임금은 0.3% 증가에 그쳤다. 신현송 한은 총재는 목요일 이러한 이익이 경제 전반으로 퍼져나갈 것으로 예상한다고 말했다. 반도체 기업들의 영업이익이 올해 700조 원에 가까워질 수 있으며, 이 수익이 법인세, 보너스, 배당, 투자를 통해 더 넓은 경제로 흘러들어갈 것으로 추정했다. 중앙은행은 이 행운을 잠재적인 수요 주도 인플레이션의 원천으로도 보고 있다. 그럴 수도 있지만, 지금 당장 청구서를 내야 하는 가계에는 시간이 중요하다. 소수 기업에 집중된 이익은 소비 회복의 신속한 도래를 보장하지 않는다. 주가 하락이 이 부담을 더욱 심화시켰다. 한은 연구에 따르면 가계 주식 자산이 1만 원 증가하면 소비가 약 120원 늘어나는 반면, 같은 액수의 손실은 약 150원 감소시킨다. 시티그룹은 하반기 가계 주식 평가손실을 563조 원으로 추정했다. 10월 은행권 신규 가계대출금리는 평균 5.02%로 거의 3년 만의 최고치에 달했다. 신규 주택담보대출금리는 5% 바로 아래에 있었다. 저소득층과 자영업자 차용인들에게는 높아진 상환액이 일상 지출을 줄인다. 외부 여건이 위안을 주지 못한다. 수요일 미국무역대표부는 한국의 과잉 생산능력을 근거로 한국산 물품에 대해 최대 15%의 301조 관세를 제시했으며, 자동차, 반도체, 석유화학을 특히 지목했다. 이 제안은 현재로서는 양자 협정상의 15% 상한을 유지하지만, 워싱턴이 계속되는 협의와 서울의 약속이 불충분하다고 판단할 경우 최대 25% 관세의 문을 열어두고 있다. 한편 중국의 YMTC의 낸드플래시 공급 증가로 메모리 가격과 메모리 사이클 정점에 대한 우려가 되살아났다. 반도체가 수출의 40% 이상을 차지하는 가운데, 경기 둔화는 가계가 더 높은 부채 비용을 감당할 여유가 적을 때 한국의 수출 수익을 타격할 수 있다. 한은은 이전 인상의 후행 효과를 고려한 후 추가 긴축을 시사해야 한다. 7명의 위원회 위원 중 2명이 금리 동결을 지지한 것은 그 trade-off를 보여준다. 재정 지원은 차입 및 채무 구조 조정을 통해 어려움을 겪는 중소기업과 취약 차용인을 목표로 해야 한다. 광범위한 지출 약속은 엄밀한 검토가 필요하다. 무역 외교는 생산성 향상과 산업 지원에 대한 더 강력한 근거로 뒷받침되어야 한다. 인플레이션 억제는 신중한 긴축 기조를 정당화하지만, 금리 인상만으로는 호황인 반도체 기업과 부채에 시달리는 가계로 양분된 경제를 고칠 수 없다. 지속적인 안정은 무역 마찰이나 반도체 경기 둔화가 국내 약세를 더 광범위한 경기 침체로 돌리기 전에 취약 차용인을 지켜내는 것에 달려 있다. 국제 법조인 단체, 한국 대법원장 탄핵 추진에 경고음 국제변호사협회가 지난 금요일 여당의 조희태 대법원장 탄핵 추진에 우려를 표하는 성명을 발표했다. 이준석 AI 리더십 전략 추진 약속, 데이터센터 착공식에서 한국 우정사업진흥원 최소 11만3000명 영향 개인정보 유출 확인 정보기관 북한 지도자 중국 방문 가능성 관련 동향 모니터링 중 한국에서 소포 분실 또는 훼손? 보상받는 방법 한국에서 소포 보낼 때? 시간과 비용 절약하는 방법 Survive & Thrive 샤오미 출하량 메모리 위기 속 삼성 선두 유지 중 29% 급락 China Factor 범죄수사 한국 과거의 어두운 면을 거닐다 Herald Interview 심층 인터뷰 시리즈. The Ultrarich 초부자의 삶 Stars Up Close 뜻밖의 방식으로 성공을 거둔 한국 아티스트와 그들의 돌파구 순간에 주목 [사설] 성장의 대가 [송종환] 한미연합사령부 전환 계획 검토 [김성곤] AI 부정행위 감시 [임웅] 성적이 더 이상 평가 기준이 아니다 [사설] 빌린 자신감 에이도르 NewJeans 컴백 딜레마 재정 압박 심화 중 이 총리, 강원도 데이터센터 착공식서 AI 경쟁 선도에 전력 다짐 한국 우정사업진흥원 최소 11만3000명 개인정보 유출 확인 한국, 구출된 북한 어부 6명 송환...1명은 거부 한국의 하이록스 붐, 결승선의 의미는 함께할 때 더 크다",
+      "perspective": "Growth's bitter medicine",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes concentration of gains among semiconductor firms, emphasizes household debt strain and vulnerability of low-income borrowers, and advocates fiscal support for 'distressed small businesses and vulnerable borrowers' rather than broad market-friendly policies."
+      }
+    },
+    "editorials": [
+      {
+        "title": "The cost of growth",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Households face higher borrowing costs as US tariffs cloud Korea’s chip outlook The Bank of Korea raised its benchmark interest rate by 0.25 percentage point to 3.25 percent on Thursday, its highest level since October 2024. The move ended a three-month pause, as October inflation remained at 2.8 percent, above the bank’s 2 percent target. Expectations of a December US Federal Reserve rate increase also complicated the BOK’s choices and pressured the won. The latest hike could add to strain on households already facing average new-loan rates above 5 percent. The tightening comes as falling share prices have eroded household wealth, while weak purchasing power has restrained spending. The rate increase reflects a widening divide in South Korea’s economy. Artificial intelligence-driven semiconductor demand has pushed exports past $1 trillion, prompting the BOK to raise its growth forecasts to 3.9 percent for 2026 and 4.1 percent for 2027. Yet domestic demand remains subdued, and bank household loans topped 1,200 trillion won ($893 billion) in October. The figures underline the mismatch. Gross domestic product expanded 1 percent in the third quarter from the previous quarter, but private consumption fell 0.2 percent. Consumer sentiment slipped 2.3 points to 103.1 in November, and businesses continued to cite weak domestic demand as their leading constraint. Real wages rose just 0.3 percent in the first eight months of the year. BOK Gov. Shin Hyun-song said Thursday that he expects the gains to spread. He estimated semiconductor firms’ operating profits could approach 700 trillion won this year, with the proceeds eventually reaching the wider economy through corporate taxes, bonuses, dividends and investment. The central bank also sees the windfall as a potential source of demand-driven inflation. That may happen, but timing matters to households facing bills now. Profits concentrated in a handful of companies offer no guarantee of a prompt recovery in consumption. Stock market losses have deepened the strain. A BOK study found that a 10,000 won gain in household stock wealth raises consumption by about 120 won, while an equivalent loss cuts it by roughly 150 won. Citigroup estimates household stock valuation losses in the second half at 563 trillion won. Average rates on new bank household loans reached 5.02 percent in October, a nearly three-year high. New mortgage rates stood just below 5 percent. For low-income and self-employed borrowers, higher payments leave less for daily spending. The external setting offers little comfort. On Wednesday, the Office of the US Trade Representative proposed Section 301 tariffs of up to 15 percent on Korean goods over alleged excess manufacturing capacity, singling out autos, semiconductors and petrochemicals. The proposal maintains the 15 percent ceiling under the bilateral deal for now, but leaves open tariffs of up to 25 percent if Washington deems ongoing consultations and Seoul’s commitments unsatisfactory. Meanwhile, rising NAND supply from China’s YMTC has revived concerns about memory prices and a possible peak in the memory cycle. Given that semiconductors account for more than 40 percent of exports, a downturn could hit Korea’s export earnings just as households have less room to absorb higher debt costs. The BOK should weigh the lagged effects of previous increases before signaling further tightening. Two of seven board members favored a hold, underscoring the trade-offs. Fiscal support should target distressed small businesses and vulnerable borrowers through refinancing and debt restructuring. Broad spending promises warrant scrutiny. Trade diplomacy must be matched by productivity gains and a stronger case for industrial support. Containing inflation justifies a cautious tightening bias, yet higher rates cannot cure an economy split between booming chipmakers and indebted households. Lasting stability depends on shielding vulnerable borrowers now before trade friction or a chip slowdown turns domestic weakness into a broader downturn. Global legal community raises alarm over push to impeach Korea's chief justice The International Bar Association issued a statement Friday expressing concern over a push by the ruling party to impeach Supreme Court Chief Justice Cho Hee-dae. Lee pledges all-out push for AI leadership at data center groundbreaking Korea Post confirms data breach affecting at least 113,000 customers Spy agency says monitoring developments amid speculation over N.K. leader's possible China visit Lost or damaged parcel in Korea? Here's how to get compensated Sending a parcel in Korea? Here's how to save time and money Survive & Thrive Xiaomi shipments plunge 29% as Samsung holds lead amid memory crunch China Factor True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. The Ultrarich Lifestyle of the ultrarich Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs [Editorial] The cost of growth [Song Jong-hwan] Review OPCON transfer plans [Kim Seong-kon] Watching AI-assisted exam cheating [Lim Woong] The end of test scores as a measure of merit [Editorial] Borrowed confidence Ador faces NewJeans comeback dilemma as financial pressure mounts Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon Korea Post confirms data breach affecting at least 113,000 S. Korea repatriates 6 rescued North Korean fishing crew, 1 opts to stay In Korea's Hyrox boom, the finish line means more when shared",
+        "pullQuote": "Higher rates cannot cure an economy split between booming chipmakers and indebted households.",
+        "date": "2026-11-27",
+        "sourceUrl": "https://www.koreaherald.com/article/10950940",
+        "gated": false,
+        "summary": [
+          "South Korea's central bank raised rates to 3.25%, pushing household loan costs above 5% amid weak domestic demand.",
+          "Semiconductor exports boom while consumer spending falls, creating a dangerous wealth gap that rate hikes can't fix.",
+          "US tariff threats and Chinese chip competition now threaten Korea's export engine just as households struggle with debt."
+        ],
+        "tags": [
+          "#korea-economy",
+          "#interest-rates",
+          "#semiconductors",
+          "#household-debt"
+        ],
+        "stance": "Rate hikes alone won't solve Korea's economic imbalance; policymakers must protect vulnerable borrowers while securing trade stability.",
+        "topic": null,
+        "titleTr": "성장의 대가",
+        "summaryTr": [
+          "한국은행이 기준금리를 3.25%로 인상하면서 가계대출금리가 5%를 넘어섰고, 국내 수요 부진이 계속되고 있다.",
+          "반도체 수출은 호황을 누리는 반면 소비 지출은 급락하면서 금리 인상으로도 해결할 수 없는 위험한 부의 양극화가 심화되고 있다.",
+          "미국의 관세 위협과 중국 반도체 경쟁이 가계 부채로 고심하는 와중에 한국의 수출 엔진까지 위협하고 있다."
+        ],
+        "bodyTr": "가계는 미국 관세가 한국의 반도체 전망을 흐리면서 차입 비용 상승에 직면 한국은행이 지난 목요일 기준금리를 0.25%포인트 인상하여 3.25%로 올렸다. 이는 2024년 10월 이후 최고 수준이다. 이번 인상은 3개월의 금리 동결을 끝낸 것으로, 10월 물가상승률이 한은의 목표인 2%를 웃도는 2.8%에 머물렀기 때문이다. 미 연방준비제도의 12월 금리 인상 가능성도 한은의 선택지를 복잡하게 만들었고 원화에 압력을 가했다. 최근 인상은 이미 평균 신규 대출금리가 5%를 넘는 가계에 추가 부담을 줄 수 있다. 금리 인상은 한국 경제의 양극화 심화를 반영한다. 인공지능 주도의 반도체 수요가 수출을 1조 달러를 넘게 밀어올렸고, 이에 따라 한은은 2026년 경제성장률을 3.9%, 2027년을 4.1%로 상향 조정했다. 그러나 국내 수요는 여전히 부진하고 있으며, 10월 은행권 가계대출이 1천200조 원(8천930억 달러)을 넘어섰다. 이 수치들은 그 불일치를 보여준다. 국내총생산이 3분기에 전 분기 대비 1% 증가했지만 민간소비는 0.2% 감소했다. 소비심리지수는 11월 2.3포인트 하락한 103.1을 기록했고, 기업들은 국내 수요 부진을 계속해서 가장 큰 제약요인으로 꼽았다. 올해 첫 8개월 실질임금은 0.3% 증가에 그쳤다. 신현송 한은 총재는 목요일 이러한 이익이 경제 전반으로 퍼져나갈 것으로 예상한다고 말했다. 반도체 기업들의 영업이익이 올해 700조 원에 가까워질 수 있으며, 이 수익이 법인세, 보너스, 배당, 투자를 통해 더 넓은 경제로 흘러들어갈 것으로 추정했다. 중앙은행은 이 행운을 잠재적인 수요 주도 인플레이션의 원천으로도 보고 있다. 그럴 수도 있지만, 지금 당장 청구서를 내야 하는 가계에는 시간이 중요하다. 소수 기업에 집중된 이익은 소비 회복의 신속한 도래를 보장하지 않는다. 주가 하락이 이 부담을 더욱 심화시켰다. 한은 연구에 따르면 가계 주식 자산이 1만 원 증가하면 소비가 약 120원 늘어나는 반면, 같은 액수의 손실은 약 150원 감소시킨다. 시티그룹은 하반기 가계 주식 평가손실을 563조 원으로 추정했다. 10월 은행권 신규 가계대출금리는 평균 5.02%로 거의 3년 만의 최고치에 달했다. 신규 주택담보대출금리는 5% 바로 아래에 있었다. 저소득층과 자영업자 차용인들에게는 높아진 상환액이 일상 지출을 줄인다. 외부 여건이 위안을 주지 못한다. 수요일 미국무역대표부는 한국의 과잉 생산능력을 근거로 한국산 물품에 대해 최대 15%의 301조 관세를 제시했으며, 자동차, 반도체, 석유화학을 특히 지목했다. 이 제안은 현재로서는 양자 협정상의 15% 상한을 유지하지만, 워싱턴이 계속되는 협의와 서울의 약속이 불충분하다고 판단할 경우 최대 25% 관세의 문을 열어두고 있다. 한편 중국의 YMTC의 낸드플래시 공급 증가로 메모리 가격과 메모리 사이클 정점에 대한 우려가 되살아났다. 반도체가 수출의 40% 이상을 차지하는 가운데, 경기 둔화는 가계가 더 높은 부채 비용을 감당할 여유가 적을 때 한국의 수출 수익을 타격할 수 있다. 한은은 이전 인상의 후행 효과를 고려한 후 추가 긴축을 시사해야 한다. 7명의 위원회 위원 중 2명이 금리 동결을 지지한 것은 그 trade-off를 보여준다. 재정 지원은 차입 및 채무 구조 조정을 통해 어려움을 겪는 중소기업과 취약 차용인을 목표로 해야 한다. 광범위한 지출 약속은 엄밀한 검토가 필요하다. 무역 외교는 생산성 향상과 산업 지원에 대한 더 강력한 근거로 뒷받침되어야 한다. 인플레이션 억제는 신중한 긴축 기조를 정당화하지만, 금리 인상만으로는 호황인 반도체 기업과 부채에 시달리는 가계로 양분된 경제를 고칠 수 없다. 지속적인 안정은 무역 마찰이나 반도체 경기 둔화가 국내 약세를 더 광범위한 경기 침체로 돌리기 전에 취약 차용인을 지켜내는 것에 달려 있다. 국제 법조인 단체, 한국 대법원장 탄핵 추진에 경고음 국제변호사협회가 지난 금요일 여당의 조희태 대법원장 탄핵 추진에 우려를 표하는 성명을 발표했다. 이준석 AI 리더십 전략 추진 약속, 데이터센터 착공식에서 한국 우정사업진흥원 최소 11만3000명 영향 개인정보 유출 확인 정보기관 북한 지도자 중국 방문 가능성 관련 동향 모니터링 중 한국에서 소포 분실 또는 훼손? 보상받는 방법 한국에서 소포 보낼 때? 시간과 비용 절약하는 방법 Survive & Thrive 샤오미 출하량 메모리 위기 속 삼성 선두 유지 중 29% 급락 China Factor 범죄수사 한국 과거의 어두운 면을 거닐다 Herald Interview 심층 인터뷰 시리즈. The Ultrarich 초부자의 삶 Stars Up Close 뜻밖의 방식으로 성공을 거둔 한국 아티스트와 그들의 돌파구 순간에 주목 [사설] 성장의 대가 [송종환] 한미연합사령부 전환 계획 검토 [김성곤] AI 부정행위 감시 [임웅] 성적이 더 이상 평가 기준이 아니다 [사설] 빌린 자신감 에이도르 NewJeans 컴백 딜레마 재정 압박 심화 중 이 총리, 강원도 데이터센터 착공식서 AI 경쟁 선도에 전력 다짐 한국 우정사업진흥원 최소 11만3000명 개인정보 유출 확인 한국, 구출된 북한 어부 6명 송환...1명은 거부 한국의 하이록스 붐, 결승선의 의미는 함께할 때 더 크다",
+        "perspective": "Growth's bitter medicine",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes concentration of gains among semiconductor firms, emphasizes household debt strain and vulnerability of low-income borrowers, and advocates fiscal support for 'distressed small businesses and vulnerable borrowers' rather than broad market-friendly policies."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "더불어민주당 윤리심판원이 27일 최민희 최고위원에게 ‘당원 자격정지 2년’의 중징계를 의결했다. 최 최고위원은 지난달 지역구 비공개 간담회에서 ‘이재명 대통령이 12·3 계엄 뒤 윤석열 전 대통령 탄핵에 반대했다’는 취지로 발언한 사실 등이 문제가 돼 당의 윤리감찰을",
+      "pullQuote": "최민희 최고위원에게 '당원 자격정지 2년'의 중징계를 의결했다",
+      "date": "2026-11-27",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html",
+      "gated": false,
+      "summary": [
+        "민주당 윤리심판원, 최민희에 '당원 자격정지 2년' 중징계 의결",
+        "이재명 관련 발언이 징계 사유, 당내 논란 심화",
+        "당 내분 우려 속 당 통합 과제 대두"
+      ],
+      "tags": [
+        "#민주당",
+        "#최민희",
+        "#윤리심판",
+        "#당내갈등"
+      ],
+      "stance": "당의 규율도 필요하지만 내분으로 번지지 않도록 신중한 접근 필요",
+      "topic": null,
+      "titleTr": "[Editorial] Severe Disciplinary Action Against Choi Min-hee Must Not Spark Party Infighting",
+      "summaryTr": [
+        "Democratic Party Ethics Committee Imposes Two-Year Membership Suspension on Choi Min-hee",
+        "Statements Related to Lee Jae-myung Cited as Disciplinary Reason, Deepening Internal Party Controversy",
+        "Party Unity Agenda Emerges Amid Concerns Over Internal Divisions"
+      ],
+      "bodyTr": "The Democratic Party's Ethics Tribunal voted on the 27th to impose a severe disciplinary measure of \"two-year suspension of party membership\" against Senior Party Vice Chair Choi Min-hee. Vice Chair Choi faced disciplinary action after remarks made at a closed-door meeting in her constituency last month, in which she stated, in effect, that \"President Lee Jae-myung opposed the impeachment of former President Yoon Suk-yeol following the December 3 martial law,\" which became the subject of the party's ethics investigation.",
+      "perspective": "당내 화해 중보주의",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "당의 징계 권한 인정하면서도 '당 내분' 우려를 중심으로 당 통합을 강조하며, 강경한 징계가 당을 약화시킬 수 있다는 프레임으로 민주당 내 반발 세력의 입장을 옹호하는 뉘앙스를 보임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당 윤리심판원이 27일 최민희 최고위원에게 ‘당원 자격정지 2년’의 중징계를 의결했다. 최 최고위원은 지난달 지역구 비공개 간담회에서 ‘이재명 대통령이 12·3 계엄 뒤 윤석열 전 대통령 탄핵에 반대했다’는 취지로 발언한 사실 등이 문제가 돼 당의 윤리감찰을",
+        "pullQuote": "최민희 최고위원에게 '당원 자격정지 2년'의 중징계를 의결했다",
+        "date": "2026-11-27",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html",
+        "gated": false,
+        "summary": [
+          "민주당 윤리심판원, 최민희에 '당원 자격정지 2년' 중징계 의결",
+          "이재명 관련 발언이 징계 사유, 당내 논란 심화",
+          "당 내분 우려 속 당 통합 과제 대두"
+        ],
+        "tags": [
+          "#민주당",
+          "#최민희",
+          "#윤리심판",
+          "#당내갈등"
+        ],
+        "stance": "당의 규율도 필요하지만 내분으로 번지지 않도록 신중한 접근 필요",
+        "topic": null,
+        "titleTr": "[Editorial] Severe Disciplinary Action Against Choi Min-hee Must Not Spark Party Infighting",
+        "summaryTr": [
+          "Democratic Party Ethics Committee Imposes Two-Year Membership Suspension on Choi Min-hee",
+          "Statements Related to Lee Jae-myung Cited as Disciplinary Reason, Deepening Internal Party Controversy",
+          "Party Unity Agenda Emerges Amid Concerns Over Internal Divisions"
+        ],
+        "bodyTr": "The Democratic Party's Ethics Tribunal voted on the 27th to impose a severe disciplinary measure of \"two-year suspension of party membership\" against Senior Party Vice Chair Choi Min-hee. Vice Chair Choi faced disciplinary action after remarks made at a closed-door meeting in her constituency last month, in which she stated, in effect, that \"President Lee Jae-myung opposed the impeachment of former President Yoon Suk-yeol following the December 3 martial law,\" which became the subject of the party's ethics investigation.",
+        "perspective": "당내 화해 중보주의",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "당의 징계 권한 인정하면서도 '당 내분' 우려를 중심으로 당 통합을 강조하며, 강경한 징계가 당을 약화시킬 수 있다는 프레임으로 민주당 내 반발 세력의 입장을 옹호하는 뉘앙스를 보임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "어김없이 또 펴보는 ‘대통령의 조건’[노원명 에세이]",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "월러 R. 뉴웰이 쓴 ‘대통령의 조건’(원제 The Soul of A Leader)은 현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다. 그런 점에선 불후의 베스트셀러다. 2012년 국내 출간 이후 네 번째 대통령을 겪고 있는데, 갈수록 더 열독하게 된다. 책은 말미에 지도자가 갖춰야 할 조건을 10개 항목으로 요약하고 있다. 다음과 같다. 1. 성",
+      "pullQuote": "현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다.",
+      "date": "2026-11-29",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12220808",
+      "gated": false,
+      "summary": [
+        "월러 뉴웰의 '대통령의 조건'은 현직 대통령에 의문 들 때 펴보기 좋은 책이다.",
+        "2012년 출간 이후 네 번째 대통령을 거치며 갈수록 더 많이 읽혀지고 있다.",
+        "책은 지도자가 갖춰야 할 10가지 조건을 제시하고 있다."
+      ],
+      "tags": [
+        "#대통령리더십",
+        "#지도자의조건",
+        "#정치철학",
+        "#베스트셀러"
+      ],
+      "stance": "대통령의 자질을 묻는 고전을 통해 현재의 지도자상을 성찰해야 한다는 주장",
+      "topic": null,
+      "titleTr": "Presidential Qualifications Revisited Once Again [Noh Won-myung Essay]",
+      "summaryTr": [
+        "Walter Newell's 'The Requirements of a President' is a book worth picking up when questions arise about the sitting president.",
+        "Since its publication in 2012, it has been read increasingly as the country has gone through four presidents.",
+        "The book presents ten conditions that a leader must possess."
+      ],
+      "bodyTr": "The Soul of a Leader\" by Walter R. Newell, published in Korean as \"The Conditions of a President,\" is a worthwhile book to pick up when doubts arise about the sitting president. In that sense, it is a timeless bestseller. Since its domestic publication in 2012, the country has gone through four presidents, and the book becomes increasingly worth reading. Toward the end, the book summarizes ten conditions that leaders must possess. They are as follows: 1. Integrity",
+      "perspective": "대통령 품질 검사 반복",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "에세이는 특정 정치적 입장 없이 고전 철학 텍스트를 통해 지도자의 보편적 자질을 성찰하는 중립적 메타-논평이며, 현직 대통령을 직접 비판하거나 옹호하지 않음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "어김없이 또 펴보는 ‘대통령의 조건’[노원명 에세이]",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "월러 R. 뉴웰이 쓴 ‘대통령의 조건’(원제 The Soul of A Leader)은 현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다. 그런 점에선 불후의 베스트셀러다. 2012년 국내 출간 이후 네 번째 대통령을 겪고 있는데, 갈수록 더 열독하게 된다. 책은 말미에 지도자가 갖춰야 할 조건을 10개 항목으로 요약하고 있다. 다음과 같다. 1. 성",
+        "pullQuote": "현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다.",
+        "date": "2026-11-29",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12220808",
+        "gated": false,
+        "summary": [
+          "월러 뉴웰의 '대통령의 조건'은 현직 대통령에 의문 들 때 펴보기 좋은 책이다.",
+          "2012년 출간 이후 네 번째 대통령을 거치며 갈수록 더 많이 읽혀지고 있다.",
+          "책은 지도자가 갖춰야 할 10가지 조건을 제시하고 있다."
+        ],
+        "tags": [
+          "#대통령리더십",
+          "#지도자의조건",
+          "#정치철학",
+          "#베스트셀러"
+        ],
+        "stance": "대통령의 자질을 묻는 고전을 통해 현재의 지도자상을 성찰해야 한다는 주장",
+        "topic": null,
+        "titleTr": "Presidential Qualifications Revisited Once Again [Noh Won-myung Essay]",
+        "summaryTr": [
+          "Walter Newell's 'The Requirements of a President' is a book worth picking up when questions arise about the sitting president.",
+          "Since its publication in 2012, it has been read increasingly as the country has gone through four presidents.",
+          "The book presents ten conditions that a leader must possess."
+        ],
+        "bodyTr": "The Soul of a Leader\" by Walter R. Newell, published in Korean as \"The Conditions of a President,\" is a worthwhile book to pick up when doubts arise about the sitting president. In that sense, it is a timeless bestseller. Since its domestic publication in 2012, the country has gone through four presidents, and the book becomes increasingly worth reading. Toward the end, the book summarizes ten conditions that leaders must possess. They are as follows: 1. Integrity",
+        "perspective": "대통령 품질 검사 반복",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "에세이는 특정 정치적 입장 없이 고전 철학 텍스트를 통해 지도자의 보편적 자질을 성찰하는 중립적 메타-논평이며, 현직 대통령을 직접 비판하거나 옹호하지 않음."
+        }
+      },
+      {
+        "title": "어김없이 또 펴보는 ‘대통령의 조건’[노원명 에세이]",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "월러 R. 뉴웰이 쓴 ‘대통령의 조건’(원제 The Soul of A Leader)은 현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다. 그런 점에선 불후의 베스트셀러다. 2012년 국내 출간 이후 네 번째 대통령을 겪고 있는데, 갈수록 더 열독하게 된다. 책은 말미에 지도자가 갖춰야 할 조건을 10개 항목으로 요약하고 있다. 다음과 같다. 1. 성",
+        "pullQuote": "월러 R. 뉴웰이 쓴 '대통령의 조건'은 현실의 대통령에 대해 의구심이 일 때 펴보기 좋은 책이다.",
+        "date": "2026-11-29",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12220808",
+        "gated": false,
+        "summary": [
+          "월러 뉴웰의 '대통령의 조건'은 현직 대통령에 의문이 들 때 펴보기 좋은 책이다.",
+          "2012년 출간 후 네 번째 대통령을 거치면서 더욱 자주 읽혀지고 있다.",
+          "책은 지도자가 갖춰야 할 10가지 조건을 제시한다."
+        ],
+        "tags": [
+          "#대통령",
+          "#리더십",
+          "#지도자의조건",
+          "#정치철학"
+        ],
+        "stance": "현재의 지도자들이 갖춰야 할 본질적 가치를 되짚어보는 필요성을 제기한다.",
+        "topic": null,
+        "titleTr": "Presidential Credentials Revisited: A Recurring Question [No Won-myung Essay]",
+        "summaryTr": [
+          "Walter Newell's 'The Code of the Executive' is a book worth picking up when you have doubts about the sitting president.",
+          "Since its publication in 2012, it has been read with increasing frequency as the nation has gone through four presidents.",
+          "The book presents 10 conditions that a leader must possess."
+        ],
+        "bodyTr": "Walter R. Newell's \"The Soul of A Leader\" (original title: \"The Soul of A Leader\") is a worthwhile book to pick up when doubts arise about the sitting president. In that sense, it is a timeless bestseller. Since its publication in Korea in 2012, we have now seen four presidents, and the book becomes increasingly worth reading. At the end, the book summarizes ten conditions that a leader should possess. They are as follows: 1. Character",
+        "perspective": "대통령마다 꺼내 드는 채점표",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "에세이는 특정 정치 진영을 비판하지 않고 모든 대통령에게 적용되는 보편적 지도자 덕목을 중립적으로 논의하며, 좌우 이념적 입장을 드러내지 않음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "\"재벌이 성과 독차지한다\"는 공정위원장의 편향된 기업관 [사설]",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "\"재벌이 성과 독차지한다\"는 공정위원장의 편향된 기업관 [사설] , 오피니언",
+      "pullQuote": "재벌이 성과 독차지한다는 공정위원장의 편향된 기업관",
+      "date": "2026-11-27",
+      "sourceUrl": "https://www.hankyung.com/article/2026112754011",
+      "gated": false,
+      "summary": [
+        "공정위원장이 재벌만 성과를 독차지한다고 주장했다.",
+        "대기업 중심의 편향된 기업관을 드러낸 것 아니냐는 지적이다.",
+        "공정한 경쟁 환경 조성이 필요하다는 의견이 제기된다."
+      ],
+      "tags": [
+        "#재벌",
+        "#공정위",
+        "#기업정책",
+        "#경제"
+      ],
+      "stance": "공정위가 기업 전반에 대한 균형잡힌 시각을 가져야 한다",
+      "topic": null,
+      "titleTr": "Fair Trade Chief's Biased View of Business: \"Conglomerates Monopolize Results\" [Editorial]",
+      "summaryTr": [
+        "The Fair Trade Commission chairman claimed that only conglomerates monopolize the results.",
+        "Critics point out that this reveals a biased corporate view centered on large enterprises.",
+        "Opinions are being raised that creating a fair competitive environment is necessary."
+      ],
+      "bodyTr": "",
+      "perspective": "재벌 옹호의 역설",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "공정위원장의 재벌 비판을 '편향된 기업관'으로 프레임하고 기업 전반에 대한 '균형잡힌 시각'을 요구하며 대기업 옹호 입장을 나타냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "\"재벌이 성과 독차지한다\"는 공정위원장의 편향된 기업관 [사설]",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "\"재벌이 성과 독차지한다\"는 공정위원장의 편향된 기업관 [사설] , 오피니언",
+        "pullQuote": "재벌이 성과 독차지한다는 공정위원장의 편향된 기업관",
+        "date": "2026-11-27",
+        "sourceUrl": "https://www.hankyung.com/article/2026112754011",
+        "gated": false,
+        "summary": [
+          "공정위원장이 재벌만 성과를 독차지한다고 주장했다.",
+          "대기업 중심의 편향된 기업관을 드러낸 것 아니냐는 지적이다.",
+          "공정한 경쟁 환경 조성이 필요하다는 의견이 제기된다."
+        ],
+        "tags": [
+          "#재벌",
+          "#공정위",
+          "#기업정책",
+          "#경제"
+        ],
+        "stance": "공정위가 기업 전반에 대한 균형잡힌 시각을 가져야 한다",
+        "topic": null,
+        "titleTr": "Fair Trade Chief's Biased View of Business: \"Conglomerates Monopolize Results\" [Editorial]",
+        "summaryTr": [
+          "The Fair Trade Commission chairman claimed that only conglomerates monopolize the results.",
+          "Critics point out that this reveals a biased corporate view centered on large enterprises.",
+          "Opinions are being raised that creating a fair competitive environment is necessary."
+        ],
+        "bodyTr": "",
+        "perspective": "재벌 옹호의 역설",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "공정위원장의 재벌 비판을 '편향된 기업관'으로 프레임하고 기업 전반에 대한 '균형잡힌 시각'을 요구하며 대기업 옹호 입장을 나타냄"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
