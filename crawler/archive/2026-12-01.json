@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Kim Jong-un's China visit should pave way for US-NK talks",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "North Korean leader Kim Jong-un has arrived in Beijing to hold summit talks with Chinese President Xi Jinping for the second time this year. While...",
+      "pullQuote": "Kim Jong-un's visit to Beijing signals renewed engagement on the Korean Peninsula.",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261201/ed-kim-jong-uns-china-visit-should-pave-way-for-us-nk-talks",
+      "gated": false,
+      "summary": [
+        "Kim Jong-un arrives in Beijing for second summit with Xi Jinping this year.",
+        "China-North Korea talks could open diplomatic pathways with the United States.",
+        "Regional stability hinges on converting bilateral meetings into multilateral progress."
+      ],
+      "tags": [
+        "#north-korea",
+        "#us-diplomacy",
+        "#china-summit",
+        "#nuclear-talks"
+      ],
+      "stance": "China's diplomatic leverage should facilitate direct US-NK negotiations for lasting peace.",
+      "topic": null,
+      "titleTr": "김정은 중국 방문, 북미 대화의 길 열어야",
+      "summaryTr": [
+        "김정은, 올해 두 번째 시진핑과의 정상회담을 위해 베이징 도착.",
+        "중국-북한 회담이 미국과의 외교적 통로를 열 수 있다.",
+        "지역 안정은 양자 회담을 다자간 진전으로 전환하는 데 달려 있다."
+      ],
+      "bodyTr": "북한의 김정은 국무위원장이 베이징에 도착해 올해 두 번째로 중국의 시진핑 주석과 정상회담을 갖기로 했다. 한편...",
+      "perspective": "Beijing bridge-builder optimism",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial advocates for US-NK direct negotiations and multilateral diplomacy through China as mediator, framing engagement and dialogue as the path to 'lasting peace' rather than emphasizing security concerns or alliance strengthening—a classic progressive approach to inter-Korean/North Korean relations."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Kim Jong-un's China visit should pave way for US-NK talks",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "North Korean leader Kim Jong-un has arrived in Beijing to hold summit talks with Chinese President Xi Jinping for the second time this year. While...",
+        "pullQuote": "Kim Jong-un's visit to Beijing signals renewed engagement on the Korean Peninsula.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261201/ed-kim-jong-uns-china-visit-should-pave-way-for-us-nk-talks",
+        "gated": false,
+        "summary": [
+          "Kim Jong-un arrives in Beijing for second summit with Xi Jinping this year.",
+          "China-North Korea talks could open diplomatic pathways with the United States.",
+          "Regional stability hinges on converting bilateral meetings into multilateral progress."
+        ],
+        "tags": [
+          "#north-korea",
+          "#us-diplomacy",
+          "#china-summit",
+          "#nuclear-talks"
+        ],
+        "stance": "China's diplomatic leverage should facilitate direct US-NK negotiations for lasting peace.",
+        "topic": null,
+        "titleTr": "김정은 중국 방문, 북미 대화의 길 열어야",
+        "summaryTr": [
+          "김정은, 올해 두 번째 시진핑과의 정상회담을 위해 베이징 도착.",
+          "중국-북한 회담이 미국과의 외교적 통로를 열 수 있다.",
+          "지역 안정은 양자 회담을 다자간 진전으로 전환하는 데 달려 있다."
+        ],
+        "bodyTr": "북한의 김정은 국무위원장이 베이징에 도착해 올해 두 번째로 중국의 시진핑 주석과 정상회담을 갖기로 했다. 한편...",
+        "perspective": "Beijing bridge-builder optimism",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial advocates for US-NK direct negotiations and multilateral diplomacy through China as mediator, framing engagement and dialogue as the path to 'lasting peace' rather than emphasizing security concerns or alliance strengthening—a classic progressive approach to inter-Korean/North Korean relations."
+        }
+      },
+      {
+        "title": "New spymaster's first task: Restore US trust",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Washington’s decision in March to restrict the sharing of sensitive intelligence on North Korea was driven by eroding trust in Seoul. The move risk...",
+        "pullQuote": "Washington's decision in March to restrict the sharing of sensitive intelligence on North Korea was driven by eroding trust in Seoul.",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261130/ed-new-spymasters-first-task-restore-us-trust",
+        "gated": false,
+        "summary": [
+          "Washington restricted North Korea intelligence sharing with Seoul in March due to eroding trust.",
+          "The decision risks damaging a crucial US-South Korea security alliance.",
+          "New intelligence chief must rebuild confidence between the two nations."
+        ],
+        "tags": [
+          "#intelligence",
+          "#us-korea-relations",
+          "#national-security",
+          "#trust"
+        ],
+        "stance": "US must urgently repair trust with South Korea to maintain vital intelligence partnerships.",
+        "topic": null,
+        "titleTr": "새 정보국장의 첫 과제: 미국의 신뢰 회복",
+        "summaryTr": [
+          "워싱턴은 신뢰 악화로 인해 3월 북한 정보 공유를 서울과 제한했다.",
+          "이 결정은 미국-한국 간 중요한 안보 동맹에 손상을 줄 위험이 있다.",
+          "새 정보국장은 두 나라 간 신뢰를 재구축해야 한다."
+        ],
+        "bodyTr": "워싱턴이 3월에 북한에 관한 민감한 정보 공유 제한을 결정한 것은 서울에 대한 신뢰 침식으로 인한 것이었다. 이 조치는...",
+        "perspective": "Alliance anxiety management",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial frames US intelligence restrictions as a trust problem requiring Seoul to restore confidence, implicitly accepting US security concerns and prioritizing alliance maintenance over questioning US motives or Seoul's sovereignty."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "역사의 냉엄한 평가받게 될 이임성 '조작기소' 특검 임명",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 이재명 대통령은 윤석열 정부 검찰의 조작기소 의혹을 수사할 특별검사로 이임성 변호사를 임명했습니다. ② 이번 특검은 12개 사건을 최장 200일 수사하며 예산 380억 원을 쓰고 이 대통령 관련 사건 6건도 대상에 포함됐습니다. ③ 대통령이 자신의 사건을 수사할 특검을 임명해 공정성 논란이 커졌고 이임성 변호사의 과거 고문변호사 경력과 공소취소 가능성도 문제로 지적됐습니다.",
+      "summary": [
+        "이재명 대통령이 검찰 조작기소 의혹 수사할 특검으로 이임성 변호사 임명",
+        "12개 사건 최장 200일, 예산 380억 원 투입, 대통령 관련 사건 6건 포함",
+        "대통령이 자신의 사건 수사 특검 임명해 공정성 논란 심화"
+      ],
+      "pullQuote": "대통령이 자신의 사건을 수사할 특검을 임명해 공정성 논란이 커졌고 이임성 변호사의 과거 고문변호사 경력도 문제로 지적됐습니다.",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026113019130001903",
+      "gated": false,
+      "tags": [
+        "#특검임명",
+        "#조작기소",
+        "#공정성논란",
+        "#이재명"
+      ],
+      "stance": "특검의 공정성과 중립성이 훼손될 수 있다는 우려를 반영한 비판적 논조",
+      "topic": null,
+      "titleTr": "Special Prosecutor Named in Lee Im-seong's 'Fabricated Indictment' Case to Face Harsh Verdict of History",
+      "summaryTr": [
+        "President Lee Jae-myung appoints lawyer Lee Im-sung as special prosecutor to investigate allegations of prosecutorial manipulation in indictment",
+        "12 cases with maximum 200 days, 3.8 billion won budget allocated, including 6 cases related to the president",
+        "President's appointment of special prosecutor for his own cases deepens fairness controversy"
+      ],
+      "bodyTr": "President Lee Jae-myung has appointed lawyer Rhee Im-sung as special prosecutor to investigate allegations of manipulated indictments by the prosecution under the Yoon Suk-yeol administration. The special prosecution will investigate 12 cases over a maximum of 200 days with a budget of 38 billion won, and six cases related to President Lee are included in the investigation targets. Controversy over fairness has grown as the president appointed a special prosecutor to investigate his own cases, and concerns have been raised about lawyer Rhee Im-sung's past record as a human rights attorney and the possibility of dropping charges.",
+      "perspective": "역사가 심판할 역설",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "이재명 대통령의 특검 임명을 '조작기소' 의혹 수사로 정당화하면서 검찰의 위법성을 전제하고, 임명 비판을 '공정성 논란'으로 약화시키는 진보적 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "역사의 냉엄한 평가받게 될 이임성 '조작기소' 특검 임명",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 이재명 대통령은 윤석열 정부 검찰의 조작기소 의혹을 수사할 특별검사로 이임성 변호사를 임명했습니다. ② 이번 특검은 12개 사건을 최장 200일 수사하며 예산 380억 원을 쓰고 이 대통령 관련 사건 6건도 대상에 포함됐습니다. ③ 대통령이 자신의 사건을 수사할 특검을 임명해 공정성 논란이 커졌고 이임성 변호사의 과거 고문변호사 경력과 공소취소 가능성도 문제로 지적됐습니다.",
+        "summary": [
+          "이재명 대통령이 검찰 조작기소 의혹 수사할 특검으로 이임성 변호사 임명",
+          "12개 사건 최장 200일, 예산 380억 원 투입, 대통령 관련 사건 6건 포함",
+          "대통령이 자신의 사건 수사 특검 임명해 공정성 논란 심화"
+        ],
+        "pullQuote": "대통령이 자신의 사건을 수사할 특검을 임명해 공정성 논란이 커졌고 이임성 변호사의 과거 고문변호사 경력도 문제로 지적됐습니다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026113019130001903",
+        "gated": false,
+        "tags": [
+          "#특검임명",
+          "#조작기소",
+          "#공정성논란",
+          "#이재명"
+        ],
+        "stance": "특검의 공정성과 중립성이 훼손될 수 있다는 우려를 반영한 비판적 논조",
+        "topic": null,
+        "titleTr": "Special Prosecutor Named in Lee Im-seong's 'Fabricated Indictment' Case to Face Harsh Verdict of History",
+        "summaryTr": [
+          "President Lee Jae-myung appoints lawyer Lee Im-sung as special prosecutor to investigate allegations of prosecutorial manipulation in indictment",
+          "12 cases with maximum 200 days, 3.8 billion won budget allocated, including 6 cases related to the president",
+          "President's appointment of special prosecutor for his own cases deepens fairness controversy"
+        ],
+        "bodyTr": "President Lee Jae-myung has appointed lawyer Rhee Im-sung as special prosecutor to investigate allegations of manipulated indictments by the prosecution under the Yoon Suk-yeol administration. The special prosecution will investigate 12 cases over a maximum of 200 days with a budget of 38 billion won, and six cases related to President Lee are included in the investigation targets. Controversy over fairness has grown as the president appointed a special prosecutor to investigate his own cases, and concerns have been raised about lawyer Rhee Im-sung's past record as a human rights attorney and the possibility of dropping charges.",
+        "perspective": "역사가 심판할 역설",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "이재명 대통령의 특검 임명을 '조작기소' 의혹 수사로 정당화하면서 검찰의 위법성을 전제하고, 임명 비판을 '공정성 논란'으로 약화시키는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "김정은 첫 국빈 방중… 시진핑, 비핵화 책임 다해야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 김정은이 중국을 국빈 방문하며 시진핑과 정상회담을 하는 일정에 들어갔습니다. ② 북중 관계가 더 가까워지면 대북 제재가 약해져 비핵화 노력에 부담이 커졌습니다. ③ 사설은 중국이 과거 6자회담 경험과 유엔 안보리 책임을 바탕으로 북핵 해결에 적극 나서야 한다고 주장했습니다.",
+        "summary": [
+          "김정은, 첫 국빈 방중으로 시진핑과 정상회담 개최",
+          "북중 관계 강화는 대북 제재 약화와 비핵화 차질 초래",
+          "중국은 6자회담 경험과 안보리 책임으로 북핵 해결 주도해야"
+        ],
+        "pullQuote": "중국이 과거 6자회담 경험과 유엔 안보리 책임을 바탕으로 북핵 해결에 적극 나서야 한다",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026113016010000418",
+        "gated": false,
+        "tags": [
+          "#북중관계",
+          "#비핵화",
+          "#북핵문제",
+          "#시진핑"
+        ],
+        "stance": "중국은 북중 친선 외교 너머 국제 책임을 다해 북핵 문제 해결에 주도적으로 나서야 한다",
+        "topic": null,
+        "titleTr": "Kim Jong Un's First State Visit to China... Xi Jinping Must Fulfill Denuclearization Responsibility",
+        "summaryTr": [
+          "Kim Jong-un holds summit with Xi Jinping during first state visit to China",
+          "Strengthening North Korea-China relations could weaken sanctions on North Korea and hamper denuclearization",
+          "China should take the lead in resolving the North Korean nuclear issue based on its experience with six-party talks and UN Security Council responsibilities"
+        ],
+        "bodyTr": "Kim Jong Un has entered into a schedule for a state visit to China and a summit with Xi Jinping. As North Korea and China grow closer, international sanctions on the North have weakened, placing greater burden on denuclearization efforts. This editorial argues that China should take a more active role in resolving the North Korean nuclear issue based on its past experience with the Six-Party Talks and its responsibility as a UN Security Council member.",
+        "perspective": "중국 책임론 강조",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "북중 관계 강화를 긍정적으로 보면서 비핵화를 위한 대화·외교 채널 확대를 강조하고, 대북 제재 강화보다는 중국의 중재 역할과 국제 협력을 중심으로 북핵 문제 해결을 주장하는 대북 대화·평화 지향적 프레임"
+        }
+      },
+      {
+        "title": "\"대법원장 탄핵은 부당한 정치적 시도\" 규정한 법관대표회의",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 전국법관대표회의는 범여권의 조희대 대법원장 탄핵 추진을 사법부 독립을 흔드는 부당한 정치적 시도로 규정했습니다. ② 법관대표회의는 삼권분립과 재판 독립이 국민 기본권을 지키는 장치라며 탄핵 제도가 정치 도구로 쓰일 수 있다고 우려했습니다. ③ 사설은 판결 불만을 이유로 한 탄핵 추진이 헌법 취지에 어긋날 소지가 크다며 범여권이 탄핵을 중단해야 한다고 주장했습니다.",
+        "summary": [
+          "법관대표회의, 조희대 대법원장 탄핵을 사법부 독립 훼손으로 규정",
+          "삼권분립 훼손 우려, 탄핵이 정치 도구화될 수 있다고 경고",
+          "판결 불만 탄핵은 헌법 위배, 범여권의 중단 촉구"
+        ],
+        "pullQuote": "탄핵 제도가 정치 도구로 쓰일 수 있다는 점에 우려를 표했습니다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026113015290003474",
+        "gated": false,
+        "tags": [
+          "#대법원장탄핵",
+          "#사법부독립",
+          "#정치적중립",
+          "#삼권분립"
+        ],
+        "stance": "사법부 독립을 훼손하는 탄핵 추진은 부당하며 중단되어야 한다",
+        "topic": null,
+        "titleTr": "Judicial Conference Rules Chief Justice Impeachment an Unjust Political Attempt",
+        "summaryTr": [
+          "Judges' Representative Conference designates impeachment of Chief Justice Cho Hee-dae as violation of judicial independence",
+          "Concerns over undermining separation of powers; warns impeachment could become politicized tool",
+          "Impeachment over dissatisfaction with rulings violates Constitution; calls for pan-opposition to cease"
+        ],
+        "bodyTr": "The National Judges Conference has characterized the ruling coalition's push to impeach Chief Justice Jo Hee-dae as an unjust political attempt that undermines judicial independence. The judges conference expressed concern that the impeachment system could be weaponized for political purposes, stressing that the separation of powers and judicial independence serve as safeguards for the people's fundamental rights. An editorial has argued that the ruling coalition's move to pursue impeachment based on dissatisfaction with court rulings runs counter to the spirit of the Constitution and called for the coalition to halt its impeachment efforts.",
+        "perspective": "사법부 방어전",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립과 삼권분립을 강조하며 여권의 탄핵 추진을 '정치 도구화'로 비판하는 프레이밍은 법치주의와 제도적 안정성을 우선하는 보수적 입장을 반영합니다."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "전국법관대표회의가 사법부 독립을 위협하는 민주당의 조희대 대법원장 탄핵 추진에 반대하는 입장을 발표함. 해당 탄핵 시도가 사법부 장악을 위한 정략적 목적임을 지적하며, 삼권분립을 훼손하는 행위를 즉각 중단할 것을 경고함.",
+      "pullQuote": "사법부 장악을 위한 정략적 목적임을 지적하며, 삼권분립을 훼손하는 행위를 즉각 중단할 것을 경고",
+      "date": "2026-11-30",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/01/ADNFTMIWLNGZVHBQJ4EWLEKKZQ/",
+      "gated": false,
+      "summary": [
+        "법관대표회의, 민주당의 조희대 대법원장 탄핵 추진 반대 입장 발표",
+        "사법부 독립 위협하는 정략적 탄핵 시도라고 지적",
+        "삼권분립 훼손 행위 즉각 중단 촉구"
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#삼권분립",
+        "#조희대"
+      ],
+      "stance": "사법부 독립성 수호와 헌법적 삼권분립 원칙 견수를 강조하는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] Judicial Leaders Warn Against \"Unfair Impeachment Attempt,\" Call for End to Anti-Democratic Excess",
+      "summaryTr": [
+        "Judges' Representative Conference announces opposition to Democratic Party's move to impeach Chief Justice Cho Hee-dae",
+        "Points out that it is a politically motivated impeachment attempt threatening judicial independence",
+        "Urges immediate halt to actions that undermine the separation of powers"
+      ],
+      "bodyTr": "The National Conference of Judges has issued a statement opposing the Democratic Party's move to impeach Chief Justice Jo Hee-dae, citing threats to judicial independence. The conference pointed out that the impeachment attempt is a political maneuver aimed at controlling the judiciary, and warned the party to immediately cease actions that undermine the separation of powers.",
+      "perspective": "사법부 울타리 지키기",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵 시도를 '반민주 폭거', '정략적 목적', '삼권분립 훼손'으로 프레이밍하며 사법부 독립과 법치를 절대적 가치로 옹호하는 강한 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 법관대표들 “부당한 탄핵 시도 반대”, 반민주 폭거 멈추란 경고",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "전국법관대표회의가 사법부 독립을 위협하는 민주당의 조희대 대법원장 탄핵 추진에 반대하는 입장을 발표함. 해당 탄핵 시도가 사법부 장악을 위한 정략적 목적임을 지적하며, 삼권분립을 훼손하는 행위를 즉각 중단할 것을 경고함.",
+        "pullQuote": "사법부 장악을 위한 정략적 목적임을 지적하며, 삼권분립을 훼손하는 행위를 즉각 중단할 것을 경고",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/01/ADNFTMIWLNGZVHBQJ4EWLEKKZQ/",
+        "gated": false,
+        "summary": [
+          "법관대표회의, 민주당의 조희대 대법원장 탄핵 추진 반대 입장 발표",
+          "사법부 독립 위협하는 정략적 탄핵 시도라고 지적",
+          "삼권분립 훼손 행위 즉각 중단 촉구"
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#삼권분립",
+          "#조희대"
+        ],
+        "stance": "사법부 독립성 수호와 헌법적 삼권분립 원칙 견수를 강조하는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Judicial Leaders Warn Against \"Unfair Impeachment Attempt,\" Call for End to Anti-Democratic Excess",
+        "summaryTr": [
+          "Judges' Representative Conference announces opposition to Democratic Party's move to impeach Chief Justice Cho Hee-dae",
+          "Points out that it is a politically motivated impeachment attempt threatening judicial independence",
+          "Urges immediate halt to actions that undermine the separation of powers"
+        ],
+        "bodyTr": "The National Conference of Judges has issued a statement opposing the Democratic Party's move to impeach Chief Justice Jo Hee-dae, citing threats to judicial independence. The conference pointed out that the impeachment attempt is a political maneuver aimed at controlling the judiciary, and warned the party to immediately cease actions that undermine the separation of powers.",
+        "perspective": "사법부 울타리 지키기",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵 시도를 '반민주 폭거', '정략적 목적', '삼권분립 훼손'으로 프레이밍하며 사법부 독립과 법치를 절대적 가치로 옹호하는 강한 보수적 입장"
+        }
+      },
+      {
+        "title": "[사설] 전작권 얘기하려면 싸울 수 있는 군대부터 만들라",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이승오 전 합참 작전본부장이 우리 군의 훈련 부족과 정치적 인사 개입으로 인한 전투 능력 하락을 지적함. 지휘관들의 실전 경험 결여와 형식적인 훈련이 군의 샐러리맨화를 초래했으며, 정부의 전시작전권 전환 추진이 이러한 군의 실질적 전투력 강화보다 우선시되는 현실을 비판함.",
+        "pullQuote": "정부의 전시작전권 전환 추진이 군의 실질적 전투력 강화보다 우선시되는 현실을 비판",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/01/KDPOMKGWCZFXXHRDWXJXC2HANY/",
+        "gated": false,
+        "summary": [
+          "전 합참 작전본부장, 훈련 부족과 정치 인사로 전투력 하락 지적",
+          "지휘관 실전 경험 결여와 형식적 훈련이 군을 샐러리맨화",
+          "전시작전권 전환보다 실질적 전투력 강화가 먼저 필요"
+        ],
+        "tags": [
+          "#국방력",
+          "#전작권",
+          "#군 개혁",
+          "#전투력"
+        ],
+        "stance": "싸울 수 있는 군 건설 없이 전작권 논의는 본말이 전도된 것",
+        "topic": null,
+        "titleTr": "[Editorial] Build an Army That Can Fight Before Talking About Wartime Operational Control",
+        "summaryTr": [
+          "Former Joint Chiefs of Staff Operations Chief Points to Combat Power Decline Due to Insufficient Training and Political Appointments",
+          "Lack of Combat Experience Among Commanders and Ritualistic Training Turning Military Into Salaried Organization",
+          "Substantive Enhancement of Combat Capability Needed Before Transition of Wartime Operational Control"
+        ],
+        "bodyTr": "Former Joint Chiefs of Staff Operations Commander Lee Seung-o has pointed out a decline in our military's combat capabilities due to insufficient training and political interference in personnel appointments. He argues that commanders' lack of real combat experience and ritualistic training practices have led to the militarization of the armed forces, criticizing the reality that the government's push to transition wartime operational control is being prioritized over substantive improvements in the military's actual combat readiness.",
+        "perspective": "전투력 우선주의",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "군의 실질적 전투력 강화와 안보 능력을 강조하며 정치적 개입 비판과 군의 기강 강화를 우선시하는 보수적 국방 프레임을 보임."
+        }
+      },
+      {
+        "title": "[사설] 대만도 탈원전 폐기, ‘정치적 운명 건다’면 말보다 실행해야",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "대만이 전력 확보를 위해 탈원전을 폐기한 사례를 언급하며, 정부의 호남 반도체 공장 건설 계획이 전력, 용수, 인력 문제 해결 없이 구호에 그칠 우려가 있음을 지적하고 정책의 실행력을 강조하는 사설임.",
+        "pullQuote": "정치적 운명을 건다면 말보다 실행으로 보여줘야 한다",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/01/B3QMGDAA3BELBL3UG6ETO3UHHM/",
+        "gated": false,
+        "summary": [
+          "대만, 전력 확보 위해 탈원전 정책 폐기했다.",
+          "정부 호남 반도체 공장 건설, 전력·용수·인력 해결 필수다.",
+          "정치적 운명 건다면 구호 아닌 실행으로 보여줘야 한다."
+        ],
+        "tags": [
+          "#탈원전",
+          "#반도체산업",
+          "#에너지정책",
+          "#정책실행력"
+        ],
+        "stance": "대만의 탈원전 폐기 사례를 거울삼아 호남 반도체 계획의 실질적 인프라 확보를 촉구",
+        "topic": null,
+        "titleTr": "Editorial: Taiwan Abandons Nuclear Phase-Out — If \"Betting Political Future,\" Action Must Follow Words",
+        "summaryTr": [
+          "Taiwan abandons its nuclear phase-out policy to secure electricity supply.",
+          "The government must resolve power, water, and workforce issues for the Honam semiconductor factory construction.",
+          "If staking political fortune, it must be shown through execution, not slogans."
+        ],
+        "bodyTr": "Taiwan's decision to abandon its nuclear phase-out policy in pursuit of securing stable power supply offers an important lesson. The government's plan to build semiconductor factories in the Honam region risks remaining merely a slogan unless it addresses fundamental challenges of power supply, water resources, and workforce availability. This editorial underscores the critical need for the administration to demonstrate concrete implementation capability in executing its policies.",
+        "perspective": "말 아닌 실행 재촉",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "탈원전 폐기를 긍정적으로 평가하고 대규모 산업 개발(반도체 공장)의 실행력을 강조하는 프레임으로, 규제 완화와 경제 성장 정책을 옹호하는 보수적 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 끝내 장기 실거주에도 세금 폭탄, 국민 피해 안중에 없나",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 장기 실거주자 중심으로 반발이 컸던 1가구 1주택 장기보유특별공제 10억원 한도 신설 등을 담은 세제개편안이 어제 여당인 더불어민주당 주도로 국회 재정경제기획위원회를 통과했다. 종부세와 가업상속공제제도, 주가 누르기 방지법(상속·증여세법 개정안) 등 여야 간 입장이 엇갈린 핵심 쟁점에 대해 이견을 좁히지 못하자 민주당이 일방적으로 단독 강행 처리한 것이다. 국민의힘 재경위 위원들이 이에 반발하며 퇴장하는 등 하루 종일 파행을 거듭했다. 민주당은 세법개정안을 이날 오후 강행 처리하고 12월 1일 본회의에 부의했다. 예산안 처리 법정 시한인 2일 본회의 상정 과정에서 진통이 예상되지만, 이변이 없는 한 통과될 것으로 보인다. 여당의 세법 일방 처리는 매우 유감스럽다. 국민의힘 주장처럼 “국민의 세 부담을 결정하는 세법만큼은 여야 합의를 중시해 온 조세소위의 오랜 관행을 무너뜨린 것”만으로도 심각한 사안이다. 게다가 주거 안정을 내세워 장기 보유자에게까지 부동산 보유세와 거래세 부담을 징벌적으로 물린 건 또 다른 문제다. 2029년부터 부동산 양도세 공제액을 최대 10억원으로 제한하는 사실상 장특공 폐지는 오랫동안 실거주해 온 1주택자에게 큰 세 부담을 지우는 데 그치지 않고 장기 보유를 장려해 온 제도의 신뢰성을 허물어뜨린다. 장기보유 대신 적당한 시점에 집을 팔라는 것이 과연 합당한가. 1주택자 기준으로 공시가격이 12억원이 넘는 종부세 대상 아파트가 몰려 있는 서울 강남 일대 전경. [뉴스1] 정부 안대로 실거주 여부에 따라 종부세 기본공제액을 차등 적용하기로 한 것도 문제다. 직장이나 교육·돌봄 등 불가피한 사유로 자가에 거주하지 못하는 국민이 많은 현실을 무시한 입법이라 향후 큰 혼선과 갈등이 불 보듯 뻔하다. 지난 8월 정부의 세제개편안이 발표된 후 민주당 안에서도 “장기보유자에겐 유예기간이나 한도를 달리해야 한다”는 의견이 나왔지만, 결국 민주당은 일방 처리 수순을 밟고 있다. 세수가 넘쳐난다면서 국민 부담을 크게 늘리는 부동산 증세는 현실에 안 맞을뿐더러 여야 합의가 기본이다. 민심을 도외시한 여당의 일방통행은 국민의 반발만 불러올 뿐이다.",
+      "pullQuote": "장기보유 대신 적당한 시점에 집을 팔라는 것이 과연 합당한가.",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.joongang.co.kr/article/25483392",
+      "gated": false,
+      "summary": [
+        "민주당이 여야 합의 없이 부동산 세법개편안을 일방 강행 처리했다.",
+        "장기 실거주자도 2029년부터 양도세 공제 10억원 한도로 세금 폭탄을 맞는다.",
+        "정부의 일방통행은 조세 신뢰를 무너뜨리고 국민 반발만 초래할 것이다."
+      ],
+      "tags": [
+        "#부동산증세",
+        "#여야갈등",
+        "#양도세개편",
+        "#조세정책"
+      ],
+      "stance": "여야 합의가 원칙인 세법을 일방 처리한 민주당의 강행은 국민 피해를 외면한 처사로 비판받아 마땅하다.",
+      "topic": null,
+      "titleTr": "Editorial: Long-term Residents Face Tax Bomb—Is Public Welfare Not a Priority?",
+      "summaryTr": [
+        "The Democratic Party unilaterally pushed through real estate tax law amendments without reaching a bipartisan agreement.",
+        "Starting in 2029, even long-term owner-occupants will face a tax bomb with capital gains deductions capped at 1 billion won.",
+        "The government's one-sided approach will undermine tax trust and only provoke public backlash."
+      ],
+      "bodyTr": "A tax reform bill that newly established a 1 billion won limit on long-term ownership special deductions for single-home owners—a measure that faced strong opposition from long-term residents—passed through the National Assembly's Finance and Economy Committee yesterday under the leadership of the ruling Democratic Party. The Democratic Party unilaterally pushed the bill through after failing to narrow differences on key issues where ruling and opposition parties held divergent positions, including the comprehensive real estate tax, business succession deduction system, and stock price suppression prevention law amendments. The opposition People Power Party's committee members protested and walked out, leading to repeated disruptions throughout the day. The Democratic Party forcibly processed the tax law amendments that afternoon and referred them to a full plenary session on December 1st. While difficulties are anticipated during the budget bill processing deadline plenary session on the 2nd, the bill is expected to pass barring unforeseen circumstances. The ruling party's unilateral handling of the tax law is deeply regrettable. As the People Power Party argues, it represents a grave matter in itself to overturn the long-standing practice of prioritizing bipartisan consensus in the tax subcommittee, particularly regarding tax laws that determine citizens' tax burdens. Moreover, using housing stability as a pretext to impose punitive real estate holding and transaction taxes even on long-term owners presents another problem. The virtual abolition of the long-term ownership special deduction by capping capital gains deductions at a maximum of 1 billion won from 2029 onwards not only imposes substantial tax burdens on single-home owners who have lived in their homes for extended periods but also undermines the credibility of a system designed to encourage long-term ownership. Is it truly reasonable to tell people to sell their homes at an appropriate time rather than hold them long-term? The government's decision to apply differentiated base deductions for the comprehensive real estate tax based on actual residency is equally problematic. This legislation ignores the reality that many citizens cannot live in their own homes due to unavoidable reasons such as employment, education, and childcare, and future confusion and conflict are virtually certain to arise. After the government announced its tax reform plan in August, voices within the Democratic Party suggested that long-term owners should receive different grace periods or limits, but the Democratic Party has proceeded with unilateral processing. If tax revenues are overflowing, increasing citizens' burdens through real estate tax increases does not align with reality and requires bipartisan agreement as a matter of principle. The ruling party's one-way approach, disregarding public sentiment, will only invite public backlash.",
+      "perspective": "분노한 서민 대변인",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "장기 실거주자에 대한 '징벌적' 세 부담을 비판하고 부동산 증세 정책 자체를 '현실에 안 맞는다'고 반박하며, 여당의 일방처리보다 세법 처리의 여야 합의 관행을 강조하는 등 증세 규제 정책에 대한 보수적 입장을 드러냄."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 끝내 장기 실거주에도 세금 폭탄, 국민 피해 안중에 없나",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 장기 실거주자 중심으로 반발이 컸던 1가구 1주택 장기보유특별공제 10억원 한도 신설 등을 담은 세제개편안이 어제 여당인 더불어민주당 주도로 국회 재정경제기획위원회를 통과했다. 종부세와 가업상속공제제도, 주가 누르기 방지법(상속·증여세법 개정안) 등 여야 간 입장이 엇갈린 핵심 쟁점에 대해 이견을 좁히지 못하자 민주당이 일방적으로 단독 강행 처리한 것이다. 국민의힘 재경위 위원들이 이에 반발하며 퇴장하는 등 하루 종일 파행을 거듭했다. 민주당은 세법개정안을 이날 오후 강행 처리하고 12월 1일 본회의에 부의했다. 예산안 처리 법정 시한인 2일 본회의 상정 과정에서 진통이 예상되지만, 이변이 없는 한 통과될 것으로 보인다. 여당의 세법 일방 처리는 매우 유감스럽다. 국민의힘 주장처럼 “국민의 세 부담을 결정하는 세법만큼은 여야 합의를 중시해 온 조세소위의 오랜 관행을 무너뜨린 것”만으로도 심각한 사안이다. 게다가 주거 안정을 내세워 장기 보유자에게까지 부동산 보유세와 거래세 부담을 징벌적으로 물린 건 또 다른 문제다. 2029년부터 부동산 양도세 공제액을 최대 10억원으로 제한하는 사실상 장특공 폐지는 오랫동안 실거주해 온 1주택자에게 큰 세 부담을 지우는 데 그치지 않고 장기 보유를 장려해 온 제도의 신뢰성을 허물어뜨린다. 장기보유 대신 적당한 시점에 집을 팔라는 것이 과연 합당한가. 1주택자 기준으로 공시가격이 12억원이 넘는 종부세 대상 아파트가 몰려 있는 서울 강남 일대 전경. [뉴스1] 정부 안대로 실거주 여부에 따라 종부세 기본공제액을 차등 적용하기로 한 것도 문제다. 직장이나 교육·돌봄 등 불가피한 사유로 자가에 거주하지 못하는 국민이 많은 현실을 무시한 입법이라 향후 큰 혼선과 갈등이 불 보듯 뻔하다. 지난 8월 정부의 세제개편안이 발표된 후 민주당 안에서도 “장기보유자에겐 유예기간이나 한도를 달리해야 한다”는 의견이 나왔지만, 결국 민주당은 일방 처리 수순을 밟고 있다. 세수가 넘쳐난다면서 국민 부담을 크게 늘리는 부동산 증세는 현실에 안 맞을뿐더러 여야 합의가 기본이다. 민심을 도외시한 여당의 일방통행은 국민의 반발만 불러올 뿐이다.",
+        "pullQuote": "장기보유 대신 적당한 시점에 집을 팔라는 것이 과연 합당한가.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.joongang.co.kr/article/25483392",
+        "gated": false,
+        "summary": [
+          "민주당이 여야 합의 없이 부동산 세법개편안을 일방 강행 처리했다.",
+          "장기 실거주자도 2029년부터 양도세 공제 10억원 한도로 세금 폭탄을 맞는다.",
+          "정부의 일방통행은 조세 신뢰를 무너뜨리고 국민 반발만 초래할 것이다."
+        ],
+        "tags": [
+          "#부동산증세",
+          "#여야갈등",
+          "#양도세개편",
+          "#조세정책"
+        ],
+        "stance": "여야 합의가 원칙인 세법을 일방 처리한 민주당의 강행은 국민 피해를 외면한 처사로 비판받아 마땅하다.",
+        "topic": null,
+        "titleTr": "Editorial: Long-term Residents Face Tax Bomb—Is Public Welfare Not a Priority?",
+        "summaryTr": [
+          "The Democratic Party unilaterally pushed through real estate tax law amendments without reaching a bipartisan agreement.",
+          "Starting in 2029, even long-term owner-occupants will face a tax bomb with capital gains deductions capped at 1 billion won.",
+          "The government's one-sided approach will undermine tax trust and only provoke public backlash."
+        ],
+        "bodyTr": "A tax reform bill that newly established a 1 billion won limit on long-term ownership special deductions for single-home owners—a measure that faced strong opposition from long-term residents—passed through the National Assembly's Finance and Economy Committee yesterday under the leadership of the ruling Democratic Party. The Democratic Party unilaterally pushed the bill through after failing to narrow differences on key issues where ruling and opposition parties held divergent positions, including the comprehensive real estate tax, business succession deduction system, and stock price suppression prevention law amendments. The opposition People Power Party's committee members protested and walked out, leading to repeated disruptions throughout the day. The Democratic Party forcibly processed the tax law amendments that afternoon and referred them to a full plenary session on December 1st. While difficulties are anticipated during the budget bill processing deadline plenary session on the 2nd, the bill is expected to pass barring unforeseen circumstances. The ruling party's unilateral handling of the tax law is deeply regrettable. As the People Power Party argues, it represents a grave matter in itself to overturn the long-standing practice of prioritizing bipartisan consensus in the tax subcommittee, particularly regarding tax laws that determine citizens' tax burdens. Moreover, using housing stability as a pretext to impose punitive real estate holding and transaction taxes even on long-term owners presents another problem. The virtual abolition of the long-term ownership special deduction by capping capital gains deductions at a maximum of 1 billion won from 2029 onwards not only imposes substantial tax burdens on single-home owners who have lived in their homes for extended periods but also undermines the credibility of a system designed to encourage long-term ownership. Is it truly reasonable to tell people to sell their homes at an appropriate time rather than hold them long-term? The government's decision to apply differentiated base deductions for the comprehensive real estate tax based on actual residency is equally problematic. This legislation ignores the reality that many citizens cannot live in their own homes due to unavoidable reasons such as employment, education, and childcare, and future confusion and conflict are virtually certain to arise. After the government announced its tax reform plan in August, voices within the Democratic Party suggested that long-term owners should receive different grace periods or limits, but the Democratic Party has proceeded with unilateral processing. If tax revenues are overflowing, increasing citizens' burdens through real estate tax increases does not align with reality and requires bipartisan agreement as a matter of principle. The ruling party's one-way approach, disregarding public sentiment, will only invite public backlash.",
+        "perspective": "분노한 서민 대변인",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "장기 실거주자에 대한 '징벌적' 세 부담을 비판하고 부동산 증세 정책 자체를 '현실에 안 맞는다'고 반박하며, 여당의 일방처리보다 세법 처리의 여야 합의 관행을 강조하는 등 증세 규제 정책에 대한 보수적 입장을 드러냄."
+        }
+      },
+      {
+        "title": "[사설] 대법원장 탄핵 반대, 법관 절대다수 의견 무겁게 받아들여야",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 전국법관대표회의가 어제 여권이 추진 중인 조희대 대법원장 탄핵과 관련해 압도적 다수 의견으로 반대 입장을 밝혔다. 대표회의는 “대한민국 헌법이 법원에 부여한 사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”며 “탄핵 제도가 법치주의와 삼권분립을 위협하는 도구로 사용될 수 있음을 깊이 우려한다”고 강조했다. 이어 “우리 법관들은 국민으로부터 부여받은 사법권을 공정하게 행사하고 국민의 기본권을 보호하기 위해 주어진 책무를 다해 나갈 것”이라고 덧붙였다. 더불어민주당 등 여권이 사법부 수장에 대한 초유의 탄핵을 추진하는 가운데 모인 법관대표들은 대법원장 탄핵 추진에 반대하는 데 의견을 모았다. 재석한 110명 중 91명이 찬성할 만큼 압도적이었다. 공개 입장 표명이나 집단행동을 자제하는 판사들이 이처럼 한목소리를 내는 것은 이례적이다. 특히 사법농단 사태를 거치며 김명수 대법원장 시절 상설화돼 사법행정에 대한 내부 견제 기능을 해 온 전국법관대표회의가 재판 독립의 문제를 제기하고 나섰다는 점에 주목할 필요가 있다. 강동원 전국법관대표회의 의장이 30일 경기도 고양시 사법연수원에서 열린 전국법관대표회의 올해 하반기 정기회의에서 국기에 경례하고 있다. 연합뉴스 그런데도 민주당과 조국혁신당 등 5개 정당은 어제 조 대법원장 탄핵을 공동 추진하기로 했다. 민주당은 탄핵소추안 작성 작업이 거의 마무리됐다고 밝혔고, 조국혁신당은 2일 국회 본회의 보고와 3일 의결을 제안했다. 앞서 민주당 양부남 탄핵소추 추진단장은 탄핵 사유에 대해 “하나하나 떼어놓고 보면 중대성이 없다고 볼 수 있지만 뭉뚱그려 보면 중대성은 충분히 넘쳐흐른다”고 말했다. 파면을 정당화할 정도의 중대한 법 위반이 있었는지를 둘러싼 논란이 해소되지 않은 상황에서 탄핵 처리 일정까지 거론되고 있는 것이다. 판결에 대한 불만을 이유로 대법원장을 탄핵하는 것은 헌법이 규정한 재판 독립에 대한 중대한 위협이다. 판결에 불만이 있다고 대법원장을 탄핵하면 권력에 대한 공정한 재판이 설 자리가 사라진다. 재판에 대한 정당한 비판은 당연히 존중받아야 한다. 그렇다고 탄핵과 같은 법관 신분에 대한 정치적 제재로 이어져서는 안 된다. 판결에 문제가 있으면 법리에 기반해 법이 정한 절차에 따라 다투면 된다. 여권은 판사들이 이처럼 함께 목소리를 내는 이유가 무엇인지 깊이 새겨야 한다. 사법부 독립을 훼손하려는 정치적 의도를 접고 법관의 압도적 다수가 반대하는 대법원장 탄핵소추를 중단해야 한다.",
+        "pullQuote": "판결에 불만이 있다고 대법원장을 탄핵하면 권력에 대한 공정한 재판이 설 자리가 사라진다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.joongang.co.kr/article/25483394",
+        "gated": false,
+        "summary": [
+          "전국법관대표회의, 조희대 대법원장 탄핵에 110명 중 91명이 반대 의견 표시",
+          "판사들의 집단 목소리는 이례적…재판 독립과 삼권분립 훼손 우려",
+          "여권은 판결 불만으로 대법원장 탄핵하면 공정한 재판 불가능함을 인식해야"
+        ],
+        "tags": [
+          "#대법원장탄핵",
+          "#재판독립",
+          "#삼권분립",
+          "#사법부독립"
+        ],
+        "stance": "정치적 보복성 탄핵으로 사법부 독립을 훼손하려는 시도를 즉각 중단해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Court Must Heed Judges' Clear Opposition to Chief Justice Impeachment",
+        "summaryTr": [
+          "National Judges Conference: 91 out of 110 judges oppose impeachment of Chief Justice Jo Hee-dae",
+          "Collective voice of judges is unprecedented... concerns over undermining judicial independence and separation of powers",
+          "Ruling party must recognize that impeaching the chief justice over dissatisfaction with rulings makes fair trials impossible"
+        ],
+        "bodyTr": "The National Judges Conference yesterday expressed overwhelming opposition to the impeachment of Chief Justice Cho Hee-dae being pursued by the ruling party. The conference stated, \"We oppose unjust impeachment and other political attempts that would shake the foundation of judicial authority granted by the Constitution of the Republic of Korea and judicial independence of judges,\" and emphasized, \"We deeply concern that the impeachment system could be used as a tool threatening the rule of law and the separation of powers.\" It added, \"Our judges will exercise judicial authority fairly and faithfully carry out our responsibilities to protect fundamental rights of the people.\"\n\nGathered as the ruling Democratic Party and other coalition parties push forward an unprecedented impeachment of the head of the judiciary, the judges' representatives reached consensus in opposing the impeachment of the Chief Justice. It was overwhelming, with 91 out of 110 attending members voting in favor. It is extraordinary for judges, who typically refrain from public statements and collective action, to speak with such unity. Notably, the National Judges Conference, which became a permanent body during the tenure of former Chief Justice Kim Myung-soo following the judicial interference scandal and has functioned as an internal check on judicial administration, has now raised the issue of judicial independence.\n\nNevertheless, the Democratic Party and four other parties including the Cho Kuk Innovation Party decided yesterday to jointly push forward with impeaching Chief Justice Cho. The Democratic Party announced that work on drafting the impeachment bill is nearly complete, and the Cho Kuk Innovation Party proposed a report to the National Assembly on the 2nd and a vote on the 3rd. Earlier, Yang Bu-nam, head of the Democratic Party's impeachment promotion team, said regarding the grounds for impeachment, \"If you look at each point individually, you might say it lacks gravity, but if you bundle them together, the gravity sufficiently overflows.\" A schedule for handling impeachment is being discussed even as controversy remains unresolved over whether there were grave violations of law serious enough to justify removal from office.\n\nImpeaching the Chief Justice on grounds of dissatisfaction with a verdict is a grave threat to judicial independence as stipulated in the Constitution. If the Chief Justice is impeached simply because of dissatisfaction with a verdict, there is no room for fair judgment against those in power. Legitimate criticism of verdicts should certainly be respected. But it must not lead to political sanctions against judges' status such as impeachment. If there is a problem with a verdict, it can be challenged through proper legal procedures established by law. The ruling party must deeply reflect on why judges are speaking out together in this manner. The ruling party must abandon its political intention to undermine judicial independence and halt the impeachment of the Chief Justice, which is opposed by an overwhelming majority of judges.",
+        "perspective": "사법부 경보음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립과 법치주의 수호를 명분으로 여권의 탄핵 추진을 강력히 비판하며, 권력 견제보다 사법권의 독립성을 절대적 가치로 프레이밍하는 보수적 입장을 드러냄"
+        }
+      },
+      {
+        "title": "[사설] 반도체 세수로 국민에게 보너스 나줘주자는 여당 대표",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 김민석 더불어민주당 대표가 어제 “실질소득이 줄고 내수가 어려울 땐 초과 세수를 국민 배당이나 K보너스 같은 형식으로 활용하는 방식 등도 검토해 볼 때가 됐다”고 SNS에 적었다. 반도체 호황에 따른 초과 부가가치를 가계에 더 돌려주는 분배 정책을 마련하자는 취지다. 여당 대표가 “거시적 지표가 좋아지고 있으니 체감 민생에 더 집중하겠다”는 원론적 메시지는 낼 수 있지만, 배당이나 보너스라는 현금 살포성 정책을 언급한 것은 매우 부적절하다. 국민은 AI 시대의 불확실성을 지켜보며 반도체 호황이 언제까지 지속될지 걱정이 큰데, 정작 여당 대표는 포퓰리즘 정책만 만지작거린다는 지적을 피하기 어렵다. 국민의힘에선 “국민에게 필요한 건 일자리이지 배당이 아니다”는 반발이 터져나왔다. 내년 낸드플래시 가격은 하락하고 D램 가격 상승세는 둔화할 수 있다는 전망이 나온다. 생성 인공지능(AI)이 만든 이미지. 한국 경제에 거대한 세수 호재를 안겨준 글로벌 반도체 시장의 ‘수퍼사이클’은 언제든 꺾일 수 있다. 지금의 호황은 일시적 세수 증가로 봐야지 구조적 재정 여력으로 착각하는 것은 곤란하다. 분배에 대한 고민도 필요하지만, 오히려 엄격한 재정 규율과 성장 기반 확충이 더욱 더 중요한 시기다. 또 국가의 산업 정책과 글로벌 기업의 활약이 축적돼 찾아온 호황을 한 정권의 전유물처럼 여기는 정책 기조도 국민적 공감을 얻기 어렵다. 지난 5월 초과 세수를 국민배당금으로 쓰자는 김용범 전 청와대 정책실장의 구상이 코스피 폭락으로 이어진 전례를 잊어서는 안 된다. 당시 블룸버그통신은 “한국의 AI 국민 배당은 모두를 가난하게 만들 것”이라며 성급한 정책 기조를 꼬집었다. 김 대표의 제안이 민주당 지지율이 4년10개월 만에 최저치(31.8%·리얼미터)로 조사된 날 나온 것도 뒷맛이 개운치 않다. 김 대표는 계파 갈등과 입법 폭주 등으로 취임 100일에 지지율을 10% 올리겠다는 약속을 못 지켰다. 혹여라도 당 지지율 회복 욕심에 성급하게 K보너스를 꺼낸 것이라면 멈추길 바란다. 김 대표가 언급한 ‘부자 국민, 부자 나라, 부자 기업이 함께 가는 삼각 선순환 시대’는 장기적 재정 관리와 미래를 위한 투자로 이뤄지는 것이지 단기적 인기 영합 정책으로는 만들 수 없다.",
+        "pullQuote": "지금의 호황은 일시적 세수 증가로 봐야지 구조적 재정 여력으로 착각하는 것은 곤란하다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.joongang.co.kr/article/25483389",
+        "gated": false,
+        "summary": [
+          "민주당 대표, 반도체 초과 세수를 국민배당으로 나눠주자 제안",
+          "野 \"일자리가 필요하지 배당이 아니다\" 반발",
+          "editorial: 일시적 호황을 구조적 재정 여력으로 착각하는 포퓰리즘 경고"
+        ],
+        "tags": [
+          "#반도체_세수",
+          "#포퓰리즘_논쟁",
+          "#재정_규율",
+          "#K보너스"
+        ],
+        "stance": "반도체 호황은 일시적이므로 단기 현금 배당보다 재정 규율과 미래 투자에 집중해야 한다",
+        "topic": null,
+        "titleTr": "Ruling Party Leader Proposes Sharing Semiconductor Tax Windfall with Citizens as Bonus",
+        "summaryTr": [
+          "Democratic Party Leader Proposes Distributing Semiconductor Windfall Tax Revenue as Universal Basic Dividend",
+          "Opposition Pushes Back: \"Jobs Are Needed, Not Dividends\"",
+          "Editorial: Warning Against Populism That Mistakes Temporary Boom for Structural Fiscal Room"
+        ],
+        "bodyTr": "Democratic Party leader Kim Min-seok wrote on social media yesterday that \"it is time to consider ways to utilize excess tax revenues in the form of citizen dividends or K-bonuses when real income declines and domestic consumption becomes difficult.\" The intent is to establish a distribution policy that returns more of the excess added value from the semiconductor boom to households. While a ruling party leader can deliver a conventional message that \"macroeconomic indicators are improving, so we will focus more on improving people's livelihoods,\" mentioning cash-distribution policies like dividends and bonuses is highly inappropriate. Citizens are watching uncertainties in the AI era with great concern about how long the semiconductor boom will last, yet the ruling party leader is merely toying with populist policies. The People Power Party has fired back, saying \"what people need is jobs, not dividends.\" Forecasts suggest that NAND flash prices may decline next year and DRAM price growth may slow. The \"supercycle\" of the global semiconductor market, which has brought massive tax revenue benefits to the Korean economy, could break at any moment. The current boom should be viewed as a temporary increase in tax revenues, not mistaken for structural fiscal capacity. While deliberation on distribution is necessary, strict fiscal discipline and expansion of growth foundations are even more crucial at this time. Additionally, it will be difficult to gain public support for a policy stance that treats a boom created by accumulated national industrial policy and global corporate activity as the exclusive property of a single administration. We must not forget the precedent from last May when former Blue House policy chief Kim Yong-beom's plan to use excess tax revenues for citizen dividends led to a Kospi plunge. At the time, Bloomberg pointed out the hasty policy direction, saying \"Korea's AI citizen dividend will make everyone poor.\" It leaves a bad taste that Kim's proposal came on a day when the Democratic Party's approval rating fell to its lowest in four years and ten months at 31.8 percent according to Realmeter. Kim failed to keep his promise to raise his approval rating by 10 percentage points within his first 100 days due to factional conflicts and legislative overreach. If he hastily brought out the K-bonus out of a desire to recover party support, it is hoped he will reconsider. The \"virtuous cycle era of wealthy citizens, wealthy nation, and wealthy corporations moving together\" that Kim mentioned can only be achieved through long-term fiscal management and investment in the future, not through short-term popularity-chasing policies.",
+        "perspective": "포퓰리즘 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "현금 살포성 포퓰리즘 정책을 비판하고 재정 규율·성장 기반 확충을 강조하는 등 시장경제와 재정 보수주의 입장에서 진보 정책을 거부하는 프레임."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Don't sacrifice youth",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Longer careers for older workers must not come at cost of youth jobs The ruling party, labor groups and business representatives resumed negotiations last week after a 10-month hiatus over extending the statutory retirement age to 65, but failed to narrow their differences. The Democratic Party of Korea’s Special Committee on Retirement Age Extension held 90-minute talks Friday with the Federation of Korean Trade Unions, the Korean Confederation of Trade Unions, the Korea Enterprises Federation and the Korea Federation of SMEs to discuss the ruling party’s proposed legislative compromise. However, the meeting merely confirmed the opposing positions of labor and management. The party’s proposal calls for raising the statutory retirement age to 61 in 2029 and then increasing it by one year every two years from 2030, reaching 65 in 2037. Labor groups insist that all companies uniformly extend the retirement age without wage cuts. Business groups, by contrast, warn that extending the retirement age under the current seniority-based wage system would sharply increase labor costs and discourage companies from hiring young workers. They argue that a system guaranteeing continued employment, primarily through rehiring workers after retirement, should be introduced instead. Labor groups are pressuring the government and ruling party, threatening to end their policy alliance with the administration unless the legislation is enacted by year’s end. The committee plans another attempt to broker an agreement at its final plenary meeting Wednesday. Nevertheless, it intends to proceed with the steps necessary to pass the legislation by year’s end regardless of whether an agreement is reached. If negotiations collapse, it plans to move forward with a government bill drafted by the Ministry of Employment and Labor. Extending the retirement age without addressing the structural problems of South Korea’s labor market — particularly its seniority-based wage system and lack of employment flexibility — would inevitably drive up labor costs. If companies respond by cutting back on new recruitment to contain those costs, young people, who are already struggling to find jobs, will bear the brunt. The same problem emerged when the statutory retirement age was raised to 60 in 2016. According to a Bank of Korea report from April 2025, between 2016 and 2024 each additional older worker retained as a result of the extension was estimated to have reduced employment among young people aged 23 to 27 by 0.4 to 1.5 workers. The youth employment situation is now even worse. The number of employed people aged 15 to 29 fell by 196,000 in October from a year earlier, marking the 48th consecutive month of decline. The youth employment rate also dropped to 42.9 percent, its 30th consecutive monthly decline. As companies increasingly favor experienced workers and shift from regular open recruitment to rolling hiring, young people are finding it harder than ever to enter the labor market. Pushing ahead with measures to extend older workers’ employment while ignoring younger generations’ worsening job prospects would run counter to intergenerational equity. More troublingly, the government and ruling party are pressing ahead with their year-end legislative timetable without offering concrete measures to improve youth employment. The right of older people to continue working should be protected, but it must not come at the expense of future generations' employment opportunities. More fundamentally, extending the retirement age cannot be treated as a stand-alone measure. It must go hand in hand with comprehensive labor market reforms, including replacing the seniority-based wage system with one based on job responsibilities and performance and increasing flexibility in hiring, working hours and workforce management. Without such reforms, a longer retirement age could become an additional burden on businesses and a further obstacle to youth employment. The government and ruling party should not rush legislation simply to meet a year-end deadline. They must address the structural problems that could undermine the policy's intended benefits. Protecting older workers' right to work and safeguarding younger generations' employment opportunities are not mutually exclusive goals, but achieving both requires meaningful labor reform. Kim returns to Beijing with stronger hand than in 2018 With more nuclear firepower and closer Moscow ties, Kim seeks economic gains from China and gauges prospects for US talks Why Korea is dropping its 67-year-old ‘born outside marriage’ label No Koreans allowed? Bizarre supermarket sign goes viral in Korea Hybe chair’s W4.2b lawsuit against Min Hee-jin to begin in February Smartphone makers cut 2027 shipment targets as memory tightens China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Seoul on the run: Three routes worth exploring Survive & Thrive Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Editorial] The cost of growth [Robert J. Fouser] AI and the translator’s Judgment [Kim Jung-hwan] Know K-pop before criticizing [Editorial] The breach habit [Man-Ki Kim] Who speaks for a trillion-dollar Korea? No hoodies, no Uggs, no Seongsu-dong: Viral 'don't' list fuels mockery of 'young 40s' in Korea BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy Read BTS’ RM’s ‘Bicycle’ line by line. That’s the first assignment in this Stanford course [Exclusive] Under Trump, US troop assignments rise elsewhere but fall in Korea Former education official arrested in Sejong school stabbing",
+      "pullQuote": "The right of older people to continue working must not come at the expense of future generations' opportunities.",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.koreaherald.com/article/10954348",
+      "gated": false,
+      "summary": [
+        "South Korea's ruling party pushes to raise retirement age to 65, but labor and business remain deadlocked over implementation.",
+        "Extending retirement without reforming seniority wages risks cutting youth jobs—data shows each older worker retained eliminated 0.4-1.5 young hires.",
+        "Government must pair retirement extension with labor market reforms or risk worsening intergenerational inequity."
+      ],
+      "tags": [
+        "#retirement-age",
+        "#youth-employment",
+        "#labor-reform",
+        "#south-korea"
+      ],
+      "stance": "Support retirement age extension only if paired with structural labor reforms protecting youth employment.",
+      "topic": null,
+      "titleTr": "청년을 희생양으로 삼지 말라",
+      "summaryTr": [
+        "한국의 여당이 정년을 65세로 늘리려 추진 중이지만, 노동계와 경영계는 시행 방안을 놓고 여전히 대립하고 있다.",
+        "연공급 개혁 없이 정년을 연장하면 청년 일자리가 줄어들 위험이 있으며, 데이터에 따르면 고령 근로자 1명이 유지될 때마다 청년 신규 채용 0.4~1.5명이 감소한다.",
+        "정부는 정년 연장과 함께 노동시장 개혁을 추진해야 하며, 그렇지 않으면 세대 간 불평등이 악화될 위험에 직면할 것이다."
+      ],
+      "bodyTr": "정년 연장이 청년 일자리를 희생해서는 안 된다\n\n여당과 노동계, 경영계가 정년을 65세로 연장하는 문제를 놓고 10개월간의 중단 이후 지난주 협상을 재개했으나 입장 차를 좁히지 못했다. 더불어민주당 정년연장특별위원회는 금요일 한국노총, 민주노총, 경총, 중소기업중앙회와 90분간 여당의 타협안에 대해 논의했다. 그러나 이 회의는 노사의 대립되는 입장만 재확인했을 뿐이다. 여당의 안은 2029년 정년을 61세로 올린 후 2030년부터 2년마다 1세씩 인상해 2037년 65세에 도달하는 방안이다. 노동계는 모든 기업이 임금 삭감 없이 일률적으로 정년을 연장할 것을 주장한다. 반면 경영계는 현재의 연공급 임금 체계 하에서 정년을 연장하면 인건비가 급증해 기업들의 청년 채용 의욕이 떨어질 것이라고 경고한다. 대신 정년 이후 재고용을 중심으로 한 계속고용 체계를 도입해야 한다고 주장한다. 노동계는 정부와 여당에 압력을 가하고 있으며, 연말까지 입법화되지 않으면 정부와의 정책 연대를 끝내겠다고 위협하고 있다. 위원회는 수요일 최종 본회의에서 합의 중재를 다시 시도할 계획이다. 그럼에도 불구하고 합의 여부와 관계없이 연말까지 입법을 위한 단계들을 진행할 의도를 밝혔다. 협상이 결렬되면 고용노동부가 작성한 정부 법안으로 진행할 계획이다.\n\n한국의 노동시장 구조적 문제, 특히 연공급 임금 체계와 고용 유연성 부족을 해결하지 않고 정년을 연장하면 필연적으로 인건비가 증가한다. 기업들이 이를 억제하기 위해 신규 채용을 줄이면 이미 취업난을 겪고 있는 청년층이 그 피해를 고스란히 받게 된다. 2016년 정년이 60세로 올라갔을 때도 같은 문제가 나타났다. 한국은행이 2025년 4월 발표한 보고서에 따르면 2016년과 2024년 사이 정년 연장으로 유지된 고령 노동자 1명당 23세에서 27세 사이 청년 고용이 0.4명에서 1.5명 감소한 것으로 추정된다. 현재 청년 고용 상황은 더욱 악화되었다. 10월 15세에서 29세 고용자 수는 전년 같은 달보다 19만 6천 명 감소했으며, 이는 48개월 연속 감소다. 청년 고용률도 42.9퍼센트로 떨어졌으며, 이는 30개월 연속 하락이다. 기업들이 경험 많은 인력을 선호하고 공개 채용에서 수시 채용으로 전환하면서 청년층의 노동시장 진입이 더욱 어려워지고 있다.\n\n고령층 고용 연장 조치를 추진하면서 청년세대의 악화된 일자리 전망을 외면하는 것은 세대 간 형평성에 어긋난다. 더 우려스러운 것은 정부와 여당이 청년 고용 개선을 위한 구체적 대책을 내놓지 않은 채 연말 입법 일정만 강행하고 있다는 점이다. 고령층의 계속 근무 권리는 보호되어야 하지만, 그것이 미래 세대의 고용 기회를 희생해서는 안 된다. 더 근본적으로, 정년 연장은 단독 조치로 취급될 수 없다. 연공급 임금제를 직무와 성과 중심 체계로 전환하고 채용, 근무 시간, 인력 관리의 유연성을 높이는 등 포괄적인 노동시장 개혁과 함께 이루어져야 한다. 이런 개혁 없이는 더 긴 정년이 기업에 추가 부담이 되고 청년 고용의 또 다른 장애물이 될 수 있다. 정부와 여당은 연말 마감을 맞추기 위해 성급하게 입법을 진행해서는 안 된다. 이 정책의 의도된 이점을 훼손할 수 있는 구조적 문제들을 해결해야 한다. 고령층의 근무 권리 보호와 청년세대의 고용 기회 보장은 상충될 필요가 없지만, 둘 다를 달성하려면 의미 있는 노동 개혁이 필요하다.",
+      "perspective": "Intergenerational alarm bells",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "The editorial frames the retirement age extension as a labor rights issue and emphasizes intergenerational equity and structural labor market problems (seniority wages, hiring flexibility) rather than supporting business cost concerns, while warning against sacrificing youth employment—a progressive framing that prioritizes worker protections and systemic reform over management efficiency."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Don't sacrifice youth",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Longer careers for older workers must not come at cost of youth jobs The ruling party, labor groups and business representatives resumed negotiations last week after a 10-month hiatus over extending the statutory retirement age to 65, but failed to narrow their differences. The Democratic Party of Korea’s Special Committee on Retirement Age Extension held 90-minute talks Friday with the Federation of Korean Trade Unions, the Korean Confederation of Trade Unions, the Korea Enterprises Federation and the Korea Federation of SMEs to discuss the ruling party’s proposed legislative compromise. However, the meeting merely confirmed the opposing positions of labor and management. The party’s proposal calls for raising the statutory retirement age to 61 in 2029 and then increasing it by one year every two years from 2030, reaching 65 in 2037. Labor groups insist that all companies uniformly extend the retirement age without wage cuts. Business groups, by contrast, warn that extending the retirement age under the current seniority-based wage system would sharply increase labor costs and discourage companies from hiring young workers. They argue that a system guaranteeing continued employment, primarily through rehiring workers after retirement, should be introduced instead. Labor groups are pressuring the government and ruling party, threatening to end their policy alliance with the administration unless the legislation is enacted by year’s end. The committee plans another attempt to broker an agreement at its final plenary meeting Wednesday. Nevertheless, it intends to proceed with the steps necessary to pass the legislation by year’s end regardless of whether an agreement is reached. If negotiations collapse, it plans to move forward with a government bill drafted by the Ministry of Employment and Labor. Extending the retirement age without addressing the structural problems of South Korea’s labor market — particularly its seniority-based wage system and lack of employment flexibility — would inevitably drive up labor costs. If companies respond by cutting back on new recruitment to contain those costs, young people, who are already struggling to find jobs, will bear the brunt. The same problem emerged when the statutory retirement age was raised to 60 in 2016. According to a Bank of Korea report from April 2025, between 2016 and 2024 each additional older worker retained as a result of the extension was estimated to have reduced employment among young people aged 23 to 27 by 0.4 to 1.5 workers. The youth employment situation is now even worse. The number of employed people aged 15 to 29 fell by 196,000 in October from a year earlier, marking the 48th consecutive month of decline. The youth employment rate also dropped to 42.9 percent, its 30th consecutive monthly decline. As companies increasingly favor experienced workers and shift from regular open recruitment to rolling hiring, young people are finding it harder than ever to enter the labor market. Pushing ahead with measures to extend older workers’ employment while ignoring younger generations’ worsening job prospects would run counter to intergenerational equity. More troublingly, the government and ruling party are pressing ahead with their year-end legislative timetable without offering concrete measures to improve youth employment. The right of older people to continue working should be protected, but it must not come at the expense of future generations' employment opportunities. More fundamentally, extending the retirement age cannot be treated as a stand-alone measure. It must go hand in hand with comprehensive labor market reforms, including replacing the seniority-based wage system with one based on job responsibilities and performance and increasing flexibility in hiring, working hours and workforce management. Without such reforms, a longer retirement age could become an additional burden on businesses and a further obstacle to youth employment. The government and ruling party should not rush legislation simply to meet a year-end deadline. They must address the structural problems that could undermine the policy's intended benefits. Protecting older workers' right to work and safeguarding younger generations' employment opportunities are not mutually exclusive goals, but achieving both requires meaningful labor reform. Kim returns to Beijing with stronger hand than in 2018 With more nuclear firepower and closer Moscow ties, Kim seeks economic gains from China and gauges prospects for US talks Why Korea is dropping its 67-year-old ‘born outside marriage’ label No Koreans allowed? Bizarre supermarket sign goes viral in Korea Hybe chair’s W4.2b lawsuit against Min Hee-jin to begin in February Smartphone makers cut 2027 shipment targets as memory tightens China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Seoul on the run: Three routes worth exploring Survive & Thrive Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Editorial] The cost of growth [Robert J. Fouser] AI and the translator’s Judgment [Kim Jung-hwan] Know K-pop before criticizing [Editorial] The breach habit [Man-Ki Kim] Who speaks for a trillion-dollar Korea? No hoodies, no Uggs, no Seongsu-dong: Viral 'don't' list fuels mockery of 'young 40s' in Korea BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy Read BTS’ RM’s ‘Bicycle’ line by line. That’s the first assignment in this Stanford course [Exclusive] Under Trump, US troop assignments rise elsewhere but fall in Korea Former education official arrested in Sejong school stabbing",
+        "pullQuote": "The right of older people to continue working must not come at the expense of future generations' opportunities.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.koreaherald.com/article/10954348",
+        "gated": false,
+        "summary": [
+          "South Korea's ruling party pushes to raise retirement age to 65, but labor and business remain deadlocked over implementation.",
+          "Extending retirement without reforming seniority wages risks cutting youth jobs—data shows each older worker retained eliminated 0.4-1.5 young hires.",
+          "Government must pair retirement extension with labor market reforms or risk worsening intergenerational inequity."
+        ],
+        "tags": [
+          "#retirement-age",
+          "#youth-employment",
+          "#labor-reform",
+          "#south-korea"
+        ],
+        "stance": "Support retirement age extension only if paired with structural labor reforms protecting youth employment.",
+        "topic": null,
+        "titleTr": "청년을 희생양으로 삼지 말라",
+        "summaryTr": [
+          "한국의 여당이 정년을 65세로 늘리려 추진 중이지만, 노동계와 경영계는 시행 방안을 놓고 여전히 대립하고 있다.",
+          "연공급 개혁 없이 정년을 연장하면 청년 일자리가 줄어들 위험이 있으며, 데이터에 따르면 고령 근로자 1명이 유지될 때마다 청년 신규 채용 0.4~1.5명이 감소한다.",
+          "정부는 정년 연장과 함께 노동시장 개혁을 추진해야 하며, 그렇지 않으면 세대 간 불평등이 악화될 위험에 직면할 것이다."
+        ],
+        "bodyTr": "정년 연장이 청년 일자리를 희생해서는 안 된다\n\n여당과 노동계, 경영계가 정년을 65세로 연장하는 문제를 놓고 10개월간의 중단 이후 지난주 협상을 재개했으나 입장 차를 좁히지 못했다. 더불어민주당 정년연장특별위원회는 금요일 한국노총, 민주노총, 경총, 중소기업중앙회와 90분간 여당의 타협안에 대해 논의했다. 그러나 이 회의는 노사의 대립되는 입장만 재확인했을 뿐이다. 여당의 안은 2029년 정년을 61세로 올린 후 2030년부터 2년마다 1세씩 인상해 2037년 65세에 도달하는 방안이다. 노동계는 모든 기업이 임금 삭감 없이 일률적으로 정년을 연장할 것을 주장한다. 반면 경영계는 현재의 연공급 임금 체계 하에서 정년을 연장하면 인건비가 급증해 기업들의 청년 채용 의욕이 떨어질 것이라고 경고한다. 대신 정년 이후 재고용을 중심으로 한 계속고용 체계를 도입해야 한다고 주장한다. 노동계는 정부와 여당에 압력을 가하고 있으며, 연말까지 입법화되지 않으면 정부와의 정책 연대를 끝내겠다고 위협하고 있다. 위원회는 수요일 최종 본회의에서 합의 중재를 다시 시도할 계획이다. 그럼에도 불구하고 합의 여부와 관계없이 연말까지 입법을 위한 단계들을 진행할 의도를 밝혔다. 협상이 결렬되면 고용노동부가 작성한 정부 법안으로 진행할 계획이다.\n\n한국의 노동시장 구조적 문제, 특히 연공급 임금 체계와 고용 유연성 부족을 해결하지 않고 정년을 연장하면 필연적으로 인건비가 증가한다. 기업들이 이를 억제하기 위해 신규 채용을 줄이면 이미 취업난을 겪고 있는 청년층이 그 피해를 고스란히 받게 된다. 2016년 정년이 60세로 올라갔을 때도 같은 문제가 나타났다. 한국은행이 2025년 4월 발표한 보고서에 따르면 2016년과 2024년 사이 정년 연장으로 유지된 고령 노동자 1명당 23세에서 27세 사이 청년 고용이 0.4명에서 1.5명 감소한 것으로 추정된다. 현재 청년 고용 상황은 더욱 악화되었다. 10월 15세에서 29세 고용자 수는 전년 같은 달보다 19만 6천 명 감소했으며, 이는 48개월 연속 감소다. 청년 고용률도 42.9퍼센트로 떨어졌으며, 이는 30개월 연속 하락이다. 기업들이 경험 많은 인력을 선호하고 공개 채용에서 수시 채용으로 전환하면서 청년층의 노동시장 진입이 더욱 어려워지고 있다.\n\n고령층 고용 연장 조치를 추진하면서 청년세대의 악화된 일자리 전망을 외면하는 것은 세대 간 형평성에 어긋난다. 더 우려스러운 것은 정부와 여당이 청년 고용 개선을 위한 구체적 대책을 내놓지 않은 채 연말 입법 일정만 강행하고 있다는 점이다. 고령층의 계속 근무 권리는 보호되어야 하지만, 그것이 미래 세대의 고용 기회를 희생해서는 안 된다. 더 근본적으로, 정년 연장은 단독 조치로 취급될 수 없다. 연공급 임금제를 직무와 성과 중심 체계로 전환하고 채용, 근무 시간, 인력 관리의 유연성을 높이는 등 포괄적인 노동시장 개혁과 함께 이루어져야 한다. 이런 개혁 없이는 더 긴 정년이 기업에 추가 부담이 되고 청년 고용의 또 다른 장애물이 될 수 있다. 정부와 여당은 연말 마감을 맞추기 위해 성급하게 입법을 진행해서는 안 된다. 이 정책의 의도된 이점을 훼손할 수 있는 구조적 문제들을 해결해야 한다. 고령층의 근무 권리 보호와 청년세대의 고용 기회 보장은 상충될 필요가 없지만, 둘 다를 달성하려면 의미 있는 노동 개혁이 필요하다.",
+        "perspective": "Intergenerational alarm bells",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "The editorial frames the retirement age extension as a labor rights issue and emphasizes intergenerational equity and structural labor market problems (seniority wages, hiring flexibility) rather than supporting business cost concerns, while warning against sacrificing youth employment—a progressive framing that prioritizes worker protections and systemic reform over management efficiency."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 사법부 자성 빠진 법관대표회의, 실망스럽다",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "전국법관대표회의가 30일 조희대 대법원장 탄핵에 대해 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 시도를 반대한다”는 공식 의견을 냈다. 찬성률이 80%가 넘을 정도로 대법원장 탄핵에 반대하는 의견이 압도적이었다고 한다. 정작 국민이 듣기를 바라는 사법부",
+      "pullQuote": "사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 시도를 반대한다",
+      "date": "2026-11-30",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289851.html",
+      "gated": false,
+      "summary": [
+        "전국법관대표회의가 조희대 대법원장 탄핵에 80% 이상 반대 의견을 표결했다.",
+        "사법부는 '사법권 침해'를 명분으로 탄핵을 부당하다고 주장했다.",
+        "국민이 기대하는 사법부의 자성과 반성은 담기지 않았다."
+      ],
+      "tags": [
+        "#사법부",
+        "#탄핵",
+        "#대법원장",
+        "#자성부족"
+      ],
+      "stance": "법관대표회의의 일관된 반발만으로는 국민의 신뢰 회복이 어렵다는 비판",
+      "topic": null,
+      "titleTr": "Editorial: Judges' Conference Fails to Deliver Self-Reflection, a Disappointment",
+      "summaryTr": [
+        "The National Conference of Judges voted with over 80% opposition to the impeachment of Chief Justice Cho Hee-dae.",
+        "The judiciary argued that the impeachment was unjust, citing 'infringement of judicial power' as grounds.",
+        "The judiciary's statement lacked the self-reflection and remorse that the public expected."
+      ],
+      "bodyTr": "The National Judges Conference issued an official statement on the 30th opposing the impeachment of Chief Justice Jo Hee-dae, stating that it \"opposes this unjust impeachment attempt that shakes judicial authority and judges' independence in trials to their very roots.\" The opposition to the impeachment of the chief justice was reportedly overwhelming, with support rates exceeding 80 percent. What the people actually want to hear from the judiciary",
+      "perspective": "사법부 자기합리화",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "사법부를 비판하고 국민의 신뢰 회복과 자성을 요구하며, 탄핵 반대만으로는 부족하다고 주장하는 것은 사법부 견제와 책임성을 강조하는 진보적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 사법부 자성 빠진 법관대표회의, 실망스럽다",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "전국법관대표회의가 30일 조희대 대법원장 탄핵에 대해 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 시도를 반대한다”는 공식 의견을 냈다. 찬성률이 80%가 넘을 정도로 대법원장 탄핵에 반대하는 의견이 압도적이었다고 한다. 정작 국민이 듣기를 바라는 사법부",
+        "pullQuote": "사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 시도를 반대한다",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289851.html",
+        "gated": false,
+        "summary": [
+          "전국법관대표회의가 조희대 대법원장 탄핵에 80% 이상 반대 의견을 표결했다.",
+          "사법부는 '사법권 침해'를 명분으로 탄핵을 부당하다고 주장했다.",
+          "국민이 기대하는 사법부의 자성과 반성은 담기지 않았다."
+        ],
+        "tags": [
+          "#사법부",
+          "#탄핵",
+          "#대법원장",
+          "#자성부족"
+        ],
+        "stance": "법관대표회의의 일관된 반발만으로는 국민의 신뢰 회복이 어렵다는 비판",
+        "topic": null,
+        "titleTr": "Editorial: Judges' Conference Fails to Deliver Self-Reflection, a Disappointment",
+        "summaryTr": [
+          "The National Conference of Judges voted with over 80% opposition to the impeachment of Chief Justice Cho Hee-dae.",
+          "The judiciary argued that the impeachment was unjust, citing 'infringement of judicial power' as grounds.",
+          "The judiciary's statement lacked the self-reflection and remorse that the public expected."
+        ],
+        "bodyTr": "The National Judges Conference issued an official statement on the 30th opposing the impeachment of Chief Justice Jo Hee-dae, stating that it \"opposes this unjust impeachment attempt that shakes judicial authority and judges' independence in trials to their very roots.\" The opposition to the impeachment of the chief justice was reportedly overwhelming, with support rates exceeding 80 percent. What the people actually want to hear from the judiciary",
+        "perspective": "사법부 자기합리화",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "사법부를 비판하고 국민의 신뢰 회복과 자성을 요구하며, 탄핵 반대만으로는 부족하다고 주장하는 것은 사법부 견제와 책임성을 강조하는 진보적 입장"
+        }
+      },
+      {
+        "title": "[사설] 당 스스로 못 풀고 결국 법정 가는 국힘 ‘조작 징계’ 논란",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한동훈 의원 제명을 둘러싼 ‘조작 징계’ 논란이 결국 법정으로 가게 됐다. 한 의원은 지난 29일 자신에 대한 국민의힘 징계가 “십자가 처형으로 기획된 조작 제명”이었다며 제명 처분에 대한 무효 확인 소송과 징계 효력정지 가처분을 신청하겠다고 밝혔다. 장동혁 대표 쪽에",
+        "pullQuote": "십자가 처형으로 기획된 조작 제명이었다며 제명 처분에 대한 무효 확인 소송을 신청",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289830.html",
+        "gated": false,
+        "summary": [
+          "한동훈 의원이 국민의힘 제명 처분을 '조작'이라며 법정 소송 제기",
+          "무효 확인 소송과 징계 효력정지 가처분을 신청하기로 결정",
+          "당 내 분쟁이 결국 사법부로 넘어가는 상황 발생"
+        ],
+        "tags": [
+          "#한동훈",
+          "#징계논란",
+          "#국민의힘",
+          "#법정싸움"
+        ],
+        "stance": "당의 자체 해결 능력 부재로 인한 사법 분쟁 심화는 정당 운영의 근본적 문제",
+        "topic": null,
+        "titleTr": "Party Unable to Resolve Internal Dispute: PPP's 'Fabricated Discipline' Row Heads to Court",
+        "summaryTr": [
+          "Rep. Han Dong-hoon Files Lawsuit Claiming People Power Party Expulsion is 'Fabricated'",
+          "Decides to File Suit for Invalidation and Request Provisional Injunction to Suspend Disciplinary Action",
+          "Internal Party Dispute Ultimately Escalates to Judiciary"
+        ],
+        "bodyTr": "The controversy over \"fabricated disciplinary action\" surrounding the expulsion of Rep. Han Dong-hun has finally headed to court. On the 29th, Rep. Han announced plans to file a lawsuit seeking nullification of his expulsion and an injunction to suspend the disciplinary measure, characterizing the People Power Party's discipline against him as a \"rigged expulsion planned as crucifixion.\" From the side of Floor Leader Jang Dong-hyuk,",
+        "perspective": "자가당착의 한숨",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "한동훈의 '조작 징계' 주장을 중심에 두고 국민의힘 지도부의 자체 해결 능력 부재를 비판하며 당 운영의 '근본적 문제'로 프레이밍하여 보수 진영 내 갈등을 비판적으로 조명"
+        }
+      },
+      {
+        "title": "[사설] 증안펀드 효과는 단기, 증시 체질 개선에 주력해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "금융권이 30일 증권시장안정펀드(증안펀드) 규모를 확대하기로 했다. 기존 약정액 10조7600억원의 출자금 납입도 시작했다. 정부와 금융권이 증안펀드 투입에 속도를 내자 이날 코스피도 6%대 급등했다. 다만 증안펀드가 투자심리 개선에 도움이 되겠지만 그 효과는 단기에",
+        "pullQuote": "증안펀드가 투자심리 개선에 도움이 되겠지만 그 효과는 단기",
+        "date": "2026-11-30",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1289814.html",
+        "gated": false,
+        "summary": [
+          "금융권이 증안펀드 규모를 확대하고 출자금 납입을 시작했다.",
+          "펀드 투입 발표에 코스피가 6%대 급등하며 즉각 반응했다.",
+          "단기 효과는 있지만 증시 체질 개선이 근본 과제다."
+        ],
+        "tags": [
+          "#증안펀드",
+          "#증권시장",
+          "#코스피",
+          "#금융정책"
+        ],
+        "stance": "일시적 부양책보다 장기적 시장 체질 개선에 집중해야 한다",
+        "topic": null,
+        "titleTr": "[Editorial] Short-Term Fix: Why Stock Market Structural Reform Must Follow the Liquidity Fund",
+        "summaryTr": [
+          "The financial sector has expanded the scale of stabilization funds and begun making capital contributions.",
+          "The Kospi surged into the 6% range in immediate response to the fund injection announcement.",
+          "While there are short-term effects, improving the fundamental health of the stock market remains the core challenge."
+        ],
+        "bodyTr": "The financial sector decided on the 30th to expand the scale of the Securities Market Stabilization Fund. It has also begun paying in the previously agreed contribution of approximately 10.76 trillion won. As the government and financial sector accelerated their injection of funds into the stabilization fund, the KOSPI surged more than 6 percent that day. However, while the stabilization fund is expected to help improve investor sentiment, its effect is likely to be short-term in nature.",
+        "perspective": "단기 약, 근본 처방",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "정부 금융정책을 긍정 평가하면서도 시장 체질 개선이라는 중립적 개혁론을 제시하며, 좌우 진영적 비판 없이 실리적 접근을 강조함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "정부가 석유 최고가격제 시행에 따른 2분기 손실보전금액을 1조674억원으로 확정했다. 정부는 석유제품 생산과 판매에 투입된 원가와 적정 마진을 고려해 손실금액을 산정했다고 밝혔지만, '보전'이라는 말이 무색하다는 것이 업계 반응이다. 보전금액이 대한석유협회가 추산한 손실(3조6000억원)의 3분의 1에 그쳤기 때문이다. 물가 안정을 명분으로 가격을 통제하고..",
+      "pullQuote": "정부는 석유제품 생산과 판매에 투입된 원가와 적정 마진을 고려했지만, '보전'이라는 말이 무색하다.",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12222969",
+      "gated": false,
+      "summary": [
+        "정부가 석유 최고가격제 손실보전금 1조674억원을 확정했다.",
+        "업계 추산 손실 3조6000억원의 3분의 1 수준에 불과하다.",
+        "기업들이 정부 가격통제의 손실을 고스란히 떠안는 셈이다."
+      ],
+      "tags": [
+        "#석유가격",
+        "#정부정책",
+        "#손실보전",
+        "#물가통제"
+      ],
+      "stance": "정부의 불충분한 손실보전으로 기업 부담이 가중되는 가격통제 정책의 한계를 지적한다.",
+      "topic": null,
+      "titleTr": "Oil Price Controls Backfire as Companies Bear the Losses",
+      "summaryTr": [
+        "The government has confirmed 1.0674 trillion won in compensation for losses under the oil price ceiling policy.",
+        "This represents only one-third of the industry's estimated 3.6 trillion won in losses.",
+        "Businesses will bear the full brunt of losses from the government's price controls."
+      ],
+      "bodyTr": "The government has confirmed the second-quarter loss compensation amount at 1.0674 trillion won following the implementation of the oil price ceiling policy. The government stated that it calculated the loss amount by taking into account the production costs of petroleum products and appropriate profit margins, but the industry's response is that the term \"compensation\" rings hollow. This is because the compensation amount amounts to only one-third of the losses calculated by the Korea Petroleum Association at 3.6 trillion won. Under the pretext of stabilizing prices, the government controls prices and...",
+      "perspective": "정부 약속, 기업 손실",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "정부의 가격통제 정책을 비판하고 기업의 손실 보전 불충분을 문제 삼으며, 시장경제 원리와 기업 경영 환경 보호를 옹호하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "정부가 석유 최고가격제 시행에 따른 2분기 손실보전금액을 1조674억원으로 확정했다. 정부는 석유제품 생산과 판매에 투입된 원가와 적정 마진을 고려해 손실금액을 산정했다고 밝혔지만, '보전'이라는 말이 무색하다는 것이 업계 반응이다. 보전금액이 대한석유협회가 추산한 손실(3조6000억원)의 3분의 1에 그쳤기 때문이다. 물가 안정을 명분으로 가격을 통제하고..",
+        "pullQuote": "정부는 석유제품 생산과 판매에 투입된 원가와 적정 마진을 고려했지만, '보전'이라는 말이 무색하다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12222969",
+        "gated": false,
+        "summary": [
+          "정부가 석유 최고가격제 손실보전금 1조674억원을 확정했다.",
+          "업계 추산 손실 3조6000억원의 3분의 1 수준에 불과하다.",
+          "기업들이 정부 가격통제의 손실을 고스란히 떠안는 셈이다."
+        ],
+        "tags": [
+          "#석유가격",
+          "#정부정책",
+          "#손실보전",
+          "#물가통제"
+        ],
+        "stance": "정부의 불충분한 손실보전으로 기업 부담이 가중되는 가격통제 정책의 한계를 지적한다.",
+        "topic": null,
+        "titleTr": "Oil Price Controls Backfire as Companies Bear the Losses",
+        "summaryTr": [
+          "The government has confirmed 1.0674 trillion won in compensation for losses under the oil price ceiling policy.",
+          "This represents only one-third of the industry's estimated 3.6 trillion won in losses.",
+          "Businesses will bear the full brunt of losses from the government's price controls."
+        ],
+        "bodyTr": "The government has confirmed the second-quarter loss compensation amount at 1.0674 trillion won following the implementation of the oil price ceiling policy. The government stated that it calculated the loss amount by taking into account the production costs of petroleum products and appropriate profit margins, but the industry's response is that the term \"compensation\" rings hollow. This is because the compensation amount amounts to only one-third of the losses calculated by the Korea Petroleum Association at 3.6 trillion won. Under the pretext of stabilizing prices, the government controls prices and...",
+        "perspective": "정부 약속, 기업 손실",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "정부의 가격통제 정책을 비판하고 기업의 손실 보전 불충분을 문제 삼으며, 시장경제 원리와 기업 경영 환경 보호를 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "몸값 극대화하는 김정은식 외교를 바라보는 착잡한 심정",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "김정은 북한 국무위원장이 1일 핵심 수행원들과 함께 베이징에 도착해 2박3일 일정의 국빈 방문을 시작했다. 북한 지도자의 국빈 방중은 1982년 김일성의 방중 이후 44년 만이다. 북한은 트럼프 미국 대통령의 대화 제안을 외면한 채 중국서 몸값을 키우고 있다. 대응 수단도 없이 멀뚱히 쳐다보고 있는 한국의 처지에 국민은 착잡하다. 이번 북·중 정상회담에선 ..",
+        "pullQuote": "북한은 트럼프 미국 대통령의 대화 제안을 외면한 채 중국서 몸값을 키우고 있다.",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12222970",
+        "gated": false,
+        "summary": [
+          "김정은, 44년 만에 중국 국빈 방문으로 국제적 입지 강화",
+          "북한, 미국 대화 제안 외면하고 중국과의 관계로 협상력 증대",
+          "한국은 대응 수단 없이 상황 악화를 지켜만 보는 착잡한 위치"
+        ],
+        "tags": [
+          "#북중관계",
+          "#김정은외교",
+          "#핵협상",
+          "#한반도정세"
+        ],
+        "stance": "북한의 전략적 외교에 대해 한국의 무력함과 답답함을 드러내는 비판적 입장",
+        "topic": null,
+        "titleTr": "Kim Jong Un's Brinkmanship Diplomacy: A Complicated Reckoning",
+        "summaryTr": [
+          "Kim Jong Un strengthens international standing with state visit to China for first time in 44 years",
+          "North Korea spurns U.S. dialogue overtures, bolsters negotiating power through deepened China ties",
+          "South Korea finds itself in awkward position, left with few countermeasures as situation deteriorates"
+        ],
+        "bodyTr": "North Korean leader Kim Jong-un arrived in Beijing on the 1st with key aides to begin a three-day state visit. This marks the first state visit to China by a North Korean leader in 44 years since Kim Il-sung's visit in 1982. North Korea is raising its value in China while ignoring U.S. President Trump's offer of dialogue. The Korean public feels a sense of unease at the country's predicament of standing by helplessly without countermeasures. At this inter-Korean and Chinese summit...",
+        "perspective": "한국 무력함 한탄",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "북한의 '몸값 극대화' 외교를 비판하고, 한국이 '대응 수단도 없이' 수동적이라고 프레이밍하며, 미국과의 대화 채널을 간접적으로 선호하는 보수적 안보 관점을 드러냄."
+        }
+      },
+      {
+        "title": "與 \"초과세수로 K-보너스\" … 대놓고 쌈짓돈 쓰겠다는 것",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "2일이 법정시한인 내년도 예산안에서 최대 쟁점은 초과세수로 조성되는 미래대응기금이다. 야당은 청년·산업·지방·교육 분야 사업에 투자되는 45조4000억원이 편법 예산 늘리기에 해당한다며 반대하고 있다. 이런 판에 김민석 더불어민주당 대표는 \"(초과세수를) 국민 배당이나 'K보너스' 같은 형식으로 활용하는 방식 등도 검토해볼 때가 됐다\"며 한술 더 뜨고 나왔..",
+        "pullQuote": "(초과세수를) 국민 배당이나 'K보너스' 같은 형식으로 활용하는 방식 등도 검토해볼 때가 됐다",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12222971",
+        "gated": false,
+        "summary": [
+          "내년 예산안의 최대 쟁점은 초과세수로 만드는 미래대응기금이다.",
+          "야당은 45조 규모 투자가 편법 예산 늘리기라며 강하게 반발한다.",
+          "민주당은 국민배당·K보너스 형태 지출도 검토하겠다고 밝혔다."
+        ],
+        "tags": [
+          "#초과세수",
+          "#예산논쟁",
+          "#K보너스",
+          "#여야갈등"
+        ],
+        "stance": "정부의 편법 예산 편성 시도를 비판하고 투명한 재정 운영을 촉구하는 입장",
+        "topic": null,
+        "titleTr": "Government to Hand Out K-Bonus from Surplus Tax Revenue... Openly Spending Windfall",
+        "summaryTr": [
+          "The biggest point of contention in next year's budget is a future response fund created from surplus tax revenues.",
+          "The opposition party strongly opposes the 45 trillion won investment plan, arguing it is an illegal way to increase the budget.",
+          "The Democratic Party said it will also consider spending in the form of citizen dividends and K-bonuses."
+        ],
+        "bodyTr": "The focal point of contention in next year's budget bill, with a legal deadline of the 2nd, is the Future Response Fund created from excess tax revenues. The opposition party is opposing the allocation of 45.4 trillion won to projects in youth, industry, local affairs, and education sectors, arguing that it amounts to an illegal expansion of the budget. In this context, Lee Jae-myung, floor leader of the Democratic Party, went further, saying \"it is time to consider ways of utilizing the excess tax revenues in the form of citizen dividends or 'K-bonuses' and such.",
+        "perspective": "돈 풀기 적극 응원",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "여당의 초과세수 활용을 '쌈짓돈', '편법 예산 늘리기'로 비판하며 재정 규율과 시장경제 원칙을 강조하는 보수적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] \"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] \"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가, 오피니언",
+      "pullQuote": "\"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.hankyung.com/article/2026120126921",
+      "gated": false,
+      "summary": [
+        "저PBR 기업에 대한 세법 개정은 주가를 인위적으로 억제하는 조치다.",
+        "상식적이지 않은 세법 개정으로 시장 왜곡을 초래한다.",
+        "기업 가치와 무관한 세정책이 경제에 미치는 부작용을 우려한다."
+      ],
+      "tags": [
+        "#세법개정",
+        "#저PBR",
+        "#주가규제",
+        "#시장왜곡"
+      ],
+      "stance": "저PBR에 대한 세법 강화는 시장 원리를 무시한 비상식적 정책이다",
+      "topic": null,
+      "titleTr": "Opinion: Isn't Artificially Depressing Stock Prices Through Low PBR a Nonsensical Tax Reform?",
+      "summaryTr": [
+        "Tax law revisions targeting low-PBR companies are measures that artificially suppress stock prices.",
+        "The unreasonable tax law amendments are causing market distortions.",
+        "There are concerns about the adverse effects on the economy from tax policies disconnected from corporate value."
+      ],
+      "bodyTr": "",
+      "perspective": "시장원리 수호론자",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "저PBR 기업 세법 강화를 '시장 원리를 무시한 비상식적 정책'으로 비판하며 기업/투자 환경 보호와 시장경제 원칙을 강력히 옹호함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] \"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] \"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가, 오피니언",
+        "pullQuote": "\"저PBR=주가 누르기\" 비상식적 세법 개정 아닌가",
+        "date": "2026-12-01",
+        "sourceUrl": "https://www.hankyung.com/article/2026120126921",
+        "gated": false,
+        "summary": [
+          "저PBR 기업에 대한 세법 개정은 주가를 인위적으로 억제하는 조치다.",
+          "상식적이지 않은 세법 개정으로 시장 왜곡을 초래한다.",
+          "기업 가치와 무관한 세정책이 경제에 미치는 부작용을 우려한다."
+        ],
+        "tags": [
+          "#세법개정",
+          "#저PBR",
+          "#주가규제",
+          "#시장왜곡"
+        ],
+        "stance": "저PBR에 대한 세법 강화는 시장 원리를 무시한 비상식적 정책이다",
+        "topic": null,
+        "titleTr": "Opinion: Isn't Artificially Depressing Stock Prices Through Low PBR a Nonsensical Tax Reform?",
+        "summaryTr": [
+          "Tax law revisions targeting low-PBR companies are measures that artificially suppress stock prices.",
+          "The unreasonable tax law amendments are causing market distortions.",
+          "There are concerns about the adverse effects on the economy from tax policies disconnected from corporate value."
+        ],
+        "bodyTr": "",
+        "perspective": "시장원리 수호론자",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "저PBR 기업 세법 강화를 '시장 원리를 무시한 비상식적 정책'으로 비판하며 기업/투자 환경 보호와 시장경제 원칙을 강력히 옹호함"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
