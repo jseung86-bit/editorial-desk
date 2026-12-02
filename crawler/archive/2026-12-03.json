@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "China must commit to NK denuclearization",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "North Korean leader Kim Jong-un's first-ever state visit to China saw the two countries' relationship take a new turn. Having extended the invitati...",
+      "pullQuote": "North Korean leader Kim Jong-un's first-ever state visit to China saw the two countries' relationship take a new turn.",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261202/ed-china-must-commit-to-nk-denuclearization",
+      "gated": false,
+      "summary": [
+        "Kim Jong-un's first state visit to China signals shifting dynamics between the two nations.",
+        "China must leverage its influence to push North Korea toward genuine denuclearization.",
+        "Regional stability depends on coordinated diplomatic pressure from Beijing."
+      ],
+      "tags": [
+        "#north-korea",
+        "#china-diplomacy",
+        "#denuclearization",
+        "#asia-security"
+      ],
+      "stance": "China should use its diplomatic leverage to compel North Korea's commitment to denuclearization for regional peace.",
+      "topic": null,
+      "titleTr": "중국, 북한 비핵화에 명확한 의지 보여야",
+      "summaryTr": [
+        "김정은의 중국 첫 국빈 방문은 두 국가 간의 역학관계 변화를 시사하고 있다.",
+        "중국은 북한을 진정한 비핵화로 유도하기 위해 자신의 영향력을 활용해야 한다.",
+        "지역의 안정성은 베이징의 조율된 외교적 압력에 달려 있다."
+      ],
+      "bodyTr": "북한의 김정은 지도자가 중국을 처음으로 국빈 방문한 가운데 양국 관계가 새로운 국면을 맞이했다. 중국이 초청장을 연장한 가운데 이번 방문은 양국이 북미 관계 개선을 추진하는 과정에서 긴밀한 조율을 이루고 있음을 보여주는 대목이다. 양국 지도자는 이번 만남을 통해 한반도 정세에 대한 입장을 함께 모으고, 향후 대북 정책의 방향성을 조율할 것으로 예상된다.\n\n이번 방문이 의미 있는 이유는 무엇인가. 무엇보다 김정은의 중국 방문은 북한이 국제사회로부터의 고립을 타개하려는 의지를 반영한다. 북미 관계 개선의 물꼬를 트기 위해서는 중국의 역할이 절대적이기 때문이다. 중국은 북한의 최대 우방국이자 경제적 생명줄이다. 중국의 지지와 협력 없이는 대외 정책의 추진이 어렵다는 점을 김정은도 명확히 인식하고 있는 것으로 보인다.\n\n동시에 중국 입장에서도 이번 방문은 중요한 의미를 갖는다. 북한은 중국의 전략적 완충지대이자 한반도 영향력 확대의 교두보다. 한반도의 안정과 평화는 중국의 국익과도 직결되어 있다. 따라서 중국은 북한과의 관계 강화를 통해 한반도에 대한 영향력을 유지하고 확대하려는 의도를 가지고 있을 것이다.\n\n앞으로의 과제는 명확하다. 양국의 긴밀한 협력이 한반도의 평화 정착으로 이어져야 한다. 북미 간의 대화와 협상이 순조롭게 진행되고, 북한의 비핵화가 진전을 보여야 한다. 동시에 남북 관계의 개선도 함께 이루어져야 한다. 양국 지도자의 만남이 단순한 외교 행사를 넘어 한반도 평화의 초석이 되기를 기원한다.",
+      "perspective": "Beijing's leverage fantasy",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Advocates for diplomatic pressure on North Korea toward denuclearization and regional stability through China's leverage, reflecting a security-focused, hawkish approach to the North Korean nuclear threat rather than engagement-first dialogue."
+      }
+    },
+    "editorials": [
+      {
+        "title": "China must commit to NK denuclearization",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "North Korean leader Kim Jong-un's first-ever state visit to China saw the two countries' relationship take a new turn. Having extended the invitati...",
+        "pullQuote": "North Korean leader Kim Jong-un's first-ever state visit to China saw the two countries' relationship take a new turn.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261202/ed-china-must-commit-to-nk-denuclearization",
+        "gated": false,
+        "summary": [
+          "Kim Jong-un's first state visit to China signals shifting dynamics between the two nations.",
+          "China must leverage its influence to push North Korea toward genuine denuclearization.",
+          "Regional stability depends on coordinated diplomatic pressure from Beijing."
+        ],
+        "tags": [
+          "#north-korea",
+          "#china-diplomacy",
+          "#denuclearization",
+          "#asia-security"
+        ],
+        "stance": "China should use its diplomatic leverage to compel North Korea's commitment to denuclearization for regional peace.",
+        "topic": null,
+        "titleTr": "중국, 북한 비핵화에 명확한 의지 보여야",
+        "summaryTr": [
+          "김정은의 중국 첫 국빈 방문은 두 국가 간의 역학관계 변화를 시사하고 있다.",
+          "중국은 북한을 진정한 비핵화로 유도하기 위해 자신의 영향력을 활용해야 한다.",
+          "지역의 안정성은 베이징의 조율된 외교적 압력에 달려 있다."
+        ],
+        "bodyTr": "북한의 김정은 지도자가 중국을 처음으로 국빈 방문한 가운데 양국 관계가 새로운 국면을 맞이했다. 중국이 초청장을 연장한 가운데 이번 방문은 양국이 북미 관계 개선을 추진하는 과정에서 긴밀한 조율을 이루고 있음을 보여주는 대목이다. 양국 지도자는 이번 만남을 통해 한반도 정세에 대한 입장을 함께 모으고, 향후 대북 정책의 방향성을 조율할 것으로 예상된다.\n\n이번 방문이 의미 있는 이유는 무엇인가. 무엇보다 김정은의 중국 방문은 북한이 국제사회로부터의 고립을 타개하려는 의지를 반영한다. 북미 관계 개선의 물꼬를 트기 위해서는 중국의 역할이 절대적이기 때문이다. 중국은 북한의 최대 우방국이자 경제적 생명줄이다. 중국의 지지와 협력 없이는 대외 정책의 추진이 어렵다는 점을 김정은도 명확히 인식하고 있는 것으로 보인다.\n\n동시에 중국 입장에서도 이번 방문은 중요한 의미를 갖는다. 북한은 중국의 전략적 완충지대이자 한반도 영향력 확대의 교두보다. 한반도의 안정과 평화는 중국의 국익과도 직결되어 있다. 따라서 중국은 북한과의 관계 강화를 통해 한반도에 대한 영향력을 유지하고 확대하려는 의도를 가지고 있을 것이다.\n\n앞으로의 과제는 명확하다. 양국의 긴밀한 협력이 한반도의 평화 정착으로 이어져야 한다. 북미 간의 대화와 협상이 순조롭게 진행되고, 북한의 비핵화가 진전을 보여야 한다. 동시에 남북 관계의 개선도 함께 이루어져야 한다. 양국 지도자의 만남이 단순한 외교 행사를 넘어 한반도 평화의 초석이 되기를 기원한다.",
+        "perspective": "Beijing's leverage fantasy",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Advocates for diplomatic pressure on North Korea toward denuclearization and regional stability through China's leverage, reflecting a security-focused, hawkish approach to the North Korean nuclear threat rather than engagement-first dialogue."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "핵 폭주 김정은 체제 보증한 시진핑",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 시진핑과 김정은은 장기 집권을 매개로 밀착하며 체제 지지를 주고받았습니다. ② 시진핑은 비핵화를 언급하지 않고 주권과 안보 공동 수호에 합의해 북한 핵보유를 묵인한다는 비판이 나왔습니다. ③ 북한이 러시아에 이어 중국까지 뒷배로 삼아 협상력이 커지자 한국은 외교 전략을 재점검해야 한다는 지적이 나왔습니다.",
+      "summary": [
+        "시진핑-김정은, 장기 집권 연대로 체제 상호 보증",
+        "중국, 비핵화 언급 없이 북한 핵보유 묵인",
+        "북한의 외교 카드 강화로 한국 전략 재검토 필요"
+      ],
+      "pullQuote": "시진핑은 비핵화를 언급하지 않고 주권과 안보 공동 수호에 합의해 북한 핵보유를 묵인",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120214330005256",
+      "gated": false,
+      "tags": [
+        "#북한핵문제",
+        "#한중관계",
+        "#외교전략",
+        "#김정은"
+      ],
+      "stance": "중국의 북한 핵 용인이 한반도 안보를 위협하므로 한국의 독자적 외교 전략 강화가 시급",
+      "topic": null,
+      "titleTr": "Xi Jinping Backs Kim Jong Un's Nuclear Rampage Regime",
+      "summaryTr": [
+        "Xi Jinping and Kim Jong Un form long-term authoritarian alliance with mutual regime guarantee",
+        "China tacitly accepts North Korea's nuclear arsenal without mentioning denuclearization",
+        "South Korea needs to reassess its strategy as North Korea strengthens its diplomatic hand"
+      ],
+      "bodyTr": "Xi Jinping and Kim Jong-un have grown closer through their shared commitment to prolonged authoritarian rule, offering mutual support for their respective regimes. Critics have pointed out that Xi made no mention of denuclearization and instead agreed to jointly safeguard sovereignty and security, effectively condoning North Korea's nuclear weapons arsenal. As North Korea's negotiating position strengthens with both Russia and China backing it, observers note that South Korea must reassess its diplomatic strategy.",
+      "perspective": "한반도 긴장 고조 경고",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "북한 핵을 중국의 '묵인'으로 프레이밍하고 한국의 독자적 안보 강화를 강조하는 대북 강경/안보 우선 입장과 한미동맹 강화의 필요성을 암시하는 보수적 외교 기조"
+      }
+    },
+    "editorials": [
+      {
+        "title": "핵 폭주 김정은 체제 보증한 시진핑",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 시진핑과 김정은은 장기 집권을 매개로 밀착하며 체제 지지를 주고받았습니다. ② 시진핑은 비핵화를 언급하지 않고 주권과 안보 공동 수호에 합의해 북한 핵보유를 묵인한다는 비판이 나왔습니다. ③ 북한이 러시아에 이어 중국까지 뒷배로 삼아 협상력이 커지자 한국은 외교 전략을 재점검해야 한다는 지적이 나왔습니다.",
+        "summary": [
+          "시진핑-김정은, 장기 집권 연대로 체제 상호 보증",
+          "중국, 비핵화 언급 없이 북한 핵보유 묵인",
+          "북한의 외교 카드 강화로 한국 전략 재검토 필요"
+        ],
+        "pullQuote": "시진핑은 비핵화를 언급하지 않고 주권과 안보 공동 수호에 합의해 북한 핵보유를 묵인",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120214330005256",
+        "gated": false,
+        "tags": [
+          "#북한핵문제",
+          "#한중관계",
+          "#외교전략",
+          "#김정은"
+        ],
+        "stance": "중국의 북한 핵 용인이 한반도 안보를 위협하므로 한국의 독자적 외교 전략 강화가 시급",
+        "topic": null,
+        "titleTr": "Xi Jinping Backs Kim Jong Un's Nuclear Rampage Regime",
+        "summaryTr": [
+          "Xi Jinping and Kim Jong Un form long-term authoritarian alliance with mutual regime guarantee",
+          "China tacitly accepts North Korea's nuclear arsenal without mentioning denuclearization",
+          "South Korea needs to reassess its strategy as North Korea strengthens its diplomatic hand"
+        ],
+        "bodyTr": "Xi Jinping and Kim Jong-un have grown closer through their shared commitment to prolonged authoritarian rule, offering mutual support for their respective regimes. Critics have pointed out that Xi made no mention of denuclearization and instead agreed to jointly safeguard sovereignty and security, effectively condoning North Korea's nuclear weapons arsenal. As North Korea's negotiating position strengthens with both Russia and China backing it, observers note that South Korea must reassess its diplomatic strategy.",
+        "perspective": "한반도 긴장 고조 경고",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "북한 핵을 중국의 '묵인'으로 프레이밍하고 한국의 독자적 안보 강화를 강조하는 대북 강경/안보 우선 입장과 한미동맹 강화의 필요성을 암시하는 보수적 외교 기조"
+        }
+      },
+      {
+        "title": "여야 합의 처리 박수 칠 일이지만 슈퍼예산 증액이라니",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 여야는 정부안보다 4조1000억 원 늘린 825조 원 규모의 내년 예산을 합의 처리했습니다. ② 162조 원 미래대응기금은 용처 논란에도 변경 범위를 줄이고 국채상환은 5조 원만 쓰기로 했습니다. ③ 경기 위기 상황이 아닌데도 예산을 크게 늘리고 쪽지 예산이 포함될 수 있어 재정 악화가 우려됩니다.",
+        "summary": [
+          "여야가 정부안보다 4조 원 늘린 825조 원 예산을 합의 처리했다.",
+          "162조 원 기금은 용처 논란 속에서도 국채상환을 5조 원만 배정했다.",
+          "경기 위기 아닌데 예산 증액하면 재정 악화 우려가 크다."
+        ],
+        "pullQuote": "경기 위기 상황이 아닌데도 예산을 크게 늘리고 쪽지 예산이 포함될 수 있어 재정 악화가 우려됩니다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120214110003144",
+        "gated": false,
+        "tags": [
+          "#예산",
+          "#재정",
+          "#여야합의",
+          "#국채"
+        ],
+        "stance": "합의 자체는 평가하나 경기 상황과 맞지 않는 과도한 예산 증액은 우려스럽다는 입장",
+        "topic": null,
+        "titleTr": "Both Parties Deserve Credit for Deal, But Why Hike the Mega Budget?",
+        "summaryTr": [
+          "The ruling and opposition parties agreed to process a 825 trillion won budget, increasing it by 4 trillion won from the government's proposal.",
+          "The 162 trillion won fund allocated only 5 trillion won for national debt repayment amid controversy over its use.",
+          "There are concerns about fiscal deterioration if the budget is increased when the economy is not in crisis."
+        ],
+        "bodyTr": "The ruling and opposition parties have agreed to process next year's budget at 825 trillion won, an increase of 4.1 trillion won from the government proposal. The 162 trillion won future response fund has been narrowed in scope despite controversy over its use, and only 5 trillion won will be allocated for national debt repayment. With concerns that the budget is being significantly increased despite the absence of an economic crisis situation and that it may include discretionary spending, fiscal deterioration is a cause for worry.",
+        "perspective": "돈 풀기만 하네",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "재정 건전성과 과도한 예산 증액 우려를 중심으로 비판하며, 경기 상황 판단에서 보수적 긴축 기조를 드러냄"
+        }
+      },
+      {
+        "title": "흉악범 '가석방 없는 종신형' 도입...영구 격리 부작용 살펴야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 정부는 흉악범을 사회에서 영구히 격리하겠다며 가석방 없는 무기형 도입을 추진했습니다. ② 이 제도는 사형제를 대신할 최고형 성격이지만 반인권적 처벌이라는 비판도 제기됐습니다. ③ 국회에 2024년 발의된 법안이 계류된 가운데 여론 속도전에 따른 부작용과 예방 효과를 따져봐야 합니다.",
+        "summary": [
+          "정부, 흉악범 대상 가석방 없는 종신형 도입 추진 중",
+          "사형제 대체 최고형이나 반인권적 처벌 논란 제기",
+          "법안 계류 상태에서 부작용과 예방 효과 검토 필요"
+        ],
+        "pullQuote": "흉악범을 사회에서 영구히 격리하겠다며 가석방 없는 무기형 도입을 추진했습니다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120213440002589",
+        "gated": false,
+        "tags": [
+          "#종신형",
+          "#흉악범",
+          "#형벌제도",
+          "#인권"
+        ],
+        "stance": "영구 격리의 실효성과 인권 침해 우려를 균형있게 검토해야 한다",
+        "topic": null,
+        "titleTr": "Violent Offenders to Face Life Sentences Without Parole...Need to Examine Side Effects of Permanent Isolation",
+        "summaryTr": [
+          "Government Pushes to Introduce Life Sentences Without Parole for Heinous Criminals",
+          "Death Penalty Alternative Raises Concerns Over Maximum Sentences and Inhumane Punishment",
+          "Need to Review Side Effects and Preventive Impact While Bill Remains Pending"
+        ],
+        "bodyTr": "The government has pursued the introduction of life sentences without parole, arguing that it would permanently isolate violent criminals from society. While this system is intended to serve as the harshest punishment in place of capital punishment, it has drawn criticism for being inhumane. With a bill introduced to the National Assembly in 2024 still pending, we must weigh both the potential side effects of rushing through public opinion and its deterrent effects.",
+        "perspective": "신중한 우려",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "가석방 없는 종신형을 '반인권적 처벌'로 명시하고 인권 침해 우려를 중심으로 제기하며, 정부 정책의 부작용을 검토하도록 주장하는 프레이밍이 진보적 가치관을 반영함"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 사상 최대 정부안 삭감은커녕 4조 더 늘린 여야 예산 짬짜미",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "여야가 내년도 예산안을 정부 제출안보다 4조 1천억 원 늘어난 825조 원으로 합의하여 처리함. 예산 법정 시한은 준수했으나, 정부의 팽창 예산을 국회가 오히려 확대했다는 비판과 함께 미래대응기금을 재원으로 사용하여 미래 세대에 부담을 전가했다는 지적을 받고 있음.",
+      "pullQuote": "정부 제출안보다 4조 1천억 원 늘어난 825조 원으로 합의",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/03/P3UEHN5D3FC6FEKUIWPE6AZ7JI/",
+      "gated": false,
+      "summary": [
+        "여야가 정부안보다 4조 1천억 원 더 늘린 825조 원 예산 합의",
+        "국회가 정부 팽창 예산을 오히려 확대한 셈",
+        "미래기금 남용으로 미래 세대에 부담 전가"
+      ],
+      "tags": [
+        "#예산안",
+        "#여야합의",
+        "#재정건전성",
+        "#미래세대"
+      ],
+      "stance": "정부 예산 삭감은커녕 더 늘린 여야의 무책임한 재정 운영을 비판",
+      "topic": null,
+      "titleTr": "[Editorial] Ruling and Opposition Parties' Budget Horse-Trading: Adding 4 Trillion Won Instead of Cutting Record Government Proposal",
+      "summaryTr": [
+        "Ruling and opposition parties agree on 825 trillion won budget, increasing spending by 4.1 trillion won more than government proposal",
+        "National Assembly has effectively expanded the government's bloated budget",
+        "Misuse of future funds shifts burden to future generations"
+      ],
+      "bodyTr": "The ruling and opposition parties have agreed to process next year's budget at 825 trillion won, an increase of 4.1 trillion won from the government's submitted proposal. While the budget met the statutory deadline, it has drawn criticism that the National Assembly expanded an already bloated government budget, and that it shifted the burden to future generations by using the future response fund as a source of revenue.",
+      "perspective": "양당 결탁 적폐론",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "정부의 긴축·재정 규율을 옹호하면서 여야의 예산 확대와 미래기금 남용을 '무책임한 재정 운영'으로 비판하는 보수적 재정건전성 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 사상 최대 정부안 삭감은커녕 4조 더 늘린 여야 예산 짬짜미",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "여야가 내년도 예산안을 정부 제출안보다 4조 1천억 원 늘어난 825조 원으로 합의하여 처리함. 예산 법정 시한은 준수했으나, 정부의 팽창 예산을 국회가 오히려 확대했다는 비판과 함께 미래대응기금을 재원으로 사용하여 미래 세대에 부담을 전가했다는 지적을 받고 있음.",
+        "pullQuote": "정부 제출안보다 4조 1천억 원 늘어난 825조 원으로 합의",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/03/P3UEHN5D3FC6FEKUIWPE6AZ7JI/",
+        "gated": false,
+        "summary": [
+          "여야가 정부안보다 4조 1천억 원 더 늘린 825조 원 예산 합의",
+          "국회가 정부 팽창 예산을 오히려 확대한 셈",
+          "미래기금 남용으로 미래 세대에 부담 전가"
+        ],
+        "tags": [
+          "#예산안",
+          "#여야합의",
+          "#재정건전성",
+          "#미래세대"
+        ],
+        "stance": "정부 예산 삭감은커녕 더 늘린 여야의 무책임한 재정 운영을 비판",
+        "topic": null,
+        "titleTr": "[Editorial] Ruling and Opposition Parties' Budget Horse-Trading: Adding 4 Trillion Won Instead of Cutting Record Government Proposal",
+        "summaryTr": [
+          "Ruling and opposition parties agree on 825 trillion won budget, increasing spending by 4.1 trillion won more than government proposal",
+          "National Assembly has effectively expanded the government's bloated budget",
+          "Misuse of future funds shifts burden to future generations"
+        ],
+        "bodyTr": "The ruling and opposition parties have agreed to process next year's budget at 825 trillion won, an increase of 4.1 trillion won from the government's submitted proposal. While the budget met the statutory deadline, it has drawn criticism that the National Assembly expanded an already bloated government budget, and that it shifted the burden to future generations by using the future response fund as a source of revenue.",
+        "perspective": "양당 결탁 적폐론",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "정부의 긴축·재정 규율을 옹호하면서 여야의 예산 확대와 미래기금 남용을 '무책임한 재정 운영'으로 비판하는 보수적 재정건전성 프레임"
+        }
+      },
+      {
+        "title": "[사설] ‘계엄이 내란’만 인정하면 매번 사과할 필요 없다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "12·3 비상계엄 2주년을 맞이한 국민의힘의 내분과 지도부의 일관성 없는 태도를 비판함. 대법원의 내란 판결에도 불구하고 이를 왜곡하는 당의 행태를 지적하며, 보수 재건을 위해 계엄에 대한 명확한 입장 정립과 법치주의 수용이 필요함을 강조하는 내용임.",
+        "pullQuote": "계엄이 내란이라는 사실만 명확히 인정하면 매번 사과할 필요 없다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/03/KFN4QTPSRRH37HSF4ZRB75JEJ4/",
+        "gated": false,
+        "summary": [
+          "국민의힘, 12·3 계엄 2주년 맞아 내분과 태도 불일치 드러냈다.",
+          "대법원 내란 판결을 왜곡하는 당의 행태가 문제다.",
+          "보수 재건 위해선 계엄 명확 입장과 법치주의 수용이 필수다."
+        ],
+        "tags": [
+          "#계엄령",
+          "#국민의힘",
+          "#내란판결",
+          "#법치주의"
+        ],
+        "stance": "계엄에 대한 명확한 입장 정립과 법치주의 수용으로만 보수 재건이 가능하다",
+        "topic": null,
+        "titleTr": "Editorial: Recognizing martial law as insurrection eliminates the need for repeated apologies",
+        "summaryTr": [
+          "The People Power Party revealed internal divisions and inconsistent positions on the second anniversary of the December 3 martial law.",
+          "The party's behavior of distorting the Supreme Court's ruling on insurrection is problematic.",
+          "For conservative reconstruction, a clear stance on martial law and acceptance of the rule of law are essential."
+        ],
+        "bodyTr": "As the second anniversary of the December 3 emergency martial law approaches, the People Power Party faces internal divisions and inconsistent leadership responses that warrant scrutiny. Despite the Supreme Court's ruling on insurrection, the party continues to distort the judgment, a troubling pattern that undermines public trust. For the conservative movement to rebuild credibly, it must establish a clear stance on the martial law declaration and demonstrate genuine acceptance of the rule of law. Without this fundamental shift, the party risks deepening its credibility crisis and further fragmenting its base. A coherent response rooted in constitutional principles and legal consistency is not merely a political necessity but an obligation to the voters who entrusted conservatives with governance. The path forward requires acknowledging past missteps, respecting judicial decisions, and recommitting to democratic norms that form the bedrock of responsible leadership.",
+        "perspective": "보수의 자해행위 지적",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원의 내란 판결을 옹호하고 보수진영의 법치주의 위반을 비판하며, 국민의힘의 일관성 없는 태도를 지적하는 프레이밍이 진보적 관점을 반영함."
+        }
+      },
+      {
+        "title": "[사설] 집권당 대표의 한없이 가벼운 입",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "김민석 더불어민주당 대표가 취임 이후 대법원장 탄핵 예단 및 위헌적 법안 발의 등 경솔한 발언을 이어가며 논란을 자초하고 있다. 당내 반발과 야당의 비판에도 불구하고 개선 의지 없는 언행이 지속되면서 실제 당 지지율이 큰 폭으로 하락하는 결과를 낳았다.",
+        "pullQuote": "당내 반발과 야당의 비판에도 불구하고 개선 의지 없는 언행이 지속되면서 실제 당 지지율이 큰 폭으로 하락하는 결과를 낳았다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/03/L3AE4LBBRREF5AKNV3EA5PTGLI/",
+        "gated": false,
+        "summary": [
+          "민주당 대표가 대법원장 탄핵 예단 등 경솔한 발언으로 논란을 일으키고 있다.",
+          "당내 반발과 야당 비판에도 개선 의지를 보이지 않고 있다.",
+          "결국 당 지지율이 큰 폭으로 하락하는 결과를 초래했다."
+        ],
+        "tags": [
+          "#민주당",
+          "#리더십",
+          "#정치논란",
+          "#지지율하락"
+        ],
+        "stance": "집권당 대표의 무분별한 발언은 당의 신뢰도를 훼손하므로 책임감 있는 언행이 필요하다.",
+        "topic": null,
+        "titleTr": "[Editorial] Ruling Party Chief's Recklessly Loose Tongue",
+        "summaryTr": [
+          "The Democratic Party leader is stirring controversy with rash remarks, including prejudging the impeachment of the Chief Justice of the Supreme Court.",
+          "Despite internal backlash and opposition party criticism, the leader shows no willingness to improve.",
+          "Consequently, the party's approval rating has plummeted significantly."
+        ],
+        "bodyTr": "Kim Min-seok, the head of the Democratic Party, has been courting controversy since taking office through a series of reckless remarks, including prejudging the impeachment of the Chief Justice and proposing unconstitutional bills. Despite internal party resistance and criticism from the opposition, his continued conduct without any sign of improvement has resulted in a significant decline in the party's approval ratings.",
+        "perspective": "혀 길러진 당 걱정",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당 대표의 '경솔한 발언'과 '무분별한 발언'을 비판하며 법치와 책임감 있는 언행을 강조하는 보수적 프레이밍으로, 집권당 지도부의 도덕적 해이를 질책하는 논조"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 계엄 그 후 2년…헌법 질서 회복되고 있는지 돌아봐야",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 12·3 계엄이 선포된 지 2년이 되는 날이다. 정부는 매년 12월 3일을 ‘국민 주권의 날’로 정해 축제 분위기를 연출하려 하지만, 많은 국민은 착잡함을 호소하고 있다. 국민 주권의 힘으로 지킨 헌법 질서가 회복은커녕 훼손되고 있다고 느끼기 때문이다. 1년 전 계엄 1년이 되는 날 중앙일보는 ‘통합과 재건이 진정한 내란 극복이다’란 제목의 사설을 게재했다. 하지만 지난 1년은 그 반대로 분열과 퇴행의 시간이었다. 대법원이 지난달 12·3 계엄에 대해 “헌법 질서에 어긋나고 국민의 기본권을 침해하는 것으로 그 자체로 위헌·위법함에는 의문의 여지가 없다”고 판시했음에도 국론은 더 분열했다. 더불어민주당은 한덕수 전 국무총리의 일부 혐의가 무죄 취지로 파기환송된 것을 기화로 대법원장 탄핵을 추진하고 있다. 헌정 질서는 또다시 위기를 맞고 있다. 내란 청산을 외치며 대법원장 탄핵을 추진함으로써 헌정 질서를 위협하는 건 자가당착이다. 윤석열 전 대통령에 대한 헌법재판소의 탄핵 결정, 대법원의 1심 무기징역 판결 등 사실상의 단죄가 이뤄졌는데도 내란 청산 프레임을 더 강화하는 것도 앞뒤가 안 맞는다. 내란 가담으로 무리하게 기소된 군인·경찰 등 공무원 중에서 무죄 판결을 받는 사례가 이어지고 있지만 여권은 오히려 법원 탓을 한다. 이재명 대통령은 “최후의 한 사람까지 내란에 가담한 행위자를 처벌하겠다”며 검경 합동수사본부의 추가 수사에 힘을 실어줬다. 그런 와중에 대통령 사건의 공소취소를 목적으로 한 조작기소 특검을 임명하고 여당은 대법원장 탄핵을 추진한다. 헌법 질서를 훼손하는 정치권의 분열과 퇴행은 보수·진보를 망라한다. 극우 세력은 오늘 계엄 선포를 재연하는 행사를 예고하는 등 망상에서 벗어나지 못하고 있다. 여야 모두 강성 지지층을 붙잡으려고 국민 상식과 헌법 질서를 우습게 여긴다. 정확히 1년 전 이 대통령은 “우리 민주주의의 강인한 회복력은 세계 민주주의의 새로운 희망”이라고 평가했고, 국민은 자부심을 느꼈다. 헌법 질서가 위협받는 지금, 국민의 자부심에 찬물을 끼얹는 행위들이 버젓이 행해지고 있다.",
+      "pullQuote": "내란 청산을 외치며 대법원장 탄핵을 추진함으로써 헌정 질서를 위협하는 건 자가당착이다.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.joongang.co.kr/article/25484135",
+      "gated": false,
+      "summary": [
+        "12·3 계엄 2년, 대법원은 위헌 판결했으나 국론 분열 심화",
+        "여야 모두 헌정질서 훼손…대법원장 탄핵 추진으로 자가당착",
+        "정치권의 분열과 퇴행으로 민주주의 회복력에 먹칠"
+      ],
+      "tags": [
+        "#계엄",
+        "#헌정질서",
+        "#국론분열",
+        "#민주주의"
+      ],
+      "stance": "여야 모두 헌법질서를 훼손하는 정파적 대립을 멈추고 국민 상식을 회복해야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: Two Years After Martial Law — Time to Assess Whether Constitutional Order Has Been Restored",
+      "summaryTr": [
+        "Two years after the December 3 martial law, the Supreme Court ruled it unconstitutional, but national division deepens",
+        "Both ruling and opposition parties damaged constitutional order… self-contradiction as impeachment of chief justice proceeds",
+        "Political division and regression tarnish democracy's resilience"
+      ],
+      "bodyTr": "Today marks two years since martial law was declared on December 3rd. The government attempts to create a festive atmosphere by designating December 3rd annually as \"National Sovereignty Day,\" but many citizens express a sense of unease. They feel that the constitutional order protected through the power of national sovereignty is being damaged rather than restored. One year ago, when martial law reached its first anniversary, the JoongAng Ilbo published an editorial titled \"Integration and Reconstruction as True Overcoming of Rebellion.\" However, the past year has been the opposite—a time of division and regression. Even after the Supreme Court ruled last month that the December 3rd martial law \"clearly contradicts the constitutional order and violates citizens' fundamental rights, leaving no doubt as to its unconstitutionality and illegality,\" national sentiment has become more divided. The Democratic Party is pursuing impeachment of the Chief Justice, seizing upon the fact that some charges against former Prime Minister Han Deok-soo were sent back for retrial on grounds of acquittal. The constitutional order faces crisis once again. It is self-contradictory to pursue impeachment of the Chief Justice while invoking the need to settle the rebellion, thereby threatening the constitutional order. Even as the Constitutional Court's impeachment decision against former President Yoon Suk-yeol and the Supreme Court's first-instance life sentence have effectively resulted in condemnation, strengthening the rebellion settlement narrative further makes no sense. While acquittals continue for military personnel and civil servants who were indicted on strained charges of rebellion participation, the ruling party blames the courts instead. President Lee Jae-myung stated \"I will punish those who participated in rebellion down to the last person,\" throwing his weight behind additional investigations by the joint investigation headquarters. Meanwhile, a special prosecutor is appointed for the purpose of dropping charges in the presidential case, and the ruling party pursues impeachment of the Chief Justice. The division and regression of the political sphere that damages the constitutional order encompasses both conservatives and progressives. Far-right forces have announced events reenacting today's martial law proclamation, unable to escape delusion. Both ruling and opposition parties dismiss citizens' common sense and constitutional order to retain their hardcore supporters. Exactly one year ago, President Lee praised Korea's \"robust democratic resilience as a new hope for global democracy,\" and citizens felt pride. Now, as the constitutional order faces threat, actions that pour cold water on the people's pride are openly taking place.",
+      "perspective": "헌법 위기 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "야권의 대법원장 탄핵 추진을 '자가당착'이라 비판하면서도 윤석열 전 대통령 단죄와 검경의 추가 수사를 암묵적으로 정당화하며, 현 정부의 법치 훼손보다는 양진영의 분열을 더 강조하는 구조적 균형잡기를 시도하지만 궁극적으로 보수진영의 행동(극우 망상, 공무원 무죄판결 거부 등)을 더 강하게 비판하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 계엄 그 후 2년…헌법 질서 회복되고 있는지 돌아봐야",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 12·3 계엄이 선포된 지 2년이 되는 날이다. 정부는 매년 12월 3일을 ‘국민 주권의 날’로 정해 축제 분위기를 연출하려 하지만, 많은 국민은 착잡함을 호소하고 있다. 국민 주권의 힘으로 지킨 헌법 질서가 회복은커녕 훼손되고 있다고 느끼기 때문이다. 1년 전 계엄 1년이 되는 날 중앙일보는 ‘통합과 재건이 진정한 내란 극복이다’란 제목의 사설을 게재했다. 하지만 지난 1년은 그 반대로 분열과 퇴행의 시간이었다. 대법원이 지난달 12·3 계엄에 대해 “헌법 질서에 어긋나고 국민의 기본권을 침해하는 것으로 그 자체로 위헌·위법함에는 의문의 여지가 없다”고 판시했음에도 국론은 더 분열했다. 더불어민주당은 한덕수 전 국무총리의 일부 혐의가 무죄 취지로 파기환송된 것을 기화로 대법원장 탄핵을 추진하고 있다. 헌정 질서는 또다시 위기를 맞고 있다. 내란 청산을 외치며 대법원장 탄핵을 추진함으로써 헌정 질서를 위협하는 건 자가당착이다. 윤석열 전 대통령에 대한 헌법재판소의 탄핵 결정, 대법원의 1심 무기징역 판결 등 사실상의 단죄가 이뤄졌는데도 내란 청산 프레임을 더 강화하는 것도 앞뒤가 안 맞는다. 내란 가담으로 무리하게 기소된 군인·경찰 등 공무원 중에서 무죄 판결을 받는 사례가 이어지고 있지만 여권은 오히려 법원 탓을 한다. 이재명 대통령은 “최후의 한 사람까지 내란에 가담한 행위자를 처벌하겠다”며 검경 합동수사본부의 추가 수사에 힘을 실어줬다. 그런 와중에 대통령 사건의 공소취소를 목적으로 한 조작기소 특검을 임명하고 여당은 대법원장 탄핵을 추진한다. 헌법 질서를 훼손하는 정치권의 분열과 퇴행은 보수·진보를 망라한다. 극우 세력은 오늘 계엄 선포를 재연하는 행사를 예고하는 등 망상에서 벗어나지 못하고 있다. 여야 모두 강성 지지층을 붙잡으려고 국민 상식과 헌법 질서를 우습게 여긴다. 정확히 1년 전 이 대통령은 “우리 민주주의의 강인한 회복력은 세계 민주주의의 새로운 희망”이라고 평가했고, 국민은 자부심을 느꼈다. 헌법 질서가 위협받는 지금, 국민의 자부심에 찬물을 끼얹는 행위들이 버젓이 행해지고 있다.",
+        "pullQuote": "내란 청산을 외치며 대법원장 탄핵을 추진함으로써 헌정 질서를 위협하는 건 자가당착이다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.joongang.co.kr/article/25484135",
+        "gated": false,
+        "summary": [
+          "12·3 계엄 2년, 대법원은 위헌 판결했으나 국론 분열 심화",
+          "여야 모두 헌정질서 훼손…대법원장 탄핵 추진으로 자가당착",
+          "정치권의 분열과 퇴행으로 민주주의 회복력에 먹칠"
+        ],
+        "tags": [
+          "#계엄",
+          "#헌정질서",
+          "#국론분열",
+          "#민주주의"
+        ],
+        "stance": "여야 모두 헌법질서를 훼손하는 정파적 대립을 멈추고 국민 상식을 회복해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Two Years After Martial Law — Time to Assess Whether Constitutional Order Has Been Restored",
+        "summaryTr": [
+          "Two years after the December 3 martial law, the Supreme Court ruled it unconstitutional, but national division deepens",
+          "Both ruling and opposition parties damaged constitutional order… self-contradiction as impeachment of chief justice proceeds",
+          "Political division and regression tarnish democracy's resilience"
+        ],
+        "bodyTr": "Today marks two years since martial law was declared on December 3rd. The government attempts to create a festive atmosphere by designating December 3rd annually as \"National Sovereignty Day,\" but many citizens express a sense of unease. They feel that the constitutional order protected through the power of national sovereignty is being damaged rather than restored. One year ago, when martial law reached its first anniversary, the JoongAng Ilbo published an editorial titled \"Integration and Reconstruction as True Overcoming of Rebellion.\" However, the past year has been the opposite—a time of division and regression. Even after the Supreme Court ruled last month that the December 3rd martial law \"clearly contradicts the constitutional order and violates citizens' fundamental rights, leaving no doubt as to its unconstitutionality and illegality,\" national sentiment has become more divided. The Democratic Party is pursuing impeachment of the Chief Justice, seizing upon the fact that some charges against former Prime Minister Han Deok-soo were sent back for retrial on grounds of acquittal. The constitutional order faces crisis once again. It is self-contradictory to pursue impeachment of the Chief Justice while invoking the need to settle the rebellion, thereby threatening the constitutional order. Even as the Constitutional Court's impeachment decision against former President Yoon Suk-yeol and the Supreme Court's first-instance life sentence have effectively resulted in condemnation, strengthening the rebellion settlement narrative further makes no sense. While acquittals continue for military personnel and civil servants who were indicted on strained charges of rebellion participation, the ruling party blames the courts instead. President Lee Jae-myung stated \"I will punish those who participated in rebellion down to the last person,\" throwing his weight behind additional investigations by the joint investigation headquarters. Meanwhile, a special prosecutor is appointed for the purpose of dropping charges in the presidential case, and the ruling party pursues impeachment of the Chief Justice. The division and regression of the political sphere that damages the constitutional order encompasses both conservatives and progressives. Far-right forces have announced events reenacting today's martial law proclamation, unable to escape delusion. Both ruling and opposition parties dismiss citizens' common sense and constitutional order to retain their hardcore supporters. Exactly one year ago, President Lee praised Korea's \"robust democratic resilience as a new hope for global democracy,\" and citizens felt pride. Now, as the constitutional order faces threat, actions that pour cold water on the people's pride are openly taking place.",
+        "perspective": "헌법 위기 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "야권의 대법원장 탄핵 추진을 '자가당착'이라 비판하면서도 윤석열 전 대통령 단죄와 검경의 추가 수사를 암묵적으로 정당화하며, 현 정부의 법치 훼손보다는 양진영의 분열을 더 강조하는 구조적 균형잡기를 시도하지만 궁극적으로 보수진영의 행동(극우 망상, 공무원 무죄판결 거부 등)을 더 강하게 비판하고 있음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "A tale of two economies",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Record exports offer little comfort as household spending continues to erode An export record is an odd kind of national triumph when shoppers are retreating from the checkout. South Korea is experiencing that contradiction. Shipments abroad reached a monthly high of $121.64 billion in November, nearly double the figure a year earlier. Semiconductor exports alone totaled $62.98 billion, accounting for 51.8 percent of the whole. Yet the latest account of domestic spending points in the opposite direction: Retail sales fell 4.2 percent in October, marking the steepest monthly decline in six years and three months. Some of October’s weakness reflects base effects. Chip and car output had surged in September, partly as activity rebounded from disruption and the Chuseok holiday shifted the timing of spending. Industrial production, down 2.1 percent on-month in October, was still 8.3 percent higher than a year earlier. Facility investment also fell 0.9 percent. Service output dropped 1.6 percent, with lodging and restaurants down 3.1 percent. The government is right to resist reading one volatile month as proof of a downturn. Retail sales, however, have fallen on-year for four straight months. October’s decline covered every major goods category: durable goods fell 5.9 percent, semidurable goods 6.6 percent and nondurables 2.6 percent. A calendar shift can distort a monthly total; it cannot explain a four-month retreat. More troubling are household balance sheets. In the third quarter, real household income dropped 2.1 percent on-year and disposable income fell 1.7 percent. Household interest payments were already 11 percent higher than a year earlier in the third quarter, before the Bank of Korea raised its benchmark rate by 0.25 percentage point to 3.25 percent last week. The increase may reflect inflation and financial-stability concerns, but it will tighten borrowers’ monthly budgets. Higher chip costs have also pushed up some electronics prices, while share-price volatility threatens to dampen consumer spending through a negative wealth effect. Waiting for the chip boom to revive consumption is equally questionable. The BOK and the Korea Development Institute expect stronger semiconductor earnings to lift private spending after a one-to-two-year lag. That assumes the gains travel widely. But chipmaking is capital-intensive and generates relatively few jobs for the scale of its output. Earnings and compensation remain concentrated among a handful of major manufacturers and their employees. Stock-based bonuses do not necessarily translate into spending at neighborhood businesses. November’s export mix underscores the economy’s dependence on one sector. Semiconductors accounted for 51.8 percent of shipments, climbing 264.9 percent on-year. This is a powerful engine as AI infrastructure spending expands, but it leaves the economy exposed if data center investment cools or memory supply erodes prices and margins. Washington has added another uncertainty. The Office of the US Trade Representative has proposed Section 301 measures over alleged structural “excess capacity” that could bring the combined US tariff rate on Korean goods to 15 percent. The excess capacity claim overlooks global demand and the complexity of semiconductor supply chains. Still, Seoul must prepare for closer trade scrutiny. Seoul should also resist making another broad cash handout its main response to weak domestic demand. Transfers can cover immediate bills, but cannot rebuild confidence in future earnings. The priority is to protect purchasing power by easing essential living costs and to help small merchants through targeted financial support and debt relief. The export boom needs a stronger domestic transmission channel. Unless the gains of large exporters translate into higher incomes for small enterprises and households, weak consumption and economic polarization will continue to deepen. The country has earned its export record. But it cannot live on its customs statistics. Until stronger trade is reflected in steadier household incomes and ordinary spending, the headline figure will describe only half the economy. Korea passes record W825tr budget as chip boom lifts tax revenue The National Assembly on Wednesday passed a record 825 trillion won ($610 billion) budget for 2027, meeting the constitutional deadline for the second consecutive year following a bipartisan agreement Two years after martial law: Yoon Suk Yeol’s 10 criminal cases Xi, Kim move closer in Beijing without seeing eye-to-eye Traditional Korean 'hanji' paper enters UNESCO intangible cultural heritage list Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Editorial] The cost of growth [Robert J. Fouser] AI and the translator’s Judgment [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Editorial] The breach habit [Man-Ki Kim] Who speaks for a trillion-dollar Korea? No Koreans allowed? Bizarre supermarket sign goes viral in Korea Real history behind ‘100 Days of Deception’ Why Korea is dropping its 67-year-old ‘born outside marriage’ label Still reeling from '100 Days of Deception'? Three period K-dramas to watch next Kim vows to put China ties first as Xi calls for strategic unity",
+      "pullQuote": "An export record is an odd kind of national triumph when shoppers are retreating from the checkout.",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.koreaherald.com/article/10955697",
+      "gated": false,
+      "summary": [
+        "South Korea's exports hit record $121.64B in November, led by semiconductors, but domestic retail sales fell 4.2% in October.",
+        "Household incomes dropped 2.1% year-on-year while interest payments surged, eroding consumer spending across all goods categories.",
+        "Heavy reliance on chip exports leaves the economy vulnerable to trade tensions and sector downturns without broad-based income gains."
+      ],
+      "tags": [
+        "#south-korea",
+        "#semiconductor-exports",
+        "#consumer-spending",
+        "#economic-polarization"
+      ],
+      "stance": "Export success masks structural weakness; Korea must redirect chip gains to households and small businesses to prevent deepening inequality.",
+      "topic": null,
+      "titleTr": "양극화된 두 경제의 현실",
+      "summaryTr": [
+        "한국 수출이 11월 사상 최대 1216억 4000만 달러를 기록했으며 반도체가 주도했으나, 10월 국내 소매 판매는 4.2% 감소했다.",
+        "가구 소득이 전년 대비 2.1% 하락했으며 이자 지급이 급증하면서 모든 상품 카테고리에서 소비 지출이 악화되고 있다.",
+        "칩 수출에 대한 과도한 의존성은 광범위한 소득 증가 없이 무역 긴장과 산업 부진에 대한 경제의 취약성을 드러낸다."
+      ],
+      "bodyTr": "수출이 기록을 갈아치워도 가계 지출이 계속 위축되는 모순\n\n수출 기록은 소비자들이 계산대에서 발을 돌릴 때 성립되는 기묘한 국가적 승리다. 한국이 바로 그런 모순을 겪고 있다. 11월 해외 선적량이 월간 최고치인 1216억4000만 달러에 달했으니, 1년 전의 거의 두 배다. 반도체 수출만 629억8000만 달러로 전체의 51.8퍼센트를 차지했다. 그런데 최근 국내 지출 동향은 정반대를 가리키고 있다. 10월 소매판매가 4.2퍼센트 하락했으니, 6년 3개월 만에 가장 큰 월간 낙폭이다.\n\n10월 약세의 일부는 베이스 효과를 반영한다. 칩과 자동차 생산이 9월에 급증했는데, 부분적으로는 경기가 생산 차질에서 회복되고 추석 연휴가 소비 시기를 뒤바꿨기 때문이다. 10월 광공업 생산은 전월 대비 2.1퍼센트 하락했으나 전년 대비 8.3퍼센트 높았다. 설비투자도 0.9퍼센트 떨어졌다. 서비스 생산은 1.6퍼센트 내렸고, 숙박과 음식점은 3.1퍼센트 내렸다. 정부가 한 달의 변동성을 경기 둔화의 증거로 읽으려 하지 않는 태도는 맞다. 그러나 소매판매가 4개월 연속 전년 대비 하락했다. 10월 낙폭은 모든 주요 상품군에 걸쳐 있었다. 내구재는 5.9퍼센트, 반내구재는 6.6퍼센트, 비내구재는 2.6퍼센트 떨어졌다. 달력 변화가 월간 집계를 왜곡할 수 있지만, 4개월간의 후퇴를 설명할 수는 없다.\n\n더 우려스러운 것은 가계 재정 상황이다. 3분기에 실질 가계 소득이 전년 대비 2.1퍼센트 하락했고 가처분 소득은 1.7퍼센트 떨어졌다. 가계 이자 지급액은 이미 3분기에 전년 대비 11퍼센트 높았는데, 한국은행이 지난주 기준 금리를 3.25퍼센트로 0.25퍼센트포인트 올렸다. 이 인상은 인플레이션과 금융 안정성 우려를 반영할 수 있지만, 차용인들의 월간 예산을 더 조여 맬 것이다. 반도체 가격 상승은 또한 일부 전자제품 가격을 올렸고, 주가 변동성은 부의 효과를 통해 소비자 지출을 억제할 위협을 한다. 반도체 호황이 소비를 되살릴 때까지 기다리는 것도 의문의 여지가 있다. 한국은행과 한국개발연구원은 반도체 수익 증가가 1년에서 2년의 시차를 두고 민간 지출을 올릴 것으로 예상한다. 그 이득이 광범위하게 퍼진다고 가정하는 것이다. 그러나 칩 제조는 자본 집약적이고 산출 규모에 비해 상대적으로 적은 일자리를 만든다. 수익과 임금은 소수의 주요 제조업체와 그 직원들 사이에 집중되어 있다. 주식 기반 보너스가 반드시 이웃 사업장의 지출로 이어지지는 않는다.\n\n11월 수출 구성은 한국 경제의 한 부문에 대한 의존성을 강조한다. 반도체가 선적량의 51.8퍼센트를 차지했으니, 전년 대비 264.9퍼센트 올랐다. 인공지능 인프라 지출이 확대되는 가운데 강력한 성장 엔진이지만, 데이터센터 투자가 식거나 메모리 공급이 가격과 마진을 떨어뜨리면 경제가 위험에 노출된다. 워싱턴이 또 다른 불확실성을 더했다. 미국 무역대표부는 의심되는 구조적 \"과잉 생산 능력\"을 이유로 301조 조치를 제안했으니, 한국 상품에 대한 미국의 복합 관세율을 15퍼센트까지 올릴 수 있다. 과잉 생산 능력 주장은 세계 수요와 반도체 공급망의 복잡성을 간과한다. 그래도 서울은 더 엄격한 무역 감시에 대비해야 한다.\n\n서울은 또한 광범위한 현금 지급을 국내 수요 약세에 대한 주요 대응으로 하려는 유혹을 뿌리쳐야 한다. 이전 금은 즉각적인 청구서는 덮을 수 있지만 미래 소득에 대한 신뢰를 되살릴 수 없다. 우선순위는 필수 생활비를 덜어 구매력을 보호하고 목표한 금융 지원과 채무 구제로 소상인을 돕는 것이다. 수출 호황은 더 강한 국내 전달 경로가 필요하다. 대형 수출 업체의 이득이 소규모 기업과 가계의 더 높은 소득으로 이어지지 않으면, 약한 소비와 경제적 양극화는 계속 심해질 것이다. 한국이 수출 기록을 얻은 것은 맞다. 그런데 관세 통계로만 살아갈 수는 없다. 더 강한 무역이 더 안정적인 가계 소득과 보통의 지출로 반영되기까지, 헤드라인 수치는 경제의 절반만을 설명할 것이다.",
+      "perspective": "Export glitter, domestic rot",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Criticizes concentration of gains among large exporters and chaebol, advocates for protecting small merchants and households rather than broad corporate incentives, and frames economic polarization as a structural problem requiring redistribution rather than supply-side solutions."
+      }
+    },
+    "editorials": [
+      {
+        "title": "A tale of two economies",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Record exports offer little comfort as household spending continues to erode An export record is an odd kind of national triumph when shoppers are retreating from the checkout. South Korea is experiencing that contradiction. Shipments abroad reached a monthly high of $121.64 billion in November, nearly double the figure a year earlier. Semiconductor exports alone totaled $62.98 billion, accounting for 51.8 percent of the whole. Yet the latest account of domestic spending points in the opposite direction: Retail sales fell 4.2 percent in October, marking the steepest monthly decline in six years and three months. Some of October’s weakness reflects base effects. Chip and car output had surged in September, partly as activity rebounded from disruption and the Chuseok holiday shifted the timing of spending. Industrial production, down 2.1 percent on-month in October, was still 8.3 percent higher than a year earlier. Facility investment also fell 0.9 percent. Service output dropped 1.6 percent, with lodging and restaurants down 3.1 percent. The government is right to resist reading one volatile month as proof of a downturn. Retail sales, however, have fallen on-year for four straight months. October’s decline covered every major goods category: durable goods fell 5.9 percent, semidurable goods 6.6 percent and nondurables 2.6 percent. A calendar shift can distort a monthly total; it cannot explain a four-month retreat. More troubling are household balance sheets. In the third quarter, real household income dropped 2.1 percent on-year and disposable income fell 1.7 percent. Household interest payments were already 11 percent higher than a year earlier in the third quarter, before the Bank of Korea raised its benchmark rate by 0.25 percentage point to 3.25 percent last week. The increase may reflect inflation and financial-stability concerns, but it will tighten borrowers’ monthly budgets. Higher chip costs have also pushed up some electronics prices, while share-price volatility threatens to dampen consumer spending through a negative wealth effect. Waiting for the chip boom to revive consumption is equally questionable. The BOK and the Korea Development Institute expect stronger semiconductor earnings to lift private spending after a one-to-two-year lag. That assumes the gains travel widely. But chipmaking is capital-intensive and generates relatively few jobs for the scale of its output. Earnings and compensation remain concentrated among a handful of major manufacturers and their employees. Stock-based bonuses do not necessarily translate into spending at neighborhood businesses. November’s export mix underscores the economy’s dependence on one sector. Semiconductors accounted for 51.8 percent of shipments, climbing 264.9 percent on-year. This is a powerful engine as AI infrastructure spending expands, but it leaves the economy exposed if data center investment cools or memory supply erodes prices and margins. Washington has added another uncertainty. The Office of the US Trade Representative has proposed Section 301 measures over alleged structural “excess capacity” that could bring the combined US tariff rate on Korean goods to 15 percent. The excess capacity claim overlooks global demand and the complexity of semiconductor supply chains. Still, Seoul must prepare for closer trade scrutiny. Seoul should also resist making another broad cash handout its main response to weak domestic demand. Transfers can cover immediate bills, but cannot rebuild confidence in future earnings. The priority is to protect purchasing power by easing essential living costs and to help small merchants through targeted financial support and debt relief. The export boom needs a stronger domestic transmission channel. Unless the gains of large exporters translate into higher incomes for small enterprises and households, weak consumption and economic polarization will continue to deepen. The country has earned its export record. But it cannot live on its customs statistics. Until stronger trade is reflected in steadier household incomes and ordinary spending, the headline figure will describe only half the economy. Korea passes record W825tr budget as chip boom lifts tax revenue The National Assembly on Wednesday passed a record 825 trillion won ($610 billion) budget for 2027, meeting the constitutional deadline for the second consecutive year following a bipartisan agreement Two years after martial law: Yoon Suk Yeol’s 10 criminal cases Xi, Kim move closer in Beijing without seeing eye-to-eye Traditional Korean 'hanji' paper enters UNESCO intangible cultural heritage list Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Editorial] The cost of growth [Robert J. Fouser] AI and the translator’s Judgment [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Editorial] The breach habit [Man-Ki Kim] Who speaks for a trillion-dollar Korea? No Koreans allowed? Bizarre supermarket sign goes viral in Korea Real history behind ‘100 Days of Deception’ Why Korea is dropping its 67-year-old ‘born outside marriage’ label Still reeling from '100 Days of Deception'? Three period K-dramas to watch next Kim vows to put China ties first as Xi calls for strategic unity",
+        "pullQuote": "An export record is an odd kind of national triumph when shoppers are retreating from the checkout.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.koreaherald.com/article/10955697",
+        "gated": false,
+        "summary": [
+          "South Korea's exports hit record $121.64B in November, led by semiconductors, but domestic retail sales fell 4.2% in October.",
+          "Household incomes dropped 2.1% year-on-year while interest payments surged, eroding consumer spending across all goods categories.",
+          "Heavy reliance on chip exports leaves the economy vulnerable to trade tensions and sector downturns without broad-based income gains."
+        ],
+        "tags": [
+          "#south-korea",
+          "#semiconductor-exports",
+          "#consumer-spending",
+          "#economic-polarization"
+        ],
+        "stance": "Export success masks structural weakness; Korea must redirect chip gains to households and small businesses to prevent deepening inequality.",
+        "topic": null,
+        "titleTr": "양극화된 두 경제의 현실",
+        "summaryTr": [
+          "한국 수출이 11월 사상 최대 1216억 4000만 달러를 기록했으며 반도체가 주도했으나, 10월 국내 소매 판매는 4.2% 감소했다.",
+          "가구 소득이 전년 대비 2.1% 하락했으며 이자 지급이 급증하면서 모든 상품 카테고리에서 소비 지출이 악화되고 있다.",
+          "칩 수출에 대한 과도한 의존성은 광범위한 소득 증가 없이 무역 긴장과 산업 부진에 대한 경제의 취약성을 드러낸다."
+        ],
+        "bodyTr": "수출이 기록을 갈아치워도 가계 지출이 계속 위축되는 모순\n\n수출 기록은 소비자들이 계산대에서 발을 돌릴 때 성립되는 기묘한 국가적 승리다. 한국이 바로 그런 모순을 겪고 있다. 11월 해외 선적량이 월간 최고치인 1216억4000만 달러에 달했으니, 1년 전의 거의 두 배다. 반도체 수출만 629억8000만 달러로 전체의 51.8퍼센트를 차지했다. 그런데 최근 국내 지출 동향은 정반대를 가리키고 있다. 10월 소매판매가 4.2퍼센트 하락했으니, 6년 3개월 만에 가장 큰 월간 낙폭이다.\n\n10월 약세의 일부는 베이스 효과를 반영한다. 칩과 자동차 생산이 9월에 급증했는데, 부분적으로는 경기가 생산 차질에서 회복되고 추석 연휴가 소비 시기를 뒤바꿨기 때문이다. 10월 광공업 생산은 전월 대비 2.1퍼센트 하락했으나 전년 대비 8.3퍼센트 높았다. 설비투자도 0.9퍼센트 떨어졌다. 서비스 생산은 1.6퍼센트 내렸고, 숙박과 음식점은 3.1퍼센트 내렸다. 정부가 한 달의 변동성을 경기 둔화의 증거로 읽으려 하지 않는 태도는 맞다. 그러나 소매판매가 4개월 연속 전년 대비 하락했다. 10월 낙폭은 모든 주요 상품군에 걸쳐 있었다. 내구재는 5.9퍼센트, 반내구재는 6.6퍼센트, 비내구재는 2.6퍼센트 떨어졌다. 달력 변화가 월간 집계를 왜곡할 수 있지만, 4개월간의 후퇴를 설명할 수는 없다.\n\n더 우려스러운 것은 가계 재정 상황이다. 3분기에 실질 가계 소득이 전년 대비 2.1퍼센트 하락했고 가처분 소득은 1.7퍼센트 떨어졌다. 가계 이자 지급액은 이미 3분기에 전년 대비 11퍼센트 높았는데, 한국은행이 지난주 기준 금리를 3.25퍼센트로 0.25퍼센트포인트 올렸다. 이 인상은 인플레이션과 금융 안정성 우려를 반영할 수 있지만, 차용인들의 월간 예산을 더 조여 맬 것이다. 반도체 가격 상승은 또한 일부 전자제품 가격을 올렸고, 주가 변동성은 부의 효과를 통해 소비자 지출을 억제할 위협을 한다. 반도체 호황이 소비를 되살릴 때까지 기다리는 것도 의문의 여지가 있다. 한국은행과 한국개발연구원은 반도체 수익 증가가 1년에서 2년의 시차를 두고 민간 지출을 올릴 것으로 예상한다. 그 이득이 광범위하게 퍼진다고 가정하는 것이다. 그러나 칩 제조는 자본 집약적이고 산출 규모에 비해 상대적으로 적은 일자리를 만든다. 수익과 임금은 소수의 주요 제조업체와 그 직원들 사이에 집중되어 있다. 주식 기반 보너스가 반드시 이웃 사업장의 지출로 이어지지는 않는다.\n\n11월 수출 구성은 한국 경제의 한 부문에 대한 의존성을 강조한다. 반도체가 선적량의 51.8퍼센트를 차지했으니, 전년 대비 264.9퍼센트 올랐다. 인공지능 인프라 지출이 확대되는 가운데 강력한 성장 엔진이지만, 데이터센터 투자가 식거나 메모리 공급이 가격과 마진을 떨어뜨리면 경제가 위험에 노출된다. 워싱턴이 또 다른 불확실성을 더했다. 미국 무역대표부는 의심되는 구조적 \"과잉 생산 능력\"을 이유로 301조 조치를 제안했으니, 한국 상품에 대한 미국의 복합 관세율을 15퍼센트까지 올릴 수 있다. 과잉 생산 능력 주장은 세계 수요와 반도체 공급망의 복잡성을 간과한다. 그래도 서울은 더 엄격한 무역 감시에 대비해야 한다.\n\n서울은 또한 광범위한 현금 지급을 국내 수요 약세에 대한 주요 대응으로 하려는 유혹을 뿌리쳐야 한다. 이전 금은 즉각적인 청구서는 덮을 수 있지만 미래 소득에 대한 신뢰를 되살릴 수 없다. 우선순위는 필수 생활비를 덜어 구매력을 보호하고 목표한 금융 지원과 채무 구제로 소상인을 돕는 것이다. 수출 호황은 더 강한 국내 전달 경로가 필요하다. 대형 수출 업체의 이득이 소규모 기업과 가계의 더 높은 소득으로 이어지지 않으면, 약한 소비와 경제적 양극화는 계속 심해질 것이다. 한국이 수출 기록을 얻은 것은 맞다. 그런데 관세 통계로만 살아갈 수는 없다. 더 강한 무역이 더 안정적인 가계 소득과 보통의 지출로 반영되기까지, 헤드라인 수치는 경제의 절반만을 설명할 것이다.",
+        "perspective": "Export glitter, domestic rot",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Criticizes concentration of gains among large exporters and chaebol, advocates for protecting small merchants and households rather than broad corporate incentives, and frames economic polarization as a structural problem requiring redistribution rather than supply-side solutions."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 여야 예산안 합의 처리, 신속 집행으로 민생 보듬길",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "여야가 2일 내년도 예산안을 합의 처리했다. 여야가 미래대응기금과 국채 상환, 지방교부금 등 핵심 쟁점에 전격 타협해 예산안을 법정 기한 내에 처리한 것은 반가운 일이다. 민생이 어려운 만큼 새해 초부터 예산이 신속히 집행되도록 만전을 기해야 한다. 내년 예산은 정부안",
+      "pullQuote": "여야가 미래대응기금과 국채 상환, 지방교부금 등 핵심 쟁점에 전격 타협해 예산안을 법정 기한 내에 처리한 것은 반가운 일이다.",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290281.html",
+      "gated": false,
+      "summary": [
+        "여야가 내년도 예산안을 법정 기한 내 합의 처리했다.",
+        "미래대응기금·국채 상환·지방교부금 등 핵심 쟁점에 타협했다.",
+        "민생 안정을 위해 새해 초부터 예산 신속 집행이 필수다."
+      ],
+      "tags": [
+        "#예산안",
+        "#여야합의",
+        "#민생경제",
+        "#예산집행"
+      ],
+      "stance": "여야 예산 합의를 평가하며 신속한 집행으로 어려운 민생을 보살펴야 함을 강조",
+      "topic": null,
+      "titleTr": "Editorial: Ruling and Opposition Parties Must Swiftly Execute Budget Deal to Support People's Livelihoods",
+      "summaryTr": [
+        "The ruling and opposition parties have agreed to process next year's budget within the legal deadline.",
+        "They compromised on key issues including the Future Response Fund, national debt repayment, and local allocation tax.",
+        "Swift budget execution from the beginning of next year is essential to stabilize people's livelihoods."
+      ],
+      "bodyTr": "The ruling and opposition parties reached an agreement on the next year's budget on the 2nd. It is welcome news that they processed the budget within the legal deadline by making sweeping compromises on key issues including the Future Response Fund, national debt repayment, and local allocation taxes. Given the difficulties facing ordinary citizens' livelihoods, utmost care must be taken to ensure the budget is implemented swiftly from the beginning of the new year. Next year's budget is the government plan",
+      "perspective": "타협 환영, 실행 재촉",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "여야 양측의 타협을 긍정적으로 평가하고 정파적 비판 없이 민생 중심의 신속한 예산 집행만을 강조하여 양쪽 모두에 균형잡힌 입장을 취함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 여야 예산안 합의 처리, 신속 집행으로 민생 보듬길",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "여야가 2일 내년도 예산안을 합의 처리했다. 여야가 미래대응기금과 국채 상환, 지방교부금 등 핵심 쟁점에 전격 타협해 예산안을 법정 기한 내에 처리한 것은 반가운 일이다. 민생이 어려운 만큼 새해 초부터 예산이 신속히 집행되도록 만전을 기해야 한다. 내년 예산은 정부안",
+        "pullQuote": "여야가 미래대응기금과 국채 상환, 지방교부금 등 핵심 쟁점에 전격 타협해 예산안을 법정 기한 내에 처리한 것은 반가운 일이다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290281.html",
+        "gated": false,
+        "summary": [
+          "여야가 내년도 예산안을 법정 기한 내 합의 처리했다.",
+          "미래대응기금·국채 상환·지방교부금 등 핵심 쟁점에 타협했다.",
+          "민생 안정을 위해 새해 초부터 예산 신속 집행이 필수다."
+        ],
+        "tags": [
+          "#예산안",
+          "#여야합의",
+          "#민생경제",
+          "#예산집행"
+        ],
+        "stance": "여야 예산 합의를 평가하며 신속한 집행으로 어려운 민생을 보살펴야 함을 강조",
+        "topic": null,
+        "titleTr": "Editorial: Ruling and Opposition Parties Must Swiftly Execute Budget Deal to Support People's Livelihoods",
+        "summaryTr": [
+          "The ruling and opposition parties have agreed to process next year's budget within the legal deadline.",
+          "They compromised on key issues including the Future Response Fund, national debt repayment, and local allocation tax.",
+          "Swift budget execution from the beginning of next year is essential to stabilize people's livelihoods."
+        ],
+        "bodyTr": "The ruling and opposition parties reached an agreement on the next year's budget on the 2nd. It is welcome news that they processed the budget within the legal deadline by making sweeping compromises on key issues including the Future Response Fund, national debt repayment, and local allocation taxes. Given the difficulties facing ordinary citizens' livelihoods, utmost care must be taken to ensure the budget is implemented swiftly from the beginning of the new year. Next year's budget is the government plan",
+        "perspective": "타협 환영, 실행 재촉",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "여야 양측의 타협을 긍정적으로 평가하고 정파적 비판 없이 민생 중심의 신속한 예산 집행만을 강조하여 양쪽 모두에 균형잡힌 입장을 취함."
+        }
+      },
+      {
+        "title": "[사설] 북핵 ‘묵인’으로 돌아서는 중, 엄중한 현실 직시해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "시진핑 중국 국가주석이 중국을 국빈 방문 중인 김정은 북한 국무위원장과 1~2일 이틀 연속 만나 지난 30여년간 동아시아의 가장 큰 안보 현안이었던 북핵을 사실상 ‘묵인’하겠다는 태도를 보였다. 시 주석 스스로 ‘백년 동안 없었던 대변국’이라고 불러온 혼탁한 국제 정세",
+        "pullQuote": "시진핑 주석 스스로 '백년 동안 없었던 대변국'이라고 불러온 혼탁한 국제 정세",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290265.html",
+        "gated": false,
+        "summary": [
+          "시진핑 주석, 김정은과 이틀 연속 회담으로 북핵 사실상 '묵인'",
+          "30년간 동아시아 최대 안보 위협이던 북핵 문제 외면",
+          "국제 정세 혼란 속 중국의 태도 변화, 한반도 안보 위협 고조"
+        ],
+        "tags": [
+          "#북핵",
+          "#한중관계",
+          "#안보위기",
+          "#북한"
+        ],
+        "stance": "중국의 북핵 묵인은 한반도 안보의 심각한 위협으로 현실을 직시하고 대응해야 한다",
+        "topic": null,
+        "titleTr": "Opinion: As Korea Drifts Toward Tacit Acceptance of North Korea's Nuclear Program, We Must Face Hard Realities",
+        "summaryTr": [
+          "Chairman Xi Jinping gives tacit approval to North Korea's nuclear program through consecutive two-day talks with Kim Jong Un",
+          "China turns a blind eye to North Korea's nuclear issue, which has been East Asia's greatest security threat for 30 years",
+          "China's shifting stance amid international turmoil heightens security threats to the Korean Peninsula"
+        ],
+        "bodyTr": "Chinese President Xi Jinping met with North Korean leader Kim Jong-un, who is on a state visit to China, on two consecutive days, January 1-2, displaying an attitude of tacitly acquiescing to the North Korean nuclear issue, which has been East Asia's most significant security concern over the past three decades. Against the backdrop of turbulent international circumstances that President Xi himself has referred to as \"unprecedented changes in a century,",
+        "perspective": "경종 울리는 현실주의",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "북핵을 '안보 위협'으로 프레임하고 중국의 북핵 묵인을 비판하며 강경한 대북 태도와 한반도 안보 강화를 암시적으로 옹호하는 보수적 안보 담론"
+        }
+      },
+      {
+        "title": "[사설] 12·3 2년, ‘내란 극복, 민주주의 공고화’ 다시금 새길 때",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "2024년 12월3일 내란의 밤, 절체절명의 위기에 놓인 우리 민주 헌정을 구한 것은 나라 곳곳에서 국회 앞으로 달려와 장갑차와 무장 군인들을 맨몸으로 막아선 시민들의 용기, 그리고 군경 저지를 뚫고 국회 본회의장에 모여 계엄 해제를 의결한 입법부의 헌법적 권능 행사였",
+        "pullQuote": "절체절명의 위기에 놓인 우리 민주 헌정을 구한 것은 국회 앞으로 달려와 장갑차를 맨몸으로 막아선 시민들의 용기였다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290246.html",
+        "gated": false,
+        "summary": [
+          "2024년 12월3일 내란의 밤, 시민들이 국회 앞에서 맨몸으로 계엄령에 맞섰다.",
+          "장갑차와 무장 군인들을 막아낸 국민의 용기가 민주주의를 구했다.",
+          "입법부의 헌법적 권능 행사로 계엄령이 해제되며 위기를 극복했다."
+        ],
+        "tags": [
+          "#12월3일내란",
+          "#민주주의",
+          "#계엄령",
+          "#시민저항"
+        ],
+        "stance": "민주주의 수호를 위한 시민의 용기와 입법부의 헌법적 책임 행사를 강조하며 민주주의 공고화의 중요성을 재강조한다.",
+        "topic": null,
+        "titleTr": "Editorial: Two Years After 12/3, Time to Renew Our Resolve for Overcoming Insurrection and Solidifying Democracy",
+        "summaryTr": [
+          "On the night of December 3, 2024, citizens stood unarmed against martial law in front of the National Assembly.",
+          "The people's courage in blocking armored vehicles and armed soldiers saved democracy.",
+          "The legislative branch exercised its constitutional power to lift martial law, overcoming the crisis."
+        ],
+        "bodyTr": "On the night of December 3, 2024, when our democratic constitutional order faced an existential crisis, it was saved by the courage of citizens who rushed from across the nation to stand before the National Assembly and blocked armored vehicles and armed soldiers with their bare bodies, and by the legislative branch's exercise of its constitutional powers in gathering at the plenary hall to vote on the lifting of martial law, breaking through police and military blockades.",
+        "perspective": "민주주의 자화자찬",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "계엄령에 맞선 시민 저항과 입법부의 헌법 수호를 강조하며 민주주의 위기 상황에서 국가권력(군부) 견제와 시민 주권을 옹호하는 진보적 프레임을 사용."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "'오마하의 현인'이 남긴 위대한 유산, 가치투자",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "'오마하의 현인' 워런 버핏이 96세를 일기로 세상을 떠났다. 세계 최고 부호 중 한 명이자 '투자의 전설'로 불린 그는 기업의 본질적 가치를 꿰뚫는 안목과 시장의 광풍에 흔들리지 않는 원칙, 부의 사회적 책임을 일깨운 철학으로 미국 자본주의의 한 시대를 상징했다. 그가 1965년 인수한 버크셔해서웨이의 주가는 2025년까지 연평균 19.7% 상승했다. 같..",
+      "pullQuote": "기업의 본질적 가치를 꿰뚫는 안목과 시장의 광풍에 흔들리지 않는 원칙으로 미국 자본주의의 한 시대를 상징했다.",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12224264",
+      "gated": false,
+      "summary": [
+        "'오마하의 현인' 워런 버핏이 96세로 별세했다.",
+        "그는 가치투자 철학으로 미국 자본주의 시대를 상징했다.",
+        "버크셔해서웨이는 연평균 19.7% 상승의 기적을 이뤘다."
+      ],
+      "tags": [
+        "#워런버핏",
+        "#가치투자",
+        "#버크셔해서웨이",
+        "#투자의전설"
+      ],
+      "stance": "투자의 본질을 깨우친 버핏의 가치투자 철학은 세계 금융시장의 영원한 지표로 남을 것이다.",
+      "topic": null,
+      "titleTr": "The Oracle of Omaha's Enduring Legacy: Value Investing",
+      "summaryTr": [
+        "Warren Buffett, the 'Oracle of Omaha,' has passed away at age 96.",
+        "He symbolized an era of American capitalism through his philosophy of value investing.",
+        "Berkshire Hathaway achieved a miracle with an average annual increase of 19.7%."
+      ],
+      "bodyTr": "Warren Buffett, the \"Sage of Omaha,\" has passed away at the age of 96. As one of the world's wealthiest individuals and known as a \"legend of investing,\" he symbolized an era of American capitalism through his keen eye for discerning the intrinsic value of enterprises, his unwavering principles amid market turbulence, and his philosophy that awakened society to the social responsibility of wealth. The stock price of Berkshire Hathaway, which he acquired in 1965, rose at an average annual rate of 19.7% through 2025. The same...",
+      "perspective": "자본주의 미화증",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "버핏을 '투자의 전설'로 추앙하고 기업의 본질적 가치와 시장 원칙을 강조하며 자본주의 체제를 긍정적으로 평가하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "'오마하의 현인'이 남긴 위대한 유산, 가치투자",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "'오마하의 현인' 워런 버핏이 96세를 일기로 세상을 떠났다. 세계 최고 부호 중 한 명이자 '투자의 전설'로 불린 그는 기업의 본질적 가치를 꿰뚫는 안목과 시장의 광풍에 흔들리지 않는 원칙, 부의 사회적 책임을 일깨운 철학으로 미국 자본주의의 한 시대를 상징했다. 그가 1965년 인수한 버크셔해서웨이의 주가는 2025년까지 연평균 19.7% 상승했다. 같..",
+        "pullQuote": "기업의 본질적 가치를 꿰뚫는 안목과 시장의 광풍에 흔들리지 않는 원칙으로 미국 자본주의의 한 시대를 상징했다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12224264",
+        "gated": false,
+        "summary": [
+          "'오마하의 현인' 워런 버핏이 96세로 별세했다.",
+          "그는 가치투자 철학으로 미국 자본주의 시대를 상징했다.",
+          "버크셔해서웨이는 연평균 19.7% 상승의 기적을 이뤘다."
+        ],
+        "tags": [
+          "#워런버핏",
+          "#가치투자",
+          "#버크셔해서웨이",
+          "#투자의전설"
+        ],
+        "stance": "투자의 본질을 깨우친 버핏의 가치투자 철학은 세계 금융시장의 영원한 지표로 남을 것이다.",
+        "topic": null,
+        "titleTr": "The Oracle of Omaha's Enduring Legacy: Value Investing",
+        "summaryTr": [
+          "Warren Buffett, the 'Oracle of Omaha,' has passed away at age 96.",
+          "He symbolized an era of American capitalism through his philosophy of value investing.",
+          "Berkshire Hathaway achieved a miracle with an average annual increase of 19.7%."
+        ],
+        "bodyTr": "Warren Buffett, the \"Sage of Omaha,\" has passed away at the age of 96. As one of the world's wealthiest individuals and known as a \"legend of investing,\" he symbolized an era of American capitalism through his keen eye for discerning the intrinsic value of enterprises, his unwavering principles amid market turbulence, and his philosophy that awakened society to the social responsibility of wealth. The stock price of Berkshire Hathaway, which he acquired in 1965, rose at an average annual rate of 19.7% through 2025. The same...",
+        "perspective": "자본주의 미화증",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "버핏을 '투자의 전설'로 추앙하고 기업의 본질적 가치와 시장 원칙을 강조하며 자본주의 체제를 긍정적으로 평가하는 프레이밍"
+        }
+      },
+      {
+        "title": "821조 슈퍼예산 검증하랬더니 4조원 더 얹은 국회",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "국회가 2일 본회의에서 825조원 규모의 내년도 예산안을 여야 합의로 처리했다. 정부안 820조9000억원에서 4조1000억원을 더 얹었다. 정부안부터가 올해 본예산보다 12.8%나 늘어난 역대 최대 '슈퍼 예산'이었는데 덩치를 더 키운 것이다. 이는 헌법이 예산안 편성권을 정부에 주면서 예산안 심의·확정권은 국회에 부여한 취지에 어긋난다. 헌법 정신은 정..",
+        "pullQuote": "정부안부터가 올해 본예산보다 12.8%나 늘어난 역대 최대 '슈퍼 예산'이었는데 덩치를 더 키운 것이다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12224265",
+        "gated": false,
+        "summary": [
+          "국회가 정부 예산안에 4조 1000억원을 추가해 825조원 규모로 확정했다.",
+          "정부안 자체가 역대 최대 슈퍼예산인데 국회가 더욱 불린 것이다.",
+          "이는 예산 심의권을 가진 국회의 역할을 넘어선 월권이라는 지적이다."
+        ],
+        "tags": [
+          "#국회예산",
+          "#슈퍼예산",
+          "#재정팽창",
+          "#국회개혁"
+        ],
+        "stance": "정부의 견제 역할을 해야 할 국회가 예산을 무분별하게 늘리는 것은 헌법 정신 위배다.",
+        "topic": null,
+        "titleTr": "Parliament Adds 4 Trillion Won to 821 Trillion Super Budget Despite Calls for Scrutiny",
+        "summaryTr": [
+          "Parliament has approved the government's budget plan at 825 trillion won by adding an additional 4.1 trillion won.",
+          "The government's original proposal was already a record-breaking super budget, and Parliament increased it further.",
+          "Critics point out this exceeds Parliament's role as the body with budget review authority, constituting an abuse of power."
+        ],
+        "bodyTr": "Parliament processed next year's budget of 825 trillion won through bipartisan agreement at a plenary session on the 2nd. It added 4.1 trillion won to the government's initial proposal of 820.9 trillion won. The government proposal itself was a record-breaking \"super budget\" that exceeded this year's initial budget by 12.8 percent, and Parliament further increased its size. This runs counter to the constitutional intent that grants the government budgetary authority while vesting Parliament with the power to deliberate and finalize budgets. The constitutional spirit is intended to...",
+        "perspective": "국회의 돈낭비 본능",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "국회의 예산 증액을 '슈퍼예산' 덩치 키우기로 비판하며 정부 예산편성권을 옹호하고 재정 규율을 강조하는 보수적 입장을 드러냄"
+        }
+      },
+      {
+        "title": "'文정부 통계조작' 감사팀 중징계 … 정권 바뀌면 진실도 바뀌나",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "감사원이 문재인 정부의 부동산 통계 조작 의혹을 감사했던 직원 10명을 무더기 중징계했다. 강압 감사 등을 이유로 파면(3명)과 해임(2명), 강등(3명), 정직(2명) 처분이 내려졌다. 통계 왜곡을 밝혀냈던 담당 공무원들이 불과 1년 만에 부당 감사의 주역이 돼 공직에서 퇴출당하는 형국이다. 진실이 손바닥 뒤집듯 바뀌는 모습에 감사원의 신뢰와 존재 의미를..",
+        "pullQuote": "진실이 손바닥 뒤집듯 바뀌는 모습에 감사원의 신뢰와 존재 의미를...",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12224266",
+        "gated": false,
+        "summary": [
+          "감사원이 문정부 부동산 통계 조작을 적발한 직원 10명을 중징계했다.",
+          "파면·해임·강등·정직 등 무더기 처분으로 담당 공무원들이 공직에서 퇴출됐다.",
+          "정권 변화에 따라 진실이 뒤바뀌는 현상에 감사원 신뢰도가 추락했다."
+        ],
+        "tags": [
+          "#통계조작",
+          "#감사원",
+          "#정치보복",
+          "#공직기강"
+        ],
+        "stance": "정권 교체에 따라 적발된 적폐가 무마되고 담당자가 역으로 징계받는 현상은 공직사회의 신뢰를 근본적으로 훼손한다.",
+        "topic": null,
+        "titleTr": "Moon administration accused of manipulating statistics as audit team faces harsh discipline",
+        "summaryTr": [
+          "The Board of Audit and Inspection imposed severe disciplinary measures on 10 employees who uncovered the Moon administration's manipulation of real estate statistics.",
+          "Public officials in charge were dismissed from office through mass punishments including removal, dismissal, demotion, and suspension.",
+          "The credibility of the Board of Audit and Inspection has plummeted as the truth appears to shift with each change of administration."
+        ],
+        "bodyTr": "The Board of Audit and Inspection has handed down heavy disciplinary measures against 10 employees who conducted an audit into allegations of real estate statistics manipulation by the Moon Jae-in administration. The punishments include dismissal for three employees, removal for two, demotion for three, and suspension for two, citing reasons such as coercive auditing. Public officials who exposed statistical distortions are being expelled from public service in less than a year after becoming portrayed as the perpetrators of unfair audits. As truth is overturned as easily as flipping one's hand, the credibility and very purpose of the Board of Audit and Inspection are...",
+        "perspective": "권력의 복수극",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "현 정권의 감사원이 이전 정부의 부동산 통계 적발 담당자를 '부당 감사'로 무더기 중징계한 것을 비판하며, 정권 교체에 따른 '진실의 왜곡'과 공직사회의 정치화를 강하게 비판하는 프레이밍으로 현 보수 정부의 검찰·감시기구 운영을 견제하는 진보적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가, 오피니언",
+      "pullQuote": "이런 재정 지속가능한가",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.hankyung.com/article/2026120255601",
+      "gated": false,
+      "summary": [
+        "정부가 825조 원의 슈퍼예산을 편성했다.",
+        "기존보다 4조 원을 추가로 늘린 규모다.",
+        "지속 가능한 재정인지 의문을 제기한다."
+      ],
+      "tags": [
+        "#재정정책",
+        "#슈퍼예산",
+        "#825조",
+        "#재정건전성"
+      ],
+      "stance": "대규모 예산 증가의 재정 지속가능성에 대한 비판적 검토 필요",
+      "topic": null,
+      "titleTr": "Editorial: Can a 825 Trillion Won Super Budget, Swollen by Another 4 Trillion, Sustain Fiscal Health?",
+      "summaryTr": [
+        "The government has compiled a super budget of 825 trillion won.",
+        "This represents an additional 4 trillion won increase from the previous level.",
+        "Questions are being raised about whether this is sustainable fiscal policy."
+      ],
+      "bodyTr": "",
+      "perspective": "재정 적신호 울리는",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대규모 예산 증가를 비판하고 재정 지속가능성을 의문시하는 프레임은 보수적 재정 규율·감세·지출 억제 기조를 반영합니다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가, 오피니언",
+        "pullQuote": "이런 재정 지속가능한가",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.hankyung.com/article/2026120255601",
+        "gated": false,
+        "summary": [
+          "정부가 825조 원의 슈퍼예산을 편성했다.",
+          "기존보다 4조 원을 추가로 늘린 규모다.",
+          "지속 가능한 재정인지 의문을 제기한다."
+        ],
+        "tags": [
+          "#재정정책",
+          "#슈퍼예산",
+          "#825조",
+          "#재정건전성"
+        ],
+        "stance": "대규모 예산 증가의 재정 지속가능성에 대한 비판적 검토 필요",
+        "topic": null,
+        "titleTr": "Editorial: Can a 825 Trillion Won Super Budget, Swollen by Another 4 Trillion, Sustain Fiscal Health?",
+        "summaryTr": [
+          "The government has compiled a super budget of 825 trillion won.",
+          "This represents an additional 4 trillion won increase from the previous level.",
+          "Questions are being raised about whether this is sustainable fiscal policy."
+        ],
+        "bodyTr": "",
+        "perspective": "재정 적신호 울리는",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대규모 예산 증가를 비판하고 재정 지속가능성을 의문시하는 프레임은 보수적 재정 규율·감세·지출 억제 기조를 반영합니다."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
