@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Prioritize NPS' health",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "The status of the National Pension Fund (NPS), the post-retirement financial safety net for Koreans, is of paramount importance to the public, espe...",
+      "pullQuote": "The status of the National Pension Fund is of paramount importance to the public.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261203/ed-prioritize-nps-health",
+      "gated": false,
+      "summary": [
+        "Korea's National Pension Fund urgently needs reform to secure retirement security.",
+        "The NPS faces mounting pressures threatening its ability to support future retirees.",
+        "Policymakers must prioritize sustainable solutions for the nation's pension system."
+      ],
+      "tags": [
+        "#pension-reform",
+        "#retirement-security",
+        "#korea-nps",
+        "#fiscal-policy"
+      ],
+      "stance": "Editorial calls for immediate government action to stabilize Korea's pension system.",
+      "topic": null,
+      "titleTr": "NPS 건강을 최우선으로",
+      "summaryTr": [
+        "한국 국민연금이 은퇴 보장을 확보하기 위해 시급한 개혁이 필요하다.",
+        "국민연금은 미래 은퇴자들을 지원할 능력을 위협하는 증가하는 압력에 직면해 있다.",
+        "정책 입안자들은 국가 연금 제도의 지속 가능한 해결책을 우선시해야 한다."
+      ],
+      "bodyTr": "I'd be happy to help translate this editorial into Korean, but I notice the text appears to be incomplete—it cuts off mid-sentence after \"espe...\"\n\nCould you please provide the complete editorial text? Once you do, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure exactly as you've requested.",
+      "perspective": "Worried technocrat energy",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Frames pension system crisis as urgent public welfare issue requiring government intervention to protect retirement security, echoing social safety net expansion priorities; lacks criticism of welfare spending or moral hazard concerns typical of conservative framing."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Prioritize NPS' health",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The status of the National Pension Fund (NPS), the post-retirement financial safety net for Koreans, is of paramount importance to the public, espe...",
+        "pullQuote": "The status of the National Pension Fund is of paramount importance to the public.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261203/ed-prioritize-nps-health",
+        "gated": false,
+        "summary": [
+          "Korea's National Pension Fund urgently needs reform to secure retirement security.",
+          "The NPS faces mounting pressures threatening its ability to support future retirees.",
+          "Policymakers must prioritize sustainable solutions for the nation's pension system."
+        ],
+        "tags": [
+          "#pension-reform",
+          "#retirement-security",
+          "#korea-nps",
+          "#fiscal-policy"
+        ],
+        "stance": "Editorial calls for immediate government action to stabilize Korea's pension system.",
+        "topic": null,
+        "titleTr": "NPS 건강을 최우선으로",
+        "summaryTr": [
+          "한국 국민연금이 은퇴 보장을 확보하기 위해 시급한 개혁이 필요하다.",
+          "국민연금은 미래 은퇴자들을 지원할 능력을 위협하는 증가하는 압력에 직면해 있다.",
+          "정책 입안자들은 국가 연금 제도의 지속 가능한 해결책을 우선시해야 한다."
+        ],
+        "bodyTr": "I'd be happy to help translate this editorial into Korean, but I notice the text appears to be incomplete—it cuts off mid-sentence after \"espe...\"\n\nCould you please provide the complete editorial text? Once you do, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure exactly as you've requested.",
+        "perspective": "Worried technocrat energy",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Frames pension system crisis as urgent public welfare issue requiring government intervention to protect retirement security, echoing social safety net expansion priorities; lacks criticism of welfare spending or moral hazard concerns typical of conservative framing."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "여당서도 우려하는 대법원장 탄핵, 무리수 멈춰야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 조희대 대법원장 탄핵 추진을 놓고 민주당 안에서도 명분과 여론 부족을 걱정하는 반대가 나왔습니다. ② 전국법관대표회의에 이어 서울중앙지법과 전국법원장회의까지 대응 논의가 이어지며 정치권과 사법부 충돌이 커졌습니다. ③ 사설은 탄핵 추진이 사법개혁 논의를 흐린다고 보고 국회 절차가 본격화하기 전에 중단하라고 주장했습니다.",
+      "summary": [
+        "민주당 내에서 조희대 대법원장 탄핵에 반대 목소리 제기",
+        "사법부가 전국법원장회의까지 나서며 정치권과 충돌 심화",
+        "사설은 탄핵 추진 중단 촉구, 사법개혁 논의 본궤도 주장"
+      ],
+      "pullQuote": "탄핵 추진이 사법개혁 논의를 흐린다고 보고 국회 절차가 본격화하기 전에 중단하라고 주장",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120316310004145",
+      "gated": false,
+      "tags": [
+        "#탄핵",
+        "#대법원장",
+        "#사법부",
+        "#정치권충돌"
+      ],
+      "stance": "정치적 명분 부족한 탄핵 추진은 중단하고 본질적 사법개혁에 집중해야 한다",
+      "topic": null,
+      "titleTr": "Ruling Party Voices Concerns Over Chief Justice Impeachment, Must Stop Overreach",
+      "summaryTr": [
+        "Opposition voices emerging within the Democratic Party against impeachment of Chief Justice Cho Hee-dae",
+        "Judiciary escalates conflict with political circles as national court presidents' conference steps forward",
+        "Editorials urge halt to impeachment push, argue judicial reform should return to proper track"
+      ],
+      "bodyTr": "Opposition has emerged even within the Democratic Party over the push to impeach Chief Justice Cho Hee-dae, citing concerns about insufficient justification and public support. The conflict between the political arena and the judiciary has intensified as discussions on how to respond continue beyond the National Judges Conference to include the Seoul Central District Court and the National Conference of Court Presidents. This editorial argues that the impeachment push is clouding judicial reform discussions and calls for it to be halted before the National Assembly process gains full momentum.",
+      "perspective": "여당마저 손드는 무리수",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대법원장 탄핵 추진을 '무리수'로 프레임하고 사법부 독립성을 옹호하며 정치권의 사법부 개입을 견제하는 보수적 법치주의 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "여당서도 우려하는 대법원장 탄핵, 무리수 멈춰야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 조희대 대법원장 탄핵 추진을 놓고 민주당 안에서도 명분과 여론 부족을 걱정하는 반대가 나왔습니다. ② 전국법관대표회의에 이어 서울중앙지법과 전국법원장회의까지 대응 논의가 이어지며 정치권과 사법부 충돌이 커졌습니다. ③ 사설은 탄핵 추진이 사법개혁 논의를 흐린다고 보고 국회 절차가 본격화하기 전에 중단하라고 주장했습니다.",
+        "summary": [
+          "민주당 내에서 조희대 대법원장 탄핵에 반대 목소리 제기",
+          "사법부가 전국법원장회의까지 나서며 정치권과 충돌 심화",
+          "사설은 탄핵 추진 중단 촉구, 사법개혁 논의 본궤도 주장"
+        ],
+        "pullQuote": "탄핵 추진이 사법개혁 논의를 흐린다고 보고 국회 절차가 본격화하기 전에 중단하라고 주장",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120316310004145",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#사법부",
+          "#정치권충돌"
+        ],
+        "stance": "정치적 명분 부족한 탄핵 추진은 중단하고 본질적 사법개혁에 집중해야 한다",
+        "topic": null,
+        "titleTr": "Ruling Party Voices Concerns Over Chief Justice Impeachment, Must Stop Overreach",
+        "summaryTr": [
+          "Opposition voices emerging within the Democratic Party against impeachment of Chief Justice Cho Hee-dae",
+          "Judiciary escalates conflict with political circles as national court presidents' conference steps forward",
+          "Editorials urge halt to impeachment push, argue judicial reform should return to proper track"
+        ],
+        "bodyTr": "Opposition has emerged even within the Democratic Party over the push to impeach Chief Justice Cho Hee-dae, citing concerns about insufficient justification and public support. The conflict between the political arena and the judiciary has intensified as discussions on how to respond continue beyond the National Judges Conference to include the Seoul Central District Court and the National Conference of Court Presidents. This editorial argues that the impeachment push is clouding judicial reform discussions and calls for it to be halted before the National Assembly process gains full momentum.",
+        "perspective": "여당마저 손드는 무리수",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대법원장 탄핵 추진을 '무리수'로 프레임하고 사법부 독립성을 옹호하며 정치권의 사법부 개입을 견제하는 보수적 법치주의 입장"
+        }
+      },
+      {
+        "title": "불법 계엄 저지 입법 방치...2년 전 다급함 잊었나",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 내란 2년이 지났지만 대통령이 계엄 해제 요구를 무시할 때를 막는 법 장치가 부족하다고 지적했습니다. ② 22대 국회 계엄법 관련 의안 69건 중 본회의 통과는 1건뿐이며 핵심 보완안은 상임위를 넘지 못했습니다. ③ 여야가 책임을 미루지 말고 계엄 조항 개헌과 계엄법 개정안을 함께 처리해야 한다고 촉구했습니다.",
+        "summary": [
+          "계엄 남용 막는 법적 장치가 2년이 지나도 부족하다.",
+          "국회 69건 의안 중 본회의 통과는 1건에 불과하다.",
+          "여야는 계엄법 개정과 헌법 개정을 함께 추진해야 한다."
+        ],
+        "pullQuote": "22대 국회 계엄법 관련 의안 69건 중 본회의 통과는 1건뿐이며 핵심 보완안은 상임위를 넘지 못했습니다.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120316000000957",
+        "gated": false,
+        "tags": [
+          "#계엄",
+          "#입법공백",
+          "#국회",
+          "#헌법개정"
+        ],
+        "stance": "계엄 위기 재발을 막기 위해 여야는 책임을 미루지 말고 법제화에 나서야 한다.",
+        "topic": null,
+        "titleTr": "Lawmakers Shelve Bill to Prevent Illegal Martial Law, Forgetting Urgency from Two Years Ago",
+        "summaryTr": [
+          "Legal safeguards to prevent abuse of martial law remain insufficient even after two years.",
+          "Of 69 bills in the National Assembly, only one has passed the plenary session.",
+          "The ruling and opposition parties must pursue both amendments to the martial law act and constitutional amendments together."
+        ],
+        "bodyTr": "Two years have passed since the internal conflict, yet experts point out that there are insufficient legal mechanisms to prevent a president from ignoring calls to lift martial law. Among 69 bills related to martial law submitted to the 22nd National Assembly, only one has passed through a plenary session, while key supplementary proposals have stalled in standing committees. The editorial urges both ruling and opposition parties to stop shifting responsibility and jointly address constitutional amendments to martial law provisions and revisions to the Martial Law Act.",
+        "perspective": "건망증 환자 질책",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "계엄 남용을 방지하는 법적 장치 부족을 비판하며 국회의 책임을 강조하는 것은 대통령 권력 견제와 민주적 절차 강화를 옹호하는 진보적 프레임"
+        }
+      },
+      {
+        "title": "'매관매직' 확정 김건희...영부인 권력사유화 다신 없도록",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 대법원이 김건희에게 알선수재 혐의로 징역 5년과 금품 몰수 및 2440만 원 추징을 확정했습니다. ② 김건희는 여러 인사 청탁과 함께 목걸이와 명품백 등 1억 원대 금품을 받은 혐의가 유죄로 판단됐습니다. ③ 사설은 대통령 배우자 권력의 사적 이용을 막기 위해 청탁금지법 적용 확대와 특별감찰관 감찰 강화가 필요하다고 주장했습니다.",
+        "summary": [
+          "대법원이 김건희에 징역 5년과 2440만 원 추징을 확정했다.",
+          "1억 원대 명품 수수와 인사 청탁 혐의가 유죄로 판단됐다.",
+          "영부인 권력 사유화 방지를 위해 청탁금지법 확대가 필수다."
+        ],
+        "pullQuote": "대통령 배우자 권력의 사적 이용을 막기 위해 청탁금지법 적용 확대와 특별감찰관 감찰 강화가 필요하다.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120315280002186",
+        "gated": false,
+        "tags": [
+          "#김건희",
+          "#권력남용",
+          "#청탁금지법",
+          "#영부인"
+        ],
+        "stance": "영부인의 권력 사유화는 절대 용납될 수 없으며, 제도적 장치 강화로 재발 방지해야 한다.",
+        "topic": null,
+        "titleTr": "Kim Keon-hee's Abuse of Power Confirmed...Never Again Allow First Lady to Privatize Authority",
+        "summaryTr": [
+          "The Supreme Court confirmed a five-year prison sentence and 24.4 million won in forfeitures for Kim Geon-hee.",
+          "She was found guilty of receiving luxury goods worth around 100 million won and soliciting personnel favors.",
+          "Expanding the anti-solicitation law is essential to prevent the First Lady from privatizing executive power."
+        ],
+        "bodyTr": "The Supreme Court has finalized a sentence of five years imprisonment for Kim Keon-hee on charges of soliciting and accepting bribes, along with confiscation of assets and an additional fine of 24.4 million won. Kim Keon-hee was found guilty of accepting approximately 100 million won in gifts, including necklaces and luxury handbags, in connection with multiple requests for personal favors and recommendations. This editorial argues that to prevent the abuse of a presidential spouse's power for private gain, there is a need to expand the application of the Anti-Corruption Act and strengthen inspections by special inspectors.",
+        "perspective": "권력사유화 경보음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "권력자 비리 적극 비판 및 청탁금지법 확대·감찰 강화 등 제도적 견제 주장으로 권력 감시와 규제 강화를 지향하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 정권이 밀어붙이는 전작권 전환, 결론은 韓美 연합사 해체",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "전작권 전환 이후 추진되는 병렬형 지휘 구조가 한미 연합사 해체를 초래해 안보 공백을 야기할 수 있다는 우려를 제기함. 작전 효율성 저하와 미군 지원의 불확실성을 지적하며 임기 내 전환에만 집착하는 현 정책을 비판하는 내용임.",
+      "pullQuote": "전작권 전환 이후 추진되는 병렬형 지휘 구조가 한미 연합사 해체를 초래해 안보 공백을 야기할 수 있다.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/04/FXOOZJDW7ZAHDJHPABWKUV3CAY/",
+      "gated": false,
+      "summary": [
+        "정권이 추진하는 전작권 전환이 한미 연합사 해체로 이어질 수 있다.",
+        "병렬형 지휘 구조는 작전 효율성 저하와 안보 공백을 초래한다.",
+        "임기 내 전환에만 집착하는 현 정책이 국방력을 위협한다."
+      ],
+      "tags": [
+        "#전작권전환",
+        "#한미연합사",
+        "#국방안보",
+        "#작전효율성"
+      ],
+      "stance": "성급한 전작권 전환 추진보다 한미 연합 체계의 안정성을 우선해야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Moon's Push for War Command Transfer Ends in Dissolution of Korea-U.S. Combined Forces Command",
+      "summaryTr": [
+        "The transfer of wartime operational control being pushed by the administration could lead to the dissolution of the South Korea-U.S. Combined Forces Command.",
+        "A parallel command structure would result in reduced operational efficiency and security vulnerabilities.",
+        "The current policy's fixation on completing the transition within the incumbent's term threatens national defense capabilities."
+      ],
+      "bodyTr": "The parallel command structure that will be implemented following the transition of wartime operational control raises concerns about potentially triggering the dissolution of the Korea-U.S. Combined Forces Command, which could create a security vacuum. The editorial points out the decline in operational efficiency and uncertainty regarding U.S. military support, while criticizing the current policy's obsession with achieving the transition within the incumbent administration's term.",
+      "perspective": "안보 빨간불 울리기",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "한미동맹 약화 우려를 중심으로 정권의 전작권 전환 정책을 '성급한' 결정으로 비판하며 안보 강경론과 한미동맹 강화 입장을 견지"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 정권이 밀어붙이는 전작권 전환, 결론은 韓美 연합사 해체",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "전작권 전환 이후 추진되는 병렬형 지휘 구조가 한미 연합사 해체를 초래해 안보 공백을 야기할 수 있다는 우려를 제기함. 작전 효율성 저하와 미군 지원의 불확실성을 지적하며 임기 내 전환에만 집착하는 현 정책을 비판하는 내용임.",
+        "pullQuote": "전작권 전환 이후 추진되는 병렬형 지휘 구조가 한미 연합사 해체를 초래해 안보 공백을 야기할 수 있다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/04/FXOOZJDW7ZAHDJHPABWKUV3CAY/",
+        "gated": false,
+        "summary": [
+          "정권이 추진하는 전작권 전환이 한미 연합사 해체로 이어질 수 있다.",
+          "병렬형 지휘 구조는 작전 효율성 저하와 안보 공백을 초래한다.",
+          "임기 내 전환에만 집착하는 현 정책이 국방력을 위협한다."
+        ],
+        "tags": [
+          "#전작권전환",
+          "#한미연합사",
+          "#국방안보",
+          "#작전효율성"
+        ],
+        "stance": "성급한 전작권 전환 추진보다 한미 연합 체계의 안정성을 우선해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Moon's Push for War Command Transfer Ends in Dissolution of Korea-U.S. Combined Forces Command",
+        "summaryTr": [
+          "The transfer of wartime operational control being pushed by the administration could lead to the dissolution of the South Korea-U.S. Combined Forces Command.",
+          "A parallel command structure would result in reduced operational efficiency and security vulnerabilities.",
+          "The current policy's fixation on completing the transition within the incumbent's term threatens national defense capabilities."
+        ],
+        "bodyTr": "The parallel command structure that will be implemented following the transition of wartime operational control raises concerns about potentially triggering the dissolution of the Korea-U.S. Combined Forces Command, which could create a security vacuum. The editorial points out the decline in operational efficiency and uncertainty regarding U.S. military support, while criticizing the current policy's obsession with achieving the transition within the incumbent administration's term.",
+        "perspective": "안보 빨간불 울리기",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "한미동맹 약화 우려를 중심으로 정권의 전작권 전환 정책을 '성급한' 결정으로 비판하며 안보 강경론과 한미동맹 강화 입장을 견지"
+        }
+      },
+      {
+        "title": "[사설] 탄핵 사유 얼마나 자신 없으면 260쪽이나 늘어놨을까",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "더불어민주당이 조희대 대법원장 탄핵소추안을 260쪽 분량으로 준비 중이나, 사유의 빈약함과 당 내부의 엇갈린 입장으로 정치적 무리수라는 비판을 받고 있음. 재판 절차를 문제 삼는 방식은 사법권 독립을 훼손할 소지가 큼.",
+        "pullQuote": "탄핵 사유 얼마나 자신 없으면 260쪽이나 늘어놨을까",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/04/666Y7SAELFCVZCKDY66CT5EGVM/",
+        "gated": false,
+        "summary": [
+          "민주당, 조희대 대법원장 탄핵소추안을 260쪽으로 준비 중",
+          "탄핵 사유 빈약하고 당내 입장 엇갈려 정치적 무리수 비판",
+          "재판 절차 문제 삼는 방식은 사법권 독립 훼손 우려"
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원",
+          "#사법권독립",
+          "#민주당"
+        ],
+        "stance": "탄핵의 실질적 근거 부족과 사법부 독립 침해 우려를 제기하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Opinion: Why Pad 260 Pages Unless They Doubted Their Impeachment Case?",
+        "summaryTr": [
+          "Democratic Party prepares 260-page impeachment bill against Chief Justice Jo Hee-dae",
+          "Criticized as political overreach amid thin impeachment grounds and divided party positions",
+          "Concerns raised that challenging trial procedures could undermine judicial independence"
+        ],
+        "bodyTr": "The Democratic Party is preparing a 260-page impeachment bill against Chief Justice Cho Hee-dae, but it is facing criticism as a political overreach due to the flimsy grounds for impeachment and conflicting positions within the party. Questioning judicial procedures in this manner risks compromising judicial independence.",
+        "perspective": "허세 길들이기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 탄핵소추를 '정치적 무리수'와 '사법권 독립 훼손'으로 비판하며 사법부 독립을 보호하는 보수적 입장을 취함"
+        }
+      },
+      {
+        "title": "[사설] 대법원 “대북송금 뇌물 기소 문제없다”, 또 무너진 ‘조작 기소’",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "대법원이 쌍방울 김성태 전 회장의 뇌물 공여 추가 기소를 적법하다고 판결하며, 이중 기소라던 1심 판단을 뒤집음. 민주당의 조작 기소 주장에 대한 법적 근거가 상실되었으며, 향후 대북 송금 사건 수사 및 특검 명분에도 중대한 영향을 미칠 전망임.",
+        "pullQuote": "민주당의 조작 기소 주장에 대한 법적 근거가 상실되었으며, 향후 대북 송금 사건 수사 및 특검 명분에도 중대한 영향을 미칠 전망",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/04/U7WIA5R3XVEQLNJN6AO3FNVU5A/",
+        "gated": false,
+        "summary": [
+          "대법원, 쌍방울 김성태 전 회장 뇌물 추가 기소 적법 판단",
+          "1심의 '이중 기소' 판단 뒤집어져 민주당 주장 근거 상실",
+          "대북송금 사건 수사와 특검 명분에 중대한 영향 예상"
+        ],
+        "tags": [
+          "#대법원",
+          "#뇌물",
+          "#조작기소",
+          "#대북송금"
+        ],
+        "stance": "사법부의 독립적 판단으로 정치적 기소 의혹이 해소되었으며 법치주의 확립을 긍정 평가",
+        "topic": null,
+        "titleTr": "Editorial: Supreme Court Says \"No Problem with Indicting North Korea Remittance as Bribery,\" Another Collapse of 'Fabricated Prosecution",
+        "summaryTr": [
+          "Supreme Court Rules Additional Bribery Indictment of Former Ssangyong Chairman Kim Sung-tae Lawful",
+          "First Instance 'Double Prosecution' Ruling Overturned, Undermining Democratic Party Arguments",
+          "Investigation into North Korea Remittance Case and Special Prosecutor Justification Expected to Face Significant Impact"
+        ],
+        "bodyTr": "The Supreme Court ruled that the additional indictment against former Ssangbangwul Chairman Kim Sung-tae for bribery was legally valid, overturning the lower court's determination of double jeopardy. The legal basis for the Democratic Party's claim of prosecutorial manipulation has been undermined, and the ruling is expected to have significant implications for future investigations into the inter-Korean fund transfer case and the justification for a special prosecutor.",
+        "perspective": "검찰 옹호의 한숨",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 '조작 기소' 주장을 명시적으로 비판하고 검찰·사법부의 수사를 '정치적 기소 의혹 해소'로 긍정 평가하며 법치주의를 강조하는 보수적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 병렬형 지휘체계로 한·미 연합방위력 유지할 수 있나",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 전시작전통제권(전작권) 전환 이후 한·미 연합지휘체계를 양국 군이 각자 지휘하는 ‘병렬형’으로 바꾸는 방안이 논의되고 있다. 2018년 합의한 한국군 사령관, 미군 부사령관 체제의 통합형 미래연합사 구상과는 근본적으로 다르다. 청와대는 어제 “전작권을 빨리 전환하기 위해 한미연합사를 해체하려 한다는 보도는 전혀 사실이 아니다”고 반박하면서도 지휘체계 변경 논의는 인정했다. 간판만 남긴 채 지휘권을 분리한다면 통합 지휘 기능은 무력화된다. 사실상 1978년 창설된 연합사 해체나 다름없다. 정부가 임기 내 전작권 전환을 추진하는 가운데, 한국군 대장이 미군을 지휘하는 통합형 구상에 대한 미국의 우려가 병렬형 논의로 이어졌다는 분석이다. 미래연합사의 완전운용능력(FOC) 검증 조건은 물론, 한국군의 핵심 군사 능력과 역내 안보 환경 평가에서도 한·미 간 이견이 해소되지 않았다. 이재명 대통령은 지난달 29일 출입기자단 간담회에서 한국 군사력이 세계 5위라며 북한 핵전력은 ‘최후 방어용’이라고 평가했다. 그러나 재래식 군사력 순위만으로 핵 위협에 대응하고 연합작전을 지휘할 역량까지 입증되는 것은 아니다. 국방부 산하 한국국방연구원도 최근 북한의 실제 운용 가능한 핵탄두가 급증했다고 경고하고 있다. 한미연합사는 양국 군의 작전계획을 통합하고 유사시 미군 증원 전력 투입을 조율하는 동맹의 핵심 장치다. 병렬형에서는 미국이 자국 군의 투입 규모와 시기를 독자 판단할 여지가 커진다. 한국이 재래식 방위를 주로 맡고 미국은 ‘핵심적이지만 제한적인 지원’을 제공한다는 미 국방전략 기조와 맞물리면, 동맹은 유지되더라도 연합방위의 실질은 약화될 수 있다. 북핵 고도화와 북·러 군사협력, 북·중 밀착이 이어지고 한·미 안보 협상마저 지연되는 지금, 필요한 것은 동맹의 결속이다. 전작권 전환은 한반도 방위 역량을 강화하는 과정이어야 한다. 임기 내 환수에 매몰된 정치적 타협으로 지휘체계를 이원화해 연합방위의 근간을 흔들어선 안 된다. 정부는 지휘체계 개편에 앞서 유사시 미군 증원과 확장 억제, 정보 공유를 어떻게 보장할지부터 밝혀야 한다. 전작권 환수가 미국의 방위 책임 약화나 안보 공백으로 이어져선 안 된다.",
+      "pullQuote": "병렬형에서는 미국이 자국 군의 투입 규모와 시기를 독자 판단할 여지가 커진다.",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.joongang.co.kr/article/25484524",
+      "gated": false,
+      "summary": [
+        "한미연합사 지휘체계를 병렬형으로 바꾸는 논의가 진행 중이다.",
+        "병렬형 체제는 통합 지휘 기능을 무력화해 연합방위를 약화시킬 수 있다.",
+        "정부는 임기 내 전작권 환수보다 동맹 결속을 우선해야 한다."
+      ],
+      "tags": [
+        "#전작권",
+        "#한미동맹",
+        "#국방",
+        "#지휘체계"
+      ],
+      "stance": "정치적 타협으로 연합방위의 근간을 흔들지 말고, 미군 증원과 억제력 보장을 먼저 확보해야 한다.",
+      "topic": null,
+      "titleTr": "Can a Parallel Command Structure Sustain Seoul-Washington Combined Defense Capabilities?",
+      "summaryTr": [
+        "Discussions are underway to change the South Korea-U.S. Combined Forces Command structure to a parallel system.",
+        "A parallel system could undermine integrated command functions and weaken allied defense.",
+        "The government should prioritize alliance cohesion over recovering operational control during its term."
+      ],
+      "bodyTr": "Plans are being discussed to transform the Korea-U.S. combined command system into a \"parallel\" structure where each country's military operates under its own command following the transfer of operational control. This represents a fundamental departure from the integrated future combined forces concept agreed upon in 2018, which envisions a Korean general commanding with a U.S. deputy. The presidential office yesterday refuted reports that the combined forces command would be disbanded to accelerate the transfer of operational control, yet acknowledged that discussions about changing the command structure are underway. If command authority is separated while only the organizational facade remains, the integrated command function will be rendered useless. This would be tantamount to dissolving the combined forces command established in 1978. As the government pursues the transfer of operational control within its term, analysts point out that American concerns about the integrated concept of a Korean general commanding U.S. forces have led to discussions of the parallel structure. Disagreements between Korea and the United States persist not only over verification conditions for full operational capability of the future combined forces, but also over assessments of core military capabilities and the regional security environment. President Lee Jae-myung stated at a press briefing last month that Korean military strength ranks fifth in the world and that North Korea's nuclear capabilities serve a \"last resort defense\" purpose. However, rankings based solely on conventional military strength do not prove capacity to respond to nuclear threats or command combined operations. The Korea Defense Research Institute under the Defense Ministry recently warned that North Korea's operationally deployable nuclear warheads have surged dramatically. The Korea-U.S. combined forces command is a core mechanism of the alliance that integrates operational plans of both militaries and coordinates the deployment of additional U.S. forces in contingencies. Under a parallel structure, the United States gains greater discretion in determining the scale and timing of its military deployment. If this aligns with the U.S. defense strategy of Korea shouldering primarily conventional defense while America provides \"critical but limited support,\" allied defense substance could weaken even as the alliance itself endures. With North Korea advancing its nuclear capabilities, strengthening military cooperation between North Korea and Russia, deepening North Korea-China ties, and even Korea-U.S. security negotiations stalling, what is needed now is allied solidarity. The transfer of operational control should be a process that strengthens defense capabilities on the Korean Peninsula. The government must not undermine the foundation of combined defense through political compromise aimed at reclaiming control within its term. Before restructuring the command system, the government must clarify how it will guarantee U.S. reinforcement, extended deterrence, and information sharing in contingencies. The transfer of operational control must not result in a weakening of American defense responsibility or create security gaps.",
+      "perspective": "동맹 먼저, 욕심 뒤로",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "한미동맹 강화와 북핵 위협에 대한 강경 대응을 강조하고, 정부의 전작권 조기 환수 추진을 '정치적 타협'으로 비판하며 안보 실질을 우선하는 보수적 입장을 드러냄."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 병렬형 지휘체계로 한·미 연합방위력 유지할 수 있나",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 전시작전통제권(전작권) 전환 이후 한·미 연합지휘체계를 양국 군이 각자 지휘하는 ‘병렬형’으로 바꾸는 방안이 논의되고 있다. 2018년 합의한 한국군 사령관, 미군 부사령관 체제의 통합형 미래연합사 구상과는 근본적으로 다르다. 청와대는 어제 “전작권을 빨리 전환하기 위해 한미연합사를 해체하려 한다는 보도는 전혀 사실이 아니다”고 반박하면서도 지휘체계 변경 논의는 인정했다. 간판만 남긴 채 지휘권을 분리한다면 통합 지휘 기능은 무력화된다. 사실상 1978년 창설된 연합사 해체나 다름없다. 정부가 임기 내 전작권 전환을 추진하는 가운데, 한국군 대장이 미군을 지휘하는 통합형 구상에 대한 미국의 우려가 병렬형 논의로 이어졌다는 분석이다. 미래연합사의 완전운용능력(FOC) 검증 조건은 물론, 한국군의 핵심 군사 능력과 역내 안보 환경 평가에서도 한·미 간 이견이 해소되지 않았다. 이재명 대통령은 지난달 29일 출입기자단 간담회에서 한국 군사력이 세계 5위라며 북한 핵전력은 ‘최후 방어용’이라고 평가했다. 그러나 재래식 군사력 순위만으로 핵 위협에 대응하고 연합작전을 지휘할 역량까지 입증되는 것은 아니다. 국방부 산하 한국국방연구원도 최근 북한의 실제 운용 가능한 핵탄두가 급증했다고 경고하고 있다. 한미연합사는 양국 군의 작전계획을 통합하고 유사시 미군 증원 전력 투입을 조율하는 동맹의 핵심 장치다. 병렬형에서는 미국이 자국 군의 투입 규모와 시기를 독자 판단할 여지가 커진다. 한국이 재래식 방위를 주로 맡고 미국은 ‘핵심적이지만 제한적인 지원’을 제공한다는 미 국방전략 기조와 맞물리면, 동맹은 유지되더라도 연합방위의 실질은 약화될 수 있다. 북핵 고도화와 북·러 군사협력, 북·중 밀착이 이어지고 한·미 안보 협상마저 지연되는 지금, 필요한 것은 동맹의 결속이다. 전작권 전환은 한반도 방위 역량을 강화하는 과정이어야 한다. 임기 내 환수에 매몰된 정치적 타협으로 지휘체계를 이원화해 연합방위의 근간을 흔들어선 안 된다. 정부는 지휘체계 개편에 앞서 유사시 미군 증원과 확장 억제, 정보 공유를 어떻게 보장할지부터 밝혀야 한다. 전작권 환수가 미국의 방위 책임 약화나 안보 공백으로 이어져선 안 된다.",
+        "pullQuote": "병렬형에서는 미국이 자국 군의 투입 규모와 시기를 독자 판단할 여지가 커진다.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.joongang.co.kr/article/25484524",
+        "gated": false,
+        "summary": [
+          "한미연합사 지휘체계를 병렬형으로 바꾸는 논의가 진행 중이다.",
+          "병렬형 체제는 통합 지휘 기능을 무력화해 연합방위를 약화시킬 수 있다.",
+          "정부는 임기 내 전작권 환수보다 동맹 결속을 우선해야 한다."
+        ],
+        "tags": [
+          "#전작권",
+          "#한미동맹",
+          "#국방",
+          "#지휘체계"
+        ],
+        "stance": "정치적 타협으로 연합방위의 근간을 흔들지 말고, 미군 증원과 억제력 보장을 먼저 확보해야 한다.",
+        "topic": null,
+        "titleTr": "Can a Parallel Command Structure Sustain Seoul-Washington Combined Defense Capabilities?",
+        "summaryTr": [
+          "Discussions are underway to change the South Korea-U.S. Combined Forces Command structure to a parallel system.",
+          "A parallel system could undermine integrated command functions and weaken allied defense.",
+          "The government should prioritize alliance cohesion over recovering operational control during its term."
+        ],
+        "bodyTr": "Plans are being discussed to transform the Korea-U.S. combined command system into a \"parallel\" structure where each country's military operates under its own command following the transfer of operational control. This represents a fundamental departure from the integrated future combined forces concept agreed upon in 2018, which envisions a Korean general commanding with a U.S. deputy. The presidential office yesterday refuted reports that the combined forces command would be disbanded to accelerate the transfer of operational control, yet acknowledged that discussions about changing the command structure are underway. If command authority is separated while only the organizational facade remains, the integrated command function will be rendered useless. This would be tantamount to dissolving the combined forces command established in 1978. As the government pursues the transfer of operational control within its term, analysts point out that American concerns about the integrated concept of a Korean general commanding U.S. forces have led to discussions of the parallel structure. Disagreements between Korea and the United States persist not only over verification conditions for full operational capability of the future combined forces, but also over assessments of core military capabilities and the regional security environment. President Lee Jae-myung stated at a press briefing last month that Korean military strength ranks fifth in the world and that North Korea's nuclear capabilities serve a \"last resort defense\" purpose. However, rankings based solely on conventional military strength do not prove capacity to respond to nuclear threats or command combined operations. The Korea Defense Research Institute under the Defense Ministry recently warned that North Korea's operationally deployable nuclear warheads have surged dramatically. The Korea-U.S. combined forces command is a core mechanism of the alliance that integrates operational plans of both militaries and coordinates the deployment of additional U.S. forces in contingencies. Under a parallel structure, the United States gains greater discretion in determining the scale and timing of its military deployment. If this aligns with the U.S. defense strategy of Korea shouldering primarily conventional defense while America provides \"critical but limited support,\" allied defense substance could weaken even as the alliance itself endures. With North Korea advancing its nuclear capabilities, strengthening military cooperation between North Korea and Russia, deepening North Korea-China ties, and even Korea-U.S. security negotiations stalling, what is needed now is allied solidarity. The transfer of operational control should be a process that strengthens defense capabilities on the Korean Peninsula. The government must not undermine the foundation of combined defense through political compromise aimed at reclaiming control within its term. Before restructuring the command system, the government must clarify how it will guarantee U.S. reinforcement, extended deterrence, and information sharing in contingencies. The transfer of operational control must not result in a weakening of American defense responsibility or create security gaps.",
+        "perspective": "동맹 먼저, 욕심 뒤로",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "한미동맹 강화와 북핵 위협에 대한 강경 대응을 강조하고, 정부의 전작권 조기 환수 추진을 '정치적 타협'으로 비판하며 안보 실질을 우선하는 보수적 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Don't legitimize NK nukes",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Seoul must resist nuclear concessions as Kim Jong-un's diplomatic standing rises North Korean leader Kim Jong-un made a state visit to China on Tuesday at the invitation of Chinese President Xi Jinping, marking the first visit by a North Korean leader to China in 44 years, since Kim Il-sung’s trip in 1982. The state reception accorded to Kim Jong-un for the first time in his 15 years in power symbolically reflects North Korea’s changing international standing. Several factors have contributed to Kim’s enhanced diplomatic position, including North Korea’s continued development of nuclear weapons and missiles and its growing military alignment with Russia. Moscow has effectively forged a military alliance with Pyongyang following the North’s deployment of troops to fight in the war in Ukraine. China, meanwhile, is strengthening ties with the Kim regime to maintain its influence over Pyongyang. This marks a sharp departure from the past, when Beijing and Moscow joined international sanctions to pressure North Korea. Kim is now in a stronger diplomatic position than ever before. The timing of his visit is also noteworthy. The Kim-Xi summit came between last month’s trilateral summit involving the United States, China and Russia in China and the G20 Leaders' Summit scheduled for Dec. 14-15 in the United States. Kim may have conveyed to Xi his conditions for resuming dialogue with Washington and asked him to relay the message to US President Donald Trump at the US-China summit on the sidelines of the G20 meeting. In the past, Kim also met with Xi ahead of US-North Korea summits, apparently to coordinate negotiating strategies. But the circumstances are now far more favorable to Pyongyang. North Korea has secured a powerful ally in Russia. China has virtually stopped mentioning the denuclearization of the Korean Peninsula. The publicly released account of the latest Kim-Xi summit made no mention of the issue. Kim’s ultimate goal is clear: to secure international recognition of North Korea as a nuclear-armed state and sanctions relief while retaining his nuclear arsenal. He recently toured nuclear material production facilities and a nuclear weapons research institute. He also declared that North Korea’s nuclear status was inviolable and that any attempt to challenge it would be treated as a declaration of war. These moves make clear his determination to establish the North’s nuclear status as an irreversible reality and make denuclearization nonnegotiable. More concerning, however, is Washington’s stance. Trump has repeatedly expressed interest in meeting Kim. US media have reported that his administration considered a deal that would not require North Korea to dismantle its nuclear program, along with a formal declaration ending the Korean War, which remains technically under an armistice. The US secretary of state has also made remarks suggesting that Kim is not an expansionist. Such developments fuel concerns that Washington may be relegating the principle of North Korea’s denuclearization to the back burner in its pursuit of diplomatic gains. A so-called small deal, under which Washington eases some sanctions in exchange for a freeze on North Korea’s nuclear program rather than complete denuclearization, would pose a serious threat to South Korea’s security. As Kim prepares to seek US recognition of the North as a nuclear-armed state and sanctions relief on that basis, President Lee Jae Myung recently described North Korea’s nuclear arsenal as a weapon of last resort for self-defense. The remark is so preposterous that it raises the question of whose side the president is really on. With South Korea at risk of becoming a hostage to the North’s nuclear arsenal, how can the government remain so complacent? Its response raises serious doubts about whether it fully grasps the gravity of the threat. The government must comprehensively reassess its diplomatic and security strategies without delay. Just because Kim received a state reception in China does not mean North Korea should be recognized as a nuclear-armed state. Progress in US-North Korea dialogue is necessary, but it must never come at the price of accepting the North’s nuclear arsenal. When AI writes the thesis, what does a degree prove? Stockholm School of Economics president argues AI makes human judgment, empathy and traditional academic practices more vital than ever Hyundai opens first new Korean plant in 30 years to power EV drive Bad loans decide fate of Korean banks in Indonesia Meet Unchild, Gen Z punk girl group set to join SM Entertainment Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Man-Ki Kim] Who speaks for a trillion-dollar Korea? [Editorial] The breach habit [Valerie Xu] Korea’s green shipping opportunity [Editorial] Don't legitimize NK nukes Real history behind ‘100 Days of Deception’ Korean police search man's home after FBI alert over bomb threats in Claude chat BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy When AI writes the thesis, what does a degree prove? Korea passes record W825tr budget as chip boom lifts tax revenue",
+      "pullQuote": "Kim's ultimate goal is clear: secure international recognition as nuclear-armed state while retaining arsenal.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.koreaherald.com/article/10957142",
+      "gated": false,
+      "summary": [
+        "Kim Jong-un's China visit strengthens NK's diplomatic position as Russia alliance grows.",
+        "Trump administration risks legitimizing NK nukes through 'small deal' instead of denuclearization.",
+        "Seoul must resist concessions or face becoming hostage to North Korea's nuclear arsenal."
+      ],
+      "tags": [
+        "#north-korea",
+        "#nuclear-weapons",
+        "#diplomacy",
+        "#south-korea-security"
+      ],
+      "stance": "South Korea must firmly reject any US-NK deal that accepts North Korea as a permanent nuclear power.",
+      "topic": null,
+      "titleTr": "북한 핵무기 정당화하지 말아야",
+      "summaryTr": [
+        "김정은의 중국 방문으로 러시아 동맹이 강화되면서 북한의 외교적 입지가 굳어지고 있다.",
+        "트럼프 행정부는 비핵화 대신 '소규모 거래'를 통해 북한의 핵무기를 정당화할 위험을 안고 있다.",
+        "서울은 양보에 저항해야 하며, 그렇지 않으면 북한의 핵무기에 인질이 될 수 있다."
+      ],
+      "bodyTr": "서울은 김정은의 외교적 입지가 높아지면서 핵 양보에 저항해야 한다\n\n북한의 김정은 국무위원장이 지난주 화요일 시진핑 중국 국가주석의 초청으로 중국을 국사방문했다. 이는 1982년 김일성이 방문한 이후 44년 만에 북한 지도자가 중국을 방문한 첫 사례다. 김정은에게 주어진 국가 차원의 대우는 그의 15년 집권 기간 중 처음 있는 일로, 북한의 국제적 입지 변화를 상징적으로 보여준다.\n\n북한의 계속된 핵무기와 미사일 개발, 그리고 러시아와의 군사적 연대 심화 등 여러 요인이 김정은의 향상된 외교적 위치에 기여했다. 북한이 우크라이나 전쟁에 군대를 파병한 이후 모스크바는 평양과 실질적인 군사동맹을 체결했다. 한편 중국은 평양에 대한 영향력을 유지하기 위해 김 정권과의 관계를 강화하고 있다. 이는 과거와 큰 대조를 이루는데, 과거 베이징과 모스크바는 북한을 압박하기 위해 국제 제재에 동참했었다. 현재 김정은은 그 어느 때보다도 강한 외교적 위치를 차지하고 있다.\n\n그의 방문 시기도 주목할 만하다. 김정은과 시진핑의 정상회담은 지난달 중국에서 열린 미국, 중국, 러시아의 3자 정상회담과 12월 14~15일 미국에서 예정된 G20 정상회의 사이에 개최됐다. 김정은은 시진핑에게 미국과의 대화 재개 조건을 전달하고 G20 정상회의 계기 미중 정상회담에서 도널드 트럼프 미국 대통령에게 이를 전달해달라고 요청했을 수 있다. 과거에도 김정은은 미북 정상회담을 앞두고 시진핑을 만나 협상 전략을 조율하곤 했다. 하지만 현재 상황은 평양에 훨씬 유리하다. 북한이 러시아라는 강력한 동맹을 확보했다. 중국은 한반도 비핵화 언급을 사실상 중단했다. 최근 김정은-시진핑 정상회담의 공개된 기록에는 이 문제가 언급되지 않았다.\n\n김정은의 궁극적인 목표는 분명하다. 핵 무기를 보유한 채로 국제사회의 북한 핵보유국 인정과 제재 해제를 확보하는 것이다. 그는 최근 핵물질 생산 시설과 핵무기 연구기관을 视察했다. 또한 북한의 핵 지위는 불가침이며 이를 도전하려는 어떤 시도도 전쟁 선포로 간주하겠다고 선언했다. 이러한 움직임들은 북한의 핵 지위를 돌이킬 수 없는 현실로 확립하고 비핵화를 협상 불가능한 사안으로 만들려는 그의 결연한 의지를 명확히 보여준다.\n\n더욱 우려스러운 것은 워싱턴의 태도다. 트럼프는 반복적으로 김정은과의 만남에 관심을 표현했다. 미국 언론은 그의 행정부가 북한의 핵 프로그램 폐기를 요구하지 않는 거래와 함께 기술적으로 휴전 상태에 있는 한국 전쟁의 공식적인 종료 선언을 포함한 합의를 검토했다고 보도했다. 미 국무장관도 김정은이 팽창주의자가 아니라는 뉘앙스의 발언을 했다. 이런 전개는 워싱턴이 외교적 성과 추구 과정에서 북한의 비핵화 원칙을 뒷전으로 밀려날 수 있다는 우려를 증폭시킨다.\n\n북한이 핵 프로그램의 완전한 폐기가 아닌 동결과 교환으로 일부 제재를 완화받는 이른바 소규모 거래는 한국의 안보에 심각한 위협이 될 것이다. 김정은이 북한의 핵보유국 인정과 제재 해제를 요구할 준비를 하는 가운데 이준석 대통령은 최근 북한의 핵무기를 최후의 자위 수단이라고 표현했다. 이 발언은 너무나 황당해서 대통령이 정말로 누구 편에 서 있는지에 대한 의문을 제기하게 한다. 한국이 북한의 핵 무기의 인질이 될 위험에 처해 있는데, 정부는 어떻게 이렇게 안일할 수 있는가? 정부의 대응은 위협의 심각성을 제대로 인식하고 있는지에 대해 심각한 의문을 제기한다.\n\n정부는 지체 없이 외교 및 안보 전략을 종합적으로 재검토해야 한다. 김정은이 중국에서 국가 차원의 대우를 받았다고 해서 북한을 핵보유국으로 인정해야 한다는 의미는 아니다. 미북 대화의 진전은 필요하지만, 북한의 핵 무기를 받아들이는 대가로 이루어져서는 절대 안 된다.",
+      "perspective": "appeasement panic, hold the line",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "Editorial advocates strong deterrence against North Korea's nuclear program, criticizes diplomatic concessions as appeasement, attacks a progressive opposition leader for suggesting NK nukes serve defensive purposes, and frames NK nuclear development as an existential security threat requiring hardline responses."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Don't legitimize NK nukes",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Seoul must resist nuclear concessions as Kim Jong-un's diplomatic standing rises North Korean leader Kim Jong-un made a state visit to China on Tuesday at the invitation of Chinese President Xi Jinping, marking the first visit by a North Korean leader to China in 44 years, since Kim Il-sung’s trip in 1982. The state reception accorded to Kim Jong-un for the first time in his 15 years in power symbolically reflects North Korea’s changing international standing. Several factors have contributed to Kim’s enhanced diplomatic position, including North Korea’s continued development of nuclear weapons and missiles and its growing military alignment with Russia. Moscow has effectively forged a military alliance with Pyongyang following the North’s deployment of troops to fight in the war in Ukraine. China, meanwhile, is strengthening ties with the Kim regime to maintain its influence over Pyongyang. This marks a sharp departure from the past, when Beijing and Moscow joined international sanctions to pressure North Korea. Kim is now in a stronger diplomatic position than ever before. The timing of his visit is also noteworthy. The Kim-Xi summit came between last month’s trilateral summit involving the United States, China and Russia in China and the G20 Leaders' Summit scheduled for Dec. 14-15 in the United States. Kim may have conveyed to Xi his conditions for resuming dialogue with Washington and asked him to relay the message to US President Donald Trump at the US-China summit on the sidelines of the G20 meeting. In the past, Kim also met with Xi ahead of US-North Korea summits, apparently to coordinate negotiating strategies. But the circumstances are now far more favorable to Pyongyang. North Korea has secured a powerful ally in Russia. China has virtually stopped mentioning the denuclearization of the Korean Peninsula. The publicly released account of the latest Kim-Xi summit made no mention of the issue. Kim’s ultimate goal is clear: to secure international recognition of North Korea as a nuclear-armed state and sanctions relief while retaining his nuclear arsenal. He recently toured nuclear material production facilities and a nuclear weapons research institute. He also declared that North Korea’s nuclear status was inviolable and that any attempt to challenge it would be treated as a declaration of war. These moves make clear his determination to establish the North’s nuclear status as an irreversible reality and make denuclearization nonnegotiable. More concerning, however, is Washington’s stance. Trump has repeatedly expressed interest in meeting Kim. US media have reported that his administration considered a deal that would not require North Korea to dismantle its nuclear program, along with a formal declaration ending the Korean War, which remains technically under an armistice. The US secretary of state has also made remarks suggesting that Kim is not an expansionist. Such developments fuel concerns that Washington may be relegating the principle of North Korea’s denuclearization to the back burner in its pursuit of diplomatic gains. A so-called small deal, under which Washington eases some sanctions in exchange for a freeze on North Korea’s nuclear program rather than complete denuclearization, would pose a serious threat to South Korea’s security. As Kim prepares to seek US recognition of the North as a nuclear-armed state and sanctions relief on that basis, President Lee Jae Myung recently described North Korea’s nuclear arsenal as a weapon of last resort for self-defense. The remark is so preposterous that it raises the question of whose side the president is really on. With South Korea at risk of becoming a hostage to the North’s nuclear arsenal, how can the government remain so complacent? Its response raises serious doubts about whether it fully grasps the gravity of the threat. The government must comprehensively reassess its diplomatic and security strategies without delay. Just because Kim received a state reception in China does not mean North Korea should be recognized as a nuclear-armed state. Progress in US-North Korea dialogue is necessary, but it must never come at the price of accepting the North’s nuclear arsenal. When AI writes the thesis, what does a degree prove? Stockholm School of Economics president argues AI makes human judgment, empathy and traditional academic practices more vital than ever Hyundai opens first new Korean plant in 30 years to power EV drive Bad loans decide fate of Korean banks in Indonesia Meet Unchild, Gen Z punk girl group set to join SM Entertainment Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Man-Ki Kim] Who speaks for a trillion-dollar Korea? [Editorial] The breach habit [Valerie Xu] Korea’s green shipping opportunity [Editorial] Don't legitimize NK nukes Real history behind ‘100 Days of Deception’ Korean police search man's home after FBI alert over bomb threats in Claude chat BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy When AI writes the thesis, what does a degree prove? Korea passes record W825tr budget as chip boom lifts tax revenue",
+        "pullQuote": "Kim's ultimate goal is clear: secure international recognition as nuclear-armed state while retaining arsenal.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.koreaherald.com/article/10957142",
+        "gated": false,
+        "summary": [
+          "Kim Jong-un's China visit strengthens NK's diplomatic position as Russia alliance grows.",
+          "Trump administration risks legitimizing NK nukes through 'small deal' instead of denuclearization.",
+          "Seoul must resist concessions or face becoming hostage to North Korea's nuclear arsenal."
+        ],
+        "tags": [
+          "#north-korea",
+          "#nuclear-weapons",
+          "#diplomacy",
+          "#south-korea-security"
+        ],
+        "stance": "South Korea must firmly reject any US-NK deal that accepts North Korea as a permanent nuclear power.",
+        "topic": null,
+        "titleTr": "북한 핵무기 정당화하지 말아야",
+        "summaryTr": [
+          "김정은의 중국 방문으로 러시아 동맹이 강화되면서 북한의 외교적 입지가 굳어지고 있다.",
+          "트럼프 행정부는 비핵화 대신 '소규모 거래'를 통해 북한의 핵무기를 정당화할 위험을 안고 있다.",
+          "서울은 양보에 저항해야 하며, 그렇지 않으면 북한의 핵무기에 인질이 될 수 있다."
+        ],
+        "bodyTr": "서울은 김정은의 외교적 입지가 높아지면서 핵 양보에 저항해야 한다\n\n북한의 김정은 국무위원장이 지난주 화요일 시진핑 중국 국가주석의 초청으로 중국을 국사방문했다. 이는 1982년 김일성이 방문한 이후 44년 만에 북한 지도자가 중국을 방문한 첫 사례다. 김정은에게 주어진 국가 차원의 대우는 그의 15년 집권 기간 중 처음 있는 일로, 북한의 국제적 입지 변화를 상징적으로 보여준다.\n\n북한의 계속된 핵무기와 미사일 개발, 그리고 러시아와의 군사적 연대 심화 등 여러 요인이 김정은의 향상된 외교적 위치에 기여했다. 북한이 우크라이나 전쟁에 군대를 파병한 이후 모스크바는 평양과 실질적인 군사동맹을 체결했다. 한편 중국은 평양에 대한 영향력을 유지하기 위해 김 정권과의 관계를 강화하고 있다. 이는 과거와 큰 대조를 이루는데, 과거 베이징과 모스크바는 북한을 압박하기 위해 국제 제재에 동참했었다. 현재 김정은은 그 어느 때보다도 강한 외교적 위치를 차지하고 있다.\n\n그의 방문 시기도 주목할 만하다. 김정은과 시진핑의 정상회담은 지난달 중국에서 열린 미국, 중국, 러시아의 3자 정상회담과 12월 14~15일 미국에서 예정된 G20 정상회의 사이에 개최됐다. 김정은은 시진핑에게 미국과의 대화 재개 조건을 전달하고 G20 정상회의 계기 미중 정상회담에서 도널드 트럼프 미국 대통령에게 이를 전달해달라고 요청했을 수 있다. 과거에도 김정은은 미북 정상회담을 앞두고 시진핑을 만나 협상 전략을 조율하곤 했다. 하지만 현재 상황은 평양에 훨씬 유리하다. 북한이 러시아라는 강력한 동맹을 확보했다. 중국은 한반도 비핵화 언급을 사실상 중단했다. 최근 김정은-시진핑 정상회담의 공개된 기록에는 이 문제가 언급되지 않았다.\n\n김정은의 궁극적인 목표는 분명하다. 핵 무기를 보유한 채로 국제사회의 북한 핵보유국 인정과 제재 해제를 확보하는 것이다. 그는 최근 핵물질 생산 시설과 핵무기 연구기관을 视察했다. 또한 북한의 핵 지위는 불가침이며 이를 도전하려는 어떤 시도도 전쟁 선포로 간주하겠다고 선언했다. 이러한 움직임들은 북한의 핵 지위를 돌이킬 수 없는 현실로 확립하고 비핵화를 협상 불가능한 사안으로 만들려는 그의 결연한 의지를 명확히 보여준다.\n\n더욱 우려스러운 것은 워싱턴의 태도다. 트럼프는 반복적으로 김정은과의 만남에 관심을 표현했다. 미국 언론은 그의 행정부가 북한의 핵 프로그램 폐기를 요구하지 않는 거래와 함께 기술적으로 휴전 상태에 있는 한국 전쟁의 공식적인 종료 선언을 포함한 합의를 검토했다고 보도했다. 미 국무장관도 김정은이 팽창주의자가 아니라는 뉘앙스의 발언을 했다. 이런 전개는 워싱턴이 외교적 성과 추구 과정에서 북한의 비핵화 원칙을 뒷전으로 밀려날 수 있다는 우려를 증폭시킨다.\n\n북한이 핵 프로그램의 완전한 폐기가 아닌 동결과 교환으로 일부 제재를 완화받는 이른바 소규모 거래는 한국의 안보에 심각한 위협이 될 것이다. 김정은이 북한의 핵보유국 인정과 제재 해제를 요구할 준비를 하는 가운데 이준석 대통령은 최근 북한의 핵무기를 최후의 자위 수단이라고 표현했다. 이 발언은 너무나 황당해서 대통령이 정말로 누구 편에 서 있는지에 대한 의문을 제기하게 한다. 한국이 북한의 핵 무기의 인질이 될 위험에 처해 있는데, 정부는 어떻게 이렇게 안일할 수 있는가? 정부의 대응은 위협의 심각성을 제대로 인식하고 있는지에 대해 심각한 의문을 제기한다.\n\n정부는 지체 없이 외교 및 안보 전략을 종합적으로 재검토해야 한다. 김정은이 중국에서 국가 차원의 대우를 받았다고 해서 북한을 핵보유국으로 인정해야 한다는 의미는 아니다. 미북 대화의 진전은 필요하지만, 북한의 핵 무기를 받아들이는 대가로 이루어져서는 절대 안 된다.",
+        "perspective": "appeasement panic, hold the line",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "Editorial advocates strong deterrence against North Korea's nuclear program, criticizes diplomatic concessions as appeasement, attacks a progressive opposition leader for suggesting NK nukes serve defensive purposes, and frames NK nuclear development as an existential security threat requiring hardline responses."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 12·3 2년 지나도록 여전히 내란 반성 없는 국힘",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "12·3 비상계엄 사태가 발생한 지 2년이 됐다. 하지만 국민의힘은 여전히 자신들이 배출한 윤석열 전 대통령이 저지른 불법 계엄을 ‘내란’이라고 인정하지 않는 등 반성 없는 태도로 일관하고 있다. 국민의힘 지도부는 3일 국가기념일로 지정된 뒤 처음 열린 ‘국민주권의 날",
+      "pullQuote": "국민의힘은 윤석열 전 대통령이 저지른 불법 계엄을 '내란'이라고 인정하지 않는 등 반성 없는 태도로 일관하고 있다.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290451.html",
+      "gated": false,
+      "summary": [
+        "12·3 비상계엄 사태 2년, 국민의힘은 여전히 반성 없다.",
+        "윤석열 전 대통령의 불법 계엄을 '내란'으로 인정하지 않는 중.",
+        "국민의힘 지도부, 책임회피 태도로 일관하고 있어."
+      ],
+      "tags": [
+        "#내란",
+        "#비상계엄",
+        "#국민의힘",
+        "#정치책임"
+      ],
+      "stance": "국민의힘은 과거 불법 계엄에 대한 진정한 반성과 책임 인정이 필요하다.",
+      "topic": null,
+      "titleTr": "Opinion: Two Years After Dec. 3, ruling party still shows no remorse for insurrection attempt",
+      "summaryTr": [
+        "Two years since the December 3 emergency martial law crisis, the People Power Party remains unrepentant.",
+        "Still refusing to acknowledge former President Yoon Suk-yeol's illegal martial law declaration as 'insurrection.'",
+        "People Power Party leadership consistently evading responsibility."
+      ],
+      "bodyTr": "Two years have passed since the emergency martial law crisis of December 3rd. Yet the People Power Party continues to refuse to acknowledge the illegal martial law imposed by former President Yoon Suk-yeol, whom they produced, as an \"insurrection,\" maintaining a consistent stance of refusing to reflect. The leadership of the People Power Party, at the first \"Citizens' Sovereignty Day\" event held after it was designated as a national commemorative day on the 3rd...",
+      "perspective": "답답함 가득한 질책",
+      "leanScore": {
+        "score": 1,
+        "label": "Strongly progressive",
+        "rationale": "윤석열 전 대통령의 계엄을 명확히 '내란'으로 규정하고 국민의힘의 '반성 없는 태도'를 강하게 비판하며 책임 인정을 촉구하는 것은 보수 진영에 대한 직접적이고 명확한 도덕적 성토로, 진보적 프레임의 전형"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 12·3 2년 지나도록 여전히 내란 반성 없는 국힘",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "12·3 비상계엄 사태가 발생한 지 2년이 됐다. 하지만 국민의힘은 여전히 자신들이 배출한 윤석열 전 대통령이 저지른 불법 계엄을 ‘내란’이라고 인정하지 않는 등 반성 없는 태도로 일관하고 있다. 국민의힘 지도부는 3일 국가기념일로 지정된 뒤 처음 열린 ‘국민주권의 날",
+        "pullQuote": "국민의힘은 윤석열 전 대통령이 저지른 불법 계엄을 '내란'이라고 인정하지 않는 등 반성 없는 태도로 일관하고 있다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290451.html",
+        "gated": false,
+        "summary": [
+          "12·3 비상계엄 사태 2년, 국민의힘은 여전히 반성 없다.",
+          "윤석열 전 대통령의 불법 계엄을 '내란'으로 인정하지 않는 중.",
+          "국민의힘 지도부, 책임회피 태도로 일관하고 있어."
+        ],
+        "tags": [
+          "#내란",
+          "#비상계엄",
+          "#국민의힘",
+          "#정치책임"
+        ],
+        "stance": "국민의힘은 과거 불법 계엄에 대한 진정한 반성과 책임 인정이 필요하다.",
+        "topic": null,
+        "titleTr": "Opinion: Two Years After Dec. 3, ruling party still shows no remorse for insurrection attempt",
+        "summaryTr": [
+          "Two years since the December 3 emergency martial law crisis, the People Power Party remains unrepentant.",
+          "Still refusing to acknowledge former President Yoon Suk-yeol's illegal martial law declaration as 'insurrection.'",
+          "People Power Party leadership consistently evading responsibility."
+        ],
+        "bodyTr": "Two years have passed since the emergency martial law crisis of December 3rd. Yet the People Power Party continues to refuse to acknowledge the illegal martial law imposed by former President Yoon Suk-yeol, whom they produced, as an \"insurrection,\" maintaining a consistent stance of refusing to reflect. The leadership of the People Power Party, at the first \"Citizens' Sovereignty Day\" event held after it was designated as a national commemorative day on the 3rd...",
+        "perspective": "답답함 가득한 질책",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "윤석열 전 대통령의 계엄을 명확히 '내란'으로 규정하고 국민의힘의 '반성 없는 태도'를 강하게 비판하며 책임 인정을 촉구하는 것은 보수 진영에 대한 직접적이고 명확한 도덕적 성토로, 진보적 프레임의 전형"
+        }
+      },
+      {
+        "title": "[사설] 한·미 지휘체계 병렬형 전환, 검토할 만하다",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 전시 작전통제권 전환 이후 한·미의 연합 지휘체계를 지금처럼 단일한 사령부를 유지하는 ‘통합형’에서 각자 자국군을 지휘하는 ‘병렬형’으로 전환하는 방안을 검토하고 있는 것으로 3일 한겨레 보도 등을 통해 전해졌다. 외국군의 지휘를 받게 되는 상황을 극도로 꺼리는",
+        "pullQuote": "외국군의 지휘를 받게 되는 상황을 극도로 꺼리는",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290450.html",
+        "gated": false,
+        "summary": [
+          "정부가 한·미 연합 지휘체계를 통합형에서 병렬형으로 전환하는 방안을 검토 중이다.",
+          "병렬형은 각국이 자국군을 독립적으로 지휘하는 체계다.",
+          "외국군 지휘를 거부하려는 국내 여론이 반영된 결과다."
+        ],
+        "tags": [
+          "#한미연합",
+          "#지휘체계",
+          "#작전통제권",
+          "#국방"
+        ],
+        "stance": "한·미 병렬형 지휘체계 전환안은 한국의 군사 자주성을 강화하는 검토할 만한 방안이다.",
+        "topic": null,
+        "titleTr": "Opinion: South Korea-U.S. Joint Command Shift to Parallel System Deserves Consideration",
+        "summaryTr": [
+          "The government is reviewing plans to transition the South Korea-U.S. combined command system from an integrated to a parallel structure.",
+          "The parallel system allows each country to independently command its own forces.",
+          "The shift reflects domestic public opinion opposed to foreign military command."
+        ],
+        "bodyTr": "The government is reportedly reviewing plans to shift the combined Korea-U.S. command structure from an \"integrated\" system maintaining a single unified command as it currently stands to a \"parallel\" system in which each nation commands its own forces following the transfer of wartime operational control, according to reports by the Hankyoreh on the 3rd. This reflects strong resistance to any arrangement where domestic forces would fall under foreign military command.",
+        "perspective": "주권 갈증, 현실 타협",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "미군 지휘 거부와 군사 자주성 강화를 긍정적으로 평가하며, 한미동맹 비용/종속성에 대한 진보적 비판을 반영하고 있음."
+        }
+      },
+      {
+        "title": "[사설] 심화되는 자산·소득 불평등, 격차완화 정책 매진을",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "국내 가구의 자산 불평등이 3년 연속, 소득 불평등은 2년 연속 악화했다. 주식과 집 등 자산 가격이 오르고, 소득 하위 계층보다 상위 계층 소득이 더 많이 증가한 영향이 크다. 경제 불평등 심화는 정치적·사회적 양극화를 부르는 주요 요인인 만큼 경각심을 갖고 대처해야",
+        "pullQuote": "경제 불평등 심화는 정치적·사회적 양극화를 부르는 주요 요인",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290433.html",
+        "gated": false,
+        "summary": [
+          "국내 가구 자산·소득 불평등이 동시 악화 중이다.",
+          "주식·부동산 가격 상승이 상위층 자산을 증대시켰다.",
+          "경제 불평등은 사회 양극화의 핵심 요인이다."
+        ],
+        "tags": [
+          "#불평등",
+          "#자산격차",
+          "#소득양극화",
+          "#정책과제"
+        ],
+        "stance": "자산·소득 불평등 심화에 대한 긴급한 정책 대응이 필요하다",
+        "topic": null,
+        "titleTr": "Editorial: Worsening Wealth and Income Inequality Demands Urgent Policy Action",
+        "summaryTr": [
+          "Domestic household wealth and income inequality are simultaneously worsening.",
+          "Rising stock and real estate prices have increased assets for top earners.",
+          "Economic inequality is a core driver of social polarization."
+        ],
+        "bodyTr": "Domestic household wealth inequality has worsened for three consecutive years, while income inequality has deteriorated for two straight years. The surge in asset prices such as stocks and real estate, combined with higher-income households seeing larger income gains than lower-income groups, has significantly contributed to this trend. Given that deepening economic inequality is a major driver of political and social polarization, the matter demands serious attention and prompt action.",
+        "perspective": "부자들 걱정 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "자산·소득 불평등 심화를 구조적 문제로 진단하고 정책적 개입을 촉구하는 프레임으로, 불평등의 원인을 시장 메커니즘(주식·부동산 가격 상승)에서 찾으며 격차완화 정책을 강조하는 진보적 입장을 보임."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "고용의 미래 걸린 정년연장, 이렇게 강행할 일 아니다",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "더불어민주당이 현행 60세 법정 정년을 2037년까지 65세로 늘리는 법안을 3일 발의했다. 지난해 4월부터 1년8개월간 가동된 정년연장특별위원회(특위)가 노사 합의안 도출에 실패하자 특위 자체안을 올려 입법 절차에 착수한 것이다. 연내 통과가 목표라고 한다. 후유증을 어떻게 감당하려고 이렇게 서두는가. 법안은 2029년부터 2년마다 정년을 1세씩 늘려 2..",
+      "pullQuote": "노사 합의안 도출에 실패하자 특위 자체안을 올려 입법 절차에 착수한 것이다.",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12225436",
+      "gated": false,
+      "summary": [
+        "민주당이 정년을 60세에서 65세로 늘리는 법안을 발의했다.",
+        "노사 합의 실패 후 특위 자체안으로 강행하려는 상황이다.",
+        "연내 통과를 목표로 급하게 진행 중이다."
+      ],
+      "tags": [
+        "#정년연장",
+        "#노동정책",
+        "#입법추진",
+        "#고용"
+      ],
+      "stance": "합의 없는 강행은 후유증을 초래할 수 있으니 신중히 접근해야 한다.",
+      "topic": null,
+      "titleTr": "Raising Retirement Age for Jobs' Future: Not the Way to Push It Through",
+      "summaryTr": [
+        "The Democratic Party has proposed a bill to extend the mandatory retirement age from 60 to 65.",
+        "After labor-management negotiations failed, the committee is pushing ahead with its own proposal.",
+        "The process is moving quickly with a goal to pass it by the end of the year."
+      ],
+      "bodyTr": "The Democratic Party of Korea introduced a bill on the 3rd to raise the mandatory retirement age from the current 60 to 65 by 2037. After the Special Committee on Mandatory Retirement Age Extension, which operated for one year and eight months starting in April of last year, failed to reach a labor-management consensus, the committee moved forward with its own proposal and initiated the legislative process. The goal is to pass the bill within the year. How do they plan to manage the aftermath while rushing forward like this? The bill would increase the retirement age by one year every two years starting in 2029, eventually reaching 65 by 2037...",
+      "perspective": "성급한 독주 경고",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "노사 합의 실패 후 일방적 입법 추진을 비판하며 노동자 측 우려를 대변하고, 정년연장의 '후유증'을 문제 삼는 프레이밍은 진보적 노동정책 입장을 반영함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "고용의 미래 걸린 정년연장, 이렇게 강행할 일 아니다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당이 현행 60세 법정 정년을 2037년까지 65세로 늘리는 법안을 3일 발의했다. 지난해 4월부터 1년8개월간 가동된 정년연장특별위원회(특위)가 노사 합의안 도출에 실패하자 특위 자체안을 올려 입법 절차에 착수한 것이다. 연내 통과가 목표라고 한다. 후유증을 어떻게 감당하려고 이렇게 서두는가. 법안은 2029년부터 2년마다 정년을 1세씩 늘려 2..",
+        "pullQuote": "노사 합의안 도출에 실패하자 특위 자체안을 올려 입법 절차에 착수한 것이다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12225436",
+        "gated": false,
+        "summary": [
+          "민주당이 정년을 60세에서 65세로 늘리는 법안을 발의했다.",
+          "노사 합의 실패 후 특위 자체안으로 강행하려는 상황이다.",
+          "연내 통과를 목표로 급하게 진행 중이다."
+        ],
+        "tags": [
+          "#정년연장",
+          "#노동정책",
+          "#입법추진",
+          "#고용"
+        ],
+        "stance": "합의 없는 강행은 후유증을 초래할 수 있으니 신중히 접근해야 한다.",
+        "topic": null,
+        "titleTr": "Raising Retirement Age for Jobs' Future: Not the Way to Push It Through",
+        "summaryTr": [
+          "The Democratic Party has proposed a bill to extend the mandatory retirement age from 60 to 65.",
+          "After labor-management negotiations failed, the committee is pushing ahead with its own proposal.",
+          "The process is moving quickly with a goal to pass it by the end of the year."
+        ],
+        "bodyTr": "The Democratic Party of Korea introduced a bill on the 3rd to raise the mandatory retirement age from the current 60 to 65 by 2037. After the Special Committee on Mandatory Retirement Age Extension, which operated for one year and eight months starting in April of last year, failed to reach a labor-management consensus, the committee moved forward with its own proposal and initiated the legislative process. The goal is to pass the bill within the year. How do they plan to manage the aftermath while rushing forward like this? The bill would increase the retirement age by one year every two years starting in 2029, eventually reaching 65 by 2037...",
+        "perspective": "성급한 독주 경고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "노사 합의 실패 후 일방적 입법 추진을 비판하며 노동자 측 우려를 대변하고, 정년연장의 '후유증'을 문제 삼는 프레이밍은 진보적 노동정책 입장을 반영함"
+        }
+      },
+      {
+        "title": "하락세 돌아선 서울 집값…안심 말고 공급 더 속도내야",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "역대 최장 상승세를 이어온 서울 아파트값이 95주 만에 하락세로 돌아섰다. 11월 마지막 주 서울 매매가격지수는 강남권 낙폭이 커지며 전주 대비 0.01% 내렸다. 집값 급등 우려는 한숨 돌렸지만, 안정세가 언제까지 이어질지는 장담할 수 없다. 정부는 안심하지 말고 주택 공급에 속도를 내야 한다. 3일 한국부동산원에 따르면 서울 아파트값은 10월 마지막 주..",
+        "pullQuote": "집값 급등 우려는 한숨 돌렸지만, 안정세가 언제까지 이어질지는 장담할 수 없다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12225437",
+        "gated": false,
+        "summary": [
+          "서울 아파트값이 95주 만에 하락세로 전환했다.",
+          "강남권 낙폭이 커지며 집값 상승 우려는 완화됐다.",
+          "정부는 안정에 안주하지 말고 주택 공급을 가속화해야 한다."
+        ],
+        "tags": [
+          "#서울집값",
+          "#아파트가격",
+          "#주택공급",
+          "#부동산"
+        ],
+        "stance": "일시적 하락에 만족할 것이 아니라 근본적인 주택 공급 확대로 시장 안정화를 도모해야 한다.",
+        "topic": null,
+        "titleTr": "Seoul home prices reverse downward trend...need to accelerate supply, not just reassurance",
+        "summaryTr": [
+          "Seoul apartment prices have shifted to a downward trend for the first time in 95 weeks.",
+          "With steeper declines in the Gangnam area, concerns about rising home prices have eased.",
+          "The government must not be complacent about stability and should accelerate housing supply."
+        ],
+        "bodyTr": "Seoul apartment prices, which had been on the longest upward streak on record, have turned downward for the first time in 95 weeks. The Seoul apartment transaction price index for the last week of November fell 0.01% compared to the previous week, with steeper declines in the Gangnam area. While concerns about skyrocketing housing prices have eased somewhat, there is no guarantee how long this stabilization will last. The government should not let its guard down and must accelerate housing supply. According to the Korea Real Estate Board on the 3rd, Seoul apartment prices in the last week of October...",
+        "perspective": "안도 금지, 공급 집착",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "주택 공급 확대를 강조하며 부동산 가격 안정화를 추구하는 진보적 주택정책 프레임을 보임."
+        }
+      },
+      {
+        "title": "하락세 돌아선 서울 집값…안심 말고 공급 더 속도내야",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "역대 최장 상승세를 이어온 서울 아파트값이 95주 만에 하락세로 돌아섰다. 11월 마지막 주 서울 매매가격지수는 강남권 낙폭이 커지며 전주 대비 0.01% 내렸다. 집값 급등 우려는 한숨 돌렸지만, 안정세가 언제까지 이어질지는 장담할 수 없다. 정부는 안심하지 말고 주택 공급에 속도를 내야 한다. 3일 한국부동산원에 따르면 서울 아파트값은 10월 마지막 주..",
+        "pullQuote": "집값 급등 우려는 한숨 돌렸지만, 안정세가 언제까지 이어질지는 장담할 수 없다.",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12225437",
+        "gated": false,
+        "summary": [
+          "서울 아파트값이 95주 만에 하락세로 전환했다.",
+          "강남권 낙폭이 커지며 집값 급등 우려는 완화됐다.",
+          "정부는 안정세에 안주하지 말고 주택 공급을 가속화해야 한다."
+        ],
+        "tags": [
+          "#서울집값",
+          "#아파트가격",
+          "#주택공급",
+          "#부동산시장"
+        ],
+        "stance": "일시적 하락에 만족하지 말고 근본적 해결책인 주택 공급 확대에 집중해야 한다.",
+        "topic": null,
+        "titleTr": "Seoul Home Prices Reverse Downturn...Supply Must Accelerate, Not Complacency",
+        "summaryTr": [
+          "Seoul apartment prices have shifted to a downward trend for the first time in 95 weeks.",
+          "With steeper declines in the Gangnam area, concerns about surging home prices have eased.",
+          "The government must accelerate housing supply rather than settle for stability."
+        ],
+        "bodyTr": "Seoul apartment prices, which had been on record-breaking growth, reversed course and entered a decline for the first time in 95 weeks. The Seoul apartment transaction price index for the last week of November fell 0.01% from the previous week, with steeper declines in the Gangnam area. Concerns about skyrocketing housing prices have eased somewhat, but there is no guarantee how long this stabilization will last. The government must not let its guard down and should accelerate housing supply. According to the Korea Real Estate Board on the 3rd, Seoul apartment prices in the last week of October...",
+        "perspective": "공급이 답이라고 외치는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "주택 공급 확대를 강조하며 집값 안정을 위한 적극적 정부 개입을 주장하는 부동산 규제/공급 정책 기조"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가, 오피니언",
+      "pullQuote": "825조 슈퍼예산으로 이런 재정 운용이 지속가능한가에 대한 근본적인 질문을 제기한다.",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.hankyung.com/article/2026120255601",
+      "gated": false,
+      "summary": [
+        "정부가 825조 원의 슈퍼예산을 편성했다.",
+        "기존보다 4조 원을 추가로 늘린 규모다.",
+        "재정 지속가능성에 대한 우려가 제기된다."
+      ],
+      "tags": [
+        "#재정정책",
+        "#예산편성",
+        "#재정건전성",
+        "#국가재정"
+      ],
+      "stance": "증가하는 예산 규모에 대해 재정 지속가능성을 엄중히 점검해야 한다는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] Super Budget of 825 Trillion Won with Additional 4 Trillion Hike...Is This Fiscal Spending Sustainable?",
+      "summaryTr": [
+        "The government has compiled a super budget of 825 trillion won.",
+        "This represents an increase of 4 trillion won compared to the previous budget.",
+        "Concerns have been raised about fiscal sustainability."
+      ],
+      "bodyTr": "",
+      "perspective": "재정 적신호 울림",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "재정 지속가능성 우려를 중심으로 대규모 예산 편성을 비판하며, 증세나 복지 확대보다 재정 규율과 감시를 강조하는 보수적 프레임을 사용."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 4兆 더 늘린 825兆 슈퍼예산…이런 재정 지속가능한가, 오피니언",
+        "pullQuote": "825조 슈퍼예산으로 이런 재정 운용이 지속가능한가에 대한 근본적인 질문을 제기한다.",
+        "date": "2026-12-02",
+        "sourceUrl": "https://www.hankyung.com/article/2026120255601",
+        "gated": false,
+        "summary": [
+          "정부가 825조 원의 슈퍼예산을 편성했다.",
+          "기존보다 4조 원을 추가로 늘린 규모다.",
+          "재정 지속가능성에 대한 우려가 제기된다."
+        ],
+        "tags": [
+          "#재정정책",
+          "#예산편성",
+          "#재정건전성",
+          "#국가재정"
+        ],
+        "stance": "증가하는 예산 규모에 대해 재정 지속가능성을 엄중히 점검해야 한다는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Super Budget of 825 Trillion Won with Additional 4 Trillion Hike...Is This Fiscal Spending Sustainable?",
+        "summaryTr": [
+          "The government has compiled a super budget of 825 trillion won.",
+          "This represents an increase of 4 trillion won compared to the previous budget.",
+          "Concerns have been raised about fiscal sustainability."
+        ],
+        "bodyTr": "",
+        "perspective": "재정 적신호 울림",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "재정 지속가능성 우려를 중심으로 대규모 예산 편성을 비판하며, 증세나 복지 확대보다 재정 규율과 감시를 강조하는 보수적 프레임을 사용."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
