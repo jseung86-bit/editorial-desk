@@ -1,0 +1,722 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Dangerous alliance takes shape in East Asia",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Seoul has expressed concern over the rise of the North Korea-China-Russia alliance, warning that it is destabilizing the global security environmen...",
+      "pullQuote": "Seoul has expressed concern over the rise of the North Korea-China-Russia alliance.",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261204/ed-dangerous-alliance-takes-shape-in-east-asia",
+      "gated": false,
+      "summary": [
+        "Seoul warns that North Korea, China, and Russia are forming a destabilizing alliance.",
+        "The tripartite partnership threatens regional security and global stability.",
+        "East Asia faces growing geopolitical tensions from the emerging bloc."
+      ],
+      "tags": [
+        "#east-asia",
+        "#north-korea",
+        "#geopolitics",
+        "#security"
+      ],
+      "stance": "Editorial opposes the emerging North Korea-China-Russia coalition as a destabilizing threat.",
+      "topic": null,
+      "titleTr": "동아시아에서 위험한 연대 형성되고 있다",
+      "summaryTr": [
+        "서울이 북한, 중국, 러시아가 불안정한 동맹을 형성하고 있다고 경고했다.",
+        "3국 파트너십은 지역 안보와 글로벌 안정성을 위협하고 있다.",
+        "동아시아는 신흥 블록으로부터 증가하는 지정학적 긴장에 직면해 있다."
+      ],
+      "bodyTr": "I notice the source text appears to be incomplete (it cuts off mid-sentence). To provide an accurate and complete translation, could you please provide the full editorial text?\n\nOnce you share the complete content, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure as requested.",
+      "perspective": "Bloc alarm spreading",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial frames North Korea-China-Russia alliance as a destabilizing threat to regional security, advocating for strengthened security posture and implicitly supporting stronger South Korea-US alliance against this bloc—a characteristically conservative geopolitical stance."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Dangerous alliance takes shape in East Asia",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Seoul has expressed concern over the rise of the North Korea-China-Russia alliance, warning that it is destabilizing the global security environmen...",
+        "pullQuote": "Seoul has expressed concern over the rise of the North Korea-China-Russia alliance.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261204/ed-dangerous-alliance-takes-shape-in-east-asia",
+        "gated": false,
+        "summary": [
+          "Seoul warns that North Korea, China, and Russia are forming a destabilizing alliance.",
+          "The tripartite partnership threatens regional security and global stability.",
+          "East Asia faces growing geopolitical tensions from the emerging bloc."
+        ],
+        "tags": [
+          "#east-asia",
+          "#north-korea",
+          "#geopolitics",
+          "#security"
+        ],
+        "stance": "Editorial opposes the emerging North Korea-China-Russia coalition as a destabilizing threat.",
+        "topic": null,
+        "titleTr": "동아시아에서 위험한 연대 형성되고 있다",
+        "summaryTr": [
+          "서울이 북한, 중국, 러시아가 불안정한 동맹을 형성하고 있다고 경고했다.",
+          "3국 파트너십은 지역 안보와 글로벌 안정성을 위협하고 있다.",
+          "동아시아는 신흥 블록으로부터 증가하는 지정학적 긴장에 직면해 있다."
+        ],
+        "bodyTr": "I notice the source text appears to be incomplete (it cuts off mid-sentence). To provide an accurate and complete translation, could you please provide the full editorial text?\n\nOnce you share the complete content, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure as requested.",
+        "perspective": "Bloc alarm spreading",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial frames North Korea-China-Russia alliance as a destabilizing threat to regional security, advocating for strengthened security posture and implicitly supporting stronger South Korea-US alliance against this bloc—a characteristically conservative geopolitical stance."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "한준호 학력 누락 논란... 공직자 기본은 정직함",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 한준호 행정안전부 장관 후보자가 인사청문요청안에 원광보건대 이력을 빼고 편입 시기를 다르게 적었습니다. ② 후보자 측은 최종 학력만 쓰려던 착오라고 설명했으나 과거 발언과 실제 학적 차이로 정직성 논란이 커졌습니다. ③ 경찰청과 중대범죄수사청을 맡는 행안부 장관은 수사 중립성과 전문성이 중요하므로 10일 청문회에서 역량을 입증해야 합니다.",
+      "summary": [
+        "한준호 행안부 장관 후보자, 인사청문요청안에 학력 누락·편입 시기 다르게 기재",
+        "착오라는 설명에도 과거 발언과 실제 학적 불일치로 정직성 논란 확산",
+        "경찰·수사청 감시 역할 맡는 만큼 10일 청문회에서 역량 입증 필요"
+      ],
+      "pullQuote": "경찰청과 중대범죄수사청을 맡는 행안부 장관은 수사 중립성과 전문성이 중요하므로 역량을 입증해야 합니다.",
+      "date": "2026-12-05",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120415300003410",
+      "gated": false,
+      "tags": [
+        "#학력논란",
+        "#공직자윤리",
+        "#행안부장관",
+        "#정직성"
+      ],
+      "stance": "공직자는 정직성이 기본이며, 행안부 장관 후보자는 청문회에서 학력 누락 의혹을 명확히 해명해야 한다.",
+      "topic": null,
+      "titleTr": "Park Han-joon's Academic Record Omission Stirs Controversy... Honesty Should Be Basic for Public Officials",
+      "summaryTr": [
+        "Han Jun-ho, nominee for interior minister, omits academic credentials and lists transfer timing differently on personnel hearing request",
+        "Despite claims of error, discrepancies between past statements and actual academic records fuel integrity controversy",
+        "Given role overseeing police and investigative agencies, must demonstrate competence at hearing in 10 days"
+      ],
+      "bodyTr": "Interior and Safety Minister nominee Han Jun-ho listed different enrollment dates and omitted his credentials from Wonkwang Health Science University in his personnel hearing questionnaire. The nominee's side explained it was an error in attempting to list only his final educational background, but concerns over his honesty have grown due to discrepancies between his past statements and actual academic records. Since the Interior and Safety Minister oversees the National Police Agency and the Serious Crimes Investigation Agency, investigative neutrality and expertise are crucial, and he must demonstrate his competence at the hearing scheduled for the 10th.",
+      "perspective": "정직함 경고음",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "공직자의 정직성 기본 원칙을 강조하며 후보자의 해명을 요구하되, 정파적 비판 없이 직무 역량과 투명성이라는 중립적 기준으로 판단하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "한준호 학력 누락 논란... 공직자 기본은 정직함",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 한준호 행정안전부 장관 후보자가 인사청문요청안에 원광보건대 이력을 빼고 편입 시기를 다르게 적었습니다. ② 후보자 측은 최종 학력만 쓰려던 착오라고 설명했으나 과거 발언과 실제 학적 차이로 정직성 논란이 커졌습니다. ③ 경찰청과 중대범죄수사청을 맡는 행안부 장관은 수사 중립성과 전문성이 중요하므로 10일 청문회에서 역량을 입증해야 합니다.",
+        "summary": [
+          "한준호 행안부 장관 후보자, 인사청문요청안에 학력 누락·편입 시기 다르게 기재",
+          "착오라는 설명에도 과거 발언과 실제 학적 불일치로 정직성 논란 확산",
+          "경찰·수사청 감시 역할 맡는 만큼 10일 청문회에서 역량 입증 필요"
+        ],
+        "pullQuote": "경찰청과 중대범죄수사청을 맡는 행안부 장관은 수사 중립성과 전문성이 중요하므로 역량을 입증해야 합니다.",
+        "date": "2026-12-05",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120415300003410",
+        "gated": false,
+        "tags": [
+          "#학력논란",
+          "#공직자윤리",
+          "#행안부장관",
+          "#정직성"
+        ],
+        "stance": "공직자는 정직성이 기본이며, 행안부 장관 후보자는 청문회에서 학력 누락 의혹을 명확히 해명해야 한다.",
+        "topic": null,
+        "titleTr": "Park Han-joon's Academic Record Omission Stirs Controversy... Honesty Should Be Basic for Public Officials",
+        "summaryTr": [
+          "Han Jun-ho, nominee for interior minister, omits academic credentials and lists transfer timing differently on personnel hearing request",
+          "Despite claims of error, discrepancies between past statements and actual academic records fuel integrity controversy",
+          "Given role overseeing police and investigative agencies, must demonstrate competence at hearing in 10 days"
+        ],
+        "bodyTr": "Interior and Safety Minister nominee Han Jun-ho listed different enrollment dates and omitted his credentials from Wonkwang Health Science University in his personnel hearing questionnaire. The nominee's side explained it was an error in attempting to list only his final educational background, but concerns over his honesty have grown due to discrepancies between his past statements and actual academic records. Since the Interior and Safety Minister oversees the National Police Agency and the Serious Crimes Investigation Agency, investigative neutrality and expertise are crucial, and he must demonstrate his competence at the hearing scheduled for the 10th.",
+        "perspective": "정직함 경고음",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "공직자의 정직성 기본 원칙을 강조하며 후보자의 해명을 요구하되, 정파적 비판 없이 직무 역량과 투명성이라는 중립적 기준으로 판단하고 있음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "더불어민주당의 조희대 대법원장 탄핵 추진 과정에서 헌법재판소를 향한 노골적인 압박이 이어지고 있다. 이에 법관대표회의와 전국법원장회의는 사법 독립을 침해하는 탄핵에 강력히 반대하고 있으며, 민주당의 이러한 폭주가 민주주의 원칙을 훼손하고 있다는 비판이 제기되고 있다.",
+      "pullQuote": "민주당의 이러한 폭주가 민주주의 원칙을 훼strands손하고 있다는 비판이 제기되고 있다.",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/05/U2HNWYZD6NDG7GBWA7EGMPWAGQ/",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵 추진 중 헌법재판소에 노골적 압박",
+        "법관대표회의와 전국법원장회의가 사법독립 침해 이유로 강력 반대",
+        "민주당의 탄핵 추진이 민주주의 원칙을 훼손한다는 비판 제기"
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법독립",
+        "#조희대",
+        "#민주당"
+      ],
+      "stance": "정파적 탄핵 추진으로 사법부 독립성이 침해되고 있으며, 민주주의 근본을 훼손하는 행위라는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] If Cho's Impeachment is Dismissed, Democracy—Not the Constitutional Court—Will Close",
+      "summaryTr": [
+        "Democratic Party pushes ahead with impeachment of Chief Justice Cho Hee-dae amid overt pressure on Constitutional Court",
+        "Judges' Representative Conference and National Judges Conference strongly oppose move citing infringement on judicial independence",
+        "Critics argue Democratic Party's impeachment push undermines democratic principles"
+      ],
+      "bodyTr": "The Democratic Party's push to impeach Chief Justice Cho Hee-dae has been accompanied by overt pressure directed at the Constitutional Court. In response, the Judges Representative Council and the National Conference of Court Presidents are strongly opposing the impeachment as a violation of judicial independence, while critics argue that the Democratic Party's reckless actions are undermining democratic principles.",
+      "perspective": "사법부 울타리 지킴이",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵 추진을 '노골적 압박', '폭주', '민주주의 훼손'으로 비판하며 사법부 독립성을 절대적 가치로 옹호하는 것은 현 정부 측 사법부를 보호하려는 강한 보수적 입장이다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "더불어민주당의 조희대 대법원장 탄핵 추진 과정에서 헌법재판소를 향한 노골적인 압박이 이어지고 있다. 이에 법관대표회의와 전국법원장회의는 사법 독립을 침해하는 탄핵에 강력히 반대하고 있으며, 민주당의 이러한 폭주가 민주주의 원칙을 훼손하고 있다는 비판이 제기되고 있다.",
+        "pullQuote": "민주당의 이러한 폭주가 민주주의 원칙을 훼strands손하고 있다는 비판이 제기되고 있다.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/05/U2HNWYZD6NDG7GBWA7EGMPWAGQ/",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵 추진 중 헌법재판소에 노골적 압박",
+          "법관대표회의와 전국법원장회의가 사법독립 침해 이유로 강력 반대",
+          "민주당의 탄핵 추진이 민주주의 원칙을 훼손한다는 비판 제기"
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법독립",
+          "#조희대",
+          "#민주당"
+        ],
+        "stance": "정파적 탄핵 추진으로 사법부 독립성이 침해되고 있으며, 민주주의 근본을 훼손하는 행위라는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] If Cho's Impeachment is Dismissed, Democracy—Not the Constitutional Court—Will Close",
+        "summaryTr": [
+          "Democratic Party pushes ahead with impeachment of Chief Justice Cho Hee-dae amid overt pressure on Constitutional Court",
+          "Judges' Representative Conference and National Judges Conference strongly oppose move citing infringement on judicial independence",
+          "Critics argue Democratic Party's impeachment push undermines democratic principles"
+        ],
+        "bodyTr": "The Democratic Party's push to impeach Chief Justice Cho Hee-dae has been accompanied by overt pressure directed at the Constitutional Court. In response, the Judges Representative Council and the National Conference of Court Presidents are strongly opposing the impeachment as a violation of judicial independence, while critics argue that the Democratic Party's reckless actions are undermining democratic principles.",
+        "perspective": "사법부 울타리 지킴이",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵 추진을 '노골적 압박', '폭주', '민주주의 훼손'으로 비판하며 사법부 독립성을 절대적 가치로 옹호하는 것은 현 정부 측 사법부를 보호하려는 강한 보수적 입장이다."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 종합 36면 전국 법원장들이 어제(4일) 여권의 조희대 대법원장 탄핵 추진과 관련해 “재판의 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 단호히 반대한다”는 입장을 밝혔다. 아울러 “재판을 이유로 사법의 독립을 위협하는 행위는 헌법질서 아래 결코 용인될 수 없다”고 강도 높게 비판했다. 이날 법원장들은 대법원장 탄핵에 반대하는 것을 넘어, 재판에 대한 불만으로 탄핵하는 것은 반(反)헌법적이라는 인식을 분명히 드러냈다. 지난달 30일 전국법관대표회의가 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”는 입장을 발표한 데 이어 전국 법원장들도 반대 의견을 낸 것이다. 성격이 다른 두 회의체가 잇따라 대법원장 탄핵에 같은 목소리를 낸 것은 이 문제가 조 대법원장 개인의 거취를 넘어 사법부 공동의 현안이 됐음을 보여준다. 사법부 독립과 재판 독립은 법관의 지위와 권한을 보장하기 위한 것이 아니다. 국민이 공정한 재판을 받을 수 있도록 하기 위한 것이다. 지난해 이맘때 여권이 내란전담재판부 설치와 법왜곡죄 신설을 추진하자 천대엽 당시 법원행정처장(대법관)은 국회에서 “1987년 헌법 아래서 누려온 삼권분립, 사법부 독립이 역사의 뒤안으로 사라질 수 있다”고 경고했다. 1년이 지난 지금 법관들의 잇따른 반대 성명을 보면 당시의 경고가 현실이 되고 있는 것이 아닌지 걱정하게 된다. 지난해 12월 초 전국법원장회의와 전국법관대표회의는 법왜곡죄 도입과 재판 독립 침해에 대한 우려를 표명했다. 당시 법관대표회의 최종 입장문 채택에 찬성한 법관은 재석 79명 중 50명(63.3%)이었다. 그러나 올해 법관대표회의는 한층 강한 입장문을 110명 중 91명(82.7%)의 찬성으로 채택했다. 안건은 다르지만 전국 법원장과 법관대표들이 불과 1년 사이 입장 표명의 수위를 높인 것을 결코 가볍게 볼 수 없다. 재판 독립에 대한 우려는 일선 법원에서도 잇따라 제기되고 있다. 서울중앙지법에서도 오는 7일 부장판사와 단독판사들이 각각 회의를 열어 대법원장 탄핵 문제를 논의하는 등 20여개 각급 법원에서 회의가 예정돼 있다. 지난달 25일 창원지법 판사회의에 이어 일선 법원으로 논의가 확산되는 양상이다. 현직 법관들의 의사 표명과 별도로 탄핵 반대는 법조계 전반으로 확산하고 있다. 어제 이재명 정부에서 국민통합위원장을 지낸 이석연 변호사 등 사법연수원 17기 법조인 71명이 탄핵 추진 중단을 촉구하는 성명을 냈다. 지난 2일에는 대한변호사협회와 한국여성변호사회 전직 회장들이 탄핵 추진 철회를 요구했다. 세계 90여 개국 법관단체가 회원으로 참여하는 국제법관협회 회장단도 대법원장 탄핵 추진이 사법 독립과 권력분립, 법치주의를 위협한다는 성명을 냈다. 그런데도 더불어민주당은 법관대표회의의 입장 표명을 ‘자성 없는 제 식구 감싸기’라고 비판하며 탄핵 추진 방침을 재확인했다. 9일 의원총회에서 대법원장 탄핵소추안을 보고한다고 한다. 민주당 조희대 대법원장 탄핵소추 추진단 부단장인 전용기 최고위원은 어제 김어준의 유튜브 방송에 나와 “이것을 기각시키면 헌법재판소도 문 닫아야 한다”고 발언했다. 민주당 입맛에 맞지 않으면 다음번엔 헌재 차례가 될 수 있다는 경고로 들리기까지 한다. 이런 발상이야말로 반헌법적인 것이 아닌가. 사법부 독립은 어느 특정 정당이나 정치세력을 위한 것이 아니다. 당장의 정치적 이해관계에 따라 법관의 신분에 영향을 미치는 선례를 남긴다면 정권이 바뀌었을 때 같은 수단이 동원될 수 있다. 민주당은 법리적으로도 옳지 않고 여론의 지지도 받지 못하는 대법원장 탄핵 추진을 당장 중단해야 할 것이다.",
+      "pullQuote": "재판 독立은 어느 특정 정당이나 정치세력을 위한 것이 아니다. 당장의 정치적 이해관계에 따라 법관의 신분에 영향을 미치는 선례를 남긴다면 정권이 바뀌었을 때 같은 수단이 동원될 수 있다.",
+      "date": "2026-12-05",
+      "sourceUrl": "https://www.joongang.co.kr/article/25484803",
+      "gated": false,
+      "summary": [
+        "전국 법원장들이 조희대 대법원장 탄핵을 '재판 독립 침해'로 규정하며 반대 입장을 표명했다.",
+        "법관들의 반대 의견이 1년 전 63%에서 83%로 높아졌으며 일선 법원으로 확산 중이다.",
+        "민주당의 탄핵 추진은 법리적으로 부당하며 사법 독립을 근본적으로 위협한다는 평가다."
+      ],
+      "tags": [
+        "#사법독립",
+        "#대법원장탄핵",
+        "#권력분립",
+        "#헌법질서"
+      ],
+      "stance": "정치적 이해관계로 인한 탄핵 추진은 헌법적 삼권분립을 훼손하므로 즉시 중단해야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] The Push to Impeach the Chief Justice Over Constitutional Violations Must Stop Now",
+      "summaryTr": [
+        "Chief justices across the nation have expressed their opposition to the impeachment of Supreme Court Chief Justice Cho Hee-dae, characterizing it as an infringement on judicial independence.",
+        "Judges' opposition has risen from 63 percent a year ago to 83 percent, spreading throughout lower courts.",
+        "The Democratic Party's push for impeachment is assessed as legally unjustifiable and fundamentally threatening judicial independence."
+      ],
+      "bodyTr": "Courts nationwide expressed their opposition yesterday to the ruling party's push to impeach Supreme Court Chief Justice Jo Hee-dae, stating they \"firmly oppose unjust impeachment and other political attempts that seriously undermine judicial independence.\" They further criticized the move strongly, saying \"acts that threaten judicial independence under the pretext of court decisions can never be tolerated under our constitutional order.\"\n\nThe court presidents went beyond merely opposing the impeachment of the chief justice, clearly demonstrating their conviction that impeaching based on dissatisfaction with rulings is unconstitutional. This came after the National Conference of Judges on the 30th of last month issued a statement opposing \"unjust impeachment and other political attempts that undermine the judicial authority and judges' independence in rulings at their very roots.\" The fact that two organizations of different natures have consecutively voiced the same position on the chief justice's impeachment demonstrates that this issue has become a common concern for the entire judiciary, transcending Chief Justice Jo's personal fate.\n\nJudicial independence and the independence of rulings are not intended to protect judges' status and authority. They exist to ensure citizens receive fair trials. When the ruling party pushed for establishing a special court for insurrection cases and creating a new crime of judicial distortion last year at this time, then Chief Court Administrator Cheon Dae-yeop (a Supreme Court justice) warned in the National Assembly that \"the separation of powers and judicial independence enjoyed under the 1987 Constitution could disappear into the pages of history.\" A year later, seeing the judges' successive statements of opposition, one cannot help but worry whether that warning is becoming reality.\n\nIn early December last year, the National Conference of Court Presidents and the National Conference of Judges expressed concerns about the introduction of judicial distortion crimes and violations of trial independence. At that time, 50 out of 79 judges present (63.3%) voted to adopt the final statement. However, this year's judges' conference adopted an even stronger statement with the support of 91 out of 110 judges (82.7%). Though the agenda differs, the fact that court presidents and judges' representatives nationwide have elevated the level of their position statements in just one year cannot be taken lightly.\n\nConcerns about trial independence are being raised repeatedly at trial courts throughout the country. At Seoul Central District Court alone, presiding judges and sole judges will hold separate meetings on the 7th to discuss the chief justice's impeachment, with similar meetings scheduled at some 20 courts at various levels. Following the Changwon District Court judges' meeting on the 25th of last month, the discussion is spreading to trial courts nationwide. Apart from statements by sitting judges, opposition to impeachment is spreading throughout the legal community. Yesterday, 71 legal professionals from the 17th class of the Judicial Research and Training Institute, including attorney Lee Seok-yeon who served as chairman of the Presidential Committee for National Integration under the Lee Jae-myung government, issued a statement urging suspension of impeachment proceedings. On the 2nd, former presidents of the Korean Bar Association and the Korean Women Lawyers Association demanded withdrawal of impeachment plans. The board of directors of the International Association of Judges, whose membership includes judicial associations from some 90 countries, also issued a statement warning that the impeachment push against the chief justice threatens judicial independence, separation of powers, and the rule of law.\n\nNevertheless, the Democratic Party criticized the judges' conference statement as \"shameless protection of their own\" and reconfirmed its impeachment plan. It reportedly plans to report on the impeachment motion against the chief justice at a general assembly meeting on the 9th. Jeon Yong-gi, a Supreme Council member and vice head of the Democratic Party's task force for impeaching Chief Justice Jo, appeared on Kim Eo-jun's YouTube broadcast yesterday, saying \"if this is dismissed, the Constitutional Court should close its doors too.\" This sounds like a warning that the Constitutional Court could be next if it doesn't suit the Democratic Party's interests. Isn't this kind of thinking itself unconstitutional?\n\nJudicial independence is not for any particular political party or political force. If a precedent is set where a judge's status is affected by immediate political interests, the same means could be deployed when administrations change. The Democratic Party must immediately halt its push to impeach the chief justice, which is both legally unsound and lacks public support.",
+      "perspective": "사법부 옹호, 민주당 비판",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "사법부 독립과 법치주의 수호를 명분으로 여당의 대법원장 탄핵 추진을 강경하게 비판하며, 권력 남용의 위험성을 경고하는 보수적 법치주의 입장을 견지하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 반헌법적 대법원장 탄핵 추진, 이젠 멈춰야 한다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 종합 36면 전국 법원장들이 어제(4일) 여권의 조희대 대법원장 탄핵 추진과 관련해 “재판의 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 단호히 반대한다”는 입장을 밝혔다. 아울러 “재판을 이유로 사법의 독립을 위협하는 행위는 헌법질서 아래 결코 용인될 수 없다”고 강도 높게 비판했다. 이날 법원장들은 대법원장 탄핵에 반대하는 것을 넘어, 재판에 대한 불만으로 탄핵하는 것은 반(反)헌법적이라는 인식을 분명히 드러냈다. 지난달 30일 전국법관대표회의가 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”는 입장을 발표한 데 이어 전국 법원장들도 반대 의견을 낸 것이다. 성격이 다른 두 회의체가 잇따라 대법원장 탄핵에 같은 목소리를 낸 것은 이 문제가 조 대법원장 개인의 거취를 넘어 사법부 공동의 현안이 됐음을 보여준다. 사법부 독립과 재판 독립은 법관의 지위와 권한을 보장하기 위한 것이 아니다. 국민이 공정한 재판을 받을 수 있도록 하기 위한 것이다. 지난해 이맘때 여권이 내란전담재판부 설치와 법왜곡죄 신설을 추진하자 천대엽 당시 법원행정처장(대법관)은 국회에서 “1987년 헌법 아래서 누려온 삼권분립, 사법부 독립이 역사의 뒤안으로 사라질 수 있다”고 경고했다. 1년이 지난 지금 법관들의 잇따른 반대 성명을 보면 당시의 경고가 현실이 되고 있는 것이 아닌지 걱정하게 된다. 지난해 12월 초 전국법원장회의와 전국법관대표회의는 법왜곡죄 도입과 재판 독립 침해에 대한 우려를 표명했다. 당시 법관대표회의 최종 입장문 채택에 찬성한 법관은 재석 79명 중 50명(63.3%)이었다. 그러나 올해 법관대표회의는 한층 강한 입장문을 110명 중 91명(82.7%)의 찬성으로 채택했다. 안건은 다르지만 전국 법원장과 법관대표들이 불과 1년 사이 입장 표명의 수위를 높인 것을 결코 가볍게 볼 수 없다. 재판 독립에 대한 우려는 일선 법원에서도 잇따라 제기되고 있다. 서울중앙지법에서도 오는 7일 부장판사와 단독판사들이 각각 회의를 열어 대법원장 탄핵 문제를 논의하는 등 20여개 각급 법원에서 회의가 예정돼 있다. 지난달 25일 창원지법 판사회의에 이어 일선 법원으로 논의가 확산되는 양상이다. 현직 법관들의 의사 표명과 별도로 탄핵 반대는 법조계 전반으로 확산하고 있다. 어제 이재명 정부에서 국민통합위원장을 지낸 이석연 변호사 등 사법연수원 17기 법조인 71명이 탄핵 추진 중단을 촉구하는 성명을 냈다. 지난 2일에는 대한변호사협회와 한국여성변호사회 전직 회장들이 탄핵 추진 철회를 요구했다. 세계 90여 개국 법관단체가 회원으로 참여하는 국제법관협회 회장단도 대법원장 탄핵 추진이 사법 독립과 권력분립, 법치주의를 위협한다는 성명을 냈다. 그런데도 더불어민주당은 법관대표회의의 입장 표명을 ‘자성 없는 제 식구 감싸기’라고 비판하며 탄핵 추진 방침을 재확인했다. 9일 의원총회에서 대법원장 탄핵소추안을 보고한다고 한다. 민주당 조희대 대법원장 탄핵소추 추진단 부단장인 전용기 최고위원은 어제 김어준의 유튜브 방송에 나와 “이것을 기각시키면 헌법재판소도 문 닫아야 한다”고 발언했다. 민주당 입맛에 맞지 않으면 다음번엔 헌재 차례가 될 수 있다는 경고로 들리기까지 한다. 이런 발상이야말로 반헌법적인 것이 아닌가. 사법부 독립은 어느 특정 정당이나 정치세력을 위한 것이 아니다. 당장의 정치적 이해관계에 따라 법관의 신분에 영향을 미치는 선례를 남긴다면 정권이 바뀌었을 때 같은 수단이 동원될 수 있다. 민주당은 법리적으로도 옳지 않고 여론의 지지도 받지 못하는 대법원장 탄핵 추진을 당장 중단해야 할 것이다.",
+        "pullQuote": "재판 독立은 어느 특정 정당이나 정치세력을 위한 것이 아니다. 당장의 정치적 이해관계에 따라 법관의 신분에 영향을 미치는 선례를 남긴다면 정권이 바뀌었을 때 같은 수단이 동원될 수 있다.",
+        "date": "2026-12-05",
+        "sourceUrl": "https://www.joongang.co.kr/article/25484803",
+        "gated": false,
+        "summary": [
+          "전국 법원장들이 조희대 대법원장 탄핵을 '재판 독립 침해'로 규정하며 반대 입장을 표명했다.",
+          "법관들의 반대 의견이 1년 전 63%에서 83%로 높아졌으며 일선 법원으로 확산 중이다.",
+          "민주당의 탄핵 추진은 법리적으로 부당하며 사법 독립을 근본적으로 위협한다는 평가다."
+        ],
+        "tags": [
+          "#사법독립",
+          "#대법원장탄핵",
+          "#권력분립",
+          "#헌법질서"
+        ],
+        "stance": "정치적 이해관계로 인한 탄핵 추진은 헌법적 삼권분립을 훼손하므로 즉시 중단해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] The Push to Impeach the Chief Justice Over Constitutional Violations Must Stop Now",
+        "summaryTr": [
+          "Chief justices across the nation have expressed their opposition to the impeachment of Supreme Court Chief Justice Cho Hee-dae, characterizing it as an infringement on judicial independence.",
+          "Judges' opposition has risen from 63 percent a year ago to 83 percent, spreading throughout lower courts.",
+          "The Democratic Party's push for impeachment is assessed as legally unjustifiable and fundamentally threatening judicial independence."
+        ],
+        "bodyTr": "Courts nationwide expressed their opposition yesterday to the ruling party's push to impeach Supreme Court Chief Justice Jo Hee-dae, stating they \"firmly oppose unjust impeachment and other political attempts that seriously undermine judicial independence.\" They further criticized the move strongly, saying \"acts that threaten judicial independence under the pretext of court decisions can never be tolerated under our constitutional order.\"\n\nThe court presidents went beyond merely opposing the impeachment of the chief justice, clearly demonstrating their conviction that impeaching based on dissatisfaction with rulings is unconstitutional. This came after the National Conference of Judges on the 30th of last month issued a statement opposing \"unjust impeachment and other political attempts that undermine the judicial authority and judges' independence in rulings at their very roots.\" The fact that two organizations of different natures have consecutively voiced the same position on the chief justice's impeachment demonstrates that this issue has become a common concern for the entire judiciary, transcending Chief Justice Jo's personal fate.\n\nJudicial independence and the independence of rulings are not intended to protect judges' status and authority. They exist to ensure citizens receive fair trials. When the ruling party pushed for establishing a special court for insurrection cases and creating a new crime of judicial distortion last year at this time, then Chief Court Administrator Cheon Dae-yeop (a Supreme Court justice) warned in the National Assembly that \"the separation of powers and judicial independence enjoyed under the 1987 Constitution could disappear into the pages of history.\" A year later, seeing the judges' successive statements of opposition, one cannot help but worry whether that warning is becoming reality.\n\nIn early December last year, the National Conference of Court Presidents and the National Conference of Judges expressed concerns about the introduction of judicial distortion crimes and violations of trial independence. At that time, 50 out of 79 judges present (63.3%) voted to adopt the final statement. However, this year's judges' conference adopted an even stronger statement with the support of 91 out of 110 judges (82.7%). Though the agenda differs, the fact that court presidents and judges' representatives nationwide have elevated the level of their position statements in just one year cannot be taken lightly.\n\nConcerns about trial independence are being raised repeatedly at trial courts throughout the country. At Seoul Central District Court alone, presiding judges and sole judges will hold separate meetings on the 7th to discuss the chief justice's impeachment, with similar meetings scheduled at some 20 courts at various levels. Following the Changwon District Court judges' meeting on the 25th of last month, the discussion is spreading to trial courts nationwide. Apart from statements by sitting judges, opposition to impeachment is spreading throughout the legal community. Yesterday, 71 legal professionals from the 17th class of the Judicial Research and Training Institute, including attorney Lee Seok-yeon who served as chairman of the Presidential Committee for National Integration under the Lee Jae-myung government, issued a statement urging suspension of impeachment proceedings. On the 2nd, former presidents of the Korean Bar Association and the Korean Women Lawyers Association demanded withdrawal of impeachment plans. The board of directors of the International Association of Judges, whose membership includes judicial associations from some 90 countries, also issued a statement warning that the impeachment push against the chief justice threatens judicial independence, separation of powers, and the rule of law.\n\nNevertheless, the Democratic Party criticized the judges' conference statement as \"shameless protection of their own\" and reconfirmed its impeachment plan. It reportedly plans to report on the impeachment motion against the chief justice at a general assembly meeting on the 9th. Jeon Yong-gi, a Supreme Council member and vice head of the Democratic Party's task force for impeaching Chief Justice Jo, appeared on Kim Eo-jun's YouTube broadcast yesterday, saying \"if this is dismissed, the Constitutional Court should close its doors too.\" This sounds like a warning that the Constitutional Court could be next if it doesn't suit the Democratic Party's interests. Isn't this kind of thinking itself unconstitutional?\n\nJudicial independence is not for any particular political party or political force. If a precedent is set where a judge's status is affected by immediate political interests, the same means could be deployed when administrations change. The Democratic Party must immediately halt its push to impeach the chief justice, which is both legally unsound and lacks public support.",
+        "perspective": "사법부 옹호, 민주당 비판",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립과 법치주의 수호를 명분으로 여당의 대법원장 탄핵 추진을 강경하게 비판하며, 권력 남용의 위험성을 경고하는 보수적 법치주의 입장을 견지하고 있음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Costly controls",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Korea’s fuel price cap strains public finances and undermines conservation incentives A government can make fuel look cheaper by shifting part of the bill out of sight. South Korea did so on March 13, capping the prices refiners could charge gas stations after the US-Iran war disrupted supplies. The measure cushioned households against an abrupt energy shock. Nine months later, the first bill has come into view: On Dec. 1, the government finalized compensation of 1.07 trillion won ($810 million) for 110 days of domestic sales through June 30, equivalent to roughly 9.7 billion won for each day covered. The relief was real. The Bank of Korea estimated that the cap reduced consumer price inflation by 0.6 percentage point. The Korea Development Institute estimated that the monthly rate of increase in petroleum product prices was about 12 percentage points lower on average between March and October. Yet cheaper pump prices also weakened incentives to conserve fuel. Gasoline sales volumes fell 1.5 percent year on year in Korea from April to September, compared with a 2.5 percent decline in the United States, where fuel prices were not capped. The price cap is also poorly targeted. Households that consume more fuel receive larger absolute benefits, including affluent motorists able to absorb higher prices. Direct aid to low-income commuters and small transport operators would put public money where it is needed while preserving incentives to economize. The first settlement exposed a dispute over what losses the state had promised to cover. The Ministry of Trade, Industry and Resources counted 13.18 trillion won in costs against 12.49 trillion won in sales revenue, then added a 379.7 billion won allowance for profit, based on the industry’s 2.79 percent average operating margin over the previous decade. The government’s calculation fell far short of the refiners’ own assessment. The five refiners, applying the Singapore benchmark for petroleum products and including potential export earnings, estimate losses at 3.6 trillion won, a gap of more than 2.5 trillion won. The refiners’ estimate should not automatically become the taxpayer’s liability. The government need not guarantee every profit the companies might have earned in overseas markets. Yet the government introduced the cap with a promise to compensate refiners and failed to specify the formula. It cannot now impose its preferred accounting method and dismiss the shortfall as a matter of corporate burden-sharing. The 2025 amendment to the Commercial Act, which extended directors’ duty of loyalty to shareholders, gives corporate boards reason to hesitate before waiving substantial claims without a defensible basis. Litigation could prolong a dispute that clearer rules might have prevented. The first settlement accounts for 25.4 percent of the 4.2 trillion won in contingency funds set aside for second- and third-quarter settlements. The ministry had also sought 1.45 trillion won in its 2027 budget request, mainly to cover fourth-quarter losses. Korea has seen the consequences of prolonged utility-rate freezes. They left state-run power and gas companies with heavy deficits, constrained investment and contributed to turmoil in bond markets. An emergency fuel measure should not become another mechanism for deferring costs or a precedent for freezing prices of other essentials. Although oil prices eased in November and traffic through the Strait of Hormuz recovered to more than 80 percent of prewar levels, the crisis has not ended. Attacks on shipping near the waterway remained frequent in recent days, pushing benchmark prices higher. A phased exit should be tied to clear benchmarks for global crude prices and supply conditions. Seoul should lift gasoline controls first and phase out diesel controls more gradually to protect freight operators. It should also publish transparent criteria for settling refiners’ claims and redirect aid to low-income households and small transport firms. A price cap can buy time by hiding part of the cost. It cannot make the bill disappear. Without a clear exit and credible rules for compensation, a temporary shield against an oil shock will leave a lasting charge on the public ledger. Chief judges condemn push to impeach Supreme Court chief justice Chief judges from courts across South Korea on Friday condemned the ruling Democratic Party of Korea's push to impeach Supreme Court Chief Justice Jo Hee-de, describing it as \"unjustified\" and an infr Ex-President Yoon gets reduced sentence of 23 years in appellate trial Trump again floats Kim meeting Rescene leads YouTube Korea’s biggest trends of 2026 Lee vows to seek joint taekwondo listing after North's UNESCO win Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Editorial] Don't legitimize NK nukes [Lee Byung-jong] Waiting for Korea's James Bond [Kim Seong-kon] What separates humans from animals? [Valerie Xu] Korea’s green shipping opportunity Real history behind ‘100 Days of Deception’ BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy Have a love lock at N Seoul Tower? They're about to be removed for good Still reeling from '100 Days of Deception'? Three period K-dramas to watch next Chief judges condemn push to impeach Supreme Court chief justice",
+      "pullQuote": "An emergency fuel measure should not become another mechanism for deferring costs or precedent for freezing prices.",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.koreaherald.com/article/10958466",
+      "gated": false,
+      "summary": [
+        "South Korea's fuel price cap cost 1.07 trillion won while reducing inflation by 0.6 percentage points.",
+        "The cap weakened conservation incentives and unfairly benefits wealthy drivers over low-income commuters.",
+        "A 2.5 trillion won dispute between government and refiners risks litigation and sets dangerous precedent for price controls."
+      ],
+      "tags": [
+        "#fuel-subsidies",
+        "#price-controls",
+        "#public-finance",
+        "#korea-economy"
+      ],
+      "stance": "Price caps provide temporary relief but create long-term fiscal damage; targeted aid and transparent rules are superior.",
+      "topic": null,
+      "titleTr": "비싼 규제",
+      "summaryTr": [
+        "한국의 유류세 인상 억제 정책은 1조 700억 원의 비용이 들었으며 인플레이션을 0.6%포인트 낮췄다.",
+        "이 정책은 에너지 절약 유인을 약화시켰으며 저소득 출퇴근자보다 부유층 운전자에게 불공정하게 이익을 준다.",
+        "정부와 정유사 간 2조 5천억 원 규모의 분쟁은 소송 위험을 초래하며 가격 통제에 대한 위험한 선례를 남긴다."
+      ],
+      "bodyTr": "한국의 휘발유 가격 상한제가 공공재정을 압박하고 에너지 절약 유인을 약화시키다\n\n정부는 청구서의 일부를 눈에 띄지 않게 처리함으로써 휘발유를 더 싸 보이게 할 수 있다. 한국은 3월 13일 미국-이란 전쟁으로 인한 공급 차질 이후 정유사가 주유소에 판매할 수 있는 가격을 상한제로 묶었다. 이 조치는 가계를 갑작스러운 에너지 충격으로부터 보호했다. 9개월이 지난 뒤 첫 번째 청구서가 나타났다. 12월 1일 정부는 6월 30일까지의 110일간 국내 판매에 대해 1조 7천억 원(8억 1천만 달러)의 보상을 확정했으며, 이는 대상 기간의 하루당 약 97억 원에 해당한다. 구제 조치의 효과는 실질적이었다. 한국은행은 상한제가 소비자 물가 상승률을 0.6 포인트 낮췄다고 추정했다. 한국개발연구원은 3월부터 10월 사이 석유제품 가격 월간 상승률이 평균적으로 약 12 포인트 낮았다고 추정했다. 그러나 더 싼 주유소 가격은 연료 절약 유인을 약화시켰다. 4월부터 9월까지 한국의 휘발유 판매량은 전년 동기 대비 1.5% 감소했으며, 휘발유 가격이 상한제로 묶이지 않은 미국에서는 2.5% 감소했다. 가격 상한제는 또한 대상 설정이 잘못되어 있다. 더 많은 연료를 소비하는 가계, 특히 높은 가격을 감당할 수 있는 여유 있는 운전자들이 더 큰 절대적 혜택을 받는다. 저소득 출퇴근자와 소규모 운송 사업자에 대한 직접 지원이 공공자금을 필요한 곳에 집중하면서 절약 유인을 유지할 것이다. 첫 번째 정산은 국가가 약속한 손실 보상 범위에 대한 갈등을 드러냈다. 산업통상자원부는 비용 13조 18억 원에 대해 판매 수익 12조 49억 원을 계산한 뒤, 지난 10년간의 업계 평균 영업 이익률 2.79%를 근거로 379억 7천만 원의 이윤 여유분을 추가했다. 정부의 계산은 정유사들의 평가와 크게 차이가 났다. 싱가포르 벤치마크를 적용하고 잠재적 수출 수익을 포함한 5개 정유사는 손실을 3조 6천억 원으로 추정했으며, 그 차이는 2조 5천억 원을 넘는다. 정유사들의 추정이 자동으로 납세자의 책임이 되어서는 안 된다. 정부가 해외 시장에서 기업들이 얻을 수 있는 모든 이윤을 보장할 필요는 없다. 그러나 정부는 상한제를 도입할 때 정유사에 대한 보상을 약속하면서 보상 공식을 명시하지 않았다. 이제 정부 선호 회계 방식을 강요하고 그 부족분을 기업의 부담 분담 문제로 무시할 수 없다. 2025년 상법 개정은 이사들의 주주에 대한 충실의무를 확대했으며, 이는 기업 이사회가 방어할 수 없는 근거 없이 상당한 청구권을 포기하기 전에 신중하게 생각하도록 한다. 소송이 더 명확한 규칙이 방지했을 수 있는 분쟁을 장기화시킬 수 있다. 첫 번째 정산은 2분기와 3분기 정산을 위해 마련한 4조 2천억 원의 예비비 중 25.4%를 차지한다. 산업부는 또한 4분기 손실 보전을 주로 담당할 2027년 예산에 1조 45억 원을 요청했다. 한국은 장기간의 공공요금 동결 결과를 경험했다. 그것은 공기업인 전력회사와 가스회사에 큰 적자를 남겼으며, 투자를 제약하고 채권 시장의 혼란에 기여했다. 긴급 휘발유 조치가 비용 선지연 메커니즘이나 다른 필수재의 가격 동결 선례가 되어서는 안 된다. 11월 유가가 완화되고 호르무즈 해협을 통한 해상 교통이 전쟁 이전 수준의 80% 이상으로 회복되었지만, 위기는 끝나지 않았다. 최근 수로 근처에서의 선박 공격이 여전히 빈번하여 벤치마크 가격을 상승시키고 있다. 단계적 해제는 글로벌 원유 가격과 공급 상황에 대한 명확한 기준에 연계되어야 한다. 서울은 먼저 휘발유 규제를 해제하고 화물 운송업자를 보호하기 위해 경유 규제를 더 단계적으로 폐지해야 한다. 또한 정유사의 청구권 정산에 대한 투명한 기준을 공개하고 저소득 가계와 소규모 운송 회사에 지원을 집중해야 한다. 가격 상한제는 비용의 일부를 숨김으로써 시간을 벌 수 있다. 그것이 청구서를 없애지는 못한다. 명확한 해제 계획과 신뢰할 수 있는 보상 규칙이 없으면, 유가 충격에 대한 임시 보호막은 공공 재정에 오래 지속되는 부담을 남길 것이다.",
+      "perspective": "expensive virtue-signaling",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial criticizes government price controls as economically inefficient and fiscally irresponsible, defends refiners' profit claims and property rights, and advocates for market-based solutions and deregulation rather than state intervention."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Costly controls",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Korea’s fuel price cap strains public finances and undermines conservation incentives A government can make fuel look cheaper by shifting part of the bill out of sight. South Korea did so on March 13, capping the prices refiners could charge gas stations after the US-Iran war disrupted supplies. The measure cushioned households against an abrupt energy shock. Nine months later, the first bill has come into view: On Dec. 1, the government finalized compensation of 1.07 trillion won ($810 million) for 110 days of domestic sales through June 30, equivalent to roughly 9.7 billion won for each day covered. The relief was real. The Bank of Korea estimated that the cap reduced consumer price inflation by 0.6 percentage point. The Korea Development Institute estimated that the monthly rate of increase in petroleum product prices was about 12 percentage points lower on average between March and October. Yet cheaper pump prices also weakened incentives to conserve fuel. Gasoline sales volumes fell 1.5 percent year on year in Korea from April to September, compared with a 2.5 percent decline in the United States, where fuel prices were not capped. The price cap is also poorly targeted. Households that consume more fuel receive larger absolute benefits, including affluent motorists able to absorb higher prices. Direct aid to low-income commuters and small transport operators would put public money where it is needed while preserving incentives to economize. The first settlement exposed a dispute over what losses the state had promised to cover. The Ministry of Trade, Industry and Resources counted 13.18 trillion won in costs against 12.49 trillion won in sales revenue, then added a 379.7 billion won allowance for profit, based on the industry’s 2.79 percent average operating margin over the previous decade. The government’s calculation fell far short of the refiners’ own assessment. The five refiners, applying the Singapore benchmark for petroleum products and including potential export earnings, estimate losses at 3.6 trillion won, a gap of more than 2.5 trillion won. The refiners’ estimate should not automatically become the taxpayer’s liability. The government need not guarantee every profit the companies might have earned in overseas markets. Yet the government introduced the cap with a promise to compensate refiners and failed to specify the formula. It cannot now impose its preferred accounting method and dismiss the shortfall as a matter of corporate burden-sharing. The 2025 amendment to the Commercial Act, which extended directors’ duty of loyalty to shareholders, gives corporate boards reason to hesitate before waiving substantial claims without a defensible basis. Litigation could prolong a dispute that clearer rules might have prevented. The first settlement accounts for 25.4 percent of the 4.2 trillion won in contingency funds set aside for second- and third-quarter settlements. The ministry had also sought 1.45 trillion won in its 2027 budget request, mainly to cover fourth-quarter losses. Korea has seen the consequences of prolonged utility-rate freezes. They left state-run power and gas companies with heavy deficits, constrained investment and contributed to turmoil in bond markets. An emergency fuel measure should not become another mechanism for deferring costs or a precedent for freezing prices of other essentials. Although oil prices eased in November and traffic through the Strait of Hormuz recovered to more than 80 percent of prewar levels, the crisis has not ended. Attacks on shipping near the waterway remained frequent in recent days, pushing benchmark prices higher. A phased exit should be tied to clear benchmarks for global crude prices and supply conditions. Seoul should lift gasoline controls first and phase out diesel controls more gradually to protect freight operators. It should also publish transparent criteria for settling refiners’ claims and redirect aid to low-income households and small transport firms. A price cap can buy time by hiding part of the cost. It cannot make the bill disappear. Without a clear exit and credible rules for compensation, a temporary shield against an oil shock will leave a lasting charge on the public ledger. Chief judges condemn push to impeach Supreme Court chief justice Chief judges from courts across South Korea on Friday condemned the ruling Democratic Party of Korea's push to impeach Supreme Court Chief Justice Jo Hee-de, describing it as \"unjustified\" and an infr Ex-President Yoon gets reduced sentence of 23 years in appellate trial Trump again floats Kim meeting Rescene leads YouTube Korea’s biggest trends of 2026 Lee vows to seek joint taekwondo listing after North's UNESCO win Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice True Crime Take a stroll through the darker side of Korea’s past Herald Interview A series of in-depth interviews. [Grace Kao] ‘Asian pop’ Grammy without K-pop’s big four [Editorial] Don't legitimize NK nukes [Lee Byung-jong] Waiting for Korea's James Bond [Kim Seong-kon] What separates humans from animals? [Valerie Xu] Korea’s green shipping opportunity Real history behind ‘100 Days of Deception’ BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy Have a love lock at N Seoul Tower? They're about to be removed for good Still reeling from '100 Days of Deception'? Three period K-dramas to watch next Chief judges condemn push to impeach Supreme Court chief justice",
+        "pullQuote": "An emergency fuel measure should not become another mechanism for deferring costs or precedent for freezing prices.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.koreaherald.com/article/10958466",
+        "gated": false,
+        "summary": [
+          "South Korea's fuel price cap cost 1.07 trillion won while reducing inflation by 0.6 percentage points.",
+          "The cap weakened conservation incentives and unfairly benefits wealthy drivers over low-income commuters.",
+          "A 2.5 trillion won dispute between government and refiners risks litigation and sets dangerous precedent for price controls."
+        ],
+        "tags": [
+          "#fuel-subsidies",
+          "#price-controls",
+          "#public-finance",
+          "#korea-economy"
+        ],
+        "stance": "Price caps provide temporary relief but create long-term fiscal damage; targeted aid and transparent rules are superior.",
+        "topic": null,
+        "titleTr": "비싼 규제",
+        "summaryTr": [
+          "한국의 유류세 인상 억제 정책은 1조 700억 원의 비용이 들었으며 인플레이션을 0.6%포인트 낮췄다.",
+          "이 정책은 에너지 절약 유인을 약화시켰으며 저소득 출퇴근자보다 부유층 운전자에게 불공정하게 이익을 준다.",
+          "정부와 정유사 간 2조 5천억 원 규모의 분쟁은 소송 위험을 초래하며 가격 통제에 대한 위험한 선례를 남긴다."
+        ],
+        "bodyTr": "한국의 휘발유 가격 상한제가 공공재정을 압박하고 에너지 절약 유인을 약화시키다\n\n정부는 청구서의 일부를 눈에 띄지 않게 처리함으로써 휘발유를 더 싸 보이게 할 수 있다. 한국은 3월 13일 미국-이란 전쟁으로 인한 공급 차질 이후 정유사가 주유소에 판매할 수 있는 가격을 상한제로 묶었다. 이 조치는 가계를 갑작스러운 에너지 충격으로부터 보호했다. 9개월이 지난 뒤 첫 번째 청구서가 나타났다. 12월 1일 정부는 6월 30일까지의 110일간 국내 판매에 대해 1조 7천억 원(8억 1천만 달러)의 보상을 확정했으며, 이는 대상 기간의 하루당 약 97억 원에 해당한다. 구제 조치의 효과는 실질적이었다. 한국은행은 상한제가 소비자 물가 상승률을 0.6 포인트 낮췄다고 추정했다. 한국개발연구원은 3월부터 10월 사이 석유제품 가격 월간 상승률이 평균적으로 약 12 포인트 낮았다고 추정했다. 그러나 더 싼 주유소 가격은 연료 절약 유인을 약화시켰다. 4월부터 9월까지 한국의 휘발유 판매량은 전년 동기 대비 1.5% 감소했으며, 휘발유 가격이 상한제로 묶이지 않은 미국에서는 2.5% 감소했다. 가격 상한제는 또한 대상 설정이 잘못되어 있다. 더 많은 연료를 소비하는 가계, 특히 높은 가격을 감당할 수 있는 여유 있는 운전자들이 더 큰 절대적 혜택을 받는다. 저소득 출퇴근자와 소규모 운송 사업자에 대한 직접 지원이 공공자금을 필요한 곳에 집중하면서 절약 유인을 유지할 것이다. 첫 번째 정산은 국가가 약속한 손실 보상 범위에 대한 갈등을 드러냈다. 산업통상자원부는 비용 13조 18억 원에 대해 판매 수익 12조 49억 원을 계산한 뒤, 지난 10년간의 업계 평균 영업 이익률 2.79%를 근거로 379억 7천만 원의 이윤 여유분을 추가했다. 정부의 계산은 정유사들의 평가와 크게 차이가 났다. 싱가포르 벤치마크를 적용하고 잠재적 수출 수익을 포함한 5개 정유사는 손실을 3조 6천억 원으로 추정했으며, 그 차이는 2조 5천억 원을 넘는다. 정유사들의 추정이 자동으로 납세자의 책임이 되어서는 안 된다. 정부가 해외 시장에서 기업들이 얻을 수 있는 모든 이윤을 보장할 필요는 없다. 그러나 정부는 상한제를 도입할 때 정유사에 대한 보상을 약속하면서 보상 공식을 명시하지 않았다. 이제 정부 선호 회계 방식을 강요하고 그 부족분을 기업의 부담 분담 문제로 무시할 수 없다. 2025년 상법 개정은 이사들의 주주에 대한 충실의무를 확대했으며, 이는 기업 이사회가 방어할 수 없는 근거 없이 상당한 청구권을 포기하기 전에 신중하게 생각하도록 한다. 소송이 더 명확한 규칙이 방지했을 수 있는 분쟁을 장기화시킬 수 있다. 첫 번째 정산은 2분기와 3분기 정산을 위해 마련한 4조 2천억 원의 예비비 중 25.4%를 차지한다. 산업부는 또한 4분기 손실 보전을 주로 담당할 2027년 예산에 1조 45억 원을 요청했다. 한국은 장기간의 공공요금 동결 결과를 경험했다. 그것은 공기업인 전력회사와 가스회사에 큰 적자를 남겼으며, 투자를 제약하고 채권 시장의 혼란에 기여했다. 긴급 휘발유 조치가 비용 선지연 메커니즘이나 다른 필수재의 가격 동결 선례가 되어서는 안 된다. 11월 유가가 완화되고 호르무즈 해협을 통한 해상 교통이 전쟁 이전 수준의 80% 이상으로 회복되었지만, 위기는 끝나지 않았다. 최근 수로 근처에서의 선박 공격이 여전히 빈번하여 벤치마크 가격을 상승시키고 있다. 단계적 해제는 글로벌 원유 가격과 공급 상황에 대한 명확한 기준에 연계되어야 한다. 서울은 먼저 휘발유 규제를 해제하고 화물 운송업자를 보호하기 위해 경유 규제를 더 단계적으로 폐지해야 한다. 또한 정유사의 청구권 정산에 대한 투명한 기준을 공개하고 저소득 가계와 소규모 운송 회사에 지원을 집중해야 한다. 가격 상한제는 비용의 일부를 숨김으로써 시간을 벌 수 있다. 그것이 청구서를 없애지는 못한다. 명확한 해제 계획과 신뢰할 수 있는 보상 규칙이 없으면, 유가 충격에 대한 임시 보호막은 공공 재정에 오래 지속되는 부담을 남길 것이다.",
+        "perspective": "expensive virtue-signaling",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial criticizes government price controls as economically inefficient and fiscally irresponsible, defends refiners' profit claims and property rights, and advocates for market-based solutions and deregulation rather than state intervention."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 김건희 ‘국정농단’ 징역 9년 확정, 다신 이런 일 없어야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "윤석열 전 대통령의 부인 김건희씨가 지난 3일 ‘매관매직’ 사건으로 대법원에서 징역 5년이 확정됐다. 앞서 도이치모터스 주가조작과 통일교 금품수수 사건에서 확정된 징역 4년을 합치면 모두 징역 9년이다. 전직 대통령 배우자가 형사사건에서 실형을 확정받은 것",
+      "pullQuote": "윤석열 전 대통령의 부인 김건희씨가 지난 3일 '매관매직' 사건으로 대법원에서 징역 5년이 확정됐다.",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290612.html",
+      "gated": false,
+      "summary": [
+        "김건희씨 형사사건 징역 9년 확정.",
+        "매관매직·주가조작·금품수수 등 3건 합산.",
+        "전직 대통령 배우자 실형 확정은 이례적."
+      ],
+      "tags": [
+        "#김건희",
+        "#국정농단",
+        "#징역확정",
+        "#매관매직"
+      ],
+      "stance": "법치주의 원칙 준수하며 이러한 사건의 재발 방지를 강조",
+      "topic": null,
+      "titleTr": "Editorial: Kim Keon-hee's State Interference Conviction Upheld at 9 Years, This Must Never Happen Again",
+      "summaryTr": [
+        "Kim Keon-hee's criminal case confirmed with 9-year prison sentence.",
+        "Combined total of 3 charges including bribery, stock price manipulation, and acceptance of bribes.",
+        "Confirmed prison sentence for former president's spouse is unprecedented."
+      ],
+      "bodyTr": "Kim Geon-hee, the wife of former President Yoon Suk-yeol, had her sentence of five years in prison confirmed by the Supreme Court on the 3rd in connection with the \"selling public offices for private gain\" case. Combined with the four-year sentence that was finalized in the Deutsche Motors stock manipulation and Unification Church bribery cases, the total comes to nine years in prison. This marks the first time a spouse of a former president has had a prison sentence confirmed in a criminal case.",
+      "perspective": "역사적 현실인정",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "전직 대통령 배우자의 실형 확정을 강조하며 법치주의와 재발 방지를 강조함으로써 보수 진영 인물에 대한 사법 처벌을 긍정적으로 평가하는 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 김건희 ‘국정농단’ 징역 9년 확정, 다신 이런 일 없어야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "윤석열 전 대통령의 부인 김건희씨가 지난 3일 ‘매관매직’ 사건으로 대법원에서 징역 5년이 확정됐다. 앞서 도이치모터스 주가조작과 통일교 금품수수 사건에서 확정된 징역 4년을 합치면 모두 징역 9년이다. 전직 대통령 배우자가 형사사건에서 실형을 확정받은 것",
+        "pullQuote": "윤석열 전 대통령의 부인 김건희씨가 지난 3일 '매관매직' 사건으로 대법원에서 징역 5년이 확정됐다.",
+        "date": "2026-12-04",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290612.html",
+        "gated": false,
+        "summary": [
+          "김건희씨 형사사건 징역 9년 확정.",
+          "매관매직·주가조작·금품수수 등 3건 합산.",
+          "전직 대통령 배우자 실형 확정은 이례적."
+        ],
+        "tags": [
+          "#김건희",
+          "#국정농단",
+          "#징역확정",
+          "#매관매직"
+        ],
+        "stance": "법치주의 원칙 준수하며 이러한 사건의 재발 방지를 강조",
+        "topic": null,
+        "titleTr": "Editorial: Kim Keon-hee's State Interference Conviction Upheld at 9 Years, This Must Never Happen Again",
+        "summaryTr": [
+          "Kim Keon-hee's criminal case confirmed with 9-year prison sentence.",
+          "Combined total of 3 charges including bribery, stock price manipulation, and acceptance of bribes.",
+          "Confirmed prison sentence for former president's spouse is unprecedented."
+        ],
+        "bodyTr": "Kim Geon-hee, the wife of former President Yoon Suk-yeol, had her sentence of five years in prison confirmed by the Supreme Court on the 3rd in connection with the \"selling public offices for private gain\" case. Combined with the four-year sentence that was finalized in the Deutsche Motors stock manipulation and Unification Church bribery cases, the total comes to nine years in prison. This marks the first time a spouse of a former president has had a prison sentence confirmed in a criminal case.",
+        "perspective": "역사적 현실인정",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "전직 대통령 배우자의 실형 확정을 강조하며 법치주의와 재발 방지를 강조함으로써 보수 진영 인물에 대한 사법 처벌을 긍정적으로 평가하는 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "작동만 한다면 그래도 민주주의 [노원명 에세이]",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "지난주 북한 김정은이 중국을 국빈 방문했다. 할아버지 김일성에 이어 44년 만이었다. 김정은이 조부와 크게 다른 것은 풍채다. 44년 전 덩샤오핑과 손을 맞잡은 김일성은 사진으로 보기에도 위풍당당하다. 김정은은 김일성의 핵 유업은 계승하면서도 풍채만은 그의 아버지를 닮아 ‘똥자루’ 느낌이다. 시진핑은 김정은을 중국 권력의 비원(祕苑)에 해당하는 중난하이로",
+      "pullQuote": "김정은이 조부와 크게 다른 것은 풍채다.",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12226986",
+      "gated": false,
+      "summary": [
+        "김정은이 44년 만에 중국을 국빈 방문했다.",
+        "김일성과 달리 김정은은 체격이 작고 뚱뚱한 외모다.",
+        "시진핑은 김정은을 중국 권력의 중심부로 초대했다."
+      ],
+      "tags": [
+        "#북한",
+        "#중국외교",
+        "#김정은",
+        "#국빈방문"
+      ],
+      "stance": "외형보다 실질적 국가 운영 능력이 중요하다는 메시지",
+      "topic": null,
+      "titleTr": "If It Works, That's Still Democracy [Noh Won-myung Essay]",
+      "summaryTr": [
+        "Kim Jong Un made a state visit to China for the first time in 44 years.",
+        "Unlike Kim Il Sung, Kim Jong Un has a small frame and a portly appearance.",
+        "Xi Jinping invited Kim Jong Un to the center of China's power structure."
+      ],
+      "bodyTr": "North Korean leader Kim Jong-un made a state visit to China last week, marking the first such trip in 44 years since his grandfather Kim Il-sung. What sets Kim Jong-un apart from his grandfather is his appearance. When Kim Il-sung shook hands with Deng Xiaoping 44 years ago, he looked dignified even in photographs. While Kim Jong-un has inherited his grandfather's nuclear legacy, his physique resembles his father's, giving him a somewhat bloated appearance. Xi Jinping received Kim Jong-un at Zhongnanhai, the equivalent of China's inner sanctum of power.",
+      "perspective": "체제 비교 반성",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "북한 지도자의 외형을 비판하면서도 '실질적 국가 운영 능력이 중요'라는 중립적 메시지를 전달하며, 진보/보수 진영의 명확한 정책 주장이나 비판 없이 현실 관찰에 초점을 맞추고 있음"
+      }
+    },
+    "editorials": [
+      {
+        "title": "작동만 한다면 그래도 민주주의 [노원명 에세이]",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "지난주 북한 김정은이 중국을 국빈 방문했다. 할아버지 김일성에 이어 44년 만이었다. 김정은이 조부와 크게 다른 것은 풍채다. 44년 전 덩샤오핑과 손을 맞잡은 김일성은 사진으로 보기에도 위풍당당하다. 김정은은 김일성의 핵 유업은 계승하면서도 풍채만은 그의 아버지를 닮아 ‘똥자루’ 느낌이다. 시진핑은 김정은을 중국 권력의 비원(祕苑)에 해당하는 중난하이로",
+        "pullQuote": "김정은이 조부와 크게 다른 것은 풍채다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12226986",
+        "gated": false,
+        "summary": [
+          "김정은이 44년 만에 중국을 국빈 방문했다.",
+          "김일성과 달리 김정은은 체격이 작고 뚱뚱한 외모다.",
+          "시진핑은 김정은을 중국 권력의 중심부로 초대했다."
+        ],
+        "tags": [
+          "#북한",
+          "#중국외교",
+          "#김정은",
+          "#국빈방문"
+        ],
+        "stance": "외형보다 실질적 국가 운영 능력이 중요하다는 메시지",
+        "topic": null,
+        "titleTr": "If It Works, That's Still Democracy [Noh Won-myung Essay]",
+        "summaryTr": [
+          "Kim Jong Un made a state visit to China for the first time in 44 years.",
+          "Unlike Kim Il Sung, Kim Jong Un has a small frame and a portly appearance.",
+          "Xi Jinping invited Kim Jong Un to the center of China's power structure."
+        ],
+        "bodyTr": "North Korean leader Kim Jong-un made a state visit to China last week, marking the first such trip in 44 years since his grandfather Kim Il-sung. What sets Kim Jong-un apart from his grandfather is his appearance. When Kim Il-sung shook hands with Deng Xiaoping 44 years ago, he looked dignified even in photographs. While Kim Jong-un has inherited his grandfather's nuclear legacy, his physique resembles his father's, giving him a somewhat bloated appearance. Xi Jinping received Kim Jong-un at Zhongnanhai, the equivalent of China's inner sanctum of power.",
+        "perspective": "체제 비교 반성",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "북한 지도자의 외형을 비판하면서도 '실질적 국가 운영 능력이 중요'라는 중립적 메시지를 전달하며, 진보/보수 진영의 명확한 정책 주장이나 비판 없이 현실 관찰에 초점을 맞추고 있음"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다, 오피니언",
+      "pullQuote": "자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다",
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.hankyung.com/article/2026120382811",
+      "gated": false,
+      "summary": [
+        "자산과 소득 양극화가 최악 수준에 도달했다.",
+        "정부의 재정확장 정책이 빈부격차 해소에 한계를 드러냈다.",
+        "단순 '돈 풀기'만으로는 구조적 불평등을 개선할 수 없다."
+      ],
+      "tags": [
+        "#양극화",
+        "#재정정책",
+        "#불평등",
+        "#소득분배"
+      ],
+      "stance": "양극화 해결을 위해서는 단순 통화완화 정책을 넘어 구조적 개혁이 필요하다",
+      "topic": null,
+      "titleTr": "Editorial: Widening wealth and income gap at worst as limits of loose fiscal policy become clear",
+      "summaryTr": [
+        "Asset and income polarization has reached its worst level.",
+        "The government's fiscal expansion policy has shown limitations in bridging the wealth gap.",
+        "Simply 'pumping money' cannot improve structural inequality."
+      ],
+      "bodyTr": "",
+      "perspective": "돈풀기의 한계 직시",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "양극화를 '구조적 불평등'으로 프레이밍하고 단순 통화완화를 비판하며 구조적 개혁을 요구하는 진보적 논조"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다, 오피니언",
+        "pullQuote": "자산·소득 양극화 최악…'돈 풀기' 재정확장 한계 드러났다",
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.hankyung.com/article/2026120382811",
+        "gated": false,
+        "summary": [
+          "자산과 소득 양극화가 최악 수준에 도달했다.",
+          "정부의 재정확장 정책이 빈부격차 해소에 한계를 드러냈다.",
+          "단순 '돈 풀기'만으로는 구조적 불평등을 개선할 수 없다."
+        ],
+        "tags": [
+          "#양극화",
+          "#재정정책",
+          "#불평등",
+          "#소득분배"
+        ],
+        "stance": "양극화 해결을 위해서는 단순 통화완화 정책을 넘어 구조적 개혁이 필요하다",
+        "topic": null,
+        "titleTr": "Editorial: Widening wealth and income gap at worst as limits of loose fiscal policy become clear",
+        "summaryTr": [
+          "Asset and income polarization has reached its worst level.",
+          "The government's fiscal expansion policy has shown limitations in bridging the wealth gap.",
+          "Simply 'pumping money' cannot improve structural inequality."
+        ],
+        "bodyTr": "",
+        "perspective": "돈풀기의 한계 직시",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "양극화를 '구조적 불평등'으로 프레이밍하고 단순 통화완화를 비판하며 구조적 개혁을 요구하는 진보적 논조"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
