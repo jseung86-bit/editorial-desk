@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Kim Jong-un and Xi Jinping bring bling to Beijing fling",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "As rumors of friction in the Pyongyang-Moscow relationship were swirling ahead of North Korean leader Kim Jong-un’s recent trip to China, I was rem...",
+      "pullQuote": "Unable to extract—body text incomplete in provided material.",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261206/ed-kim-jong-un-and-xi-jinping-bring-bling-to-beijing-fling",
+      "gated": false,
+      "summary": [
+        "Kim Jong-un visited Beijing, signaling renewed China-North Korea ties.",
+        "The trip suggests potential shift away from Pyongyang's Moscow alignment.",
+        "Xi Jinping and Kim displayed diplomatic pageantry amid regional tensions."
+      ],
+      "tags": [
+        "#north-korea",
+        "#china",
+        "#diplomacy",
+        "#geopolitics"
+      ],
+      "stance": "China reasserts influence over North Korea as Moscow-Pyongyang relations strain.",
+      "topic": null,
+      "titleTr": "김정은·시진핑, 베이징 정상회담에 화려함 더하다",
+      "summaryTr": [
+        "김정은이 베이징을 방문해 중국-북한 관계 재개의 신호를 보냈다.",
+        "이번 방문은 평양이 모스크바와의 관계에서 벗어날 가능성을 시사한다.",
+        "시진핑과 김정은은 지역 긴장 속에서 외교적 의례를 선보였다."
+      ],
+      "bodyTr": "I'd be happy to help translate this editorial, but the text appears to be incomplete. It cuts off mid-sentence with \"I was rem...\" \n\nCould you please provide the complete editorial text? Once you do, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure as requested.",
+      "perspective": "Glitter obscures substance",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Frames great-power competition (China-Russia-North Korea dynamics) through diplomatic lens emphasizing dialogue and shifting alignments rather than security threat or containment strategy, with implicit skepticism of rigid blocs."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Kim Jong-un and Xi Jinping bring bling to Beijing fling",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "As rumors of friction in the Pyongyang-Moscow relationship were swirling ahead of North Korean leader Kim Jong-un’s recent trip to China, I was rem...",
+        "pullQuote": "Unable to extract—body text incomplete in provided material.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261206/ed-kim-jong-un-and-xi-jinping-bring-bling-to-beijing-fling",
+        "gated": false,
+        "summary": [
+          "Kim Jong-un visited Beijing, signaling renewed China-North Korea ties.",
+          "The trip suggests potential shift away from Pyongyang's Moscow alignment.",
+          "Xi Jinping and Kim displayed diplomatic pageantry amid regional tensions."
+        ],
+        "tags": [
+          "#north-korea",
+          "#china",
+          "#diplomacy",
+          "#geopolitics"
+        ],
+        "stance": "China reasserts influence over North Korea as Moscow-Pyongyang relations strain.",
+        "topic": null,
+        "titleTr": "김정은·시진핑, 베이징 정상회담에 화려함 더하다",
+        "summaryTr": [
+          "김정은이 베이징을 방문해 중국-북한 관계 재개의 신호를 보냈다.",
+          "이번 방문은 평양이 모스크바와의 관계에서 벗어날 가능성을 시사한다.",
+          "시진핑과 김정은은 지역 긴장 속에서 외교적 의례를 선보였다."
+        ],
+        "bodyTr": "I'd be happy to help translate this editorial, but the text appears to be incomplete. It cuts off mid-sentence with \"I was rem...\" \n\nCould you please provide the complete editorial text? Once you do, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure as requested.",
+        "perspective": "Glitter obscures substance",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Frames great-power competition (China-Russia-North Korea dynamics) through diplomatic lens emphasizing dialogue and shifting alignments rather than security threat or containment strategy, with implicit skepticism of rigid blocs."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "일괄 정년연장, 공기업·대기업만 혜택 보는 것 아닌가",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 민주당 정년연장특위가 정년 65세 법안을 냈으나 민주당은 당정의 공식 입장이 아니라고 했습니다. ② 정년연장은 은퇴자 소득공백을 줄일 수 있으나 청년 일자리 대책이 부족하면 세대 갈등이 커질 수 있습니다. ③ 기업 규모를 가리지 않는 일괄 연장은 공기업과 대기업에 혜택이 쏠릴 수 있으니 중소기업 지원과 단계적 시행이 필요합니다.",
+      "summary": [
+        "민주당 정년 65세 법안, 당 공식입장 아님을 재확인했다.",
+        "정년연장은 고령층 소득공백 해결이나 청년실업 악화 우려된다.",
+        "일괄연장 시 대기업만 이득, 중소기업 지원과 단계적 시행 필수다."
+      ],
+      "pullQuote": "일괄 정년연장은 공기업과 대기업에 혜택이 쏠릴 수 있으니 중소기업 지원과 단계적 시행이 필요합니다.",
+      "date": "2026-12-07",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120615550002074",
+      "gated": false,
+      "tags": [
+        "#정년연장",
+        "#일자리정책",
+        "#세대갈등",
+        "#중소기업"
+      ],
+      "stance": "정년연장은 세대 간 형평성과 기업 규모별 영향을 고려한 차등 정책으로 추진해야 한다.",
+      "topic": null,
+      "titleTr": "Across-the-Board Retirement Age Extension: Will Only Large Corporations and State Firms Benefit?",
+      "summaryTr": [
+        "The Democratic Party reconfirmed that the mandatory retirement age bill of 65 is not the party's official position.",
+        "Extending the retirement age raises concerns about resolving income gaps for the elderly while potentially worsening youth unemployment.",
+        "If implemented across the board, only large corporations would benefit; support for small and medium-sized enterprises and phased implementation are essential."
+      ],
+      "bodyTr": "The Democratic Party's Special Committee on Mandatory Retirement Age submitted a bill raising the retirement age to 65, but the party stated this is not an official party-government position. While extending the retirement age could reduce income gaps for retirees, generational conflict may intensify if measures to address youth employment remain insufficient. A blanket extension regardless of company size could disproportionately benefit public institutions and large corporations, making it necessary to support small and medium-sized enterprises and implement the policy in phases.",
+      "perspective": "대기업 편애 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대기업·공기업에 혜택이 쏠린다고 비판하고 중소기업 지원을 강조하며, 세대 갈등과 청년 일자리 악화를 구조적 문제로 제기하는 진보적 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "일괄 정년연장, 공기업·대기업만 혜택 보는 것 아닌가",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 민주당 정년연장특위가 정년 65세 법안을 냈으나 민주당은 당정의 공식 입장이 아니라고 했습니다. ② 정년연장은 은퇴자 소득공백을 줄일 수 있으나 청년 일자리 대책이 부족하면 세대 갈등이 커질 수 있습니다. ③ 기업 규모를 가리지 않는 일괄 연장은 공기업과 대기업에 혜택이 쏠릴 수 있으니 중소기업 지원과 단계적 시행이 필요합니다.",
+        "summary": [
+          "민주당 정년 65세 법안, 당 공식입장 아님을 재확인했다.",
+          "정년연장은 고령층 소득공백 해결이나 청년실업 악화 우려된다.",
+          "일괄연장 시 대기업만 이득, 중소기업 지원과 단계적 시행 필수다."
+        ],
+        "pullQuote": "일괄 정년연장은 공기업과 대기업에 혜택이 쏠릴 수 있으니 중소기업 지원과 단계적 시행이 필요합니다.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120615550002074",
+        "gated": false,
+        "tags": [
+          "#정년연장",
+          "#일자리정책",
+          "#세대갈등",
+          "#중소기업"
+        ],
+        "stance": "정년연장은 세대 간 형평성과 기업 규모별 영향을 고려한 차등 정책으로 추진해야 한다.",
+        "topic": null,
+        "titleTr": "Across-the-Board Retirement Age Extension: Will Only Large Corporations and State Firms Benefit?",
+        "summaryTr": [
+          "The Democratic Party reconfirmed that the mandatory retirement age bill of 65 is not the party's official position.",
+          "Extending the retirement age raises concerns about resolving income gaps for the elderly while potentially worsening youth unemployment.",
+          "If implemented across the board, only large corporations would benefit; support for small and medium-sized enterprises and phased implementation are essential."
+        ],
+        "bodyTr": "The Democratic Party's Special Committee on Mandatory Retirement Age submitted a bill raising the retirement age to 65, but the party stated this is not an official party-government position. While extending the retirement age could reduce income gaps for retirees, generational conflict may intensify if measures to address youth employment remain insufficient. A blanket extension regardless of company size could disproportionately benefit public institutions and large corporations, making it necessary to support small and medium-sized enterprises and implement the policy in phases.",
+        "perspective": "대기업 편애 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대기업·공기업에 혜택이 쏠린다고 비판하고 중소기업 지원을 강조하며, 세대 갈등과 청년 일자리 악화를 구조적 문제로 제기하는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① AI 모델 시험 과정에서 기존 암호체계의 취약점이 드러나자 비트코인 등 가상자산 가격이 급락했습니다. ② RSA와 타원곡선 암호는 양자컴퓨터 이후에나 깨질 것으로 여겨졌으나 AI 발전으로 해독 시기가 앞당겨질 수 있다고 지적했습니다. ③ 금융과 행정 등 온라인 업무 전반의 위험이 커졌으므로 정부가 양자내성암호 투자와 법제화를 서둘러야 합니다.",
+        "summary": [
+          "AI 모델 시험에서 기존 암호체계 취약점 드러나 가상자산 급락.",
+          "RSA·타원곡선 암호 해독 시기가 양자컴퓨터 이전으로 앞당겨질 수 있다.",
+          "정부가 양자내성암호 투자와 법제화를 긴급 추진해야 한다."
+        ],
+        "pullQuote": "RSA와 타원곡선 암호는 양자컴퓨터 이후에나 깨질 것으로 여겨졌으나 AI 발전으로 해독 시기가 앞당겨질 수 있다.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120614490003683",
+        "gated": false,
+        "tags": [
+          "#암호화폐",
+          "#양자컴퓨터",
+          "#사이버보안",
+          "#정부정책"
+        ],
+        "stance": "AI 발전으로 촉발된 암호화폐 위기에 대응하기 위해 정부의 양자내성암호 투자와 법제화가 시급하다.",
+        "topic": null,
+        "titleTr": "Bitcoin Battered by Crypto Shock... New 'Lock' System Needs Rush Implementation",
+        "summaryTr": [
+          "AI model testing reveals vulnerabilities in existing cryptographic systems, triggering cryptocurrency plunge.",
+          "The timeline for decrypting RSA and elliptic curve cryptography could be accelerated ahead of quantum computers.",
+          "The government must urgently advance investment in quantum-resistant cryptography and legislative frameworks."
+        ],
+        "bodyTr": "Virtual asset prices including Bitcoin plummeted as vulnerabilities in existing encryption systems came to light during AI model testing. RSA and elliptic curve cryptography were believed to be unbreakable until after the advent of quantum computers, but experts have pointed out that advances in AI could accelerate the timeline for decryption. With risks mounting across all online operations in finance and administration, the government must urgently accelerate investment in post-quantum cryptography and push forward with legislation to protect these systems.",
+        "perspective": "정부 개입 재촉하는 중",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "기술 위기에 대한 정부 역할 강화를 주장하나 좌우 이념적 대립점이 없고, 시장 비판도 방어도 없으며 순수 기술·정책 차원의 중립적 논의"
+        }
+      },
+      {
+        "title": "외신까지 번진 한준호 후보자의 ‘인종 비하’ 논란",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 한준호 행정안전부 장관 후보자의 2011년 싱가포르 인종 비하 발언이 외신 보도로 국제 논란이 커졌습니다. ② 정부가 싱가포르와 협력을 강화하는 상황이라서 후보자 발언이 양국 우호 분위기를 해칠 수 있습니다. ③ 행안부는 외국인 지원과 사회통합을 맡는 부처이므로 국회 청문회와 청와대가 검증 과정을 분명히 밝혀야 합니다.",
+        "summary": [
+          "한준호 장관 후보자의 2011년 싱가포르 인종 비하 발언이 외신으로 확산됐다.",
+          "정부의 싱가포르 협력 강화 시점에 양국 우호 관계에 금이 갈 우려가 있다.",
+          "행안부는 외국인·사회통합 담당 부처인만큼 국회·청와대의 엄격한 검증이 필수다."
+        ],
+        "pullQuote": "행안부는 외국인 지원과 사회통합을 맡는 부처이므로 국회 청문회와 청와대가 검증 과정을 분명히 밝혀야 합니다.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120614080005597",
+        "gated": false,
+        "tags": [
+          "#인종비하논란",
+          "#한준호장관후보",
+          "#외교분쟁",
+          "#청문회"
+        ],
+        "stance": "국제 신뢰와 부처의 책무성을 고려하여 후보자 적격성에 대한 투명한 검증이 필요하다.",
+        "topic": null,
+        "titleTr": "Racial slur controversy of candidate Han Joon-ho spreads to foreign media",
+        "summaryTr": [
+          "Discriminatory remarks made by ministerial nominee Han Joon-ho about Singapore's racial issues in 2011 have spread to international media.",
+          "There are concerns that the bilateral friendship between the two countries could be strained at a time when the government is strengthening cooperation with Singapore.",
+          "Given that the Ministry of Interior and Safety handles foreign residents and social integration, rigorous vetting by the National Assembly and the presidential office is essential."
+        ],
+        "bodyTr": "Controversy has grown internationally over a 2011 racial slur made by Han Jun-ho, the nominee for Interior and Safety Minister, following reports by foreign media outlets. Since the government is currently strengthening cooperation with Singapore, the nominee's remarks risk damaging the friendly atmosphere between the two nations. As the Interior and Safety Ministry oversees foreign resident support and social integration, the National Assembly hearing and the Presidential Office must clearly clarify their vetting process.",
+        "perspective": "외교적 화염 진화 중",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "논란의 사실성과 국가 이익(외교 관계, 부처 책임성)을 모두 균형있게 제시하며 진보/보수 진영의 특정 입장을 대변하지 않고 투명한 검증을 중립적으로 촉구함"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] OECD “인플레” 경고하는데 또 추경 짜 현금 뿌리겠다니",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "OECD가 한국의 확장 재정에 인플레이션 우려를 제기하며 축소를 권고했으나, 정치권이 추가경정예산을 추진하고 있습니다. 기사는 경기 과열기에 현금을 살포할 경우 물가와 금리 상승으로 이어져 서민 경제와 미래 세대에 부담을 줄 수 있다고 경고하며 재정 운용의 신중함을 촉구하고 있습니다.",
+      "pullQuote": "경기 과열기에 현금을 살포할 경우 물가와 금리 상승으로 이어져 서민 경제와 미래 세대에 부담을 준다.",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/07/3P6ILJTBHZCTTH6JRQ5ISX3MNM/",
+      "gated": false,
+      "summary": [
+        "OECD가 한국 확장재정에 인플레이션 경고하며 축소 권고했다.",
+        "정치권은 추경으로 현금 살포 계획 중이다.",
+        "경기 과열기 현금 살포는 물가·금리 상승으로 서민 부담을 키운다."
+      ],
+      "tags": [
+        "#인플레이션",
+        "#재정정책",
+        "#추가경정예산",
+        "#물가"
+      ],
+      "stance": "OECD 경고를 무시한 추경 추진은 무책임하며 재정 운용의 신중함이 필수다.",
+      "topic": null,
+      "titleTr": "Editorial: OECD Warns of Inflation, Yet Government Plans Extra Budget and Cash Handouts",
+      "summaryTr": [
+        "The OECD warned of inflation risks in South Korea's expansionary fiscal policy and recommended scaling back.",
+        "Political circles are planning to distribute cash through supplementary budgets.",
+        "Cash handouts during economic overheating increase the burden on ordinary citizens through rising prices and interest rates."
+      ],
+      "bodyTr": "The OECD has raised concerns about inflation stemming from Korea's expansionary fiscal policy and recommended its reduction, yet the political arena is pushing forward with supplementary budgets. The article warns that distributing cash during an overheated economy could lead to rising prices and interest rates, burdening ordinary households and future generations. It urges prudence in fiscal management.",
+      "perspective": "경고 무시하는 정치꾼들",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "재정 확장과 현금 살포 정책을 인플레이션과 서민 부담으로 비판하며 시장 원리와 재정 규율을 강조하는 보수적 경제관을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] OECD “인플레” 경고하는데 또 추경 짜 현금 뿌리겠다니",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "OECD가 한국의 확장 재정에 인플레이션 우려를 제기하며 축소를 권고했으나, 정치권이 추가경정예산을 추진하고 있습니다. 기사는 경기 과열기에 현금을 살포할 경우 물가와 금리 상승으로 이어져 서민 경제와 미래 세대에 부담을 줄 수 있다고 경고하며 재정 운용의 신중함을 촉구하고 있습니다.",
+        "pullQuote": "경기 과열기에 현금을 살포할 경우 물가와 금리 상승으로 이어져 서민 경제와 미래 세대에 부담을 준다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/07/3P6ILJTBHZCTTH6JRQ5ISX3MNM/",
+        "gated": false,
+        "summary": [
+          "OECD가 한국 확장재정에 인플레이션 경고하며 축소 권고했다.",
+          "정치권은 추경으로 현금 살포 계획 중이다.",
+          "경기 과열기 현금 살포는 물가·금리 상승으로 서민 부담을 키운다."
+        ],
+        "tags": [
+          "#인플레이션",
+          "#재정정책",
+          "#추가경정예산",
+          "#물가"
+        ],
+        "stance": "OECD 경고를 무시한 추경 추진은 무책임하며 재정 운용의 신중함이 필수다.",
+        "topic": null,
+        "titleTr": "Editorial: OECD Warns of Inflation, Yet Government Plans Extra Budget and Cash Handouts",
+        "summaryTr": [
+          "The OECD warned of inflation risks in South Korea's expansionary fiscal policy and recommended scaling back.",
+          "Political circles are planning to distribute cash through supplementary budgets.",
+          "Cash handouts during economic overheating increase the burden on ordinary citizens through rising prices and interest rates."
+        ],
+        "bodyTr": "The OECD has raised concerns about inflation stemming from Korea's expansionary fiscal policy and recommended its reduction, yet the political arena is pushing forward with supplementary budgets. The article warns that distributing cash during an overheated economy could lead to rising prices and interest rates, burdening ordinary households and future generations. It urges prudence in fiscal management.",
+        "perspective": "경고 무시하는 정치꾼들",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "재정 확장과 현금 살포 정책을 인플레이션과 서민 부담으로 비판하며 시장 원리와 재정 규율을 강조하는 보수적 경제관을 드러냄"
+        }
+      },
+      {
+        "title": "[사설] ‘명·청 전쟁’ 재발, 국민 삶과 관계없는 그들만의 싸움",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "민주당 정청래 의원이 김민석 대표의 리더십을 비판하며 당내 갈등이 심화됨. 당권 장악을 위한 계파 간 파벌 싸움이 지속되는 가운데, 민생을 외면한 극단적 노선 경쟁이 이어지면서 민주당의 지지율이 하락하고 있다는 비판적 시각을 다룸.",
+        "pullQuote": "당권 장악을 위한 계파 간 파벌 싸움이 지속되는 가운데, 민생을 외면한 극단적 노선 경쟁이 이어지고 있다",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/07/GWYMOI5I3VG5HC2FJTBLK3MRC4/",
+        "gated": false,
+        "summary": [
+          "민주당 정청래 의원이 김민석 대표 리더십 비판으로 당내 갈등 심화",
+          "계파 간 파벌 싸움으로 민생 외면한 극단적 노선 경쟁 계속",
+          "국민과 무관한 당권 싸움으로 민주당 지지율 하락 중"
+        ],
+        "tags": [
+          "#민주당",
+          "#당내갈등",
+          "#민생외면",
+          "#지지율하락"
+        ],
+        "stance": "정당의 내부 싸움이 국민의 삶과 단절되어서는 안 되며, 민생 중심의 정치로 돌아가야 한다는 비판",
+        "topic": null,
+        "titleTr": "[Editorial] Ming-Qing War Redux: A Squabble Between Elites Divorced From People's Lives",
+        "summaryTr": [
+          "Democratic Party Rep. Jung Chung-rae intensifies internal conflict by criticizing floor leader Kim Min-seok's leadership",
+          "Factional infighting continues with extreme ideological competition that ignores people's livelihoods",
+          "Democratic Party support ratings decline amid power struggle unrelated to public concerns"
+        ],
+        "bodyTr": "Democratic Party Rep. Jung Cheon-rae's criticism of Floor Leader Kim Min-seok's leadership has intensified factional tensions within the party. As power struggles between factions continue in competition for party control, the Democratic Party faces criticism for pursuing increasingly extreme political stances while neglecting people's livelihoods, resulting in declining approval ratings.",
+        "perspective": "한심한 권력싸움 외면",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "사설이 민주당의 내부 갈등을 비판하면서도 특정 정치 진영을 옹호하지 않고, 모든 정당이 '민생 중심의 정치'로 돌아가야 한다는 초정파적 입장을 유지하고 있음"
+        }
+      },
+      {
+        "title": "[사설] 내란 특수본 찾아간 이 대통령, 수사 지침 하달인가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이재명 대통령의 내란 특별수사본부 방문과 수사 지침 하달 논란을 다룸. 대통령의 수사 관여가 수사기관의 중립성을 훼손하고 정치적 의도를 가진 하명 수사로 변질될 수 있다는 비판적 시각을 상세히 설명함.",
+        "pullQuote": "대통령의 수사 관여가 수사기관의 중립성을 훼손하고 정치적 의도를 가진 하명 수사로 변질될 수 있다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/07/YK6FUEKS6NDIJJIL3NOR7OQF3M/",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 내란 특수본을 직접 방문해 수사 지침 하달 논란이 일고 있다.",
+          "대통령의 수사 관여는 수사기관 중립성을 훼손할 수 있다는 비판이 제기됐다.",
+          "정치적 의도의 하명 수사로 변질될 우려가 커지고 있다."
+        ],
+        "tags": [
+          "#대통령",
+          "#수사중립성",
+          "#내란특수본",
+          "#검찰개혁"
+        ],
+        "stance": "대통령은 수사기관과 거리를 두고 중립성을 존중해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Did President Lee Visit Special Sedition Unit to Issue Investigation Directives?",
+        "summaryTr": [
+          "President Lee Jae-myung's direct visit to the special investigation team on insurrection charges has sparked controversy over issuing investigation guidelines.",
+          "Critics have raised concerns that the president's involvement in the investigation could compromise the neutrality of investigative agencies.",
+          "Concerns are growing that the investigation could be distorted into one driven by political intentions and directives."
+        ],
+        "bodyTr": "I appreciate your interest, but I notice you've provided what appears to be a summary or description of editorial content rather than the actual editorial body text itself. The text you've shared describes the topic of an editorial about President Lee Jae-myung's visit to a special investigation headquarters and controversy over investigation guidelines, but it doesn't contain the actual editorial prose to translate.\n\nTo provide an accurate translation of natural, journalistic English, I would need the actual editorial text itself — the paragraphs containing the arguments, analysis, and commentary about this issue.\n\nCould you please provide the actual Korean editorial text that needs to be translated?",
+        "perspective": "검찰 중립성 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령의 검찰 개입과 수사기관 중립성 훼손을 비판하며 검찰 견제 입장을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 종합 30면 2026.12.07 00:02 2026.12.07 00:02 2026.12.06 19:56 한준호 행정안전부 장관 후보자가 인사청문회 준비 사무실이 마련된 서울 종로구 빌딩으로 출근하고 있다. 연합뉴스 행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원을 둘러싸고 학력 및 경력 불일치 논란이 커지고 있다. 한 후보자가 국회에 제출한 인사청문요청안에는 연세대 학사와 가톨릭대 석사 이력만 기재돼 있었다. 그러나 한 후보자는 전문대인 원광보건대를 졸업하고 1997년 연세대 원주캠퍼스에 편입한 뒤 서울캠퍼스에서 복수 전공을 했는데, 그는 그동안의 각종 인터뷰나 자기소개 자료 등에서 원광보건대 졸업 사실과 원주캠퍼스 편입학 사실을 감추려 했다는 의심이 강하게 든다. 어려운 밑바닥 생활을 거쳐 노력 끝에 성공한 사람이란 서사를 정치적 자산으로 삼는 한 후보자가 실제로는 자신의 모교를 떳떳하게 생각하지 않고 있다는 건 자기모순적 행위라고 하지 않을 수 없다. 또한 공적 책무를 직업으로 삼는 정치인의 최우선 덕목인 정직성에도 심각한 흠결 요인이다. 한 후보자 측은 최종 학력만 제출하면 되는 줄 알아 발생한 착오라고 해명했다. 그는 과거 국회의원 선거 등에서도 규정에 따라 밝혔어야 할 고교 졸업 이후의 학력 사항 내역을 정확하게 밝히지 않았었다. 왜 그랬는지는 한 후보자가 알겠지만, 이런 태도는 전문기술인력을 목표로 학업에 정진하고 있는 재학생과 출신 인사들에게 악영향을 미칠 우려가 있다. 과거 이력과 관련한 의문은 학력에만 그치지 않고, 고교 졸업과 군 복무 이후 노숙을 하고 신문 보급소 배달 등을 했다는 등 성공 서사의 주요 부분도 사실 여부를 의심받고 있다. 거짓말을 통한 경력 세탁 의혹과는 별개로 과거 인터뷰에서 특정 동남아 국적의 사람들을 향해 ‘세상에서 가장 더러운 인종들’이라고 표현해 비판받고 있다는 보도가 나오는 등 한 후보자의 과거 행적에 관한 논란이 꼬리에 꼬리를 물고 있다. 한 후보자는 2022년 대선 당시 이재명 대통령의 수행실장을 지낸 민주당 내 대표적 ‘친명계’ 의원이다. 행정안전부 장관은 중앙과 지방 정부 조직을 관리하고 재난·안전 업무를 총괄할 뿐만 아니라 양대 수사기관인 경찰청과 중대범죄수사청을 관할하는 요직이다. 이런 자리에 관련 국회 상임위원회에서 활동한 적도 없어 직무 경험이 전무한 인사를 임명하는 것은 재고할 필요가 있다. 더욱이 도덕성과 정직성마저 도마 위에 올랐다면 과연 장관 적임자라 할 수 있나 의문이다.",
+      "pullQuote": "어려운 밑바닥 생활을 거쳐 노력 끝에 성공한 사람이란 서사를 정치적 자산으로 삼으면서 실제로는 자신의 모교를 떳떳하게 생각하지 않는다는 건 자기모순적 행위다.",
+      "date": "2026-12-07",
+      "sourceUrl": "https://www.joongang.co.kr/article/25485116",
+      "gated": false,
+      "summary": [
+        "한준호 행안부 장관 후보자, 학력·경력 불일치 의혹으로 도마 위에 올랐다.",
+        "원광보건대 졸업과 연세대 원주캠퍼스 편입 사실을 의도적으로 감춘 정황.",
+        "도덕성·정직성 결여로 중요 직책 적임자 여부에 심각한 의문 제기."
+      ],
+      "tags": [
+        "#학력위조",
+        "#정치인도덕성",
+        "#인사청문회",
+        "#행안부장관"
+      ],
+      "stance": "공직자의 최우선 덕목인 정직성이 훼손된 인물을 행안부 장관 같은 요직에 임명해서는 안 된다.",
+      "topic": null,
+      "titleTr": "[Editorial] Endless Allegations of Candidate Han Jun-ho's Falsehoods...Questions Over His Fitness for Public Office",
+      "summaryTr": [
+        "Han Jun-ho, nominee for interior minister, comes under scrutiny over allegations of inconsistencies in his educational and career background.",
+        "Evidence suggests he deliberately concealed his graduation from Wonkwang Health Science University and his transfer to Yonsei University's Wonju campus.",
+        "Questions have been raised about his fitness for the high-ranking position due to concerns over lack of morality and integrity."
+      ],
+      "bodyTr": "Controversy over educational background and career discrepancies is mounting around Han Jun-ho, a Democratic Party lawmaker nominated for the position of Minister of Interior and Safety. In the personnel hearing request Han submitted to the National Assembly, only his bachelor's degree from Yonsei University and master's degree from The Catholic University of Korea were listed. However, Han graduated from Wonkwang Health Science University, a junior college, transferred to Yonsei University's Wonju campus in 1997, and completed a double major at the Seoul campus. There are strong suspicions that he has attempted to conceal both his junior college graduation and his transfer from the Wonju campus in various interviews and self-introduction materials. It is a self-contradictory act that Han, who has made a political asset out of a narrative of success through hardship and effort, apparently does not hold his alma mater in high regard. Moreover, it represents a serious flaw in honesty, the paramount virtue required of politicians whose profession demands public accountability. Han's camp has explained the discrepancy as an error stemming from a misunderstanding that only final educational attainment needed to be submitted. In past National Assembly elections, he also failed to accurately disclose educational records following high school graduation that should have been revealed according to regulations. Only Han knows why, but such conduct raises concerns about negative effects on current students and alumni of junior colleges who are pursuing studies to become skilled technical professionals. Questions regarding his past history are not limited to his educational background. Major aspects of his success narrative, such as homelessness following military service and working in newspaper distribution, are themselves facing questions about their veracity. Separate from suspicions of career embellishment through falsehoods, reports have emerged that he faced criticism in past interviews for describing people of a certain Southeast Asian nationality as \"the dirtiest race in the world,\" with controversies regarding Han's past conduct mounting one after another. Han is a representative \"pro-Lee\" lawmaker within the Democratic Party who served as chief of staff to President Lee Jae-myung during the 2022 presidential election. The position of Minister of Interior and Safety is a key post that not only manages central and local government organizations and oversees disaster and safety affairs, but also supervises the police agency and the Serious Crimes Investigation Office, the two major investigative bodies. Appointing someone with no work experience in this area who has never served on the relevant standing committee of the National Assembly warrants reconsideration. Even more questionably, if morality and honesty are now in question, can he truly be deemed qualified for such a ministerial position?",
+      "perspective": "거짓말에 진절머리",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "민주당 인사를 도덕성과 정직성 문제로 비판하며 거짓말 의혹과 비자격을 강조하되, 보수 진영의 전형적 비판(노조·규제·증세 반대)이 아닌 공직자 윤리와 적격성 기준에 집중한 중도적 비판"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 종합 30면 2026.12.07 00:02 2026.12.07 00:02 2026.12.06 19:56 한준호 행정안전부 장관 후보자가 인사청문회 준비 사무실이 마련된 서울 종로구 빌딩으로 출근하고 있다. 연합뉴스 행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원을 둘러싸고 학력 및 경력 불일치 논란이 커지고 있다. 한 후보자가 국회에 제출한 인사청문요청안에는 연세대 학사와 가톨릭대 석사 이력만 기재돼 있었다. 그러나 한 후보자는 전문대인 원광보건대를 졸업하고 1997년 연세대 원주캠퍼스에 편입한 뒤 서울캠퍼스에서 복수 전공을 했는데, 그는 그동안의 각종 인터뷰나 자기소개 자료 등에서 원광보건대 졸업 사실과 원주캠퍼스 편입학 사실을 감추려 했다는 의심이 강하게 든다. 어려운 밑바닥 생활을 거쳐 노력 끝에 성공한 사람이란 서사를 정치적 자산으로 삼는 한 후보자가 실제로는 자신의 모교를 떳떳하게 생각하지 않고 있다는 건 자기모순적 행위라고 하지 않을 수 없다. 또한 공적 책무를 직업으로 삼는 정치인의 최우선 덕목인 정직성에도 심각한 흠결 요인이다. 한 후보자 측은 최종 학력만 제출하면 되는 줄 알아 발생한 착오라고 해명했다. 그는 과거 국회의원 선거 등에서도 규정에 따라 밝혔어야 할 고교 졸업 이후의 학력 사항 내역을 정확하게 밝히지 않았었다. 왜 그랬는지는 한 후보자가 알겠지만, 이런 태도는 전문기술인력을 목표로 학업에 정진하고 있는 재학생과 출신 인사들에게 악영향을 미칠 우려가 있다. 과거 이력과 관련한 의문은 학력에만 그치지 않고, 고교 졸업과 군 복무 이후 노숙을 하고 신문 보급소 배달 등을 했다는 등 성공 서사의 주요 부분도 사실 여부를 의심받고 있다. 거짓말을 통한 경력 세탁 의혹과는 별개로 과거 인터뷰에서 특정 동남아 국적의 사람들을 향해 ‘세상에서 가장 더러운 인종들’이라고 표현해 비판받고 있다는 보도가 나오는 등 한 후보자의 과거 행적에 관한 논란이 꼬리에 꼬리를 물고 있다. 한 후보자는 2022년 대선 당시 이재명 대통령의 수행실장을 지낸 민주당 내 대표적 ‘친명계’ 의원이다. 행정안전부 장관은 중앙과 지방 정부 조직을 관리하고 재난·안전 업무를 총괄할 뿐만 아니라 양대 수사기관인 경찰청과 중대범죄수사청을 관할하는 요직이다. 이런 자리에 관련 국회 상임위원회에서 활동한 적도 없어 직무 경험이 전무한 인사를 임명하는 것은 재고할 필요가 있다. 더욱이 도덕성과 정직성마저 도마 위에 올랐다면 과연 장관 적임자라 할 수 있나 의문이다.",
+        "pullQuote": "어려운 밑바닥 생활을 거쳐 노력 끝에 성공한 사람이란 서사를 정치적 자산으로 삼으면서 실제로는 자신의 모교를 떳떳하게 생각하지 않는다는 건 자기모순적 행위다.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.joongang.co.kr/article/25485116",
+        "gated": false,
+        "summary": [
+          "한준호 행안부 장관 후보자, 학력·경력 불일치 의혹으로 도마 위에 올랐다.",
+          "원광보건대 졸업과 연세대 원주캠퍼스 편입 사실을 의도적으로 감춘 정황.",
+          "도덕성·정직성 결여로 중요 직책 적임자 여부에 심각한 의문 제기."
+        ],
+        "tags": [
+          "#학력위조",
+          "#정치인도덕성",
+          "#인사청문회",
+          "#행안부장관"
+        ],
+        "stance": "공직자의 최우선 덕목인 정직성이 훼손된 인물을 행안부 장관 같은 요직에 임명해서는 안 된다.",
+        "topic": null,
+        "titleTr": "[Editorial] Endless Allegations of Candidate Han Jun-ho's Falsehoods...Questions Over His Fitness for Public Office",
+        "summaryTr": [
+          "Han Jun-ho, nominee for interior minister, comes under scrutiny over allegations of inconsistencies in his educational and career background.",
+          "Evidence suggests he deliberately concealed his graduation from Wonkwang Health Science University and his transfer to Yonsei University's Wonju campus.",
+          "Questions have been raised about his fitness for the high-ranking position due to concerns over lack of morality and integrity."
+        ],
+        "bodyTr": "Controversy over educational background and career discrepancies is mounting around Han Jun-ho, a Democratic Party lawmaker nominated for the position of Minister of Interior and Safety. In the personnel hearing request Han submitted to the National Assembly, only his bachelor's degree from Yonsei University and master's degree from The Catholic University of Korea were listed. However, Han graduated from Wonkwang Health Science University, a junior college, transferred to Yonsei University's Wonju campus in 1997, and completed a double major at the Seoul campus. There are strong suspicions that he has attempted to conceal both his junior college graduation and his transfer from the Wonju campus in various interviews and self-introduction materials. It is a self-contradictory act that Han, who has made a political asset out of a narrative of success through hardship and effort, apparently does not hold his alma mater in high regard. Moreover, it represents a serious flaw in honesty, the paramount virtue required of politicians whose profession demands public accountability. Han's camp has explained the discrepancy as an error stemming from a misunderstanding that only final educational attainment needed to be submitted. In past National Assembly elections, he also failed to accurately disclose educational records following high school graduation that should have been revealed according to regulations. Only Han knows why, but such conduct raises concerns about negative effects on current students and alumni of junior colleges who are pursuing studies to become skilled technical professionals. Questions regarding his past history are not limited to his educational background. Major aspects of his success narrative, such as homelessness following military service and working in newspaper distribution, are themselves facing questions about their veracity. Separate from suspicions of career embellishment through falsehoods, reports have emerged that he faced criticism in past interviews for describing people of a certain Southeast Asian nationality as \"the dirtiest race in the world,\" with controversies regarding Han's past conduct mounting one after another. Han is a representative \"pro-Lee\" lawmaker within the Democratic Party who served as chief of staff to President Lee Jae-myung during the 2022 presidential election. The position of Minister of Interior and Safety is a key post that not only manages central and local government organizations and oversees disaster and safety affairs, but also supervises the police agency and the Serious Crimes Investigation Office, the two major investigative bodies. Appointing someone with no work experience in this area who has never served on the relevant standing committee of the National Assembly warrants reconsideration. Even more questionably, if morality and honesty are now in question, can he truly be deemed qualified for such a ministerial position?",
+        "perspective": "거짓말에 진절머리",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "민주당 인사를 도덕성과 정직성 문제로 비판하며 거짓말 의혹과 비자격을 강조하되, 보수 진영의 전형적 비판(노조·규제·증세 반대)이 아닌 공직자 윤리와 적격성 기준에 집중한 중도적 비판"
+        }
+      },
+      {
+        "title": "[사설] 선거사범들만 웃게 만든 검사 보완수사권 폐지",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 종합 30면 2026.12.07 00:02 2026.12.06 16:51 2026.12.06 10:32 지난 7월 30일 국민의힘 정점식 원내대표가 국회 로텐더홀에서 열린 민주당 보완수사권 폐지 강행 처리 규탄대회에서 발언하고 있다. [중앙포토] 6·3 지방선거 관련 선거범죄의 공소시효 6개월이 3일 만료되면서 현행 선거 수사의 문제점이 확연하게 드러났다. 이번에 입건된 선거사범은 6729명으로, 2022년 지방선거 입건 건수(3790명)보다 70% 이상 늘었다. 그러나 실제 재판에 넘겨진 경우는 1947명으로, 기소율(입건된 피의자 중 기소된 사람 비율)은 2022년 지방선거(38.2%)보다 9.3%포인트 떨어진 28.9%에 그쳤다. 당선자 기소율은 2022년 40.5%(입건 331명 중 134명)에서 27.7%(498명 중 138명)까지 떨어졌다. 광역단체장 중 우상호 강원지사, 이원택 전북지사, 신용한 충북지사 등 민주당 소속 3명이 기소됐고, 기초단체장 43명과 교육감 3명이 재판에 넘겨졌다. 현직 국회의원 4명도 기소됐다. 선거법 위반 혐의가 있는 경우는 크게 늘었는데, 재판 회부는 오히려 대폭 줄어들었다는 것이 선거가 깨끗했다는 의미는 아닐 것이다. 오히려 수사가 부실했거나 당국이 수사를 종결짓지 못한 탓으로 봐야 한다. 결과적으로 선거사범들만 웃게 만든 것이다. 이런 상황은 일찌감치 예고된 일이기도 하다. 검찰청 폐지와 함께 형사소송법 개정으로 검사의 보완수사권이 폐지되면서 선거범죄 수사를 경찰이 전담하게 됐기 때문이다. 선거 사건은 공소시효가 6개월로 짧은 데다 사건 당사자 간 말 맞추기와 증거인멸이 많아 혐의 입증이 어렵다. 그래서 검경이 단기간에 수사력을 총동원하는 것이 선거 수사의 기본이었다. 그러나 형소법 개정으로 검사가 경찰에 보완수사 요구만 할 수 있게 되면서 증거 확보와 기소에 시간이 훨씬 더 걸리고 사건 처리가 느려진 것이다. 특히 공소시효 만료가 임박해 송치된 사건 중 상당수는 보완수사 요구와 이행 과정에서 공소시효가 끝나기도 했다. 이처럼 선거 수사에 구조적 문제점이 드러났으니 이제라도 형소법을 재개정해 공소청 검사에게 보완수사권이라도 다시 부여하는 것이 합당하다. 공직선거법의 선거범죄 공소시효를 현행 6개월에서 대폭 늘리는 방안도 함께 검토해야 한다. 이대로는 불법으로 선거를 치른 선거사범과 정치인에게 합법적인 면죄부를 주는 것과 다르지 않다. 선거사범들이 법체계를 비웃으며 민주주의의 근간인 선거제도를 타락시키게 놔둘 수는 없다.",
+        "pullQuote": "선거사범들이 법체계를 비웃으며 민주주의의 근간인 선거제도를 타락시키게 놔둘 수는 없다.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.joongang.co.kr/article/25485114",
+        "gated": false,
+        "summary": [
+          "6·3 지방선거 선거범죄 입건은 70% 증가했으나 기소율은 28.9%로 급락했다.",
+          "검사 보완수사권 폐지로 경찰 단독 수사가 공소시효 만료 전 사건 처리를 못 했다.",
+          "선거사범에게 면죄부를 주는 꼴이므로 형소법 재개정과 공소시효 연장이 필요하다."
+        ],
+        "tags": [
+          "#선거수사",
+          "#검사보완수사권",
+          "#선거사범",
+          "#민주주의"
+        ],
+        "stance": "검사 보완수사권 폐지는 선거 수사 체계를 약화시켰으므로 재개정으로 공백을 메워야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Abolishing Prosecutors' Supplementary Investigation Rights Only Makes Election Violators Smile",
+        "summaryTr": [
+          "Election law violations filed during the June 3 local elections surged 70 percent, yet prosecution rates plummeted to 28.9 percent.",
+          "Following the abolition of prosecutors' supplementary investigation authority, police-led solo investigations failed to process cases before the statute of limitations expired.",
+          "This amounts to giving election offenders a free pass, necessitating a revision of the Criminal Procedure Act and an extension of the statute of limitations."
+        ],
+        "bodyTr": "The statute of limitations on electoral crimes related to the June 3 local elections expired just three days ago, with a six-month window, and it has starkly revealed the problems inherent in the current election investigation system. This cycle saw 6,729 election law violators brought in for questioning, a more than 70 percent increase from the 3,790 cases in the 2022 local elections. However, only 1,947 cases were referred to trial, resulting in an indictment rate of 28.9 percent among those questioned, down 9.3 percentage points from the 38.2 percent rate in the 2022 local elections. The indictment rate for elected officials plummeted from 40.5 percent in 2022, when 134 of 331 questioned were indicted, to 27.7 percent, with 138 of 498 indicted. Among provincial governors, three members of the Democratic Party were indicted: Woo Sang-ho of Gangwon, Lee Won-taek of North Jeolla, and Shin Yong-han of North Chungcheong. Additionally, 43 municipal government heads and three education superintendents were referred to trial, as were four sitting members of the National Assembly. The sharp increase in cases with allegations of electoral law violations, coupled with a dramatic decrease in trial referrals, does not suggest cleaner elections. Rather, it points to inadequate investigations or authorities failing to complete their inquiries. Ultimately, it has only emboldened election law violators. This situation was predictable from the outset. With the abolition of the Prosecutors General Office and the revision of the Criminal Procedure Act stripping prosecutors of supplementary investigative authority, the police assumed sole responsibility for election crime investigations. Election cases carry a short statute of limitations of six months and are inherently difficult to prove given witnesses coordinating their stories and evidence destruction. Consequently, coordinated investigative efforts between prosecutors and police were essential to election investigations. However, the revision to the Criminal Procedure Act left prosecutors able only to request supplementary investigations from police, significantly lengthening the time required to secure evidence and indict, thus slowing case processing. In particular, many cases referred near the statute of limitations expiration saw their time limits expire during the supplementary investigation request and execution process. Given these structural problems now evident in election investigations, it is reasonable to amend the Criminal Procedure Act once more to restore supplementary investigative authority to prosecutors at the Public Prosecutors Office. Simultaneously, consideration should be given to substantially extending the statute of limitations for electoral crimes in the Public Official Election Act from the current six months. Otherwise, we effectively grant legal amnesty to election law violators and politicians who conduct illegal campaigns, which is unacceptable. We cannot allow election violators to mock the legal system and corrupt the electoral process, which forms the foundation of democracy.",
+        "perspective": "범죄자 천국 우려",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "검사 보완수사권 폐지를 비판하며 검찰 권한 강화와 법치주의 엄격한 집행을 옹호하는 보수적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Bench under siege",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Escalating clashes over judicial authority threaten public trust and legal stability Democracy depends on institutions that can withstand the displeasure of those they constrain. South Korea is testing that principle with the ruling Democratic Party of Korea’s campaign to impeach Supreme Court Chief Justice Jo Hee-de, threatening to turn judicial independence into a political bargaining chip. Opposition within the judiciary is broad. On Friday, all 46 chief judges at a nationwide meeting rejected politically motivated attempts to undermine judicial independence. The move came after 91 of 110 delegates at the National Judges’ Conference held on Nov. 30 also opposed the political drive. The International Association of Judges, representing nearly 100 national judicial associations, urged the government to halt the proceedings in a statement released Dec. 2. The Democratic Party adopted impeachment as party policy on Nov. 20, a day after the Supreme Court partially overturned an appellate ruling against former Prime Minister Han Duck-soo and sent the case back for retrial. It also cited Jo’s handling of court proceedings and the judiciary’s response to the Dec. 3, 2024, martial law crisis. The step follows earlier disputes over the Supreme Court’s May 2025 decision in President Lee Jae Myung’s election law case and a confrontation over a Supreme Court appointment last year. Do the cited grounds meet the standard for Jo’s removal, or is impeachment becoming a way to discipline a court whose decisions have angered the governing camp? A legislature can hold the judiciary accountable. Impeachment, however, requires a serious violation of law or the Constitution to warrant removal. Disagreement with judicial reasoning, however consequential politically, cannot meet that test. Recasting disputes over rulings or appointments as misconduct could make the threshold dependent on the parliamentary majority’s mood. The consequences would begin before the Constitutional Court rules. Passage of the motion in the National Assembly would immediately suspend Jo. An acting chief justice would take over, raising questions about their authority to recommend Supreme Court nominees. Major decisions and appointments could be delayed amid uncertainty over the acting chief’s powers. The broader damage would be substantial. Judges handling politically sensitive cases could start weighing parliamentary reactions to unwelcome rulings. Even a failed impeachment could teach them that judicial independence carries institutional costs. Litigants would pay through delays as courts are distracted by constitutional conflict. Pressure on the Constitutional Court compounds the problem. A ruling party lawmaker has suggested that the court should close if it rejects the motion. The threat undermines the 1987 Constitution’s vision of an independent court serving as a check on government power. The IAJ has warned that a new Criminal Act provision punishing an intentional misapplication of law could expose judges to retaliation for unpopular decisions. The episode has drawn international scrutiny. The political calculation may be less secure than the Democratic Party assumes. A national survey found that 44 percent opposed Jo’s impeachment, against 34 percent who supported it. The impeachment campaign may satisfy party hard-liners, but many voters appear unconvinced that a dispute over judicial conduct should become a test of political loyalty. Judges should not treat every criticism as an attack on their authority. Judicial independence protects the public’s right to a fair hearing; it does not exempt judges from explaining controversial decisions or addressing concerns about consistency and transparency. Courts must show they take public concerns seriously. The ruling party should abandon an impeachment drive whose timing invites suspicion of political retaliation. Lawmakers have more pressing work on legislation affecting daily life. Disputes with the judiciary should be resolved through constitutional procedures. The judiciary, for its part, must demonstrate that its independence serves the law rather than institutional self-interest. Its authority rests on judges applying the law faithfully, even when their rulings anger those in power. The Blue House is home again South Korea's presidency has come full circle. President Lee Jae Myung and first lady Kim Hye Kyung moved into the official presidential residence at Cheong Wa Dae on Sunday afternoon. Racist remarks on Singapore: What’s at stake for Han’s nomination? Korea to offer free AI subscriptions to university students from March Accolades are piling up for 'Possible Love.' Is an Oscar possible? Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Kim Seong-kon] What separates humans from animals? [Editorial] A tale of two economies LG Energy Solution shuts down global IT systems after cyberattack Real history behind ‘100 Days of Deception’ BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy The Blue House is home again Racist remarks on Singapore: What’s at stake for Han’s nomination?",
+      "pullQuote": "Recasting disputes over rulings as misconduct could make the threshold dependent on the parliamentary majority's mood.",
+      "date": "2026-12-07",
+      "sourceUrl": "https://www.koreaherald.com/article/10960515",
+      "gated": false,
+      "summary": [
+        "South Korea's ruling party impeaches Supreme Court Chief Justice Jo Hee-de, risking judicial independence for political gain.",
+        "Judges nationwide and international bodies oppose the move, arguing it sets a dangerous precedent for discipline through disagreement.",
+        "Public opinion splits 44-34 against impeachment, suggesting voters reject using courts as political tools."
+      ],
+      "tags": [
+        "#judicial-independence",
+        "#south-korea-politics",
+        "#impeachment",
+        "#constitutional-crisis"
+      ],
+      "stance": "Impeachment over judicial disagreement threatens constitutional governance; the ruling party should abandon this politically motivated campaign.",
+      "topic": null,
+      "titleTr": "벤치 포위 상태",
+      "summaryTr": [
+        "한국의 여당이 대법원장 조희대를 탄핵하면서 사법부 독립을 정치적 이득을 위해 위험에 빠뜨리고 있다.",
+        "전국 판사들과 국제기구들이 이 조치에 반대하며, 의견 불일치를 통한 징계가 위험한 선례를 만든다고 주장하고 있다.",
+        "여론은 탄핵에 반대 44% 대 찬성 34%로 나뉘어, 유권자들이 법원을 정치적 도구로 사용하는 것을 거부하고 있음을 시사한다."
+      ],
+      "bodyTr": "사법부 권한을 둘러싼 갈등 심화, 국민 신뢰와 법치주의 위협\n\n민주주의는 자신을 견제하는 세력의 불만을 견딜 수 있는 제도에 달려 있다. 대한민국은 현재 민주당의 조희대 대법원장 탄핵 추진 캠페인으로 이 원칙을 시험 중이며, 이는 사법부 독립성을 정치적 흥정의 대상으로 전락시킬 위험을 안고 있다. 사법부 내 반발은 광범위하다. 지난 금요일 전국 판사대회에 참석한 46명의 판사장 전원이 사법부 독립성을 훼손하려는 정치적 시도를 거부했다. 이는 11월 30일 열린 전국판사회의에 참석한 110명의 대의원 중 91명이 이 정치적 움직임에 반대한 데 이어진 조치다. 거의 100개국의 사법부 단체를 대표하는 국제판사협회도 12월 2일 발표한 성명에서 정부에 절차를 중단할 것을 촉구했다. 민주당은 11월 20일 탄핵을 당론으로 채택했는데, 이는 대법원이 한덕수 전 국무총리에 대한 항소심 판결을 부분적으로 뒤집고 사건을 재심으로 돌린 하루 뒤였다. 또한 조 원장의 법정 절차 운영과 2024년 12월 3일 계엄 위기에 대한 사법부의 대응을 이유로 들었다. 이 같은 움직임은 대통령 이재명의 선거법 사건에 대한 2025년 5월 대법원 판결과 지난해 대법관 임명을 둘러싼 갈등에 앞서간 것이다.\n\n제시된 사유들이 조 원장 파면의 기준에 부합하는가, 아니면 탄핵이 집권진영을 불쾌하게 한 판결을 내린 법원을 징계하는 수단이 되고 있는가? 입법부는 사법부에 책임을 물을 수 있다. 그러나 탄핵은 파면을 정당화하기 위해 법률 또는 헌법의 심각한 위반을 필요로 한다. 판시 이유에 대한 불동의는, 정치적으로 얼마나 중대한 결과를 초래하든, 그 기준을 충족할 수 없다. 판결이나 인선을 둘러싼 분쟁을 비위로 재구성한다면 탄핵의 기준이 국회 다수파의 기분에 따라 달라질 수 있게 된다. 그 결과는 헌법재판소의 판단 전부터 나타나기 시작할 것이다. 국회에서 탄핵소추안이 가결되면 조 원장은 즉시 직무정지된다. 대리 대법원장이 직무를 맡게 되면서 대법관 추천권의 권한에 대한 의문이 제기된다. 주요 판결과 인선이 대리 대법원장의 권한 불확실성 속에서 지연될 수 있다. 더 광범위한 피해는 상당할 것이다. 정치적으로 민감한 사건을 담당하는 판사들은 불리한 판결에 대한 국회의 반응을 계산하기 시작할 수 있다. 탄핵이 부결되더라도 사법부 독립성이 제도적 비용을 초래한다는 교훈을 줄 수 있다. 소송 당사자들은 헌법적 갈등으로 주의가 산만해진 법원으로 인한 지연의 대가를 치르게 된다. 헌법재판소에 대한 압력이 문제를 더욱 악화시킨다. 여당 국회의원이 헌재가 탄핵소추안을 기각하면 문을 닫아야 한다고 제안했다. 이 같은 위협은 1987년 헌법이 국가권력에 대한 견제 역할을 하는 독립적 법원의 비전을 훼손한다. 국제판사협회는 의도적인 법령 오용을 처벌하는 새로운 형법 조항이 판사들을 인기 없는 판결에 대한 보복에 노출시킬 수 있다고 경고했다. 이 사안은 국제적 관심을 받고 있다. 민주당이 가정하는 정치적 계산이 생각만큼 확실하지 않을 수 있다. 여론조사에 따르면 조 원장 탄핵을 반대하는 비율이 44%인 반면 찬성하는 비율은 34%에 불과했다. 탄핵 캠페인은 당 강경파를 만족시킬 수 있지만, 많은 유권자들은 사법부 비위 분쟁이 정치적 충성의 시금석이 되어야 한다는 주장에 확신하지 않는 것으로 보인다.\n\n판사들은 모든 비판을 자신의 권위에 대한 공격으로 취급해서는 안 된다. 사법부 독립성은 국민의 공정한 재판받을 권리를 보호하며, 판사들이 논쟁적인 판결을 설명하거나 일관성과 투명성에 대한 우려를 해소하는 것으로부터 면제되지 않는다. 법원은 국민의 우려를 진지하게 받아들인다는 점을 보여야 한다. 집권 여당은 정치 보복의 의혹을 초래하는 시점의 탄핵 추진을 포기해야 한다. 국회의원들은 국민 생활에 영향을 미치는 입법에 더욱 긴급하게 집중해야 할 일들이 있다. 사법부와의 분쟁은 헌법적 절차를 통해 해결되어야 한다. 사법부의 경우, 그 독립성이 제도적 이익보다는 법치주의에 봉사한다는 점을 입증해야 한다. 사법부의 권위는 판사들이 권력자들을 불쾌하게 하는 판결을 내릴 때도 충실하게 법을 적용하는 데 달려 있다.\n\n청와대, 다시 집으로\n\n대한민국 대통령실이 한 바퀴 돌았다. 이재명 대통령과 김혜경 여사는 일요일 오후 청와대 공식 대통령 관저로 입주했다.",
+      "perspective": "Judiciary under assault",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Defends judicial independence against political interference by the ruling Democratic Party, frames the impeachment as politically motivated retaliation rather than legitimate accountability, and emphasizes rule of law and institutional stability over legislative supremacy."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Bench under siege",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Escalating clashes over judicial authority threaten public trust and legal stability Democracy depends on institutions that can withstand the displeasure of those they constrain. South Korea is testing that principle with the ruling Democratic Party of Korea’s campaign to impeach Supreme Court Chief Justice Jo Hee-de, threatening to turn judicial independence into a political bargaining chip. Opposition within the judiciary is broad. On Friday, all 46 chief judges at a nationwide meeting rejected politically motivated attempts to undermine judicial independence. The move came after 91 of 110 delegates at the National Judges’ Conference held on Nov. 30 also opposed the political drive. The International Association of Judges, representing nearly 100 national judicial associations, urged the government to halt the proceedings in a statement released Dec. 2. The Democratic Party adopted impeachment as party policy on Nov. 20, a day after the Supreme Court partially overturned an appellate ruling against former Prime Minister Han Duck-soo and sent the case back for retrial. It also cited Jo’s handling of court proceedings and the judiciary’s response to the Dec. 3, 2024, martial law crisis. The step follows earlier disputes over the Supreme Court’s May 2025 decision in President Lee Jae Myung’s election law case and a confrontation over a Supreme Court appointment last year. Do the cited grounds meet the standard for Jo’s removal, or is impeachment becoming a way to discipline a court whose decisions have angered the governing camp? A legislature can hold the judiciary accountable. Impeachment, however, requires a serious violation of law or the Constitution to warrant removal. Disagreement with judicial reasoning, however consequential politically, cannot meet that test. Recasting disputes over rulings or appointments as misconduct could make the threshold dependent on the parliamentary majority’s mood. The consequences would begin before the Constitutional Court rules. Passage of the motion in the National Assembly would immediately suspend Jo. An acting chief justice would take over, raising questions about their authority to recommend Supreme Court nominees. Major decisions and appointments could be delayed amid uncertainty over the acting chief’s powers. The broader damage would be substantial. Judges handling politically sensitive cases could start weighing parliamentary reactions to unwelcome rulings. Even a failed impeachment could teach them that judicial independence carries institutional costs. Litigants would pay through delays as courts are distracted by constitutional conflict. Pressure on the Constitutional Court compounds the problem. A ruling party lawmaker has suggested that the court should close if it rejects the motion. The threat undermines the 1987 Constitution’s vision of an independent court serving as a check on government power. The IAJ has warned that a new Criminal Act provision punishing an intentional misapplication of law could expose judges to retaliation for unpopular decisions. The episode has drawn international scrutiny. The political calculation may be less secure than the Democratic Party assumes. A national survey found that 44 percent opposed Jo’s impeachment, against 34 percent who supported it. The impeachment campaign may satisfy party hard-liners, but many voters appear unconvinced that a dispute over judicial conduct should become a test of political loyalty. Judges should not treat every criticism as an attack on their authority. Judicial independence protects the public’s right to a fair hearing; it does not exempt judges from explaining controversial decisions or addressing concerns about consistency and transparency. Courts must show they take public concerns seriously. The ruling party should abandon an impeachment drive whose timing invites suspicion of political retaliation. Lawmakers have more pressing work on legislation affecting daily life. Disputes with the judiciary should be resolved through constitutional procedures. The judiciary, for its part, must demonstrate that its independence serves the law rather than institutional self-interest. Its authority rests on judges applying the law faithfully, even when their rulings anger those in power. The Blue House is home again South Korea's presidency has come full circle. President Lee Jae Myung and first lady Kim Hye Kyung moved into the official presidential residence at Cheong Wa Dae on Sunday afternoon. Racist remarks on Singapore: What’s at stake for Han’s nomination? Korea to offer free AI subscriptions to university students from March Accolades are piling up for 'Possible Love.' Is an Oscar possible? Where are my chopsticks? A quick guide to eating out in Korea Smartphone makers cut 2027 shipment targets as memory tightens China Factor China's CXMT to showcase next-gen DRAM research alongside SK hynix China Factor Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Kim Seong-kon] What separates humans from animals? [Editorial] A tale of two economies LG Energy Solution shuts down global IT systems after cyberattack Real history behind ‘100 Days of Deception’ BTS Taiwan fans embrace ‘sea turtle strategy’ to protect bandmates’ privacy The Blue House is home again Racist remarks on Singapore: What’s at stake for Han’s nomination?",
+        "pullQuote": "Recasting disputes over rulings as misconduct could make the threshold dependent on the parliamentary majority's mood.",
+        "date": "2026-12-07",
+        "sourceUrl": "https://www.koreaherald.com/article/10960515",
+        "gated": false,
+        "summary": [
+          "South Korea's ruling party impeaches Supreme Court Chief Justice Jo Hee-de, risking judicial independence for political gain.",
+          "Judges nationwide and international bodies oppose the move, arguing it sets a dangerous precedent for discipline through disagreement.",
+          "Public opinion splits 44-34 against impeachment, suggesting voters reject using courts as political tools."
+        ],
+        "tags": [
+          "#judicial-independence",
+          "#south-korea-politics",
+          "#impeachment",
+          "#constitutional-crisis"
+        ],
+        "stance": "Impeachment over judicial disagreement threatens constitutional governance; the ruling party should abandon this politically motivated campaign.",
+        "topic": null,
+        "titleTr": "벤치 포위 상태",
+        "summaryTr": [
+          "한국의 여당이 대법원장 조희대를 탄핵하면서 사법부 독립을 정치적 이득을 위해 위험에 빠뜨리고 있다.",
+          "전국 판사들과 국제기구들이 이 조치에 반대하며, 의견 불일치를 통한 징계가 위험한 선례를 만든다고 주장하고 있다.",
+          "여론은 탄핵에 반대 44% 대 찬성 34%로 나뉘어, 유권자들이 법원을 정치적 도구로 사용하는 것을 거부하고 있음을 시사한다."
+        ],
+        "bodyTr": "사법부 권한을 둘러싼 갈등 심화, 국민 신뢰와 법치주의 위협\n\n민주주의는 자신을 견제하는 세력의 불만을 견딜 수 있는 제도에 달려 있다. 대한민국은 현재 민주당의 조희대 대법원장 탄핵 추진 캠페인으로 이 원칙을 시험 중이며, 이는 사법부 독립성을 정치적 흥정의 대상으로 전락시킬 위험을 안고 있다. 사법부 내 반발은 광범위하다. 지난 금요일 전국 판사대회에 참석한 46명의 판사장 전원이 사법부 독립성을 훼손하려는 정치적 시도를 거부했다. 이는 11월 30일 열린 전국판사회의에 참석한 110명의 대의원 중 91명이 이 정치적 움직임에 반대한 데 이어진 조치다. 거의 100개국의 사법부 단체를 대표하는 국제판사협회도 12월 2일 발표한 성명에서 정부에 절차를 중단할 것을 촉구했다. 민주당은 11월 20일 탄핵을 당론으로 채택했는데, 이는 대법원이 한덕수 전 국무총리에 대한 항소심 판결을 부분적으로 뒤집고 사건을 재심으로 돌린 하루 뒤였다. 또한 조 원장의 법정 절차 운영과 2024년 12월 3일 계엄 위기에 대한 사법부의 대응을 이유로 들었다. 이 같은 움직임은 대통령 이재명의 선거법 사건에 대한 2025년 5월 대법원 판결과 지난해 대법관 임명을 둘러싼 갈등에 앞서간 것이다.\n\n제시된 사유들이 조 원장 파면의 기준에 부합하는가, 아니면 탄핵이 집권진영을 불쾌하게 한 판결을 내린 법원을 징계하는 수단이 되고 있는가? 입법부는 사법부에 책임을 물을 수 있다. 그러나 탄핵은 파면을 정당화하기 위해 법률 또는 헌법의 심각한 위반을 필요로 한다. 판시 이유에 대한 불동의는, 정치적으로 얼마나 중대한 결과를 초래하든, 그 기준을 충족할 수 없다. 판결이나 인선을 둘러싼 분쟁을 비위로 재구성한다면 탄핵의 기준이 국회 다수파의 기분에 따라 달라질 수 있게 된다. 그 결과는 헌법재판소의 판단 전부터 나타나기 시작할 것이다. 국회에서 탄핵소추안이 가결되면 조 원장은 즉시 직무정지된다. 대리 대법원장이 직무를 맡게 되면서 대법관 추천권의 권한에 대한 의문이 제기된다. 주요 판결과 인선이 대리 대법원장의 권한 불확실성 속에서 지연될 수 있다. 더 광범위한 피해는 상당할 것이다. 정치적으로 민감한 사건을 담당하는 판사들은 불리한 판결에 대한 국회의 반응을 계산하기 시작할 수 있다. 탄핵이 부결되더라도 사법부 독립성이 제도적 비용을 초래한다는 교훈을 줄 수 있다. 소송 당사자들은 헌법적 갈등으로 주의가 산만해진 법원으로 인한 지연의 대가를 치르게 된다. 헌법재판소에 대한 압력이 문제를 더욱 악화시킨다. 여당 국회의원이 헌재가 탄핵소추안을 기각하면 문을 닫아야 한다고 제안했다. 이 같은 위협은 1987년 헌법이 국가권력에 대한 견제 역할을 하는 독립적 법원의 비전을 훼손한다. 국제판사협회는 의도적인 법령 오용을 처벌하는 새로운 형법 조항이 판사들을 인기 없는 판결에 대한 보복에 노출시킬 수 있다고 경고했다. 이 사안은 국제적 관심을 받고 있다. 민주당이 가정하는 정치적 계산이 생각만큼 확실하지 않을 수 있다. 여론조사에 따르면 조 원장 탄핵을 반대하는 비율이 44%인 반면 찬성하는 비율은 34%에 불과했다. 탄핵 캠페인은 당 강경파를 만족시킬 수 있지만, 많은 유권자들은 사법부 비위 분쟁이 정치적 충성의 시금석이 되어야 한다는 주장에 확신하지 않는 것으로 보인다.\n\n판사들은 모든 비판을 자신의 권위에 대한 공격으로 취급해서는 안 된다. 사법부 독립성은 국민의 공정한 재판받을 권리를 보호하며, 판사들이 논쟁적인 판결을 설명하거나 일관성과 투명성에 대한 우려를 해소하는 것으로부터 면제되지 않는다. 법원은 국민의 우려를 진지하게 받아들인다는 점을 보여야 한다. 집권 여당은 정치 보복의 의혹을 초래하는 시점의 탄핵 추진을 포기해야 한다. 국회의원들은 국민 생활에 영향을 미치는 입법에 더욱 긴급하게 집중해야 할 일들이 있다. 사법부와의 분쟁은 헌법적 절차를 통해 해결되어야 한다. 사법부의 경우, 그 독립성이 제도적 이익보다는 법치주의에 봉사한다는 점을 입증해야 한다. 사법부의 권위는 판사들이 권력자들을 불쾌하게 하는 판결을 내릴 때도 충실하게 법을 적용하는 데 달려 있다.\n\n청와대, 다시 집으로\n\n대한민국 대통령실이 한 바퀴 돌았다. 이재명 대통령과 김혜경 여사는 일요일 오후 청와대 공식 대통령 관저로 입주했다.",
+        "perspective": "Judiciary under assault",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Defends judicial independence against political interference by the ruling Democratic Party, frames the impeachment as politically motivated retaliation rather than legitimate accountability, and emphasizes rule of law and institutional stability over legislative supremacy."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 정청래 전 대표가 치켜든 ‘여당 쇄신’ 깃발, 누굴 위한 것인가",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "이재명 정부의 첫 집권여당 대표를 지낸 정청래 더불어민주당 의원이 6일 기자회견을 열어 “당 개혁의 깃발을 더 높이 들겠다”고 밝혔다. 지금의 민주당을 가리켜선 “무책임하고 무능하고 무기력에 빠져 있다. 무결정, 무결단, 무단결의 무능한 정당이 되어버렸다”고 했다. 8",
+      "pullQuote": "무책임하고 무능하고 무기력에 빠져 있다. 무결정, 무결단, 무단결의 무능한 정당이 되어버렸다",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290766.html",
+      "gated": false,
+      "summary": [
+        "정청래 전 대표, '당 개혁' 깃발을 들겠다고 선언",
+        "현 민주당을 무책임하고 무능하다고 강도높게 비판",
+        "집권여당 내 개혁 목소리 vs 실제 변화 가능성 의문"
+      ],
+      "tags": [
+        "#민주당",
+        "#당개혁",
+        "#정청래",
+        "#집권여당"
+      ],
+      "stance": "집권여당의 자기비판은 환영하나, 실질적 개혁 행동이 뒤따를지 의문을 제기",
+      "topic": null,
+      "titleTr": "[Editorial] Former Leader Jung Chung-rai's 'Ruling Party Reform' Flag: Who Is It Really For?",
+      "summaryTr": [
+        "Former Chair Jung Chung-rae declares he will raise the flag of 'party reform'",
+        "Harshly criticizes the current Democratic Party as irresponsible and incompetent",
+        "Reform voices within ruling party vs. questions about actual possibility of change"
+      ],
+      "bodyTr": "Rep. Jung Chung-rae of the Democratic Party of Korea, who served as the ruling party chairman during the Lee Jae-myung administration, held a press conference on the 6th and announced, \"I will raise the flag of party reform even higher.\" Referring to the current Democratic Party, he said, \"It has become irresponsible, incompetent, and lethargic. It has turned into an inept party of indecision, lack of resolve, and absence of commitment.",
+      "perspective": "깃발만 번들거리네",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "사설이 여당의 자기비판은 환영하면서도 실질적 개혁 가능성에 의문을 제기하며, 정청래를 직접 비판하거나 옹호하지 않고 객관적으로 평가하려는 균형잡힌 태도를 보임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 정청래 전 대표가 치켜든 ‘여당 쇄신’ 깃발, 누굴 위한 것인가",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "이재명 정부의 첫 집권여당 대표를 지낸 정청래 더불어민주당 의원이 6일 기자회견을 열어 “당 개혁의 깃발을 더 높이 들겠다”고 밝혔다. 지금의 민주당을 가리켜선 “무책임하고 무능하고 무기력에 빠져 있다. 무결정, 무결단, 무단결의 무능한 정당이 되어버렸다”고 했다. 8",
+        "pullQuote": "무책임하고 무능하고 무기력에 빠져 있다. 무결정, 무결단, 무단결의 무능한 정당이 되어버렸다",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290766.html",
+        "gated": false,
+        "summary": [
+          "정청래 전 대표, '당 개혁' 깃발을 들겠다고 선언",
+          "현 민주당을 무책임하고 무능하다고 강도높게 비판",
+          "집권여당 내 개혁 목소리 vs 실제 변화 가능성 의문"
+        ],
+        "tags": [
+          "#민주당",
+          "#당개혁",
+          "#정청래",
+          "#집권여당"
+        ],
+        "stance": "집권여당의 자기비판은 환영하나, 실질적 개혁 행동이 뒤따를지 의문을 제기",
+        "topic": null,
+        "titleTr": "[Editorial] Former Leader Jung Chung-rai's 'Ruling Party Reform' Flag: Who Is It Really For?",
+        "summaryTr": [
+          "Former Chair Jung Chung-rae declares he will raise the flag of 'party reform'",
+          "Harshly criticizes the current Democratic Party as irresponsible and incompetent",
+          "Reform voices within ruling party vs. questions about actual possibility of change"
+        ],
+        "bodyTr": "Rep. Jung Chung-rae of the Democratic Party of Korea, who served as the ruling party chairman during the Lee Jae-myung administration, held a press conference on the 6th and announced, \"I will raise the flag of party reform even higher.\" Referring to the current Democratic Party, he said, \"It has become irresponsible, incompetent, and lethargic. It has turned into an inept party of indecision, lack of resolve, and absence of commitment.",
+        "perspective": "깃발만 번들거리네",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "사설이 여당의 자기비판은 환영하면서도 실질적 개혁 가능성에 의문을 제기하며, 정청래를 직접 비판하거나 옹호하지 않고 객관적으로 평가하려는 균형잡힌 태도를 보임"
+        }
+      },
+      {
+        "title": "[사설] AI가 몰고 온 암호체계 위기신호, 조기 대응해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "오픈에이아이(AI)와 앤트로픽이 각각 미공개 인공지능(AI) 모델을 시험하는 과정에서 인터넷 보안의 근간을 이루는 일부 암호체계의 취약점을 발견했다는 사실이 공개된 뒤, 이 문제 해결을 위해 각국 정부와 업계가 조기 대응에 나서야 한다는 목소리가 나오고 있다. 국가안보",
+        "pullQuote": "오픈에이아이와 앤트로픽이 인터넷 보안의 근간을 이루는 일부 암호체계의 취약점을 발견했다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290756.html",
+        "gated": false,
+        "summary": [
+          "오픈에이아이와 앤트로픽이 AI 모델 테스트 중 암호체계 취약점을 발견했다.",
+          "인터넷 보안의 기반을 이루는 암호 시스템이 위협받고 있는 상황이다.",
+          "각국 정부와 업계의 신속한 대응이 필수적이다."
+        ],
+        "tags": [
+          "#AI보안",
+          "#암호체계",
+          "#정보보호",
+          "#긴급대응"
+        ],
+        "stance": "AI 시대 도래에 따른 암호체계 위기에 정부와 업계가 선제적으로 대응해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Early Action Needed as AI Triggers Encryption Crisis",
+        "summaryTr": [
+          "OpenAI and Anthropic discovered cryptographic vulnerabilities while testing AI models.",
+          "Cryptographic systems that form the foundation of internet security are facing threats.",
+          "Swift action from governments and industry stakeholders is essential."
+        ],
+        "bodyTr": "Following the disclosure that OpenAI and Anthropic discovered vulnerabilities in certain cryptographic systems that form the foundation of internet security while testing undisclosed artificial intelligence models, there are growing calls for governments and the industry across countries to take early action to address this issue. National security",
+        "perspective": "조기경보 울리는 중",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "기술 위기에 대한 정부-업계 협력을 강조하는 중립적 정책 제안으로, 좌우 이념적 입장이나 특정 세력 비판이 없음."
+        }
+      },
+      {
+        "title": "[사설] ‘사법부 자성’ 없는 법관 회의, 국민이 공감하겠나",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "전국 법원장들이 지난 4일 집권여당이 추진하고 있는 조희대 대법원장 탄핵에 대해 “재판의 독립을 침해하는 부당한 탄핵에 단호히 반대한다”는 입장을 밝혔다. 앞서 전국법관대표회의와 마찬가지로 국민이 원하는 반성과 성찰의 목소리는 없었다. 7일부터는 서울중앙지",
+        "pullQuote": "재판의 독립을 침해하는 부당한 탄핵에 단호히 반대한다",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290747.html",
+        "gated": false,
+        "summary": [
+          "전국 법원장들이 조희대 대법원장 탄핵에 반대 입장을 표명했다.",
+          "국민이 원하는 사법부의 반성과 성찰 목소리는 여전히 없다.",
+          "재판 독립 보호와 국민 신뢰 회복 사이의 괴리가 심화되고 있다."
+        ],
+        "tags": [
+          "#사법부",
+          "#탄핵",
+          "#국민신뢰",
+          "#법관"
+        ],
+        "stance": "사법부는 권력 싸움보다 국민의 신뢰를 회복하기 위한 진정한 자성이 필요하다",
+        "topic": null,
+        "titleTr": "Opinion: Can Citizens Really Accept a Judicial Conference Without the Courts' Self-Reflection?",
+        "summaryTr": [
+          "Chief judges across the nation have expressed opposition to the impeachment of Chief Justice Jo Hee-dae.",
+          "There remains an absence of voices calling for the judiciary's reflection and introspection that the public demands.",
+          "The gap between protecting judicial independence and restoring public trust is widening."
+        ],
+        "bodyTr": "Translation\n\nChief judges across the nation stated on the 4th that they \"firmly oppose the unjust impeachment of Chief Justice Cho Hee-dae, which is being pushed by the ruling party, as it violates judicial independence.\" Similar to the National Judges' Representative Conference before it, there was an absence of voices reflecting the self-reflection and introspection the people desire. Starting from the 7th, the Seoul Central District...",
+        "perspective": "자존심 vs 신뢰의 딜레마",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "사법부를 비판하고 '국민의 신뢰 회복'을 강조하며 대법원장 탄핵을 추진하는 여당을 암묵적으로 지지하고, 사법부의 '자성'을 요구하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "유럽 '방산 보호주의' 벽…가격·납기 경쟁력만으론 한계",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "잘나가던 K방산이 고비를 맞고 있다. 주요 방산 4사의 올해 1~10월 신규 수주는 6조5000억원으로 지난해 연간 실적(39조2000억원)에 턱없이 못 미쳤다. 수주잔액도 3분기 말 95조원대로 내려앉아 100조원 선이 무너졌다. 증권가는 유럽 재무장과 중동 방공망 확충 수요에 힘입어 내년 신규 수주 반등을 기대하지만 안심할 일이 아니다. 유럽의 '방산 ..",
+      "pullQuote": "주요 방산 4사의 올해 1~10월 신규 수주는 6조5000억원으로 지난해 연간 실적 39조2000억원에 턱없이 못 미쳤다.",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12227241",
+      "gated": false,
+      "summary": [
+        "한국 방산 4사 올해 수주 6조5000억원으로 작년 39조원 대비 급락했다.",
+        "수주잔액도 95조원대로 내려앉아 100조원 선 붕괴 위기에 처했다.",
+        "유럽 보호주의 벽으로 가격·납기 경쟁력만으론 한계에 직면했다."
+      ],
+      "tags": [
+        "#방산산업",
+        "#수주부진",
+        "#유럽보호주의",
+        "#경쟁력약화"
+      ],
+      "stance": "K방산의 가격 경쟁력만으로는 유럽의 보호주의 장벽을 넘기 어렵다는 경고",
+      "topic": null,
+      "titleTr": "Europe's Defense Protectionism Wall Tests South Korea's Price and Delivery Edge",
+      "summaryTr": [
+        "South Korea's four major defense contractors saw their orders plummet to 6.5 trillion won this year, down sharply from last year's 39 trillion won.",
+        "Their order backlogs have also sunk to the 95 trillion won level, facing a crisis of collapsing below the 100 trillion won mark.",
+        "They have hit a wall against European protectionism, finding themselves at an impasse relying solely on price and delivery competitiveness."
+      ],
+      "bodyTr": "South Korea's defense industry, which had been performing well, is facing a rough patch. New orders from the four major defense contractors for the first ten months of this year came to 6.5 trillion won, falling far short of last year's full-year performance of 39.2 trillion won. Order backlogs also dropped below the 100 trillion won mark, declining to the 95 trillion won range by the end of the third quarter. Securities analysts are expecting a rebound in new orders next year, buoyed by European rearmament and increased demand for Middle Eastern air defense systems, but this is not cause for complacency. Europe's military industrialization...",
+      "perspective": "유럽의 벽 앞에서 한숨",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "방산 산업의 경쟁력 약화를 우려하며 시장 진출 장벽 제거와 기업 경쟁력 강화를 암묵적으로 옹호하는 프레이밍으로, 국방산업 육성과 경제적 이익을 우선시하는 보수적 관점을 반영함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "유럽 '방산 보호주의' 벽…가격·납기 경쟁력만으론 한계",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "잘나가던 K방산이 고비를 맞고 있다. 주요 방산 4사의 올해 1~10월 신규 수주는 6조5000억원으로 지난해 연간 실적(39조2000억원)에 턱없이 못 미쳤다. 수주잔액도 3분기 말 95조원대로 내려앉아 100조원 선이 무너졌다. 증권가는 유럽 재무장과 중동 방공망 확충 수요에 힘입어 내년 신규 수주 반등을 기대하지만 안심할 일이 아니다. 유럽의 '방산 ..",
+        "pullQuote": "주요 방산 4사의 올해 1~10월 신규 수주는 6조5000억원으로 지난해 연간 실적 39조2000억원에 턱없이 못 미쳤다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12227241",
+        "gated": false,
+        "summary": [
+          "한국 방산 4사 올해 수주 6조5000억원으로 작년 39조원 대비 급락했다.",
+          "수주잔액도 95조원대로 내려앉아 100조원 선 붕괴 위기에 처했다.",
+          "유럽 보호주의 벽으로 가격·납기 경쟁력만으론 한계에 직면했다."
+        ],
+        "tags": [
+          "#방산산업",
+          "#수주부진",
+          "#유럽보호주의",
+          "#경쟁력약화"
+        ],
+        "stance": "K방산의 가격 경쟁력만으로는 유럽의 보호주의 장벽을 넘기 어렵다는 경고",
+        "topic": null,
+        "titleTr": "Europe's Defense Protectionism Wall Tests South Korea's Price and Delivery Edge",
+        "summaryTr": [
+          "South Korea's four major defense contractors saw their orders plummet to 6.5 trillion won this year, down sharply from last year's 39 trillion won.",
+          "Their order backlogs have also sunk to the 95 trillion won level, facing a crisis of collapsing below the 100 trillion won mark.",
+          "They have hit a wall against European protectionism, finding themselves at an impasse relying solely on price and delivery competitiveness."
+        ],
+        "bodyTr": "South Korea's defense industry, which had been performing well, is facing a rough patch. New orders from the four major defense contractors for the first ten months of this year came to 6.5 trillion won, falling far short of last year's full-year performance of 39.2 trillion won. Order backlogs also dropped below the 100 trillion won mark, declining to the 95 trillion won range by the end of the third quarter. Securities analysts are expecting a rebound in new orders next year, buoyed by European rearmament and increased demand for Middle Eastern air defense systems, but this is not cause for complacency. Europe's military industrialization...",
+        "perspective": "유럽의 벽 앞에서 한숨",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "방산 산업의 경쟁력 약화를 우려하며 시장 진출 장벽 제거와 기업 경쟁력 강화를 암묵적으로 옹호하는 프레이밍으로, 국방산업 육성과 경제적 이익을 우선시하는 보수적 관점을 반영함"
+        }
+      },
+      {
+        "title": "K-뉴딜 아카데미 참가자 채용 땐 장려금, 취업 공정성 해칠라",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당 정년연장특별위원회가 65세 정년연장안을 발의한 다음날인 지난 4일 국회에서 '청년고용 확대 당정협의회'가 열렸다. 정년연장이 청년 고용을 더욱 위축시킬 것이라는 우려가 나오자 대응에 나선 것이다. 청년실업은 기득권 중심의 노동시장과 인공지능(AI) 확산이 맞물려 빚어낸 구조적 문제다. 당정이 하루 머리를 맞댄다고 해법이 나올 리 없다. 정년특위..",
+        "pullQuote": "청년실업은 기득권 중심의 노동시장과 인공지능(AI) 확산이 맞물려 빚어낸 구조적 문제다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12227240",
+        "gated": false,
+        "summary": [
+          "정년연장으로 청년고용 위축 우려에 당정이 긴급협의회 개최.",
+          "청년실업은 기득권 중심 노동시장과 AI 확산의 구조적 문제.",
+          "하루 머리 맞댄다고 해결될 문제가 아니라는 지적."
+        ],
+        "tags": [
+          "#정년연장",
+          "#청년고용",
+          "#노동시장",
+          "#일자리"
+        ],
+        "stance": "정년연장과 청년고용 문제는 단기 미봉책이 아닌 근본적 구조 개혁이 필요하다는 주장.",
+        "topic": null,
+        "titleTr": "K-New Deal Academy Participants Get Hiring Incentives, Raising Fairness Concerns",
+        "summaryTr": [
+          "Ruling party and government hold emergency meeting amid concerns that extending retirement age could dampen youth employment.",
+          "Youth unemployment is a structural problem stemming from a vested-interest-centered labor market and the spread of AI.",
+          "Critics point out that this is not an issue that can be resolved by putting heads together for a day."
+        ],
+        "bodyTr": "The Democratic Party's Special Committee on Mandatory Retirement Age submitted a proposal to extend the retirement age to 65, and the very next day, on the 4th, the National Assembly held a \"Youth Employment Expansion Government-Party Consultation Meeting.\" This move came in response to growing concerns that extending the retirement age would further shrink youth employment opportunities. Youth unemployment is a structural problem created by the convergence of an entrenched labor market favoring those with vested interests and the spread of artificial intelligence. It is unrealistic to expect solutions to emerge from a single day of government and party discussions. The special committee on retirement age...",
+        "perspective": "구조적 문제 외면하기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "청년실업을 '기득권 중심의 노동시장'이라는 구조적 문제로 진단하고, 정부 정책(채용 장려금)이 '취업 공정성'을 해칠 수 있다는 점을 비판하며 근본적 해결책 부재를 지적하는 프레임으로, 기득권층 비판과 복지정책의 한계를 동시에 드러냄."
+        }
+      },
+      {
+        "title": "잊을만하면 반복되는 학력세탁 논란…학벌지상주의 자화상",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "한준호 행정안전부 장관 후보자의 학력·이력 논란이 꼬리에 꼬리를 물고 있다. 한 후보자는 고졸로 사회생활을 시작해 어려움을 딛고 연세대에 진학한 인물로 알려졌다. 그러나 인사청문요청안에 원광보건대 졸업 이력이 누락되고, 연세대 입학 연도도 실제와 다르게 기재된 사실이 드러났다. 후보자 측은 '기억 착오'와 '기재 오류'라고 해명했지만, 과거 본인이 인터뷰와..",
+        "pullQuote": "한 후보자는 고졸로 사회생활을 시작해 어려움을 딛고 연세대에 진학한 인물로 알려졌다.",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12227239",
+        "gated": false,
+        "summary": [
+          "행정안전부 장관 후보자의 학력 위조 논란이 계속 불거지고 있다.",
+          "원광보건대 졸업 이력 누락, 연세대 입학연도 허위 기재가 드러났다.",
+          "기억 착오·기재 오류라는 해명으로는 국민 신뢰 회복 어려워 보인다."
+        ],
+        "tags": [
+          "#학력세탁",
+          "#논란",
+          "#학벌지상주의",
+          "#인사청문"
+        ],
+        "stance": "학력 위조는 공직자의 기본 신뢰를 훼손하는 행위로 엄격히 검증되어야 한다.",
+        "topic": null,
+        "titleTr": "Academic credential scandals resurface repeatedly, reflecting Korea's obsession with educational pedigree",
+        "summaryTr": [
+          "Controversy continues to swirl over allegations of academic credential fabrication by the candidate for interior and safety minister.",
+          "It has been revealed that the candidate omitted graduation from Wonkwang Health Science University and falsely stated the year of admission to Yonsei University.",
+          "Explanations attributing the discrepancies to faulty memory and clerical errors appear unlikely to restore public trust."
+        ],
+        "bodyTr": "The controversy surrounding the academic credentials and career history of Han Jun-ho, the nominee for interior and safety minister, continues to snowball. Han is known to have started his career after high school graduation and gone on to attend Yonsei University despite facing hardships. However, it has come to light that his graduation from Wonkwang Health Science College was omitted from the personnel hearing request document, and the year he was admitted to Yonsei University was listed differently from the actual facts. Han's side has explained the discrepancies as \"memory lapses\" and \"clerical errors,\" but his past interviews and...",
+        "perspective": "학벌병 자기진단",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "학벌지상주의를 구조적 문제로 비판하고 사회 엘리트의 학력 위조를 도덕적 해이로 프레이밍하는 진보적 불평등 비판 기조"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 20대만 실질임금 감소…정년연장 앞서 청년일자리 살펴야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 20대만 실질임금 감소…정년연장 앞서 청년일자리 살펴야, 오피니언",
+      "pullQuote": "정년연장 앞서 청년일자리 살펴야",
+      "date": "2026-12-06",
+      "sourceUrl": "https://www.hankyung.com/article/2026120624391",
+      "gated": false,
+      "summary": [
+        "20대 실질임금만 감소세를 보이고 있다.",
+        "정년연장 논의 전에 청년일자리 문제부터 해결해야 한다.",
+        "세대 간 일자리 불균형을 바로잡아야 할 시점이다."
+      ],
+      "tags": [
+        "#청년일자리",
+        "#실질임금",
+        "#정년연장",
+        "#세대갈등"
+      ],
+      "stance": "청년층의 임금 감소 문제를 우선적으로 해결하고 정년연장을 신중히 검토할 필요가 있다",
+      "topic": null,
+      "titleTr": "Opinion: Only Workers in Their 20s See Real Wage Decline…Youth Employment Must Come Before Raising Retirement Age",
+      "summaryTr": [
+        "Real wages are declining only among those in their 20s.",
+        "The youth employment problem must be resolved before discussing retirement age extension.",
+        "It is time to correct the intergenerational job imbalance."
+      ],
+      "bodyTr": "",
+      "perspective": "청년 우선 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "청년층의 임금 감소 문제를 우선 해결해야 한다는 프레임은 세대 간 불평등을 구조적 문제로 인식하는 진보적 관점이며, 기업의 정년연장 편의보다 청년 일자리 보호를 우선하는 노동자 중심의 입장을 반영함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 20대만 실질임금 감소…정년연장 앞서 청년일자리 살펴야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 20대만 실질임금 감소…정년연장 앞서 청년일자리 살펴야, 오피니언",
+        "pullQuote": "정년연장 앞서 청년일자리 살펴야",
+        "date": "2026-12-06",
+        "sourceUrl": "https://www.hankyung.com/article/2026120624391",
+        "gated": false,
+        "summary": [
+          "20대 실질임금만 감소세를 보이고 있다.",
+          "정년연장 논의 전에 청년일자리 문제부터 해결해야 한다.",
+          "세대 간 일자리 불균형을 바로잡아야 할 시점이다."
+        ],
+        "tags": [
+          "#청년일자리",
+          "#실질임금",
+          "#정년연장",
+          "#세대갈등"
+        ],
+        "stance": "청년층의 임금 감소 문제를 우선적으로 해결하고 정년연장을 신중히 검토할 필요가 있다",
+        "topic": null,
+        "titleTr": "Opinion: Only Workers in Their 20s See Real Wage Decline…Youth Employment Must Come Before Raising Retirement Age",
+        "summaryTr": [
+          "Real wages are declining only among those in their 20s.",
+          "The youth employment problem must be resolved before discussing retirement age extension.",
+          "It is time to correct the intergenerational job imbalance."
+        ],
+        "bodyTr": "",
+        "perspective": "청년 우선 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "청년층의 임금 감소 문제를 우선 해결해야 한다는 프레임은 세대 간 불평등을 구조적 문제로 인식하는 진보적 관점이며, 기업의 정년연장 편의보다 청년 일자리 보호를 우선하는 노동자 중심의 입장을 반영함."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
