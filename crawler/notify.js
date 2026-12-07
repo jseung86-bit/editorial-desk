@@ -1,5 +1,6 @@
-// 크롤러 실행 직후 Telegram 봇으로 아침 브리핑 발송.
+// 크롤러 실행 직후 Telegram 봇(+ 설정돼 있으면 Slack 채널)으로 아침 브리핑 발송.
 // 환경변수: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (GitHub Actions Secret)
+//          SLACK_WEBHOOK_URL 선택 — 있으면 같은 내용을 Slack에도 발송
 //          SITE_URL 선택(기본값 Pages URL)
 // 실패해도 워크플로우 전체를 터뜨리지 않도록 항상 exit 0.
 //
@@ -28,6 +29,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kstDate } from "./lib/extract.js";
+import { htmlToSlackMrkdwn, sendSlack } from "./lib/slack.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = join(__dirname, "..", "public", "data.js");
@@ -46,10 +48,16 @@ const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 // `node notify.js --dry-run` prints the assembled message instead of sending it.
 const DRY_RUN = process.argv.includes("--dry-run");
 
-if (!DRY_RUN && (!TOKEN || !CHAT_ID)) {
-  console.log("[notify] TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set — skipping.");
-  process.exit(0);
+const SLACK_WEBHOOK_PREFIX = "https://hooks.slack.com/";
+const SLACK_WEBHOOK_URL = (process.env.SLACK_WEBHOOK_URL || "").trim();
+const HAS_TELEGRAM = Boolean(TOKEN && CHAT_ID);
+const HAS_SLACK = SLACK_WEBHOOK_URL.startsWith(SLACK_WEBHOOK_PREFIX);
+
+if (!HAS_TELEGRAM) console.log("[notify] TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set — skipping Telegram.");
+if (SLACK_WEBHOOK_URL && !HAS_SLACK) {
+  console.warn(`[notify] SLACK_WEBHOOK_URL does not start with ${SLACK_WEBHOOK_PREFIX} — skipping Slack.`);
 }
+if (!DRY_RUN && !HAS_TELEGRAM && !HAS_SLACK) process.exit(0);
 
 try {
   const src = await readFile(DATA_PATH, "utf8");
@@ -97,15 +105,23 @@ try {
 
   if (DRY_RUN) {
     chunks.forEach((c, i) => console.log(`--- chunk ${i + 1}/${chunks.length} (${c.body.length} chars)\n${c.body}`));
+    chunks.forEach((c, i) => console.log(`--- slack chunk ${i + 1}/${chunks.length}\n${htmlToSlackMrkdwn(c.body)}`));
     process.exit(0);
   }
 
-  // 발송 — HTML 우선, 실패하면 plain text로 폴백 후 한번 더 시도.
-  for (let i = 0; i < chunks.length; i++) {
-    const partLabel = chunks.length > 1
-      ? `\n<i>(${i + 1}/${chunks.length})</i>`
-      : "";
-    const text = chunks[i].body + partLabel;
+  const texts = chunks.map((c, i) =>
+    c.body + (chunks.length > 1 ? `\n<i>(${i + 1}/${chunks.length})</i>` : ""));
+
+  // Slack 발송 — Telegram과 독립. 한쪽 실패가 다른 쪽을 막지 않는다.
+  for (let i = 0; HAS_SLACK && i < texts.length; i++) {
+    const ok = await sendSlack(SLACK_WEBHOOK_URL, htmlToSlackMrkdwn(texts[i]));
+    console.log(`[notify] slack chunk ${i + 1}/${texts.length}: ${ok ? "sent" : "FAILED"}`);
+    if (i < texts.length - 1) await sleep(900);
+  }
+
+  // Telegram 발송 — HTML 우선, 실패하면 plain text로 폴백 후 한번 더 시도.
+  for (let i = 0; HAS_TELEGRAM && i < texts.length; i++) {
+    const text = texts[i];
     const ok = await sendTelegram(text, "HTML");
     if (!ok) {
       const plain = stripHtml(text);
