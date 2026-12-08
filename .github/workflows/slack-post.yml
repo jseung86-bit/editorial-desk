@@ -1,0 +1,26 @@
+name: Post brief to Slack
+
+# Manual only. Posts the most recently crawled brief (public/data.js) to the
+# Slack channel behind SLACK_WEBHOOK_URL. Does not crawl and does not touch Telegram.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Post to Slack
+        working-directory: crawler
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: node notify.js

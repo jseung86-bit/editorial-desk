@@ -49,13 +49,12 @@ jobs:
           git commit -m "chore(crawl): $(date -u +%Y-%m-%dT%H:%MZ) daily editorials"
           git push
 
-      - name: Send morning brief (Telegram + Slack)
+      # Slack is NOT posted here — it is manual only, via the "Post brief to Slack" workflow.
+      - name: Send Telegram morning brief
         working-directory: crawler
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          # Optional — when unset, Slack delivery is skipped.
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: node notify.js
 
   # Separate job: deploy the public/ directory to GitHub Pages.
