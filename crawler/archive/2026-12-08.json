@@ -14,29 +14,78 @@
     "circulation": "160K",
     "gated": false,
     "editorial": {
-      "title": "Retirement age hike alone cannot solve pensioners' plight",
+      "title": "Interior minister nominee should clarify or step aside",
       "kicker": "The Korea Times · Editorial",
       "byline": "EDITORIAL",
-      "body": "The ruling Democratic Party of Korea (DPK) pledged to pass a bill to amend the Act on the Promotion of Employment of Older Persons by the end of th...",
-      "pullQuote": "The ruling Democratic Party of Korea (DPK) pledged to pass a bill to amend the Act on the Promotion of Employment of Older Persons by the end of th.",
-      "date": "2026-12-07",
-      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261207/ed-retirement-age-hike-alone-cannot-solve-pensioners-plight",
+      "body": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees as they submit their academic and...",
+      "pullQuote": "It's common for a presidential reshuffle to invite intense scrutiny of nominees.",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261208/ed-interior-minister-nominee-should-clarify-or-step-aside",
       "gated": false,
-      "summary": [],
-      "tags": [],
-      "stance": "",
+      "summary": [
+        "Interior minister nominee faces intense scrutiny over academic credentials.",
+        "Cabinet reshuffle prompts detailed vetting of potential appointees.",
+        "Nominee must clarify qualifications or withdraw from consideration."
+      ],
+      "tags": [
+        "#cabinet",
+        "#politics",
+        "#government",
+        "#nomination"
+      ],
+      "stance": "Editorial calls for transparency and accountability in high-level appointments.",
       "topic": null,
-      "titleTr": "정년 연장만으로는 연금 수급자의 어려움을 해결할 수 없다",
-      "summaryTr": [],
-      "bodyTr": "I notice the text you've provided appears to be incomplete—it cuts off mid-sentence after \"by the end of th...\" \n\nTo provide you with an accurate translation, I'll need the complete editorial text. Could you please share the full content you'd like me to translate into Korean?",
-      "perspective": "Piecemeal solutions insufficiency",
+      "titleTr": "내무장관 후보자, 입장 명확히 하거나 사퇴해야",
+      "summaryTr": [
+        "내무장관 후보자가 학력 문제로 집중 조사에 직면했다.",
+        "내각 개편에 따라 인선 대상자들에 대한 정밀 검증이 추진되고 있다.",
+        "후보자는 자격 요건을 명확히 하거나 고사해야 한다."
+      ],
+      "bodyTr": "대통령의 인사 개편, 특히 각료급 인사는 후보자들이 학력과 경력 같은 개인 정보를 제출하면서 그들에 대한 집중적인 검증이 뒤따르는 일이 흔하다.",
+      "perspective": "Credential anxiety, withdrawal preferred",
       "leanScore": {
-        "score": 2,
-        "label": "Lean progressive",
-        "rationale": "Editorial critiques inadequacy of market-based retirement age solutions alone and implicitly advocates for broader welfare/social safety net expansion rather than accepting neo-liberal policy defaults."
+        "score": 3,
+        "label": "Center",
+        "rationale": "Editorial applies standard democratic accountability standards (transparency, vetting, qualifications review) to a Cabinet nominee without ideological framing characteristic of left or right."
       }
     },
     "editorials": [
+      {
+        "title": "Interior minister nominee should clarify or step aside",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees as they submit their academic and...",
+        "pullQuote": "It's common for a presidential reshuffle to invite intense scrutiny of nominees.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261208/ed-interior-minister-nominee-should-clarify-or-step-aside",
+        "gated": false,
+        "summary": [
+          "Interior minister nominee faces intense scrutiny over academic credentials.",
+          "Cabinet reshuffle prompts detailed vetting of potential appointees.",
+          "Nominee must clarify qualifications or withdraw from consideration."
+        ],
+        "tags": [
+          "#cabinet",
+          "#politics",
+          "#government",
+          "#nomination"
+        ],
+        "stance": "Editorial calls for transparency and accountability in high-level appointments.",
+        "topic": null,
+        "titleTr": "내무장관 후보자, 입장 명확히 하거나 사퇴해야",
+        "summaryTr": [
+          "내무장관 후보자가 학력 문제로 집중 조사에 직면했다.",
+          "내각 개편에 따라 인선 대상자들에 대한 정밀 검증이 추진되고 있다.",
+          "후보자는 자격 요건을 명확히 하거나 고사해야 한다."
+        ],
+        "bodyTr": "대통령의 인사 개편, 특히 각료급 인사는 후보자들이 학력과 경력 같은 개인 정보를 제출하면서 그들에 대한 집중적인 검증이 뒤따르는 일이 흔하다.",
+        "perspective": "Credential anxiety, withdrawal preferred",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "Editorial applies standard democratic accountability standards (transparency, vetting, qualifications review) to a Cabinet nominee without ideological framing characteristic of left or right."
+        }
+      },
       {
         "title": "Retirement age hike alone cannot solve pensioners' plight",
         "kicker": "The Korea Times · Editorial",
@@ -50,14 +99,14 @@
         "tags": [],
         "stance": "",
         "topic": null,
-        "titleTr": "정년 연장만으로는 연금 수급자의 어려움을 해결할 수 없다",
+        "titleTr": "정년 연장만으로는 연금 수급자의 고통을 해결할 수 없다",
         "summaryTr": [],
-        "bodyTr": "I notice the text you've provided appears to be incomplete—it cuts off mid-sentence after \"by the end of th...\" \n\nTo provide you with an accurate translation, I'll need the complete editorial text. Could you please share the full content you'd like me to translate into Korean?",
-        "perspective": "Piecemeal solutions insufficiency",
+        "bodyTr": "I'd be happy to help translate this editorial into Korean, but I notice the text appears to be incomplete. It ends mid-sentence with \"by the end of th...\" \n\nCould you please provide the complete editorial text? Once you share the full content, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure.",
+        "perspective": "Systemic hand-wringing",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "Editorial critiques inadequacy of market-based retirement age solutions alone and implicitly advocates for broader welfare/social safety net expansion rather than accepting neo-liberal policy defaults."
+          "rationale": "Editorial criticizes retirement age hike as insufficient and frames the issue as a structural welfare/social protection problem requiring broader government solutions beyond market-based employment measures."
         }
       }
     ],
@@ -83,34 +132,34 @@
       "byline": "사설",
       "body": "① 범여권의 조희대 대법원장 탄핵 추진에 반발하는 판사회의가 전국으로 빠르게 확산하고 있습니다. ② 판사들과 법원장들은 탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다고 주장했습니다. ③ 범여권은 국회 본회의 처리까지 예고했으나 여론과 법원 내부 반발을 무시하는 태도는 재고해야 합니다.",
       "summary": [
-        "판사회의가 조희대 대법원장 탄핵에 전국 규모로 저항하고 있습니다.",
-        "판사들은 탄핵이 재판 독립 침해이자 권한 남용이라고 주장합니다.",
-        "범여권의 으름장으로는 법원 내 반발을 해결할 수 없습니다."
+        "판사회의가 조희대 대법원장 탄핵 추진에 전국적으로 집단 반발하고 있다.",
+        "판사들은 탄핵이 재판 독립 침해이자 탄핵소추권 남용이라고 주장했다.",
+        "범여권의 강행 태도는 여론과 법원 내부 반발을 무시하는 처사다."
       ],
-      "pullQuote": "탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다",
+      "pullQuote": "탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다.",
       "date": "2026-12-08",
       "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120713560000586",
       "gated": false,
       "tags": [
-        "#대법원장탄핵",
-        "#판사저항",
+        "#탄핵",
         "#재판독립",
+        "#판사저항",
         "#권력분립"
       ],
-      "stance": "정치적 압박이 아닌 제도적 대화와 합의가 필요하다",
+      "stance": "법원의 정당한 저항에 귀 기울이고 헌정질서 존중이 필요하다.",
       "topic": null,
-      "titleTr": "Judges' Resistance Spreads Like Wildfire; Ruling Party's Threats Won't Solve Crisis",
+      "titleTr": "Judicial resistance spreads like wildfire; ruling party threats won't solve it",
       "summaryTr": [
-        "Judicial conferences are mounting nationwide resistance to the impeachment of Chief Justice Jo Hee-dae.",
-        "Judges argue that the impeachment violates judicial independence and constitutes an abuse of power.",
-        "Threats from the ruling coalition cannot quell the backlash within the judiciary."
+        "Judges' associations are mounting nationwide collective resistance to the impeachment push against Chief Justice Cho Hee-dae.",
+        "Judges argued that the impeachment infringes on judicial independence and constitutes abuse of impeachment authority.",
+        "The ruling bloc's forceful stance disregards public opinion and internal resistance from the judiciary."
       ],
-      "bodyTr": "The judicial community's resistance to the ruling bloc's push to impeach Chief Justice Jo Hee-dae is rapidly spreading nationwide. Judges and court heads have argued that the impeachment drive violates judicial independence and constitutes an abuse of impeachment power. While the ruling bloc has signaled it will proceed to a National Assembly plenary vote, it should reconsider its attitude of disregarding public opinion and internal opposition from the judiciary.",
-      "perspective": "사법부 독립 옹호",
+      "bodyTr": "The judicial community's opposition to the broader ruling coalition's move to impeach Chief Justice Jo Hee-dae is rapidly spreading nationwide. Judges and court heads have argued that pursuing impeachment violates judicial independence and constitutes an abuse of the impeachment power. While the broader ruling coalition has indicated it will proceed with a National Assembly plenary vote, it should reconsider its stance of disregarding both public opinion and internal resistance from the judiciary.",
+      "perspective": "사법부 경고음",
       "leanScore": {
-        "score": 2,
-        "label": "Lean progressive",
-        "rationale": "판사회의의 저항을 옹호하고 여권의 탄핵 추진을 '으름장'과 '권한 남용'으로 비판하며 검찰·사법부 견제라는 진보적 프레임을 거부하는 논조"
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "판사 집단저항을 '정당한 저항'으로 프레이밍하고 여권의 탄핵 추진을 '헌정질서 존중 부재'로 비판하며 법원/재판 독립 보호라는 보수적 가치를 옹호함."
       }
     },
     "editorials": [
@@ -120,34 +169,34 @@
         "byline": "사설",
         "body": "① 범여권의 조희대 대법원장 탄핵 추진에 반발하는 판사회의가 전국으로 빠르게 확산하고 있습니다. ② 판사들과 법원장들은 탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다고 주장했습니다. ③ 범여권은 국회 본회의 처리까지 예고했으나 여론과 법원 내부 반발을 무시하는 태도는 재고해야 합니다.",
         "summary": [
-          "판사회의가 조희대 대법원장 탄핵에 전국 규모로 저항하고 있습니다.",
-          "판사들은 탄핵이 재판 독립 침해이자 권한 남용이라고 주장합니다.",
-          "범여권의 으름장으로는 법원 내 반발을 해결할 수 없습니다."
+          "판사회의가 조희대 대법원장 탄핵 추진에 전국적으로 집단 반발하고 있다.",
+          "판사들은 탄핵이 재판 독립 침해이자 탄핵소추권 남용이라고 주장했다.",
+          "범여권의 강행 태도는 여론과 법원 내부 반발을 무시하는 처사다."
         ],
-        "pullQuote": "탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다",
+        "pullQuote": "탄핵 추진이 재판 독립을 침해하며 탄핵소추권 남용에 해당한다.",
         "date": "2026-12-08",
         "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120713560000586",
         "gated": false,
         "tags": [
-          "#대법원장탄핵",
-          "#판사저항",
+          "#탄핵",
           "#재판독립",
+          "#판사저항",
           "#권력분립"
         ],
-        "stance": "정치적 압박이 아닌 제도적 대화와 합의가 필요하다",
+        "stance": "법원의 정당한 저항에 귀 기울이고 헌정질서 존중이 필요하다.",
         "topic": null,
-        "titleTr": "Judges' Resistance Spreads Like Wildfire; Ruling Party's Threats Won't Solve Crisis",
+        "titleTr": "Judicial resistance spreads like wildfire; ruling party threats won't solve it",
         "summaryTr": [
-          "Judicial conferences are mounting nationwide resistance to the impeachment of Chief Justice Jo Hee-dae.",
-          "Judges argue that the impeachment violates judicial independence and constitutes an abuse of power.",
-          "Threats from the ruling coalition cannot quell the backlash within the judiciary."
+          "Judges' associations are mounting nationwide collective resistance to the impeachment push against Chief Justice Cho Hee-dae.",
+          "Judges argued that the impeachment infringes on judicial independence and constitutes abuse of impeachment authority.",
+          "The ruling bloc's forceful stance disregards public opinion and internal resistance from the judiciary."
         ],
-        "bodyTr": "The judicial community's resistance to the ruling bloc's push to impeach Chief Justice Jo Hee-dae is rapidly spreading nationwide. Judges and court heads have argued that the impeachment drive violates judicial independence and constitutes an abuse of impeachment power. While the ruling bloc has signaled it will proceed to a National Assembly plenary vote, it should reconsider its attitude of disregarding public opinion and internal opposition from the judiciary.",
-        "perspective": "사법부 독립 옹호",
+        "bodyTr": "The judicial community's opposition to the broader ruling coalition's move to impeach Chief Justice Jo Hee-dae is rapidly spreading nationwide. Judges and court heads have argued that pursuing impeachment violates judicial independence and constitutes an abuse of the impeachment power. While the broader ruling coalition has indicated it will proceed with a National Assembly plenary vote, it should reconsider its stance of disregarding both public opinion and internal resistance from the judiciary.",
+        "perspective": "사법부 경고음",
         "leanScore": {
-          "score": 2,
-          "label": "Lean progressive",
-          "rationale": "판사회의의 저항을 옹호하고 여권의 탄핵 추진을 '으름장'과 '권한 남용'으로 비판하며 검찰·사법부 견제라는 진보적 프레임을 거부하는 논조"
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "판사 집단저항을 '정당한 저항'으로 프레이밍하고 여권의 탄핵 추진을 '헌정질서 존중 부재'로 비판하며 법원/재판 독립 보호라는 보수적 가치를 옹호함."
         }
       },
       {
@@ -156,34 +205,34 @@
         "byline": "사설",
         "body": "① 정청래 전 대표가 김민석 대표 체제를 공개 비판하며 독자 행보를 선언해 민주당 계파 갈등이 커졌습니다. ② 이재명 대통령은 12월 7일 청와대 만찬과 별도 대화로 중재했으며 갈등이 깊어 만찬이 장시간 이어졌습니다. ③ 정청래 전 대표는 강경 요구를 내세웠고 김민석 대표는 갈등 수습과 의혹 정리에 미흡해 국정 뒷받침이 흔들렸습니다.",
         "summary": [
-          "정청래 전 대표가 김민석 체제 공개 비판, 민주당 계파 갈등 심화",
-          "이재명 대통령이 청와대 만찬으로 중재했으나 해결 난망",
-          "리더십 부재로 국정 운영 기반이 흔들리는 중"
+          "정청래 전 대표가 김민석 체제를 공개 비판하며 민주당 계파 갈등 심화",
+          "이재명 대통령이 중재했으나 강경 요구와 리더십 부재로 갈등 해결 미흡",
+          "당 내 분열로 국정 뒷받침 흔들리는 상황 발생"
         ],
         "pullQuote": "정청래 전 대표는 강경 요구를 내세웠고 김민석 대표는 갈등 수습과 의혹 정리에 미흡해 국정 뒷받침이 흔들렸습니다.",
         "date": "2026-12-08",
         "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120716390002852",
         "gated": false,
         "tags": [
-          "#민주당내분",
+          "#민주당분열",
           "#정청래",
-          "#김민석리더십",
+          "#리더십위기",
           "#국정공백"
         ],
-        "stance": "당내 계파 갈등과 리더십 공백이 국정 추진력을 심각하게 훼손하고 있다는 비판",
+        "stance": "당내 분열과 리더십 부재가 국정 안정을 위협하고 있으며 즉각적인 쇄신이 필요하다는 입장",
         "topic": null,
-        "titleTr": "Political Divisions Deepen as Kim Min-seok's Leadership Vacuum Leaves Governance Behind",
+        "titleTr": "Clean Politics Fractures as Kim Min-seok's Leadership Vacuum Leaves Governance Behind",
         "summaryTr": [
-          "Former Representative Jung Chung-rae publicly criticizes Kim Min-seok regime, deepening factional conflicts within Democratic Party",
-          "President Lee Jae-myung attempted mediation through Blue House dinner, but resolution appears unlikely",
-          "National governance foundation shaken by absence of leadership"
+          "Former Representative Jung Chung-rae publicly criticizes Kim Min-seok regime, intensifying factional conflict within Democratic Party",
+          "President Lee Jae-myung attempted mediation, but strong-handed demands and lack of leadership left conflict unresolved",
+          "Party division causes instability in support for state affairs"
         ],
-        "bodyTr": "Former Representative Jung Chung-rae publicly criticized Representative Kim Min-seok's leadership and declared an independent course of action, escalating factional conflict within the Democratic Party. President Lee Jae-myung attempted mediation through a dinner at the presidential residence on December 7th and separate discussions, with the conflict running so deep that the dinner extended for an extended period. Former Representative Jung Chung-rae presented hardline demands while Representative Kim Min-seok fell short in resolving the conflict and addressing suspicions, causing support for state affairs to become unstable.",
-        "perspective": "당 싸움에 국정 허공",
+        "bodyTr": "Former Representative Jung Chung-rae's public criticism of Representative Kim Min-seok's leadership and declaration of independent action have deepened factional conflict within the Democratic Party. President Lee Jae-myung attempted mediation through a separate conversation alongside a Blue House dinner on December 7th, and the dinner extended for an unusually long time due to deepening tensions. Former Representative Jung Chung-rae presented hardline demands, while Representative Kim Min-seok fell short in resolving the conflict and clarifying suspicions, causing wavering support for state affairs.",
+        "perspective": "당 망가지는 중",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "민주당 내 계파 갈등과 리더십 부재를 비판하며 국정 운영 기반 붕괴를 강조하는 프레임은 집권 여당 정부의 통치 능력 약화를 지적하는 보수적 비판이며, 특정 진보 진영(정청래)의 '강경 요구'를 문제로 삼는 태도가 보인다."
+          "rationale": "민주당 내 분열과 리더십 부재를 비판하며 국정 안정을 강조하는 프레이밍으로, 여권 정당의 통합과 행정부 효율성을 우선시하는 보수적 입장을 드러냄"
         }
       },
       {
@@ -192,34 +241,34 @@
         "byline": "사설",
         "body": "① 공소청 직원 복지 사이트가 해킹돼 1만3927명의 개인정보가 유출됐습니다. ② 공소청은 사건 시스템과 분리돼 업무 영향은 없다고 했지만 보이스피싱 악용 우려가 커졌습니다. ③ 사설은 조직 혼란과 기강 해이가 원인일 수 있다며 보안 체계 전반을 점검해야 한다고 했습니다.",
         "summary": [
-          "공소청 복지 사이트 해킹으로 1만3927명 개인정보 유출.",
-          "사건 시스템과 분리되어 업무 영향은 없으나 보이스피싱 우려 증가.",
-          "조직 혼란·기강 해이가 원인, 보안 체계 전면 점검 필요."
+          "공소청 복지사이트 해킹으로 1만3927명 개인정보 유출.",
+          "사건 시스템 분리됐지만 보이스피싱 악용 우려 증가.",
+          "조직 혼란·기강 해이 원인, 보안 체계 전면 점검 필요."
         ],
-        "pullQuote": "조직 혼란과 기강 해이가 원인일 수 있으며 보안 체계 전반을 점검해야 한다",
+        "pullQuote": "공소청은 사건 시스템과 분리돼 업무 영향은 없다고 했지만 보이스피싱 악용 우려가 커졌습니다.",
         "date": "2026-12-08",
         "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120714440000554",
         "gated": false,
         "tags": [
-          "#정보보안",
-          "#공소청",
           "#해킹",
-          "#개인정보유출"
+          "#개인정보보호",
+          "#공소청",
+          "#보안"
         ],
-        "stance": "정부 기관의 보안 관리 체계 강화와 조직 기강 확립이 시급하다는 입장",
+        "stance": "조직의 기강 해이를 개선하고 보안 체계를 전반적으로 강화해야 한다는 입장",
         "topic": null,
-        "titleTr": "Unprecedented Prosecution Information Breach Raises Questions About Organizational Chaos and Discipline",
+        "titleTr": "Unprecedented Hacking of Prosecutor's Office Information... Signs Point to Organizational Chaos and Lax Discipline",
         "summaryTr": [
-          "Over 13,927 people's personal information leaked in hacking of Public Prosecutors' Office welfare website.",
-          "Though separated from case management system with no operational impact, concerns over voice phishing scams rising.",
-          "Organizational confusion and lax discipline cited as causes; comprehensive security system review needed."
+          "13,927 individuals' personal information leaked in hacking of public prosecutor's welfare website.",
+          "Despite system separation for cases, concerns grow over voice phishing exploitation.",
+          "Organizational confusion and lax discipline cited as causes; comprehensive security overhaul needed."
         ],
-        "bodyTr": "The websites of the Public Prosecutors' Office employee welfare system were hacked, resulting in the leakage of personal information belonging to 13,927 people. The prosecutors' office stated that the incident system was separate from case management systems and there would be no impact on operations, but concerns about misuse for voice phishing scams have grown. An editorial suggests that organizational confusion and lax discipline may be underlying causes and calls for a comprehensive review of the entire security system.",
-        "perspective": "조직 기강 탓하기",
+        "bodyTr": "The prosecution's employee welfare website was hacked, resulting in the leakage of personal information for 13,927 individuals. The prosecution said the incident system is separated from case management systems and there is no impact on operations, but concerns about voice phishing abuse have grown. The editorial suggests that organizational confusion and lax discipline may be underlying causes and calls for a comprehensive review of the entire security system.",
+        "perspective": "조직 기강 한탄",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "조직 혼란·기강 해이를 문제의 원인으로 지적하며 정부 기관의 기강 확립과 관리 강화를 강조하는 보수적 프레이밍으로, 구조적 문제보다 조직 기율 문제로 해석하는 경향"
+          "rationale": "조직의 기강 해이를 원인으로 지목하며 보안 체계 강화를 강조하는 것은 행정 기관의 내부 규율과 질서 강화를 중시하는 보수적 프레임이며, 구조적 문제보다 조직 관리의 책임을 강조하는 입장"
         }
       }
     ],
@@ -250,29 +299,29 @@
       "gated": false,
       "summary": [
         "LG에너지솔루션이 사이버 공격으로 국내외 공장 가동 중단.",
-        "통합 전산망이 해킹의 주요 경로로 작용하는 위험성 드러남.",
-        "국가 차원의 보안 체계 재구축과 AI 활용 방어 필요."
+        "통합 전산망이 해킹의 주요 경로로 작용할 수 있음 드러남.",
+        "AI 기반 능동 방어와 회복력 중심 보안 체계 전환 필요."
       ],
       "tags": [
         "#사이버보안",
         "#LG에너지솔루션",
-        "#국가안보",
-        "#공장셧다운"
+        "#기반시설공격",
+        "#정보보호"
       ],
-      "stance": "파편화된 보안 대응을 통합하고 AI 기반 능동적 방어 체계로 전환해야 한다.",
+      "stance": "국가 차원의 파편화된 보안 대응을 개선하고 AI 기반 선제적 방어로의 전환이 시급하다.",
       "topic": null,
-      "titleTr": "Editorial: From Finance and Public Sector to Factory Floors, Cyberattacks Force Major Overhaul of National Cybersecurity Strategy",
+      "titleTr": "Editorial: After Financial and Public Sectors Breached, Production Lines Go Dark — Time to Rebuild Cyber Security from Ground Up",
       "summaryTr": [
-        "LG Energy Solution halts domestic and international plant operations following cyberattack.",
-        "Integrated computer network emerges as a major vulnerability in hacking pathways.",
-        "National-level security system overhaul and AI-based defense measures deemed necessary."
+        "LG Energy Solution halts domestic and overseas factory operations due to cyber attack.",
+        "Integrated computer network revealed as potential major pathway for hacking.",
+        "Need to shift to AI-based proactive defense and resilience-focused security system."
       ],
-      "bodyTr": "LG Energy Solution experienced a suspension of operations at both domestic and international factories due to a cyber attack. This incident highlights how a company's integrated computer network system can become a major pathway for hacking, and has brought renewed attention to the fragmented nature of national-level security response systems and the stalled progress of related legislation. Going forward, there is a need to transition toward more proactive defense utilizing artificial intelligence and security systems that prioritize resilience and recovery capabilities.",
-      "perspective": "시스템 붕괴 임박 경고",
+      "bodyTr": "LG Energy Solution has experienced operational shutdowns at both domestic and international factories due to a cyberattack. This incident highlights how a company's integrated IT system can become a major pathway for hacking, and has brought renewed attention to the fragmented nature of national-level security response systems and the stalled progress of related legislation. The situation calls for a transition toward more proactive defense utilizing artificial intelligence and a security framework centered on resilience and recovery.",
+      "perspective": "시스템 대수술 촉구",
       "leanScore": {
         "score": 3,
         "label": "Center",
-        "rationale": "사이버 보안 강화와 국가 체계 개선을 주장하며 기업도 국가도 특정 이념적 입장으로 비판하지 않고 기술적·제도적 해결책에 초점을 맞춘 중립적 프레이밍"
+        "rationale": "기업 피해를 보도하면서 국가 차원의 제도 개선을 요구하는 균형잡힌 프레이밍으로, 진보/보수 특정 진영의 명확한 비판이나 이념적 프레임이 부재함"
       }
     },
     "editorials": [
@@ -287,29 +336,29 @@
         "gated": false,
         "summary": [
           "LG에너지솔루션이 사이버 공격으로 국내외 공장 가동 중단.",
-          "통합 전산망이 해킹의 주요 경로로 작용하는 위험성 드러남.",
-          "국가 차원의 보안 체계 재구축과 AI 활용 방어 필요."
+          "통합 전산망이 해킹의 주요 경로로 작용할 수 있음 드러남.",
+          "AI 기반 능동 방어와 회복력 중심 보안 체계 전환 필요."
         ],
         "tags": [
           "#사이버보안",
           "#LG에너지솔루션",
-          "#국가안보",
-          "#공장셧다운"
+          "#기반시설공격",
+          "#정보보호"
         ],
-        "stance": "파편화된 보안 대응을 통합하고 AI 기반 능동적 방어 체계로 전환해야 한다.",
+        "stance": "국가 차원의 파편화된 보안 대응을 개선하고 AI 기반 선제적 방어로의 전환이 시급하다.",
         "topic": null,
-        "titleTr": "Editorial: From Finance and Public Sector to Factory Floors, Cyberattacks Force Major Overhaul of National Cybersecurity Strategy",
+        "titleTr": "Editorial: After Financial and Public Sectors Breached, Production Lines Go Dark — Time to Rebuild Cyber Security from Ground Up",
         "summaryTr": [
-          "LG Energy Solution halts domestic and international plant operations following cyberattack.",
-          "Integrated computer network emerges as a major vulnerability in hacking pathways.",
-          "National-level security system overhaul and AI-based defense measures deemed necessary."
+          "LG Energy Solution halts domestic and overseas factory operations due to cyber attack.",
+          "Integrated computer network revealed as potential major pathway for hacking.",
+          "Need to shift to AI-based proactive defense and resilience-focused security system."
         ],
-        "bodyTr": "LG Energy Solution experienced a suspension of operations at both domestic and international factories due to a cyber attack. This incident highlights how a company's integrated computer network system can become a major pathway for hacking, and has brought renewed attention to the fragmented nature of national-level security response systems and the stalled progress of related legislation. Going forward, there is a need to transition toward more proactive defense utilizing artificial intelligence and security systems that prioritize resilience and recovery capabilities.",
-        "perspective": "시스템 붕괴 임박 경고",
+        "bodyTr": "LG Energy Solution has experienced operational shutdowns at both domestic and international factories due to a cyberattack. This incident highlights how a company's integrated IT system can become a major pathway for hacking, and has brought renewed attention to the fragmented nature of national-level security response systems and the stalled progress of related legislation. The situation calls for a transition toward more proactive defense utilizing artificial intelligence and a security framework centered on resilience and recovery.",
+        "perspective": "시스템 대수술 촉구",
         "leanScore": {
           "score": 3,
           "label": "Center",
-          "rationale": "사이버 보안 강화와 국가 체계 개선을 주장하며 기업도 국가도 특정 이념적 입장으로 비판하지 않고 기술적·제도적 해결책에 초점을 맞춘 중립적 프레이밍"
+          "rationale": "기업 피해를 보도하면서 국가 차원의 제도 개선을 요구하는 균형잡힌 프레이밍으로, 진보/보수 특정 진영의 명확한 비판이나 이념적 프레임이 부재함"
         }
       },
       {
@@ -317,35 +366,35 @@
         "kicker": "조선일보 · 사설",
         "byline": "사설 · 논설위원실",
         "body": "한준호 행정안전부 장관 후보자의 학력 및 이력 허위 기재 의혹과 그에 대한 부적절한 사과 방식, 그리고 이를 옹호하는 민주당의 태도를 비판하며 공직자로서의 도덕성과 신뢰성 문제를 제기한 사설임.",
-        "pullQuote": "한준호 행정안전부 장관 후보자의 학력 및 이력 허위 기재 의혹과 부적절한 사과 방식이 문제",
+        "pullQuote": "공직자로서의 도덕성과 신뢰성이 의문받는 인사에 대해 민주당의 옹호 태도는 부적절하다.",
         "date": "2026-12-07",
         "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/08/4NULI3RXRNBMFLYUCMIM3UM6KU/",
         "gated": false,
         "summary": [
-          "한준호 행안부 장관 후보자 학력·이력 허위 기재 의혹 제기",
+          "한준호 행정안전부 장관 후보자의 학력·이력 허위 기재 의혹 제기",
           "부적절한 사과와 민주당의 옹호 태도 비판",
-          "공직자 도덕성·신뢰성 문제 지적"
+          "공직자 도덕성과 신뢰성 문제 지적"
         ],
         "tags": [
           "#인사청문",
-          "#민주당",
           "#도덕성",
+          "#민주당",
           "#공직자윤리"
         ],
-        "stance": "공직자는 도덕성과 신뢰성을 갖춰야 하며 당파적 옹호는 부적절하다",
+        "stance": "민주당의 인사 검증 체계 개선과 공직자의 도덕성 확보를 촉구하는 비판적 입장",
         "topic": null,
-        "titleTr": "Editorial: Does the Democratic Party Have Only These Types, or Do They Only Promote These Types?",
+        "titleTr": "Editorial: Does the Democratic Party Have Only These Types, or Do Only These Types Get Promoted?",
         "summaryTr": [
-          "Allegations of false academic credentials and work history by Han Jun-ho, candidate for Interior and Safety Minister",
-          "Criticism of inadequate apology and Democratic Party's protective stance",
-          "Questions raised over integrity and trustworthiness of public officials"
+          "Allegations of false credentials and career history by Han Joon-ho, the nominee for minister of the Interior and Safety",
+          "Criticism of an inadequate apology and the Democratic Party's defensive stance",
+          "Concerns raised over public officials' morality and trustworthiness"
         ],
-        "bodyTr": "The Ministry of Public Administration and Security's ministerial nominee Han Jun-ho faces allegations of falsifying his academic credentials and career history. What is particularly troubling is not only the nature of these fabrications but also his inadequate apology and the Democratic Party's subsequent defense of his actions. These developments raise serious questions about the moral character and trustworthiness of public officials.\n\nWhen a person seeking high office is caught misrepresenting fundamental facts about their background, it strikes at the very foundation of public trust. Academic credentials and professional experience form the basis upon which citizens evaluate a candidate's qualifications. When these are embellished or falsified, it undermines the legitimacy of the entire appointment process.\n\nHan's response to the allegations has been equally concerning. A genuine apology requires more than perfunctory words; it demands a sincere acknowledgment of wrongdoing and a clear explanation of how such deception occurred. His handling of the matter fell short of these standards, appearing instead to minimize the severity of his actions.\n\nMost troubling is the Democratic Party's defense of Han's candidacy. Rather than holding their nominee accountable to the high standards expected of public servants, the party has attempted to rationalize or dismiss the allegations. This suggests a troubling priority: political expediency over institutional integrity.\n\nThe integrity of public institutions depends on officials who embody trustworthiness and moral leadership. When candidates are allowed to advance despite credibility questions, and when political parties protect rather than police their own members, the public's faith in government inevitably erodes.",
-        "perspective": "민주당에 진짜 한심하다",
+        "bodyTr": "The controversy surrounding Han Jun-ho, the nominee for minister of the Interior and Safety, over alleged false statements regarding his educational background and career history, combined with his inappropriate apology and the Democratic Party's defense of his actions, raises serious questions about the morality and credibility of public officials.\n\nWhen a person seeking to assume a high-ranking government position is found to have made false claims about their qualifications and experience, it represents a fundamental breach of trust with the public. Such dishonesty at the threshold of public service undermines the very foundation upon which government legitimacy rests. The concern extends beyond mere factual inaccuracy; it speaks to a candidate's character and judgment at a critical moment when honesty should be paramount.\n\nWhat compounds this problem is the manner in which the nominee addressed the allegations. A proper apology should demonstrate genuine remorse, full acknowledgment of wrongdoing, and a clear commitment to accountability. When an apology falls short of these standards, it signals either a lack of understanding about the severity of the misconduct or an unwillingness to take full responsibility. This inadequate response only deepens public skepticism about whether the individual truly grasps the importance of integrity in government.\n\nFurthermore, the ruling party's defense of this nominee is troubling. Rather than upholding the standards of transparency and honesty that should define public service, the Democratic Party appears to be prioritizing political convenience. This stance suggests that loyalty to party interests supersedes commitment to ethical governance. When political parties excuse or minimize misconduct by their own members, they send a dangerous message that the rules of accountability are flexible and negotiable depending on one's political affiliation.\n\nThe public has the right to expect that those entrusted with governmental power have demonstrated unwavering commitment to truthfulness and ethical conduct. These values are not negotiable luxuries but essential prerequisites for anyone who seeks to serve in high office. The government must demonstrate that integrity matters more than political expediency.",
+        "perspective": "민주당 인사 절망",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "민주당 인사의 도덕성·신뢰성 결함을 집중 비판하고 당파적 옹호를 부적절하다고 지적하는 프레이밍은 여당(보수) 입장에서 야당(진보)을 견제하는 전형적인 보수적 논조"
+          "rationale": "민주당 인사의 도덕성·신뢰성 문제를 강하게 비판하고 여당의 검증 실패를 지적하는 프레이밍으로, 보수 진영의 전형적인 여권 감시 논조를 보임"
         }
       },
       {
@@ -353,35 +402,35 @@
         "kicker": "조선일보 · 사설",
         "byline": "사설 · 논설위원실",
         "body": "정원오 전 성동구청장의 칸쿤 출장 의혹에 대해 경찰은 허위라고 판단했으나, 공소청은 이를 사실로 인정하며 김재섭 의원을 불기소했습니다. 수사 주체 간의 상반된 결과로 인해 경찰 수사의 공정성과 정치적 편향성 논란이 제기되고 있습니다.",
-        "pullQuote": "경찰은 허위라고 판단했으나, 공소청은 이를 사실로 인정하며 수사 주체 간의 상반된 결과가 나왔다.",
+        "pullQuote": "경찰은 허위라고 판단했으나, 공소청은 이를 사실로 인정하며 김재섭 의원을 불기소했습니다.",
         "date": "2026-12-07",
         "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/08/GBGI2G2SQNFRFOMJPL6PS35JZE/",
         "gated": false,
         "summary": [
-          "공소청은 정원오 칸쿤 의혹을 사실로 인정했다.",
-          "경찰은 같은 의혹을 허위라고 판단했다.",
-          "수사 기관 간 상반된 결론으로 편향성 논란이 불거졌다."
+          "공소청은 정원오 칸쿤 출장 의혹을 사실로 인정했다.",
+          "경찰은 같은 사건을 허위라고 판단해 수사 결과가 엇갈렸다.",
+          "경찰 수사의 공정성과 정치적 편향성 논란이 불거졌다."
         ],
         "tags": [
           "#정원오",
           "#칸쿤의혹",
           "#경찰수사",
-          "#공정성"
+          "#공소청"
         ],
-        "stance": "경찰 수사의 공정성 재검토와 정치적 편향성 의혹 해소가 시급하다.",
+        "stance": "수사 기관 간 상반된 판단은 경찰 수사의 신뢰성과 공정성에 대한 의문을 제기한다.",
         "topic": null,
-        "titleTr": "Editorial: Why Did Police Deny the 'Jung Won-oh Cancun Suspicions' That the Prosecution Acknowledged?",
+        "titleTr": "[Editorial] Police Denied 'Jung Won-oh's Cancun Suspicions,' But the Prosecution Acknowledged Them—Why?",
         "summaryTr": [
-          "The prosecution acknowledged the allegations against Jung Won-o in Cancun as fact.",
-          "Police determined the same allegations to be false.",
-          "Conflicting conclusions between investigative agencies sparked controversy over bias."
+          "The prosecution acknowledged the allegations of Jung Won-oh's business trip to Cancun as fact.",
+          "Police determined the same incident to be false, resulting in conflicting investigation conclusions.",
+          "Controversy erupted over the fairness of the police investigation and allegations of political bias."
         ],
-        "bodyTr": "The police determined to be false the allegations of former Songdong-gu Office Chief Jung Won-oh's business trip to Cancun, while the prosecution's appellate division accepted these as fact and decided not to indict Assemblyman Kim Jae-seop. The conflicting results between investigative authorities have raised concerns about the fairness of police investigations and their political bias.",
-        "perspective": "경찰의 눈가림 의심",
+        "bodyTr": "Former Songdong District Chief Jung Won-oh's suspected business trip to Cancun was judged to be false by police, but the prosecution recognized it as factual and decided not to indict Representative Kim Jae-seop. The conflicting results between investigative authorities have raised concerns about the fairness of police investigations and allegations of political bias.",
+        "perspective": "경찰 편향성 고발",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "경찰 수사의 공정성과 정치적 편향성을 비판하며 검찰(공소청)의 판단을 사실로 인정하는 프레임으로, 경찰권에 대한 견제 입장을 드러냄"
+          "rationale": "경찰 수사의 '정치적 편향성'을 직접 비판하며 검찰(공소청)의 판단을 더 신뢰할 만한 것으로 프레이밍하여 경찰 권력을 견제하는 진보적 입장을 드러냄"
         }
       }
     ],
@@ -406,35 +455,35 @@
       "kicker": null,
       "byline": "사설",
       "body": "입력 업데이트 종합 30면 전국 최대 규모의 법원인 서울중앙지법에서 어제(7일) 단독판사회의와 부장판사회의가 잇따라 열려 여권의 조희대 대법원장 탄핵 추진에 반대하는 공동 의견을 냈다. 서울중앙지법 부장판사와 단독 판사들은 “대한민국 헌법이 법원에 부여한 사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”고 밝혔다. 전국법관대표회의와 전국법원장회의에 이어 일선 법원으로 탄핵 반대 움직임이 확산되는 양상이다. 이달에만 전국 20여 개 법원에서 판사회의가 예정돼 있다. 그런데도 더불어민주당은 조 대법원장 탄핵소추안 논의를 위한 의원총회를 9일에서 오늘로 앞당겼다. 사법부에 대한 비판 수위도 높이고 있다. 민주당은 지난달 말 전국법관대표회의가 대법원장 탄핵에 반대하자 “자성 없는 제 식구 봐주기”라는 대변인 논평을 냈다. 지난주 전국법원장회의에서 전국 46곳의 법원장들이 탄핵에 단호하게 반대한다고 목소리를 높이자 “법원장들의 집단행동은 명백한 정치 행위다. 정치를 하고 싶다면 법복부터 벗어야 한다”고 밝혔다. 이어 법원장들을 향해 “그토록 외치는 법치주의는 누구를 위한 법치주의인가”라고 물었다. 조희대 대법원장을 비롯한 대법관들이 지난달 19일 서울 서초구 대법원에서 열린 김건희 여사 관련 자본시장과 금융투자업에 관한 법률 위반 등, 한덕수 전 국무총리 관련 내란 우두머리 방조 등에 대한 전원합의체 판결 선고기일에 참석해 있다. 연합뉴스 그 대답은 판사들의 성명에서 찾을 수 있다. 서울중앙지법 판사들은 “헌법상 삼권분립과 재판 독립의 원칙은 국민의 기본적 인권을 보장하고 헌정 질서를 수호하기 위한 필수적 장치”라는 데 인식을 같이했다. 지난주 전국법원장회의에서는 “재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다”는 성명이 나왔다. 이 말대로 사법부 독립은 조 대법원장 개인이나 법관들의 지위와 권한을 지키기 위한 것이 아니다. 여당이 국회 다수 의석을 갖고 있다고 해서 삼권분립을 훼손하는 것이 정당화될 수는 없다. 오늘의 다수파가 남긴 잘못된 선례는 정권이 바뀐 뒤 미래의 다수파가 반복할 수 있다. 민주주의의 붕괴는 이를 지탱해 온 삼권분립과 같은 불문율이 하나둘 무너지는 데서 시작된다는 경고가 있지 않나. 국정을 책임지는 집권 여당이라면 민생을 뒷전으로 미룬 채 명분 없는 탄핵에 매달릴 때가 아니다.",
-      "pullQuote": "재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다.",
+      "pullQuote": "재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다",
       "date": "2026-12-08",
       "sourceUrl": "https://www.joongang.co.kr/article/25485461",
       "gated": false,
       "summary": [
-        "서울중앙지법 판사들이 조희대 대법원장 탄핵에 반대 의견을 냈다.",
-        "여당은 판사들의 반발에도 탄핵소추안 논의를 강행하려 한다.",
-        "사법부 독립은 개인 지위가 아닌 헌정 질서 수호의 필수 장치다."
+        "서울중앙지법 판사들이 조희대 대법원장 탄핵에 반대 의견 표시",
+        "여당은 판사들 반발에도 탄핵소추안 의원총회를 앞당겨 강행",
+        "삼권분립 훼손은 미래 정권에 악례를 남길 수 있다는 우려"
       ],
       "tags": [
         "#대법원장탄핵",
         "#사법부독립",
         "#삼권분립",
-        "#정치적갈등"
+        "#정치갈등"
       ],
-      "stance": "다수당의 의석 우위로 삼권분립을 훼손하는 것은 민주주의 붕괴의 신호이므로 탄핵 강행을 중단해야 한다.",
+      "stance": "여당의 일방적 탄핵 강행은 삼권분립을 훼손하는 헌정질서 위반이며, 민생 외면의 정치 대결이다",
       "topic": null,
-      "titleTr": "Ruling Party Pushes Ahead With Chief Justice Impeachment Despite Judges' Mounting Opposition",
+      "titleTr": "Ruling Party Pushes Ahead With Chief Justice Impeachment Despite Judges' Growing Opposition",
       "summaryTr": [
-        "Judges at the Seoul Central District Court have voiced opposition to the impeachment of Chief Justice Cho Hee-dae.",
-        "The ruling party is pushing ahead with discussions on an impeachment bill despite resistance from the judges.",
-        "Judicial independence is an essential mechanism for protecting constitutional order, not individual status."
+        "Seoul Central District Court judges express opposition to impeachment of Chief Justice Cho Hee-dae",
+        "Ruling party pushes forward with expedited impeachment motion despite judges' backlash",
+        "Concerns that undermining separation of powers could set dangerous precedent for future administrations"
       ],
-      "bodyTr": "At the Seoul Central District Court, the nation's largest court, separate meetings of single judges and presiding judges were held yesterday to issue a joint statement opposing the ruling party's push to impeach Supreme Court Chief Justice Cho Hee-dae. The presiding judges and single judges of Seoul Central District Court stated, \"We oppose unjust impeachment and other political attempts that undermine the judicial authority granted to the courts by the Constitution of the Republic of Korea and judicial independence of judges.\" Following the National Judges Conference and the National Court Presidents Conference, the movement against impeachment is spreading to trial courts across the country. Some twenty courts nationwide have judge meetings scheduled this month alone. Nevertheless, the Democratic Party has moved up the date of its general assembly meeting to discuss the impeachment motion against Chief Justice Cho from the 9th to today. The party is also intensifying its criticism of the judiciary. After the National Judges Conference opposed the impeachment of the chief justice at the end of last month, the Democratic Party issued a spokesperson's statement calling it \"unrepentant favoritism for one's own.\" When all 46 court presidents at the National Court Presidents Conference held last week firmly voiced their opposition to the impeachment, the party stated, \"The collective action of court presidents is clearly a political act. If you want to engage in politics, you must first take off your judicial robe.\" They further questioned the court presidents, \"Whose rule of law is it that you cry out for so much?\"\n\nThe answer can be found in the judges' statement. The judges of Seoul Central District Court agreed that \"the constitutional principle of separation of powers and judicial independence are essential mechanisms for guaranteeing the fundamental human rights of citizens and protecting constitutional order.\" The National Court Presidents Conference held last week issued a statement saying, \"We clearly declare that any act that threatens judicial independence under the pretext of rulings is never permissible under the constitutional order.\"\n\nAs these statements make clear, judicial independence is not intended to protect Chief Justice Cho as an individual or the status and authority of judges. The fact that the ruling party holds a majority in the National Assembly does not justify undermining the separation of powers. The flawed precedent set by today's majority can be repeated by future majorities after a change in administration. Is there not a warning that the collapse of democracy begins when unwritten rules like the separation of powers that have sustained it crumble one by one? The ruling party responsible for state affairs should not cling to impeachment without justification while pushing people's livelihoods to the backburner.",
-      "perspective": "사법부 울타리 넘는 정치",
+      "bodyTr": "At the Seoul Central District Court, the nation's largest court, separate meetings of judges presiding alone and senior judges' councils were held yesterday, producing a joint statement opposing the ruling party's push to impeach Chief Justice Cho Hee-dae. Senior judges and judges presiding alone at Seoul Central District Court stated, \"We oppose unjust impeachment and other political attempts that would undermine the judicial authority granted to the courts under the South Korean Constitution and judges' independence in adjudication.\" Following statements from the National Judges Conference and the National Court Presidents Conference, opposition to the impeachment is spreading to courts on the front lines. Around 20 courts nationwide are scheduled to hold judges' councils this month alone. Nevertheless, the Democratic Party accelerated its lawmakers' plenary session to discuss the impeachment motion against Chief Justice Cho from the 9th to today. The party is also intensifying its criticism of the judiciary. After the National Judges Conference opposed impeachment of the Chief Justice at the end of last month, the Democratic Party issued a spokesperson's comment calling it \"shameless favoritism without self-reflection.\" When court presidents from all 46 courts nationwide made clear their firm opposition to impeachment at a meeting last week, the party responded by saying, \"The collective action of court presidents is clearly political behavior. If you want to engage in politics, you should take off your judicial robes first.\" The party then asked the court presidents, \"Whose rule of law is this rule of law you so loudly proclaim?\"\n\nThe answer can be found in the judges' statements. Judges at Seoul Central District Court shared the recognition that \"the constitutional principles of separation of powers and judicial independence are essential mechanisms for guaranteeing the people's fundamental human rights and safeguarding constitutional order.\" At the National Court Presidents Conference last week, a statement was issued saying, \"It is unequivocally clear that acts threatening judicial independence under the guise of adjudication cannot be tolerated under constitutional order.\" True to these words, judicial independence is not about protecting the position and authority of Chief Justice Cho or individual judges. The ruling party's possession of a majority in the National Assembly does not justify undermining the separation of powers. The flawed precedent set by today's majority can be repeated by future majorities after a change in administration. Is there not a warning that democracy's collapse begins with the crumbling of unwritten rules like the separation of powers that have sustained it? The ruling party responsible for state affairs should not cling to impeachment without justification while pushing people's livelihoods to the back burner.",
+      "perspective": "삼권분립 경고음",
       "leanScore": {
         "score": 2,
         "label": "Lean progressive",
-        "rationale": "여당의 대법원장 탄핵 추진을 '명분 없는' 정치 행위로 비판하고 삼권분립·사법부 독립을 헌법 질서의 근본으로 옹호하며, 집권 여당의 국회 다수를 이용한 권력 집중을 견제하는 진보적 프레임을 사용."
+        "rationale": "여당의 대법원장 탄핵 추진을 '명분 없는' 정치 행위로 비판하고 사법부 독립과 삼권분립을 헌정 질서의 필수 요소로 옹호하는 프레임은 현 보수 정부의 사법부 견제를 견제하는 진보 성향의 입장이다."
       }
     },
     "editorials": [
@@ -443,35 +492,35 @@
         "kicker": null,
         "byline": "사설",
         "body": "입력 업데이트 종합 30면 전국 최대 규모의 법원인 서울중앙지법에서 어제(7일) 단독판사회의와 부장판사회의가 잇따라 열려 여권의 조희대 대법원장 탄핵 추진에 반대하는 공동 의견을 냈다. 서울중앙지법 부장판사와 단독 판사들은 “대한민국 헌법이 법원에 부여한 사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”고 밝혔다. 전국법관대표회의와 전국법원장회의에 이어 일선 법원으로 탄핵 반대 움직임이 확산되는 양상이다. 이달에만 전국 20여 개 법원에서 판사회의가 예정돼 있다. 그런데도 더불어민주당은 조 대법원장 탄핵소추안 논의를 위한 의원총회를 9일에서 오늘로 앞당겼다. 사법부에 대한 비판 수위도 높이고 있다. 민주당은 지난달 말 전국법관대표회의가 대법원장 탄핵에 반대하자 “자성 없는 제 식구 봐주기”라는 대변인 논평을 냈다. 지난주 전국법원장회의에서 전국 46곳의 법원장들이 탄핵에 단호하게 반대한다고 목소리를 높이자 “법원장들의 집단행동은 명백한 정치 행위다. 정치를 하고 싶다면 법복부터 벗어야 한다”고 밝혔다. 이어 법원장들을 향해 “그토록 외치는 법치주의는 누구를 위한 법치주의인가”라고 물었다. 조희대 대법원장을 비롯한 대법관들이 지난달 19일 서울 서초구 대법원에서 열린 김건희 여사 관련 자본시장과 금융투자업에 관한 법률 위반 등, 한덕수 전 국무총리 관련 내란 우두머리 방조 등에 대한 전원합의체 판결 선고기일에 참석해 있다. 연합뉴스 그 대답은 판사들의 성명에서 찾을 수 있다. 서울중앙지법 판사들은 “헌법상 삼권분립과 재판 독립의 원칙은 국민의 기본적 인권을 보장하고 헌정 질서를 수호하기 위한 필수적 장치”라는 데 인식을 같이했다. 지난주 전국법원장회의에서는 “재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다”는 성명이 나왔다. 이 말대로 사법부 독립은 조 대법원장 개인이나 법관들의 지위와 권한을 지키기 위한 것이 아니다. 여당이 국회 다수 의석을 갖고 있다고 해서 삼권분립을 훼손하는 것이 정당화될 수는 없다. 오늘의 다수파가 남긴 잘못된 선례는 정권이 바뀐 뒤 미래의 다수파가 반복할 수 있다. 민주주의의 붕괴는 이를 지탱해 온 삼권분립과 같은 불문율이 하나둘 무너지는 데서 시작된다는 경고가 있지 않나. 국정을 책임지는 집권 여당이라면 민생을 뒷전으로 미룬 채 명분 없는 탄핵에 매달릴 때가 아니다.",
-        "pullQuote": "재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다.",
+        "pullQuote": "재판을 이유로 사법의 독립을 위협하는 행위는 헌법 질서 아래 결코 용인될 수 없음을 분명히 밝힌다",
         "date": "2026-12-08",
         "sourceUrl": "https://www.joongang.co.kr/article/25485461",
         "gated": false,
         "summary": [
-          "서울중앙지법 판사들이 조희대 대법원장 탄핵에 반대 의견을 냈다.",
-          "여당은 판사들의 반발에도 탄핵소추안 논의를 강행하려 한다.",
-          "사법부 독립은 개인 지위가 아닌 헌정 질서 수호의 필수 장치다."
+          "서울중앙지법 판사들이 조희대 대법원장 탄핵에 반대 의견 표시",
+          "여당은 판사들 반발에도 탄핵소추안 의원총회를 앞당겨 강행",
+          "삼권분립 훼손은 미래 정권에 악례를 남길 수 있다는 우려"
         ],
         "tags": [
           "#대법원장탄핵",
           "#사법부독립",
           "#삼권분립",
-          "#정치적갈등"
+          "#정치갈등"
         ],
-        "stance": "다수당의 의석 우위로 삼권분립을 훼손하는 것은 민주주의 붕괴의 신호이므로 탄핵 강행을 중단해야 한다.",
+        "stance": "여당의 일방적 탄핵 강행은 삼권분립을 훼손하는 헌정질서 위반이며, 민생 외면의 정치 대결이다",
         "topic": null,
-        "titleTr": "Ruling Party Pushes Ahead With Chief Justice Impeachment Despite Judges' Mounting Opposition",
+        "titleTr": "Ruling Party Pushes Ahead With Chief Justice Impeachment Despite Judges' Growing Opposition",
         "summaryTr": [
-          "Judges at the Seoul Central District Court have voiced opposition to the impeachment of Chief Justice Cho Hee-dae.",
-          "The ruling party is pushing ahead with discussions on an impeachment bill despite resistance from the judges.",
-          "Judicial independence is an essential mechanism for protecting constitutional order, not individual status."
+          "Seoul Central District Court judges express opposition to impeachment of Chief Justice Cho Hee-dae",
+          "Ruling party pushes forward with expedited impeachment motion despite judges' backlash",
+          "Concerns that undermining separation of powers could set dangerous precedent for future administrations"
         ],
-        "bodyTr": "At the Seoul Central District Court, the nation's largest court, separate meetings of single judges and presiding judges were held yesterday to issue a joint statement opposing the ruling party's push to impeach Supreme Court Chief Justice Cho Hee-dae. The presiding judges and single judges of Seoul Central District Court stated, \"We oppose unjust impeachment and other political attempts that undermine the judicial authority granted to the courts by the Constitution of the Republic of Korea and judicial independence of judges.\" Following the National Judges Conference and the National Court Presidents Conference, the movement against impeachment is spreading to trial courts across the country. Some twenty courts nationwide have judge meetings scheduled this month alone. Nevertheless, the Democratic Party has moved up the date of its general assembly meeting to discuss the impeachment motion against Chief Justice Cho from the 9th to today. The party is also intensifying its criticism of the judiciary. After the National Judges Conference opposed the impeachment of the chief justice at the end of last month, the Democratic Party issued a spokesperson's statement calling it \"unrepentant favoritism for one's own.\" When all 46 court presidents at the National Court Presidents Conference held last week firmly voiced their opposition to the impeachment, the party stated, \"The collective action of court presidents is clearly a political act. If you want to engage in politics, you must first take off your judicial robe.\" They further questioned the court presidents, \"Whose rule of law is it that you cry out for so much?\"\n\nThe answer can be found in the judges' statement. The judges of Seoul Central District Court agreed that \"the constitutional principle of separation of powers and judicial independence are essential mechanisms for guaranteeing the fundamental human rights of citizens and protecting constitutional order.\" The National Court Presidents Conference held last week issued a statement saying, \"We clearly declare that any act that threatens judicial independence under the pretext of rulings is never permissible under the constitutional order.\"\n\nAs these statements make clear, judicial independence is not intended to protect Chief Justice Cho as an individual or the status and authority of judges. The fact that the ruling party holds a majority in the National Assembly does not justify undermining the separation of powers. The flawed precedent set by today's majority can be repeated by future majorities after a change in administration. Is there not a warning that the collapse of democracy begins when unwritten rules like the separation of powers that have sustained it crumble one by one? The ruling party responsible for state affairs should not cling to impeachment without justification while pushing people's livelihoods to the backburner.",
-        "perspective": "사법부 울타리 넘는 정치",
+        "bodyTr": "At the Seoul Central District Court, the nation's largest court, separate meetings of judges presiding alone and senior judges' councils were held yesterday, producing a joint statement opposing the ruling party's push to impeach Chief Justice Cho Hee-dae. Senior judges and judges presiding alone at Seoul Central District Court stated, \"We oppose unjust impeachment and other political attempts that would undermine the judicial authority granted to the courts under the South Korean Constitution and judges' independence in adjudication.\" Following statements from the National Judges Conference and the National Court Presidents Conference, opposition to the impeachment is spreading to courts on the front lines. Around 20 courts nationwide are scheduled to hold judges' councils this month alone. Nevertheless, the Democratic Party accelerated its lawmakers' plenary session to discuss the impeachment motion against Chief Justice Cho from the 9th to today. The party is also intensifying its criticism of the judiciary. After the National Judges Conference opposed impeachment of the Chief Justice at the end of last month, the Democratic Party issued a spokesperson's comment calling it \"shameless favoritism without self-reflection.\" When court presidents from all 46 courts nationwide made clear their firm opposition to impeachment at a meeting last week, the party responded by saying, \"The collective action of court presidents is clearly political behavior. If you want to engage in politics, you should take off your judicial robes first.\" The party then asked the court presidents, \"Whose rule of law is this rule of law you so loudly proclaim?\"\n\nThe answer can be found in the judges' statements. Judges at Seoul Central District Court shared the recognition that \"the constitutional principles of separation of powers and judicial independence are essential mechanisms for guaranteeing the people's fundamental human rights and safeguarding constitutional order.\" At the National Court Presidents Conference last week, a statement was issued saying, \"It is unequivocally clear that acts threatening judicial independence under the guise of adjudication cannot be tolerated under constitutional order.\" True to these words, judicial independence is not about protecting the position and authority of Chief Justice Cho or individual judges. The ruling party's possession of a majority in the National Assembly does not justify undermining the separation of powers. The flawed precedent set by today's majority can be repeated by future majorities after a change in administration. Is there not a warning that democracy's collapse begins with the crumbling of unwritten rules like the separation of powers that have sustained it? The ruling party responsible for state affairs should not cling to impeachment without justification while pushing people's livelihoods to the back burner.",
+        "perspective": "삼권분립 경고음",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "여당의 대법원장 탄핵 추진을 '명분 없는' 정치 행위로 비판하고 삼권분립·사법부 독립을 헌법 질서의 근본으로 옹호하며, 집권 여당의 국회 다수를 이용한 권력 집중을 견제하는 진보적 프레임을 사용."
+          "rationale": "여당의 대법원장 탄핵 추진을 '명분 없는' 정치 행위로 비판하고 사법부 독립과 삼권분립을 헌정 질서의 필수 요소로 옹호하는 프레임은 현 보수 정부의 사법부 견제를 견제하는 진보 성향의 입장이다."
         }
       },
       {
@@ -485,29 +534,29 @@
         "gated": false,
         "summary": [
           "한준호 행안부 장관 후보자가 학력·경력 의혹을 인정하고 사과했다.",
-          "하지만 사회 탓으로 돌리며 본질적 책임을 회피하는 '유사 사과'라는 평가다.",
-          "거짓말 의혹이 계속 드러나며 공직자 정직성 논란이 확산되고 있다."
+          "본질을 피하는 발언으로 정직성 의문을 더했다는 평가다.",
+          "거짓말 의혹이 계속 드러나며 공직 적격성이 도마 위에 올랐다."
         ],
         "tags": [
           "#인사청문회",
           "#정직성",
           "#학력위조",
-          "#공직자자격"
+          "#공직자윤리"
         ],
-        "stance": "공직자 후보자는 개인 사정이 아닌 국민 앞의 정직성으로 판단받아야 한다.",
+        "stance": "공직자는 자신의 이력에 절대적 정직성을 유지해야 하며, 책임회피적 사과는 국민의 신뢰를 잃는다.",
         "topic": null,
-        "titleTr": "Editorial: It's Not About Blaming Life's Path, But Demanding Honesty",
+        "titleTr": "[Editorial] It's Not About Blaming Life's Path—It's About Demanding Honesty",
         "summaryTr": [
-          "Han Jun-ho, the nominee for interior minister, admitted to allegations regarding his academic and career credentials and apologized.",
-          "However, it has been assessed as a 'pseudo-apology' that shifts blame onto society while evading fundamental responsibility.",
-          "As allegations of dishonesty continue to surface, controversy over public officials' integrity is spreading."
+          "Han Jun-ho, the nominee for interior minister, admitted to allegations regarding his academic credentials and career, and apologized.",
+          "Assessments suggest his remarks that sidestepped the core issues further raised questions about his honesty.",
+          "As allegations of dishonesty continued to surface, doubts were cast on his fitness for public office."
         ],
-        "bodyTr": "Han Joon-ho, the nominee for minister of the Interior and Safety, admitted yesterday to suspicions regarding his academic credentials and career and offered an apology. He said, \"As a public official, I am truly sorry for failing to explain my life path to the people of this nation more accurately and faithfully, causing great disappointment.\"\n\nHowever, many citizens feel unsettled even after receiving the apology. If the matter went beyond merely failing to speak truthfully and involved deceiving others to gain unfair advantage, then his very intent disqualifies him from leading the Interior and Safety Ministry, which oversees critical national functions including administration and investigation. Han's apology also leaves an impression of being merely a \"pseudo-apology\" that fails to acknowledge his responsibility. He stated, \"It seems I too could not escape society's tendency to evaluate people based on academic pedigree,\" implying that societal obsession with educational credentials is to blame for creating misunderstandings about his credentials and career. Regarding his career information revealed belatedly, he referred to it as \"the precious trajectory of my life that I have confronted with my entire being.\" Who criticizes an individual's life trajectory? This statement, which attempts to dodge the fundamental issue through a detached manner of speaking, raises suspicion of a clever dodge when questioning the integrity of a prospective public official who concealed or inflated that information.\n\nThe suspicions of Han's dishonesty have continued embarrassingly even after yesterday's apology. It was revealed belatedly that he falsely listed his academic credentials as a graduate of Yonsei University's Seoul campus during the June 3 local elections. In a 2018 podcast broadcast, he stated that he had passed a pilot training exam but gave it up due to his father-in-law's opposition, which contradicts his confirmation team's clarification that he \"prepared for a pilot exam but abandoned it.\" The People Power Party also questioned a 2021 lecture at Jeonbuk National University in which Han claimed to have quit an announcer academy after just one and a half months and passed the exam against odds of 1,100 to 1. In fact, he had completed a prestigious announcer academy and even wrote a successful application essay. His career claims include no shortage of falsehoods or exaggerations—from \"researcher programming satellite algorithms\" to \"fearsome analyst who preyed on Kosdaq-listed companies.\" Should he not be ashamed before young people who maintain integrity by honestly recording their experiences in hopes of fair competition? Han should view himself through those young people's eyes and honestly judge for himself whether he is qualified to serve as a public official.",
-        "perspective": "책임회피 적발 모드",
+        "bodyTr": "Interior Ministry candidate Han Joon-ho apologized yesterday for suspicions surrounding his academic credentials and career history. He stated, \"As a public official, I sincerely apologize for failing to present my path more accurately and faithfully to the people, causing great disappointment.\" However, many citizens remain unsettled even after the apology. If his actions went beyond mere inaccuracy to deliberately deceiving others for unfair personal gain, such intentions alone would render him unqualified to lead the Interior Ministry, which oversees critical state functions including administration and investigation. Han's apology also leaves an impression of a \"pseudo-apology\" that fails to acknowledge his own responsibility. He said, \"I seem to have not escaped from our society's tendency to evaluate people by their educational background,\" suggesting that the academic and career misrepresentations were attributable to our credential-conscious society. Regarding his belatedly disclosed career history, he referred to it as \"precious traces of a life that I Han Joon-ho have pursued with my entire being.\" Who criticizes an individual's life trajectory? This statement, attempting to evade the core issue through abstract rhetoric while questioning the honesty of a public office candidate who concealed or exaggerated his background, raises suspicions of deliberate obfuscation. Even after yesterday's apology, Han's credibility problems continue to emerge embarrassingly. It was revealed belatedly that he falsely listed his education as a Yonsei University Seoul Campus graduate during the June 3 local elections. In a 2018 podcast, he stated he had passed a pilot training exam but gave it up due to his father-in-law's opposition, which contradicts his confirmation team's explanation that he had simply prepared for the pilot exam but abandoned it. The People Power Party also questioned a 2021 lecture at Jeonbuk National University where Han claimed to have quit an announcer academy after just one and a half months and passed the exam with competition odds of 1,100 to 1. In reality, he completed a renowned announcer academy and even wrote a successful application essay. His career claims—from \"satellite algorithm researcher\" to \"fearsome analyst who raided KOSDAQ-listed companies\"—are riddled with falsehoods or exaggerations. Does he not feel ashamed before young people who maintain their integrity in filling out their own records while expecting fair competition? Han should reexamine himself through the eyes of those young people and make an honest assessment of whether he qualifies as a public official.",
+        "perspective": "정직성 추궁의 집요함",
         "leanScore": {
           "score": 3,
           "label": "Center",
-          "rationale": "사설은 한 후보자의 거짓말과 정직성 문제를 비판하되, 좌우 정치적 이념보다 공직자의 도덕성과 국가 신뢰라는 초당파적 가치에 기초하여 판단하고 있다."
+          "rationale": "사설은 행정안전부 장관 후보자의 거짓말과 정직성 부족을 비판하며 정치진영 없이 공직자의 도덕성과 자격 문제에 초점을 맞추고 있다."
         }
       }
     ],
@@ -531,15 +580,15 @@
       "title": "Upgrade cybersecurity",
       "kicker": "The Korea Herald · Editorial",
       "byline": "EDITORIAL",
-      "body": "Korea needs national roadmap as AI and quantum computing threaten encryption The rapid advancement of artificial intelligence poses a new threat to the cryptographic systems that underpin the internet and financial services. Cryptocurrency markets have also been unsettled by concerns about the security of the encryption technology on which Bitcoin and other digital assets rely. We must act proactively before the potential threat materializes. OpenAI and Anthropic said in a joint statement Saturday that they had discovered vulnerabilities in some cryptographic systems used to secure the internet while testing unreleased AI models over the past several months. They said they had reported their findings to the US government. Although the two companies said the vulnerabilities pose no immediate threat to the public, they endorsed the government's call for an accelerated transition to post-quantum cryptography, or PQC. Earlier, on Wednesday, the US National Security Agency warned that recent AI research findings could undermine the security of some cryptographic technologies currently in use. The US National Institute of Standards and Technology also urged both the public and private sectors to accelerate the transition to PQC. Major US technology companies, including Amazon, Google, Apple and Microsoft, have also backed the adoption of PQC. For the past half-century, internet security and the safety of financial transactions have relied on cryptographic systems based on mathematical problems that even the most powerful supercomputers cannot feasibly solve. However, as AI becomes increasingly capable of identifying vulnerabilities in cryptographic systems and quantum computers develop greater computing power, the security of existing systems could be seriously undermined over the longer term. PQC is a next-generation cryptographic technology designed to withstand attacks by quantum computers. Another concern is the possibility of so-called \"harvest now, decrypt later\" attacks, in which adversaries collect encrypted data today and store it for decryption using future technologies. This is precisely why the transition to PQC cannot be deferred to some distant future. The threat extends far beyond cryptocurrency markets. More seriously, critical national infrastructure, including banking transactions, e-commerce, telecommunications networks, power grids and military communications, also relies on cryptographic technology. A breach of these systems could lead not only to the loss of personal assets and the exposure of corporate secrets but also to serious disruption of financial systems and threats to national security. Replacing existing cryptographic systems requires considerable time and expense. Waiting until the threat materializes before taking action could therefore make it difficult to prevent serious damage. Meanwhile, the Korean government is pushing to enact the Digital Asset Act, focusing on market development and investor protection. Yet it has not presented a clear, concrete plan for transitioning the country's cryptographic infrastructure to PQC in response to rapidly evolving technological threats. Security capabilities among domestic digital asset service providers are also inadequate. Of the 28 such businesses, only five have joined the Financial Security Institute. Moreover, unlike financial institutions, digital asset service providers are not required to conduct vulnerability analyses and assessments of their IT systems. The fact that even the FSI, which should play a pivotal role in ensuring cybersecurity in the financial sector, has been embroiled in controversy underscores the need to reassess the country's entire cybersecurity response system. It was hacked last month, resulting in the exposure of financial institutions' data and individuals' personal information. Above all, the Ministry of Science and ICT, the Financial Services Commission and the National Intelligence Service must work together to draw up a national, mid- to long-term roadmap for the transition to PQC. The Digital Asset Act should go beyond requiring service providers to protect users' information and establish a legal and institutional framework for addressing emerging threats to cryptographic security. Cryptographic systems are a critical foundation underpinning the digital economy and national security. Waiting until the threat materializes to devise countermeasures would be too late. S. Korea posts current account surplus of $50b in Oct. amid chip supercycle South Korea posted a current account surplus of $50.3 billion in October as chip exports remained robust amid the global artificial intelligence boom, central bank data showed Tuesday. Xi could convey views of N. Korean leader Kim to Trump at G20 summit in Miami: US expert LG Energy resumes operations at 13 plants after cyberattack Chris Hemsworth plays weatherman on Korean news: 'Did I bring the rain clouds?' A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stalked in Korea? Here's what you can do Survive & Thrive Where are my chopsticks? A quick guide to eating out in Korea Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Editorial] Bench under siege [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert Real history behind ‘100 Days of Deception’ LG Energy Solution shuts down global IT systems after cyberattack BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa Hailstorm catches Jeju off guard in 20-degree weather",
-      "pullQuote": "A breach of these systems could lead to serious disruption of financial systems and threats to national security.",
+      "body": "Korea needs national roadmap as AI and quantum computing threaten encryption The rapid advancement of artificial intelligence poses a new threat to the cryptographic systems that underpin the internet and financial services. Cryptocurrency markets have also been unsettled by concerns about the security of the encryption technology on which Bitcoin and other digital assets rely. We must act proactively before the potential threat materializes. OpenAI and Anthropic said in a joint statement Saturday that they had discovered vulnerabilities in some cryptographic systems used to secure the internet while testing unreleased AI models over the past several months. They said they had reported their findings to the US government. Although the two companies said the vulnerabilities pose no immediate threat to the public, they endorsed the government's call for an accelerated transition to post-quantum cryptography, or PQC. Earlier, on Wednesday, the US National Security Agency warned that recent AI research findings could undermine the security of some cryptographic technologies currently in use. The US National Institute of Standards and Technology also urged both the public and private sectors to accelerate the transition to PQC. Major US technology companies, including Amazon, Google, Apple and Microsoft, have also backed the adoption of PQC. For the past half-century, internet security and the safety of financial transactions have relied on cryptographic systems based on mathematical problems that even the most powerful supercomputers cannot feasibly solve. However, as AI becomes increasingly capable of identifying vulnerabilities in cryptographic systems and quantum computers develop greater computing power, the security of existing systems could be seriously undermined over the longer term. PQC is a next-generation cryptographic technology designed to withstand attacks by quantum computers. Another concern is the possibility of so-called \"harvest now, decrypt later\" attacks, in which adversaries collect encrypted data today and store it for decryption using future technologies. This is precisely why the transition to PQC cannot be deferred to some distant future. The threat extends far beyond cryptocurrency markets. More seriously, critical national infrastructure, including banking transactions, e-commerce, telecommunications networks, power grids and military communications, also relies on cryptographic technology. A breach of these systems could lead not only to the loss of personal assets and the exposure of corporate secrets but also to serious disruption of financial systems and threats to national security. Replacing existing cryptographic systems requires considerable time and expense. Waiting until the threat materializes before taking action could therefore make it difficult to prevent serious damage. Meanwhile, the Korean government is pushing to enact the Digital Asset Act, focusing on market development and investor protection. Yet it has not presented a clear, concrete plan for transitioning the country's cryptographic infrastructure to PQC in response to rapidly evolving technological threats. Security capabilities among domestic digital asset service providers are also inadequate. Of the 28 such businesses, only five have joined the Financial Security Institute. Moreover, unlike financial institutions, digital asset service providers are not required to conduct vulnerability analyses and assessments of their IT systems. The fact that even the FSI, which should play a pivotal role in ensuring cybersecurity in the financial sector, has been embroiled in controversy underscores the need to reassess the country's entire cybersecurity response system. It was hacked last month, resulting in the exposure of financial institutions' data and individuals' personal information. Above all, the Ministry of Science and ICT, the Financial Services Commission and the National Intelligence Service must work together to draw up a national, mid- to long-term roadmap for the transition to PQC. The Digital Asset Act should go beyond requiring service providers to protect users' information and establish a legal and institutional framework for addressing emerging threats to cryptographic security. Cryptographic systems are a critical foundation underpinning the digital economy and national security. Waiting until the threat materializes to devise countermeasures would be too late. South Korea moves to make 13-year-olds criminally liable South Korea is moving to lower the minimum age of criminal responsibility from 14 to 13, in what would be the first change to the threshold since the country's Criminal Act took effect in 1953. [Exclusive] Korean Army's AI ambitions hit a GPU bottleneck An Australian skateboarded from Seoul to Busan. We asked why. Queen of Bhutan attends BTS' Bangkok concert China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Editorial] Bench under siege [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Real history behind ‘100 Days of Deception’ Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa LG Energy Solution shuts down global IT systems after cyberattack Hailstorm catches Jeju off guard in 20-degree weather",
+      "pullQuote": "Waiting until the threat materializes could make it difficult to prevent serious damage.",
       "date": "2026-12-08",
       "sourceUrl": "https://www.koreaherald.com/article/10961652",
       "gated": false,
       "summary": [
-        "AI and quantum computing threaten current encryption systems protecting internet and financial services.",
-        "Korea lacks a national roadmap for transitioning to post-quantum cryptography despite US government urgency.",
-        "Critical infrastructure vulnerabilities and weak domestic cybersecurity oversight pose serious national security risks."
+        "AI and quantum computing threaten current encryption systems protecting internet and finance.",
+        "Korea lacks a concrete plan to transition to post-quantum cryptography despite global urgency.",
+        "Critical infrastructure and national security depend on upgrading cryptographic defenses now."
       ],
       "tags": [
         "#cybersecurity",
@@ -547,20 +596,20 @@
         "#encryption",
         "#korea"
       ],
-      "stance": "Korea must urgently develop a comprehensive national strategy for post-quantum cryptography adoption before AI-enabled threats materialize.",
+      "stance": "South Korea must immediately develop a national roadmap for post-quantum cryptography adoption to protect critical infrastructure and financial systems.",
       "topic": null,
       "titleTr": "사이버보안 강화 필요",
       "summaryTr": [
-        "인공지능과 양자컴퓨팅이 인터넷과 금융 서비스를 보호하는 현재의 암호화 시스템을 위협하고 있다.",
-        "미국 정부의 긴급성에도 불구하고 한국은 양자 이후 암호화로의 전환을 위한 국가적 로드맵이 부재하다.",
-        "중요 기반시설의 취약점과 미흡한 국내 사이버보안 감시는 심각한 국가안보 위험을 초래하고 있다."
+        "인공지능과 양자컴퓨팅이 인터넷과 금융을 보호하는 현재의 암호화 시스템을 위협하고 있다.",
+        "한국은 전 세계적 긴급성에도 불구하고 양자 이후 암호화로의 전환을 위한 구체적 계획이 부족하다.",
+        "기반 시설과 국가 안보는 현재 암호화 방어력을 업그레이드하는 것에 달려 있다."
       ],
-      "bodyTr": "인공지능과 양자컴퓨팅이 암호화를 위협함에 따라 한국은 국가 로드맵이 필요하다\n\n인공지능의 급속한 발전은 인터넷과 금융 서비스의 기반을 이루고 있는 암호 체계에 새로운 위협을 가하고 있다. 암호화 기술의 보안에 대한 우려로 비트코인과 기타 디지털 자산이 의존하고 있는 암호화폐 시장도 불안정해지고 있다. 잠재적 위협이 현실화되기 전에 선제적으로 대응해야 한다.\n\n오픈에이아이와 앤스로픽은 지난 토요일 공동 성명을 통해 지난 몇 개월간 미출시 AI 모델을 테스트하는 과정에서 인터넷 보안에 사용되는 일부 암호 체계의 취약점을 발견했다고 밝혔다. 이들은 자신의 발견 결과를 미국 정부에 보고했다고 말했다. 두 회사는 이러한 취약점이 현재로서는 대중에게 직접적인 위협을 주지는 않는다고 했지만, 양자내성암호(PQC)로의 전환을 가속화하라는 정부의 호출을 지지했다.\n\n이보다 앞서 수요일 미국 국가안보국은 최근의 AI 연구 성과가 현재 사용 중인 일부 암호화 기술의 보안을 훼손할 수 있다고 경고했다. 미국 국립표준기술연구소도 공공과 민간 부문 모두에 PQC로의 전환을 가속화할 것을 촉구했다. 아마존, 구글, 애플, 마이크로소프트 등 미국의 주요 기술 기업들도 PQC 도입을 지지하고 있다.\n\n지난 반세기 동안 인터넷 보안과 금융 거래의 안전성은 아무리 강력한 슈퍼컴퓨터도 해결할 수 없는 수학적 문제에 기반한 암호 체계에 의존해왔다. 그러나 AI가 암호 체계의 취약점을 파악하는 능력을 계속 높여가고 양자컴퓨터의 연산 능력이 발전함에 따라, 기존 시스템의 보안이 장기적으로 심각하게 훼손될 수 있다. PQC는 양자컴퓨터의 공격에 견딜 수 있도록 설계된 차세대 암호화 기술이다.\n\n또 다른 우려는 적대국이 오늘날 암호화된 데이터를 수집해 미래의 기술로 복호화하려는 이른바 '지금 수집, 나중에 복호화' 공격의 가능성이다. 바로 이런 이유 때문에 PQC로의 전환을 먼 미래로 미룰 수 없는 것이다.\n\n위협은 암호화폐 시장을 훨씬 넘어선다. 더 심각한 것은 은행 거래, 전자상거래, 통신망, 전력망, 군 통신을 포함한 국가 핵심 기반시설도 암호화 기술에 의존하고 있다는 점이다. 이러한 시스템이 침해당할 경우 개인 자산 손실과 기업 비밀 노출은 물론 금융 시스템의 심각한 혼란과 국가 안보 위협으로 이어질 수 있다.\n\n기존의 암호 체계를 교체하려면 상당한 시간과 비용이 필요하다. 위협이 현실화된 후에 행동을 시작한다면 심각한 피해를 막기 어려울 수 있다는 뜻이다.\n\n한편 한국 정부는 시장 발전과 투자자 보호에 초점을 맞춘 디지털자산기본법 제정을 추진 중이다. 그러나 급속도로 진화하는 기술 위협에 대응해 국내 암호화 기반시설을 PQC로 전환하기 위한 명확하고 구체적인 계획을 제시하지 못했다. 국내 디지털자산 서비스 제공업체들의 보안 역량도 미흡하다. 28개 사업체 중 금융보안원에 가입한 곳은 5곳에 불과하다. 또한 금융기관과 달리 디지털자산 서비스 제공업체는 IT 시스템에 대한 취약점 분석 및 평가를 의무적으로 실시해야 한다는 규정도 없다. 금융 부문 사이버 보안을 담당해야 할 금융보안원마저 논란에 휩싸여 있다는 사실은 국내 사이버보안 대응 체계 전반을 재점검할 필요가 있음을 시사한다. 금융보안원은 지난달 해킹을 당해 금융기관 데이터와 개인정보가 노출되었다.\n\n무엇보다 과학기술정보통신부, 금융위원회, 국정원이 함께 PQC로의 전환에 관한 국가적, 중장기 로드맵을 수립해야 한다. 디지털자산기본법은 서비스 제공업체가 사용자 정보를 보호하도록 요구하는 것을 넘어 암호 보안의 신흥 위협에 대응하기 위한 법적, 제도적 체계를 마련해야 한다. 암호 체계는 디지털 경제와 국가 안보를 뒷받침하는 핵심 기반이다. 위협이 현실화된 후에 대책을 마련한다면 이미 늦을 것이다.",
-      "perspective": "Korea's catching up mode",
+      "bodyTr": "인공지능과 양자컴퓨팅이 암호화를 위협하는 가운데 한국은 국가 로드맵이 필요하다\n\n인공지능의 급속한 발전은 인터넷과 금융 서비스의 기반을 이루는 암호화 체계에 새로운 위협을 가하고 있다. 암호화폐 시장도 비트코인과 기타 디지털 자산이 의존하고 있는 암호화 기술의 보안에 대한 우려로 불안정해지고 있다. 잠재적 위협이 현실화되기 전에 선제적으로 대응해야 한다.\n\n오픈에이아이와 앤스로픽은 지난 토요일 공동 성명을 통해 지난 수개월간 미출시 AI 모델을 테스트하는 과정에서 인터넷 보안에 사용되는 일부 암호화 체계의 취약점을 발견했다고 밝혔다. 두 회사는 미국 정부에 이 같은 발견 사실을 보고했다고 말했다. 이 두 회사는 이러한 취약점이 현재로서는 대중에게 직접적인 위협이 되지 않는다고 했지만, 양자내성암호(PQC)로의 전환을 가속화해야 한다는 미국 정부의 주장을 지지했다.\n\n이보다 앞서 지난 수요일 미국 국가안보국은 최근 AI 연구 결과가 현재 사용 중인 일부 암호화 기술의 보안을 훼손할 수 있다고 경고했다. 미국 국립표준기술연구소도 공공과 민간 부문 모두에 PQC로의 전환을 가속화할 것을 촉구했다. 아마존, 구글, 애플, 마이크로소프트 등 주요 미국 기술 기업들도 PQC 도입을 지지하고 있다.\n\n지난 반세기 동안 인터넷 보안과 금융 거래의 안전은 아무리 강력한 슈퍼컴퓨터도 실제로 풀 수 없는 수학적 문제에 기반한 암호화 체계에 의존해왔다. 그러나 AI가 암호화 체계의 취약점을 파악하는 능력을 갖추고 양자컴퓨터의 연산 능력이 발전함에 따라 기존 체계의 보안이 장기적으로 심각하게 훼손될 수 있다. PQC는 양자컴퓨터의 공격에 견딜 수 있도록 설계된 차세대 암호화 기술이다.\n\n또 다른 우려는 적대국이 현재 암호화된 데이터를 수집해 나중의 기술로 복호화하려는 이른바 '지금 수확, 나중에 복호화' 공격의 가능성이다. 바로 이 같은 이유로 PQC로의 전환을 먼 미래로 미룰 수 없는 것이다.\n\n위협은 암호화폐 시장을 훨씬 뛰어넘는다. 더욱 심각한 것은 은행 거래, 전자상거래, 통신망, 전력망, 군사 통신 등 국가의 중요 기반시설이 모두 암호화 기술에 의존하고 있다는 점이다. 이러한 체계가 침해될 경우 개인 자산 손실과 기업 비밀 노출은 물론 금융 체계의 심각한 마비와 국가 안보에 대한 위협으로 이어질 수 있다.\n\n기존 암호화 체계를 대체하려면 상당한 시간과 비용이 필요하다. 위협이 현실화된 후에 조치를 취하면 심각한 피해를 방지하기 어려울 수 있다는 뜻이다.\n\n한편 한국 정부는 시장 발전과 투자자 보호에 초점을 맞춰 디지털자산법 제정을 추진 중이다. 그러나 급속도로 진화하는 기술 위협에 대응해 국내 암호화 기반시설을 PQC로 전환하기 위한 명확하고 구체적인 계획을 제시하지 못하고 있다. 국내 디지털자산 서비스 제공업체들의 보안 역량도 부족하다. 28개 업체 중 금융보안원에 가입한 곳은 5곳에 불과하다. 또한 금융 기관과 달리 디지털자산 서비스 제공업체는 IT 체계의 취약점 분석 및 평가를 의무적으로 실시할 필요가 없다. 금융 부문의 사이버보안을 담당해야 할 금융보안원마저도 최근 논란에 휩싸인 것은 국가 사이버보안 대응 체계 전반을 재검토해야 함을 보여준다. 금융보안원은 지난달 해킹 피해를 입었고, 금융 기관의 데이터와 개인정보가 노출됐다.\n\n무엇보다 과학기술정보통신부, 금융위원회, 국가정보원이 함께 PQC로의 전환을 위한 국가 중장기 로드맵을 수립해야 한다. 디지털자산법은 서비스 제공업체에 사용자 정보 보호를 요구하는 수준을 넘어 암호화 보안의 신흥 위협에 대응하기 위한 법적, 제도적 체계를 마련해야 한다. 암호화 체계는 디지털 경제와 국가 안보를 뒷받침하는 핵심 기반이다. 위협이 현실화된 후에 대책을 마련하기로 기다린다면 너무 늦을 것이다.",
+      "perspective": "bureaucratic urgency theater",
       "leanScore": {
         "score": 3,
         "label": "Center",
-        "rationale": "The editorial focuses on a technocratic cybersecurity policy problem with no ideological framing—it criticizes government inaction and inadequate private-sector standards while calling for inter-agency coordination, without attacking markets, welfare, labor, or engaging partisan political signals."
+        "rationale": "Editorial frames cybersecurity as a technocratic policy problem requiring government-business coordination without ideological critique of markets, regulation, or inequality; advocates for proactive state planning while respecting private sector capabilities."
       }
     },
     "editorials": [
@@ -568,15 +617,15 @@
         "title": "Upgrade cybersecurity",
         "kicker": "The Korea Herald · Editorial",
         "byline": "EDITORIAL",
-        "body": "Korea needs national roadmap as AI and quantum computing threaten encryption The rapid advancement of artificial intelligence poses a new threat to the cryptographic systems that underpin the internet and financial services. Cryptocurrency markets have also been unsettled by concerns about the security of the encryption technology on which Bitcoin and other digital assets rely. We must act proactively before the potential threat materializes. OpenAI and Anthropic said in a joint statement Saturday that they had discovered vulnerabilities in some cryptographic systems used to secure the internet while testing unreleased AI models over the past several months. They said they had reported their findings to the US government. Although the two companies said the vulnerabilities pose no immediate threat to the public, they endorsed the government's call for an accelerated transition to post-quantum cryptography, or PQC. Earlier, on Wednesday, the US National Security Agency warned that recent AI research findings could undermine the security of some cryptographic technologies currently in use. The US National Institute of Standards and Technology also urged both the public and private sectors to accelerate the transition to PQC. Major US technology companies, including Amazon, Google, Apple and Microsoft, have also backed the adoption of PQC. For the past half-century, internet security and the safety of financial transactions have relied on cryptographic systems based on mathematical problems that even the most powerful supercomputers cannot feasibly solve. However, as AI becomes increasingly capable of identifying vulnerabilities in cryptographic systems and quantum computers develop greater computing power, the security of existing systems could be seriously undermined over the longer term. PQC is a next-generation cryptographic technology designed to withstand attacks by quantum computers. Another concern is the possibility of so-called \"harvest now, decrypt later\" attacks, in which adversaries collect encrypted data today and store it for decryption using future technologies. This is precisely why the transition to PQC cannot be deferred to some distant future. The threat extends far beyond cryptocurrency markets. More seriously, critical national infrastructure, including banking transactions, e-commerce, telecommunications networks, power grids and military communications, also relies on cryptographic technology. A breach of these systems could lead not only to the loss of personal assets and the exposure of corporate secrets but also to serious disruption of financial systems and threats to national security. Replacing existing cryptographic systems requires considerable time and expense. Waiting until the threat materializes before taking action could therefore make it difficult to prevent serious damage. Meanwhile, the Korean government is pushing to enact the Digital Asset Act, focusing on market development and investor protection. Yet it has not presented a clear, concrete plan for transitioning the country's cryptographic infrastructure to PQC in response to rapidly evolving technological threats. Security capabilities among domestic digital asset service providers are also inadequate. Of the 28 such businesses, only five have joined the Financial Security Institute. Moreover, unlike financial institutions, digital asset service providers are not required to conduct vulnerability analyses and assessments of their IT systems. The fact that even the FSI, which should play a pivotal role in ensuring cybersecurity in the financial sector, has been embroiled in controversy underscores the need to reassess the country's entire cybersecurity response system. It was hacked last month, resulting in the exposure of financial institutions' data and individuals' personal information. Above all, the Ministry of Science and ICT, the Financial Services Commission and the National Intelligence Service must work together to draw up a national, mid- to long-term roadmap for the transition to PQC. The Digital Asset Act should go beyond requiring service providers to protect users' information and establish a legal and institutional framework for addressing emerging threats to cryptographic security. Cryptographic systems are a critical foundation underpinning the digital economy and national security. Waiting until the threat materializes to devise countermeasures would be too late. S. Korea posts current account surplus of $50b in Oct. amid chip supercycle South Korea posted a current account surplus of $50.3 billion in October as chip exports remained robust amid the global artificial intelligence boom, central bank data showed Tuesday. Xi could convey views of N. Korean leader Kim to Trump at G20 summit in Miami: US expert LG Energy resumes operations at 13 plants after cyberattack Chris Hemsworth plays weatherman on Korean news: 'Did I bring the rain clouds?' A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stalked in Korea? Here's what you can do Survive & Thrive Where are my chopsticks? A quick guide to eating out in Korea Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Editorial] Bench under siege [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert Real history behind ‘100 Days of Deception’ LG Energy Solution shuts down global IT systems after cyberattack BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa Hailstorm catches Jeju off guard in 20-degree weather",
-        "pullQuote": "A breach of these systems could lead to serious disruption of financial systems and threats to national security.",
+        "body": "Korea needs national roadmap as AI and quantum computing threaten encryption The rapid advancement of artificial intelligence poses a new threat to the cryptographic systems that underpin the internet and financial services. Cryptocurrency markets have also been unsettled by concerns about the security of the encryption technology on which Bitcoin and other digital assets rely. We must act proactively before the potential threat materializes. OpenAI and Anthropic said in a joint statement Saturday that they had discovered vulnerabilities in some cryptographic systems used to secure the internet while testing unreleased AI models over the past several months. They said they had reported their findings to the US government. Although the two companies said the vulnerabilities pose no immediate threat to the public, they endorsed the government's call for an accelerated transition to post-quantum cryptography, or PQC. Earlier, on Wednesday, the US National Security Agency warned that recent AI research findings could undermine the security of some cryptographic technologies currently in use. The US National Institute of Standards and Technology also urged both the public and private sectors to accelerate the transition to PQC. Major US technology companies, including Amazon, Google, Apple and Microsoft, have also backed the adoption of PQC. For the past half-century, internet security and the safety of financial transactions have relied on cryptographic systems based on mathematical problems that even the most powerful supercomputers cannot feasibly solve. However, as AI becomes increasingly capable of identifying vulnerabilities in cryptographic systems and quantum computers develop greater computing power, the security of existing systems could be seriously undermined over the longer term. PQC is a next-generation cryptographic technology designed to withstand attacks by quantum computers. Another concern is the possibility of so-called \"harvest now, decrypt later\" attacks, in which adversaries collect encrypted data today and store it for decryption using future technologies. This is precisely why the transition to PQC cannot be deferred to some distant future. The threat extends far beyond cryptocurrency markets. More seriously, critical national infrastructure, including banking transactions, e-commerce, telecommunications networks, power grids and military communications, also relies on cryptographic technology. A breach of these systems could lead not only to the loss of personal assets and the exposure of corporate secrets but also to serious disruption of financial systems and threats to national security. Replacing existing cryptographic systems requires considerable time and expense. Waiting until the threat materializes before taking action could therefore make it difficult to prevent serious damage. Meanwhile, the Korean government is pushing to enact the Digital Asset Act, focusing on market development and investor protection. Yet it has not presented a clear, concrete plan for transitioning the country's cryptographic infrastructure to PQC in response to rapidly evolving technological threats. Security capabilities among domestic digital asset service providers are also inadequate. Of the 28 such businesses, only five have joined the Financial Security Institute. Moreover, unlike financial institutions, digital asset service providers are not required to conduct vulnerability analyses and assessments of their IT systems. The fact that even the FSI, which should play a pivotal role in ensuring cybersecurity in the financial sector, has been embroiled in controversy underscores the need to reassess the country's entire cybersecurity response system. It was hacked last month, resulting in the exposure of financial institutions' data and individuals' personal information. Above all, the Ministry of Science and ICT, the Financial Services Commission and the National Intelligence Service must work together to draw up a national, mid- to long-term roadmap for the transition to PQC. The Digital Asset Act should go beyond requiring service providers to protect users' information and establish a legal and institutional framework for addressing emerging threats to cryptographic security. Cryptographic systems are a critical foundation underpinning the digital economy and national security. Waiting until the threat materializes to devise countermeasures would be too late. South Korea moves to make 13-year-olds criminally liable South Korea is moving to lower the minimum age of criminal responsibility from 14 to 13, in what would be the first change to the threshold since the country's Criminal Act took effect in 1953. [Exclusive] Korean Army's AI ambitions hit a GPU bottleneck An Australian skateboarded from Seoul to Busan. We asked why. Queen of Bhutan attends BTS' Bangkok concert China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Don't legitimize NK nukes [Editorial] Costly controls [Editorial] Bench under siege [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Real history behind ‘100 Days of Deception’ Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa LG Energy Solution shuts down global IT systems after cyberattack Hailstorm catches Jeju off guard in 20-degree weather",
+        "pullQuote": "Waiting until the threat materializes could make it difficult to prevent serious damage.",
         "date": "2026-12-08",
         "sourceUrl": "https://www.koreaherald.com/article/10961652",
         "gated": false,
         "summary": [
-          "AI and quantum computing threaten current encryption systems protecting internet and financial services.",
-          "Korea lacks a national roadmap for transitioning to post-quantum cryptography despite US government urgency.",
-          "Critical infrastructure vulnerabilities and weak domestic cybersecurity oversight pose serious national security risks."
+          "AI and quantum computing threaten current encryption systems protecting internet and finance.",
+          "Korea lacks a concrete plan to transition to post-quantum cryptography despite global urgency.",
+          "Critical infrastructure and national security depend on upgrading cryptographic defenses now."
         ],
         "tags": [
           "#cybersecurity",
@@ -584,20 +633,20 @@
           "#encryption",
           "#korea"
         ],
-        "stance": "Korea must urgently develop a comprehensive national strategy for post-quantum cryptography adoption before AI-enabled threats materialize.",
+        "stance": "South Korea must immediately develop a national roadmap for post-quantum cryptography adoption to protect critical infrastructure and financial systems.",
         "topic": null,
         "titleTr": "사이버보안 강화 필요",
         "summaryTr": [
-          "인공지능과 양자컴퓨팅이 인터넷과 금융 서비스를 보호하는 현재의 암호화 시스템을 위협하고 있다.",
-          "미국 정부의 긴급성에도 불구하고 한국은 양자 이후 암호화로의 전환을 위한 국가적 로드맵이 부재하다.",
-          "중요 기반시설의 취약점과 미흡한 국내 사이버보안 감시는 심각한 국가안보 위험을 초래하고 있다."
+          "인공지능과 양자컴퓨팅이 인터넷과 금융을 보호하는 현재의 암호화 시스템을 위협하고 있다.",
+          "한국은 전 세계적 긴급성에도 불구하고 양자 이후 암호화로의 전환을 위한 구체적 계획이 부족하다.",
+          "기반 시설과 국가 안보는 현재 암호화 방어력을 업그레이드하는 것에 달려 있다."
         ],
-        "bodyTr": "인공지능과 양자컴퓨팅이 암호화를 위협함에 따라 한국은 국가 로드맵이 필요하다\n\n인공지능의 급속한 발전은 인터넷과 금융 서비스의 기반을 이루고 있는 암호 체계에 새로운 위협을 가하고 있다. 암호화 기술의 보안에 대한 우려로 비트코인과 기타 디지털 자산이 의존하고 있는 암호화폐 시장도 불안정해지고 있다. 잠재적 위협이 현실화되기 전에 선제적으로 대응해야 한다.\n\n오픈에이아이와 앤스로픽은 지난 토요일 공동 성명을 통해 지난 몇 개월간 미출시 AI 모델을 테스트하는 과정에서 인터넷 보안에 사용되는 일부 암호 체계의 취약점을 발견했다고 밝혔다. 이들은 자신의 발견 결과를 미국 정부에 보고했다고 말했다. 두 회사는 이러한 취약점이 현재로서는 대중에게 직접적인 위협을 주지는 않는다고 했지만, 양자내성암호(PQC)로의 전환을 가속화하라는 정부의 호출을 지지했다.\n\n이보다 앞서 수요일 미국 국가안보국은 최근의 AI 연구 성과가 현재 사용 중인 일부 암호화 기술의 보안을 훼손할 수 있다고 경고했다. 미국 국립표준기술연구소도 공공과 민간 부문 모두에 PQC로의 전환을 가속화할 것을 촉구했다. 아마존, 구글, 애플, 마이크로소프트 등 미국의 주요 기술 기업들도 PQC 도입을 지지하고 있다.\n\n지난 반세기 동안 인터넷 보안과 금융 거래의 안전성은 아무리 강력한 슈퍼컴퓨터도 해결할 수 없는 수학적 문제에 기반한 암호 체계에 의존해왔다. 그러나 AI가 암호 체계의 취약점을 파악하는 능력을 계속 높여가고 양자컴퓨터의 연산 능력이 발전함에 따라, 기존 시스템의 보안이 장기적으로 심각하게 훼손될 수 있다. PQC는 양자컴퓨터의 공격에 견딜 수 있도록 설계된 차세대 암호화 기술이다.\n\n또 다른 우려는 적대국이 오늘날 암호화된 데이터를 수집해 미래의 기술로 복호화하려는 이른바 '지금 수집, 나중에 복호화' 공격의 가능성이다. 바로 이런 이유 때문에 PQC로의 전환을 먼 미래로 미룰 수 없는 것이다.\n\n위협은 암호화폐 시장을 훨씬 넘어선다. 더 심각한 것은 은행 거래, 전자상거래, 통신망, 전력망, 군 통신을 포함한 국가 핵심 기반시설도 암호화 기술에 의존하고 있다는 점이다. 이러한 시스템이 침해당할 경우 개인 자산 손실과 기업 비밀 노출은 물론 금융 시스템의 심각한 혼란과 국가 안보 위협으로 이어질 수 있다.\n\n기존의 암호 체계를 교체하려면 상당한 시간과 비용이 필요하다. 위협이 현실화된 후에 행동을 시작한다면 심각한 피해를 막기 어려울 수 있다는 뜻이다.\n\n한편 한국 정부는 시장 발전과 투자자 보호에 초점을 맞춘 디지털자산기본법 제정을 추진 중이다. 그러나 급속도로 진화하는 기술 위협에 대응해 국내 암호화 기반시설을 PQC로 전환하기 위한 명확하고 구체적인 계획을 제시하지 못했다. 국내 디지털자산 서비스 제공업체들의 보안 역량도 미흡하다. 28개 사업체 중 금융보안원에 가입한 곳은 5곳에 불과하다. 또한 금융기관과 달리 디지털자산 서비스 제공업체는 IT 시스템에 대한 취약점 분석 및 평가를 의무적으로 실시해야 한다는 규정도 없다. 금융 부문 사이버 보안을 담당해야 할 금융보안원마저 논란에 휩싸여 있다는 사실은 국내 사이버보안 대응 체계 전반을 재점검할 필요가 있음을 시사한다. 금융보안원은 지난달 해킹을 당해 금융기관 데이터와 개인정보가 노출되었다.\n\n무엇보다 과학기술정보통신부, 금융위원회, 국정원이 함께 PQC로의 전환에 관한 국가적, 중장기 로드맵을 수립해야 한다. 디지털자산기본법은 서비스 제공업체가 사용자 정보를 보호하도록 요구하는 것을 넘어 암호 보안의 신흥 위협에 대응하기 위한 법적, 제도적 체계를 마련해야 한다. 암호 체계는 디지털 경제와 국가 안보를 뒷받침하는 핵심 기반이다. 위협이 현실화된 후에 대책을 마련한다면 이미 늦을 것이다.",
-        "perspective": "Korea's catching up mode",
+        "bodyTr": "인공지능과 양자컴퓨팅이 암호화를 위협하는 가운데 한국은 국가 로드맵이 필요하다\n\n인공지능의 급속한 발전은 인터넷과 금융 서비스의 기반을 이루는 암호화 체계에 새로운 위협을 가하고 있다. 암호화폐 시장도 비트코인과 기타 디지털 자산이 의존하고 있는 암호화 기술의 보안에 대한 우려로 불안정해지고 있다. 잠재적 위협이 현실화되기 전에 선제적으로 대응해야 한다.\n\n오픈에이아이와 앤스로픽은 지난 토요일 공동 성명을 통해 지난 수개월간 미출시 AI 모델을 테스트하는 과정에서 인터넷 보안에 사용되는 일부 암호화 체계의 취약점을 발견했다고 밝혔다. 두 회사는 미국 정부에 이 같은 발견 사실을 보고했다고 말했다. 이 두 회사는 이러한 취약점이 현재로서는 대중에게 직접적인 위협이 되지 않는다고 했지만, 양자내성암호(PQC)로의 전환을 가속화해야 한다는 미국 정부의 주장을 지지했다.\n\n이보다 앞서 지난 수요일 미국 국가안보국은 최근 AI 연구 결과가 현재 사용 중인 일부 암호화 기술의 보안을 훼손할 수 있다고 경고했다. 미국 국립표준기술연구소도 공공과 민간 부문 모두에 PQC로의 전환을 가속화할 것을 촉구했다. 아마존, 구글, 애플, 마이크로소프트 등 주요 미국 기술 기업들도 PQC 도입을 지지하고 있다.\n\n지난 반세기 동안 인터넷 보안과 금융 거래의 안전은 아무리 강력한 슈퍼컴퓨터도 실제로 풀 수 없는 수학적 문제에 기반한 암호화 체계에 의존해왔다. 그러나 AI가 암호화 체계의 취약점을 파악하는 능력을 갖추고 양자컴퓨터의 연산 능력이 발전함에 따라 기존 체계의 보안이 장기적으로 심각하게 훼손될 수 있다. PQC는 양자컴퓨터의 공격에 견딜 수 있도록 설계된 차세대 암호화 기술이다.\n\n또 다른 우려는 적대국이 현재 암호화된 데이터를 수집해 나중의 기술로 복호화하려는 이른바 '지금 수확, 나중에 복호화' 공격의 가능성이다. 바로 이 같은 이유로 PQC로의 전환을 먼 미래로 미룰 수 없는 것이다.\n\n위협은 암호화폐 시장을 훨씬 뛰어넘는다. 더욱 심각한 것은 은행 거래, 전자상거래, 통신망, 전력망, 군사 통신 등 국가의 중요 기반시설이 모두 암호화 기술에 의존하고 있다는 점이다. 이러한 체계가 침해될 경우 개인 자산 손실과 기업 비밀 노출은 물론 금융 체계의 심각한 마비와 국가 안보에 대한 위협으로 이어질 수 있다.\n\n기존 암호화 체계를 대체하려면 상당한 시간과 비용이 필요하다. 위협이 현실화된 후에 조치를 취하면 심각한 피해를 방지하기 어려울 수 있다는 뜻이다.\n\n한편 한국 정부는 시장 발전과 투자자 보호에 초점을 맞춰 디지털자산법 제정을 추진 중이다. 그러나 급속도로 진화하는 기술 위협에 대응해 국내 암호화 기반시설을 PQC로 전환하기 위한 명확하고 구체적인 계획을 제시하지 못하고 있다. 국내 디지털자산 서비스 제공업체들의 보안 역량도 부족하다. 28개 업체 중 금융보안원에 가입한 곳은 5곳에 불과하다. 또한 금융 기관과 달리 디지털자산 서비스 제공업체는 IT 체계의 취약점 분석 및 평가를 의무적으로 실시할 필요가 없다. 금융 부문의 사이버보안을 담당해야 할 금융보안원마저도 최근 논란에 휩싸인 것은 국가 사이버보안 대응 체계 전반을 재검토해야 함을 보여준다. 금융보안원은 지난달 해킹 피해를 입었고, 금융 기관의 데이터와 개인정보가 노출됐다.\n\n무엇보다 과학기술정보통신부, 금융위원회, 국가정보원이 함께 PQC로의 전환을 위한 국가 중장기 로드맵을 수립해야 한다. 디지털자산법은 서비스 제공업체에 사용자 정보 보호를 요구하는 수준을 넘어 암호화 보안의 신흥 위협에 대응하기 위한 법적, 제도적 체계를 마련해야 한다. 암호화 체계는 디지털 경제와 국가 안보를 뒷받침하는 핵심 기반이다. 위협이 현실화된 후에 대책을 마련하기로 기다린다면 너무 늦을 것이다.",
+        "perspective": "bureaucratic urgency theater",
         "leanScore": {
           "score": 3,
           "label": "Center",
-          "rationale": "The editorial focuses on a technocratic cybersecurity policy problem with no ideological framing—it criticizes government inaction and inadequate private-sector standards while calling for inter-agency coordination, without attacking markets, welfare, labor, or engaging partisan political signals."
+          "rationale": "Editorial frames cybersecurity as a technocratic policy problem requiring government-business coordination without ideological critique of markets, regulation, or inequality; advocates for proactive state planning while respecting private sector capabilities."
         }
       }
     ],
@@ -627,30 +676,30 @@
       "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290952.html",
       "gated": false,
       "summary": [
-        "한준호 행안부 장관 후보자가 학력·이력 위조 논란을 인정했다.",
-        "청문회 전 스스로 과오를 솔직히 인정한 것은 긍정적이다.",
-        "하지만 지명 후 뒤늦은 사과로는 신뢰 회복이 어렵다."
+        "한준호 행안부 장관 후보자가 학력·이력 위조 논란을 시인했다.",
+        "청문회 전 자진 과오 인정은 바람직하지만 늦은 조치다.",
+        "장관 자격에 대한 근본적 성찰이 필요하다는 입장이다."
       ],
       "tags": [
-        "#인사청문회",
-        "#행안부",
-        "#논란",
-        "#자격검증"
+        "#한준호",
+        "#행안부장관",
+        "#이력위조",
+        "#청문회"
       ],
-      "stance": "개인 신상 위조는 중대한 결격사유이며, 후보자는 행안부 수장 적격성을 근본적으로 성찰해야 한다.",
+      "stance": "고의적 거짓말의 진정성 있는 성찰과 책임 있는 태도를 촉구하는 입장",
       "topic": null,
-      "titleTr": "Editorial: Han Jun-ho Should Reflect on Whether He's Fit to Lead the Interior Ministry",
+      "titleTr": "[Opinion] Han Jun-ho Should Reflect on Whether He's Fit to Lead the Interior Ministry",
       "summaryTr": [
-        "Han Jun-ho, the nominee for interior minister, has acknowledged allegations of falsifying his academic credentials and work history.",
-        "It is positive that he openly admitted his mistakes before the confirmation hearing.",
-        "However, it will be difficult to restore trust with a belated apology after his nomination."
+        "Han Jun-ho, the nominee for interior minister, has admitted to allegations of falsifying his academic credentials and work history.",
+        "While his voluntary acknowledgment of wrongdoing before the confirmation hearing is desirable, it comes too late.",
+        "There is a view that fundamental reflection on his qualifications to serve as minister is necessary."
       ],
-      "bodyTr": "Han Jun-ho, the nominee for interior and safety minister, who faced controversy over repeatedly lying about personal information including education and work history, admitted his mistakes on the 7th and bowed his head before the people. It is desirable that he frankly acknowledged his errors without dragging out time until a confirmation hearing. However, after his nomination, like pulling up sweet potato vines,",
-      "perspective": "뒤늦은 성찰, 신뢰 부족",
+      "bodyTr": "Han Jun-ho, the nominee for interior and safety minister who faced controversy over repeatedly lying about personal information including his academic and career history, admitted his mistakes on the 7th and bowed his head before the people. It is commendable that he honestly acknowledged his wrongdoing without dragging out the matter until the confirmation hearing. However, after his nomination, like pulling at a sweet potato vine,",
+      "perspective": "늦은 반성, 근본적 의심",
       "leanScore": {
-        "score": 3,
-        "label": "Center",
-        "rationale": "과오 인정은 긍정하되 신뢰 회복 불가능성을 지적하며 행안부 수장 적격성을 엄격히 심판하는 중립적 평가—좌우 정치진영 비판이나 정파적 옹호 없이 도덕적·제도적 기준만 적용"
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "공직자의 도덕성과 투명성을 강조하며 권력자에 대한 엄격한 문책 태도를 보이는 진보적 프레이밍"
       }
     },
     "editorials": [
@@ -664,30 +713,30 @@
         "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290952.html",
         "gated": false,
         "summary": [
-          "한준호 행안부 장관 후보자가 학력·이력 위조 논란을 인정했다.",
-          "청문회 전 스스로 과오를 솔직히 인정한 것은 긍정적이다.",
-          "하지만 지명 후 뒤늦은 사과로는 신뢰 회복이 어렵다."
+          "한준호 행안부 장관 후보자가 학력·이력 위조 논란을 시인했다.",
+          "청문회 전 자진 과오 인정은 바람직하지만 늦은 조치다.",
+          "장관 자격에 대한 근본적 성찰이 필요하다는 입장이다."
         ],
         "tags": [
-          "#인사청문회",
-          "#행안부",
-          "#논란",
-          "#자격검증"
+          "#한준호",
+          "#행안부장관",
+          "#이력위조",
+          "#청문회"
         ],
-        "stance": "개인 신상 위조는 중대한 결격사유이며, 후보자는 행안부 수장 적격성을 근본적으로 성찰해야 한다.",
+        "stance": "고의적 거짓말의 진정성 있는 성찰과 책임 있는 태도를 촉구하는 입장",
         "topic": null,
-        "titleTr": "Editorial: Han Jun-ho Should Reflect on Whether He's Fit to Lead the Interior Ministry",
+        "titleTr": "[Opinion] Han Jun-ho Should Reflect on Whether He's Fit to Lead the Interior Ministry",
         "summaryTr": [
-          "Han Jun-ho, the nominee for interior minister, has acknowledged allegations of falsifying his academic credentials and work history.",
-          "It is positive that he openly admitted his mistakes before the confirmation hearing.",
-          "However, it will be difficult to restore trust with a belated apology after his nomination."
+          "Han Jun-ho, the nominee for interior minister, has admitted to allegations of falsifying his academic credentials and work history.",
+          "While his voluntary acknowledgment of wrongdoing before the confirmation hearing is desirable, it comes too late.",
+          "There is a view that fundamental reflection on his qualifications to serve as minister is necessary."
         ],
-        "bodyTr": "Han Jun-ho, the nominee for interior and safety minister, who faced controversy over repeatedly lying about personal information including education and work history, admitted his mistakes on the 7th and bowed his head before the people. It is desirable that he frankly acknowledged his errors without dragging out time until a confirmation hearing. However, after his nomination, like pulling up sweet potato vines,",
-        "perspective": "뒤늦은 성찰, 신뢰 부족",
+        "bodyTr": "Han Jun-ho, the nominee for interior and safety minister who faced controversy over repeatedly lying about personal information including his academic and career history, admitted his mistakes on the 7th and bowed his head before the people. It is commendable that he honestly acknowledged his wrongdoing without dragging out the matter until the confirmation hearing. However, after his nomination, like pulling at a sweet potato vine,",
+        "perspective": "늦은 반성, 근본적 의심",
         "leanScore": {
-          "score": 3,
-          "label": "Center",
-          "rationale": "과오 인정은 긍정하되 신뢰 회복 불가능성을 지적하며 행안부 수장 적격성을 엄격히 심판하는 중립적 평가—좌우 정치진영 비판이나 정파적 옹호 없이 도덕적·제도적 기준만 적용"
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "공직자의 도덕성과 투명성을 강조하며 권력자에 대한 엄격한 문책 태도를 보이는 진보적 프레이밍"
         }
       },
       {
@@ -700,30 +749,30 @@
         "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290934.html",
         "gated": false,
         "summary": [
-          "LG에너지솔루션이 사이버 공격으로 국내외 공장 전면 가동 중단.",
-          "국내 대기업의 글로벌 생산시설 전체 중단은 사상 처음.",
-          "국가전략기술 보유 제조기업도 사이버 위협으로부터 안전하지 않음."
+          "LG에너지솔루션이 사이버 공격으로 국내외 공장 전면 중단.",
+          "대기업의 글로벌 생산시설 전체 가동 중단은 국내 첫 사례.",
+          "국가전략기술 보유 제조업도 사이버 위협 앞에 무방비 상태."
         ],
         "tags": [
-          "#사이버보안",
+          "#사이버공격",
           "#LG에너지솔루션",
-          "#산업보안",
-          "#국가대응"
+          "#제조업",
+          "#국가안보"
         ],
-        "stance": "국가 차원의 체계적인 사이버 보안 대책이 시급하다.",
+        "stance": "사이버 공격의 국가적 위협이 증대됨에 따라 정부 차원의 적극적 대응 체계 구축이 시급하다.",
         "topic": null,
-        "titleTr": "Editorial: Nation Must Respond to Cyberattacks Halting Even Factory Operations",
+        "titleTr": "[Opinion] Cyber Attacks Halting Factory Operations Demand National-Level Response",
         "summaryTr": [
-          "LG Energy Solution halts all operations at domestic and foreign plants due to cyber attack.",
-          "First-ever complete shutdown of a major domestic conglomerate's global production facilities.",
-          "Even manufacturers holding national strategic technologies are not safe from cyber threats."
+          "LG Energy Solution halts all domestic and overseas plants due to cyber attack.",
+          "Complete shutdown of a major conglomerate's global production facilities marks first case in Korea.",
+          "Manufacturers holding national strategic technologies remain defenseless against cyber threats."
         ],
-        "bodyTr": "Domestic battery giant LG Energy Solution fell victim to a cyberattack that forced it to halt all manufacturing operations both at home and abroad. This marks the first time a major Korean corporation has had to shut down its entire global production facilities due to a cyberattack. Even manufacturers possessing state-strategic technologies are proving vulnerable to cyber threats.",
-        "perspective": "국가 비상사태 선언",
+        "bodyTr": "Domestic battery major LG Energy Solution suffered a cyberattack that brought all of its domestic and overseas factories to a standstill. This marks the first time a major domestic company has halted all of its global production facilities due to a cyberattack. Even manufacturing companies possessing state-strategic technologies are not safe from cyberattacks.",
+        "perspective": "국가비상사태 선포 촉구",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "대기업 보호와 국가 안보·규제 강화를 중심으로 프레이밍하며, 기업의 피해를 강조하고 국가 차원의 보안 강화(규제/통제)를 옹호하는 보수적 입장"
+          "rationale": "대기업 보호와 국가 안보·규제 강화를 중심으로 프레임을 구성하며, 사이버 위협에 대한 정부 개입(강경 대응)을 옹호하는 보수적 입장"
         }
       },
       {
@@ -731,35 +780,35 @@
         "kicker": "한겨레 · 사설",
         "byline": "사설",
         "body": "‘자본시장 대전환위원회’(자대위)가 7일 유진투자증권이 다올투자증권을 인수하는 과정에서 일반주주가 불공평하게 대우받았다고 강하게 비판했다. 지난 3일 자본시장 도약을 목표로 출범한 이 기구가 현안과 관련해 내놓은 첫 메시지다. 대주주만 특혜를 누리고 일반주주는 차별받는",
-        "pullQuote": "대주주만 특혜를 누리고 일반주주는 차별받는 상황을 강하게 비판했다.",
+        "pullQuote": "대주주만 특혜를 누리고 일반주주는 차별받는 관행을 강하게 비판",
         "date": "2026-12-07",
         "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1290930.html",
         "gated": false,
         "summary": [
-          "자본시장전환위가 유진-다올 인수건에서 일반주주 차별을 강하게 비판했다.",
-          "대주주만 특혜를 누리고 일반주주는 불공평하게 대우받았다는 지적이다.",
-          "출범한 지 나흘 만에 주주 평등성 문제로 첫 메시지를 냈다."
+          "자본시장전환위가 유진-다올 인수건서 일반주주 차별 비판",
+          "대주주만 특혜, 일반주주는 불공평하게 대우받아",
+          "'1주=1주' 원칙 관철 촉구하는 첫 메시지"
         ],
         "tags": [
-          "#자본시장전환위",
+          "#자본시장",
           "#주주차별",
-          "#기업인수",
-          "#자본시장개혁"
+          "#대주주특혜",
+          "#기업인수합병"
         ],
-        "stance": "대주주-일반주주 간 차별 없는 공평한 자본시장 조성이 필요하다.",
+        "stance": "주주의 동등한 권리 보호를 위해 '1주=1주' 원칙을 엄격히 관철해야 한다",
         "topic": null,
-        "titleTr": "Editorial: Capital Markets Commission Must Enforce 'One Share Per Major Shareholder Equals One Share Per Ordinary Shareholder",
+        "titleTr": "[Editorial] Capital Markets Commission Must Push Through 'One Share Per Major Shareholder Equals One Share Per Ordinary Shareholder",
         "summaryTr": [
-          "The Capital Markets Committee strongly criticized the discriminatory treatment of minority shareholders in the Eugene-Daol acquisition deal.",
-          "It pointed out that only major shareholders enjoyed preferential treatment while minority shareholders were treated unfairly.",
-          "The committee issued its first statement on shareholder equality issues just four days after its launch."
+          "Capital Market Transition Committee Criticizes Discriminatory Treatment of Minority Shareholders in Ujin-Daol Acquisition Deal",
+          "Major Shareholders Receive Special Benefits While Minority Shareholders Face Unfair Treatment",
+          "First Message Urging Enforcement of 'One Share Equals One Share' Principle"
         ],
-        "bodyTr": "The Committee for Capital Market Innovation issued strong criticism on the 7th, stating that minority shareholders were treated unfairly during Eugene Investment Securities' acquisition of Daol Investment Securities. This was the first message the organization, which launched on the 3rd with the goal of advancing the capital market, has issued regarding a pending matter. While major shareholders enjoy preferential treatment, minority shareholders face discrimination.",
-        "perspective": "평등주의 경찰관",
+        "bodyTr": "The Capital Markets Great Transformation Committee criticized Eugin Investment Securities on the 7th for treating ordinary shareholders unfairly in its acquisition of Daol Investment Securities. This was the first statement the organization issued on a pending matter since its launch on the 3rd with the goal of achieving a leap forward in the capital market. Only major shareholders enjoy privileges while ordinary shareholders are discriminated against.",
+        "perspective": "소수주주 옹호의 목소리",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "대주주의 특혜를 비판하고 '일반주주 평등성'을 강조하는 프레이밍은 소수 대주주 대 광범위한 주주 보호라는 진보적 불평등 구조 비판과 일치한다."
+          "rationale": "대주주 특혜 비판과 일반주주 권리 보호를 강조하며 자본시장의 불공평한 구조에 대한 개혁적 입장을 보임"
         }
       }
     ],
@@ -789,30 +838,30 @@
       "sourceUrl": "https://www.mk.co.kr/news/editorial/12228012",
       "gated": false,
       "summary": [
-        "주52시간제로 300인 이상 제조업 정규직 고용이 8.2% 감소했다.",
-        "같은 기간 매출은 13.7% 급락하며 부작용이 심각한 것으로 분석됐다.",
-        "KDI는 근로시간 규제 개선의 필요성을 제기했다."
+        "주52시간제로 대형 제조업 정규직 고용 8.2%, 매출 13.7% 감소했다.",
+        "300인 미만 제조업도 고용이 6.6% 줄어든 것으로 KDI가 분석했다.",
+        "서비스업은 개선되며 산업별 편차가 뚜렷하게 드러났다."
       ],
       "tags": [
         "#주52시간제",
         "#제조업",
         "#고용감소",
-        "#노동정책"
+        "#부작용"
       ],
-      "stance": "정책의 의도는 좋으나 제조업 타격이 크므로 현실적 개선방안 모색이 시급하다",
+      "stance": "근로시간 단축의 긍정적 의도는 인정하되 제조업 피해에 대한 현실적 대안이 필요하다.",
       "topic": null,
-      "titleTr": "Manufacturing Employment Drops 8%, Sales Plunge 14% Under 52-Hour Workweek; Side Effects Can't Be Ignored",
+      "titleTr": "Manufacturing Employment Drops 8%, Sales Plummet 14% Under 52-Hour Workweek Rule, Side Effects Demand Reckoning",
       "summaryTr": [
-        "The 52-hour workweek led to an 8.2% decrease in regular full-time employment at manufacturing companies with 300 or more employees.",
-        "During the same period, sales plummeted 13.7%, indicating serious adverse effects according to analysis.",
-        "The Korea Development Institute raised the need for improvements to working hour regulations."
+        "The 52-hour workweek led to an 8.2% decline in regular employment at large manufacturers and a 13.7% drop in sales.",
+        "The KDI analysis shows that manufacturers with fewer than 300 employees also saw employment decrease by 6.6%.",
+        "The service sector improved, revealing a stark disparity across industries."
       ],
-      "bodyTr": "A state-run research institute has released an analysis showing that the 52-hour workweek has eroded employment and sales at large manufacturers. The Korea Development Institute (KDI) estimated in its report released on the 7th titled \"How Can We Improve Work Hours Ceiling Regulations?\" that regular employment at manufacturers with 300 or more employees declined by 8.2 percent and sales fell by 13.7 percent. Manufacturing businesses with fewer than 300 employees also saw employment cut by 6.6 percent. The service sector actually improved, and across all industries the impact...",
-      "perspective": "규제 역효과 경고",
+      "bodyTr": "A state research institution has released an analysis showing that the 52-hour workweek has eroded employment and sales at large manufacturers. The Korea Development Institute (KDI) estimated in a report released on the 7th titled \"How to Improve Regulations on Working Hours Caps\" that regular employment at manufacturers with 300 or more workers declined by 8.2 percent and sales fell by 13.7 percent. Manufacturers with fewer than 300 employees also saw employment drop by 6.6 percent. The service sector, by contrast, improved, while the overall industrial impact...",
+      "perspective": "불편한 진실 직시",
       "leanScore": {
         "score": 4,
         "label": "Lean conservative",
-        "rationale": "주52시간제의 부작용(고용 8%·매출 14% 감소)을 강조하며 규제 완화를 암시하는 프레이밍으로, 기업과 시장경제 보호 입장을 반영"
+        "rationale": "주52시간제의 부작용(고용 8%·매출 14% 감소)을 강조하며 규제 완화를 암시하는 프레임으로, 노동 규제를 기업 피해로 주로 조명하는 보수적 입장"
       }
     },
     "editorials": [
@@ -826,30 +875,30 @@
         "sourceUrl": "https://www.mk.co.kr/news/editorial/12228012",
         "gated": false,
         "summary": [
-          "주52시간제로 300인 이상 제조업 정규직 고용이 8.2% 감소했다.",
-          "같은 기간 매출은 13.7% 급락하며 부작용이 심각한 것으로 분석됐다.",
-          "KDI는 근로시간 규제 개선의 필요성을 제기했다."
+          "주52시간제로 대형 제조업 정규직 고용 8.2%, 매출 13.7% 감소했다.",
+          "300인 미만 제조업도 고용이 6.6% 줄어든 것으로 KDI가 분석했다.",
+          "서비스업은 개선되며 산업별 편차가 뚜렷하게 드러났다."
         ],
         "tags": [
           "#주52시간제",
           "#제조업",
           "#고용감소",
-          "#노동정책"
+          "#부작용"
         ],
-        "stance": "정책의 의도는 좋으나 제조업 타격이 크므로 현실적 개선방안 모색이 시급하다",
+        "stance": "근로시간 단축의 긍정적 의도는 인정하되 제조업 피해에 대한 현실적 대안이 필요하다.",
         "topic": null,
-        "titleTr": "Manufacturing Employment Drops 8%, Sales Plunge 14% Under 52-Hour Workweek; Side Effects Can't Be Ignored",
+        "titleTr": "Manufacturing Employment Drops 8%, Sales Plummet 14% Under 52-Hour Workweek Rule, Side Effects Demand Reckoning",
         "summaryTr": [
-          "The 52-hour workweek led to an 8.2% decrease in regular full-time employment at manufacturing companies with 300 or more employees.",
-          "During the same period, sales plummeted 13.7%, indicating serious adverse effects according to analysis.",
-          "The Korea Development Institute raised the need for improvements to working hour regulations."
+          "The 52-hour workweek led to an 8.2% decline in regular employment at large manufacturers and a 13.7% drop in sales.",
+          "The KDI analysis shows that manufacturers with fewer than 300 employees also saw employment decrease by 6.6%.",
+          "The service sector improved, revealing a stark disparity across industries."
         ],
-        "bodyTr": "A state-run research institute has released an analysis showing that the 52-hour workweek has eroded employment and sales at large manufacturers. The Korea Development Institute (KDI) estimated in its report released on the 7th titled \"How Can We Improve Work Hours Ceiling Regulations?\" that regular employment at manufacturers with 300 or more employees declined by 8.2 percent and sales fell by 13.7 percent. Manufacturing businesses with fewer than 300 employees also saw employment cut by 6.6 percent. The service sector actually improved, and across all industries the impact...",
-        "perspective": "규제 역효과 경고",
+        "bodyTr": "A state research institution has released an analysis showing that the 52-hour workweek has eroded employment and sales at large manufacturers. The Korea Development Institute (KDI) estimated in a report released on the 7th titled \"How to Improve Regulations on Working Hours Caps\" that regular employment at manufacturers with 300 or more workers declined by 8.2 percent and sales fell by 13.7 percent. Manufacturers with fewer than 300 employees also saw employment drop by 6.6 percent. The service sector, by contrast, improved, while the overall industrial impact...",
+        "perspective": "불편한 진실 직시",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "주52시간제의 부작용(고용 8%·매출 14% 감소)을 강조하며 규제 완화를 암시하는 프레이밍으로, 기업과 시장경제 보호 입장을 반영"
+          "rationale": "주52시간제의 부작용(고용 8%·매출 14% 감소)을 강조하며 규제 완화를 암시하는 프레임으로, 노동 규제를 기업 피해로 주로 조명하는 보수적 입장"
         }
       },
       {
@@ -862,30 +911,30 @@
         "sourceUrl": "https://www.mk.co.kr/news/editorial/12228013",
         "gated": false,
         "summary": [
-          "올해 서울 주택 매매의 48.2%가 생애 첫 구입자의 거래다.",
-          "생애최초 매수 비중이 작년 38.6%에서 역대 최고치로 올랐다.",
-          "주택 소유 의무화로 이사의 자유가 제약되는 상황이 심화됐다."
+          "올해 서울 주택매매의 48.2%가 생애 첫 구입자의 거래.",
+          "생애최초 매수 비중이 역대 최고 수준으로 증가했다.",
+          "주택 소유 의존도 심화로 이사의 자유가 제한되는 상황."
         ],
         "tags": [
           "#주택시장",
-          "#생애최초",
+          "#생애최초매수",
           "#서울부동산",
           "#주택정책"
         ],
-        "stance": "주택 구입 압박이 증가하면서 주거 선택의 자유도 함께 감소하는 현실을 비판한다.",
+        "stance": "주택 취득이 생존 필수가 되면서 사회의 유동성과 자유도가 심각하게 훼손되고 있다는 비판",
         "topic": null,
-        "titleTr": "First-time homebuyers hit record high as moving freedom fades",
+        "titleTr": "First-time homebuyers hit record high...but locked into immobility",
         "summaryTr": [
-          "First-time homebuyers accounted for 48.2% of Seoul housing transactions this year.",
-          "The share of first-time purchases rose to a record high from 38.6% last year.",
-          "The situation has intensified where residential mobility is constrained by the obligation to own a home."
+          "First-time homebuyers accounted for 48.2% of Seoul's residential sales this year.",
+          "The share of first-time purchases has risen to record-high levels.",
+          "Deepening dependence on home ownership is restricting people's freedom to relocate."
         ],
-        "bodyTr": "First-time homebuyers accounted for a record share of residential properties traded in Seoul this year. According to the Supreme Court's Real Estate Registration Information Plaza, among 162,511 apartment buildings, row houses, and officetels that completed ownership transfer registrations through sales transactions in Seoul from January to November this year, first-time purchases accounted for 48.2 percent. While the total number of transactions remains similar to last year, the proportion of first-time purchases has increased from 38.6 percent last year by approximately 10 percentage points.",
-        "perspective": "역설의 함정",
+        "bodyTr": "Housing purchases by first-time buyers accounted for a record high share of residential transactions in Seoul this year. According to the Supreme Court's Real Estate Registration Information Plaza, among 162,511 collective residential buildings—including apartments, row houses, and officetels—that completed ownership transfer registrations through sales transactions in Seoul from January to November of this year, first-time buyer transactions reached 48.2 percent. While the total number of transactions remains similar to last year, the proportion of first-time buyer purchases has surged from 38.6 percent last year to over 10 percentage points higher.",
+        "perspective": "묶인 세대를 걱정하는 중",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "부동산 규제로 인한 국민의 선택의 자유 제약을 비판하며 주택 정책의 구조적 문제를 지적하는 프레임으로, 규제 완화를 암묵적으로 옹호하는 보수적 경향도 있으나 주로 취약층의 주거 자유 제약을 강조하는 진보적 논조가 우세함."
+          "rationale": "주택 규제로 인한 '이사할 자유' 제약을 비판하며 부동산 정책의 부작용을 강조하는 진보적 프레이밍"
         }
       },
       {
@@ -893,35 +942,35 @@
         "kicker": "매일경제 · 사설",
         "byline": "사설",
         "body": "독일 메르세데스-벤츠 노사가 매우 이례적인 타협을 이뤘다. 주당 노동시간을 35시간에서 37.5시간으로 늘리되 추가 수당은 받지 않기로 한 것이다. 대신 사측은 독일 내 공장에 10조원 이상을 투자하기로 약속했다. 콧대 높던 자동차 노조가 양보를 택한 건 현실을 직시했기 때문이다. 지금 같은 고비용 구조로는 생존할 수 없다는 위기감이 반영됐다. 독일 제조업..",
-        "pullQuote": "고비용 구조로는 생존할 수 없다는 위기감이 반영됐다.",
+        "pullQuote": "지금 같은 고비용 구조로는 생존할 수 없다는 위기감이 반영됐다.",
         "date": "2026-12-07",
         "sourceUrl": "https://www.mk.co.kr/news/editorial/12228014",
         "gated": false,
         "summary": [
-          "벤츠 노조가 무급 연장근로를 수용했다.",
-          "주 35시간에서 37.5시간으로 늘리되 수당 없음.",
-          "회사는 독일 공장에 10조원 이상 투자 약속."
+          "독일 벤츠 노조가 무급 연장근로를 수용했다.",
+          "주당 노동시간을 35시간에서 37.5시간으로 늘리기로 합의했다.",
+          "대신 회사는 독일 공장에 10조원 이상 투자하기로 약속했다."
         ],
         "tags": [
-          "#노사타협",
-          "#독일자동차",
+          "#독일자동차산업",
+          "#노사합의",
           "#구조조정",
-          "#제조업"
+          "#일자리지키기"
         ],
-        "stance": "현실적 위기 인식으로 양보한 노조의 실리적 선택 평가",
+        "stance": "현실적 타협으로 일자리를 지킨 노조의 선택을 평가한다.",
         "topic": null,
-        "titleTr": "German Mercedes Union Chooses Unpaid Overtime to Preserve Jobs",
+        "titleTr": "German Mercedes Union Opts for Unpaid Overtime to Save Jobs",
         "summaryTr": [
-          "Mercedes-Benz union accepts unpaid extended working hours.",
-          "Weekly hours increased from 35 to 37.5 without additional compensation.",
-          "Company pledges over 10 trillion won investment in German factories."
+          "Germany's Mercedes union accepted unpaid overtime.",
+          "They agreed to increase weekly working hours from 35 to 37.5 hours.",
+          "In return, the company promised to invest over 10 trillion won in German factories."
         ],
-        "bodyTr": "Germany's Mercedes-Benz labor and management have reached a highly unusual compromise. They agreed to increase the weekly working hours from 35 to 37.5 hours without additional compensation. In return, management promised to invest more than 10 trillion won in domestic factories. The traditionally proud autoworkers' union chose to make concessions because it faced reality squarely. The agreement reflects a sense of crisis that the company cannot survive with its current high-cost structure. German manufacturing...",
-        "perspective": "노조의 현실적 타협",
+        "bodyTr": "Germany's Mercedes-Benz labor and management have reached a highly unusual compromise. They agreed to increase the weekly working hours from 35 to 37.5 hours without additional compensation. In return, management promised to invest more than 10 trillion won in domestic factories. The traditionally proud autoworkers' union chose to make concessions because it faced up to reality. The agreement reflects a sense of crisis that the company cannot survive with its current high-cost structure. German manufacturing...",
+        "perspective": "노동의 현실적 항복",
         "leanScore": {
           "score": 4,
           "label": "Lean conservative",
-          "rationale": "노조의 양보를 '현실 직시'와 '위기감'으로 긍정 평가하며, 고비용 구조 비판과 기업 생존 논리를 우선시하는 보수적 경제관을 드러냄"
+          "rationale": "노조의 '양보'를 현실적이고 긍정적으로 프레임하고, 고비용 구조 비판과 기업 투자 약속을 강조하며 노동자 양보가 고용 유지의 필수 조건임을 암시하는 경제주의적 관점"
         }
       }
     ],
@@ -951,9 +1000,9 @@
       "sourceUrl": "https://www.hankyung.com/article/2026120624391",
       "gated": false,
       "summary": [
-        "20대 실질임금만 감소하는 심각한 청년 경제 위기 발생.",
-        "정년연장 논의 전에 청년일자리 문제 우선 해결 필요.",
-        "세대 간 일자리 불균형을 개선하는 근본 대책 촉구."
+        "20대의 실질임금이 유일하게 감소하고 있다.",
+        "정년연장 논의 전에 청년일자리 문제를 먼저 해결해야 한다.",
+        "세대 간 일자리 균형을 맞추는 것이 시급하다."
       ],
       "tags": [
         "#청년일자리",
@@ -961,20 +1010,20 @@
         "#정년연장",
         "#세대갈등"
       ],
-      "stance": "청년층의 고용 악화 문제를 우선적으로 해결해야 정년연장을 논의해야 한다는 입장",
+      "stance": "청년층의 고용 위기를 먼저 개선한 후 정년연장을 추진해야 한다는 입장",
       "topic": null,
-      "titleTr": "Editorial: Only Workers in Their 20s See Real Wage Decline...Youth Employment Must Come First Before Raising Retirement Age",
+      "titleTr": "[Editorial] Only Workers in Their 20s See Real Wage Decline...Youth Employment Must Be Addressed Before Raising Retirement Age",
       "summaryTr": [
-        "A serious youth economic crisis is unfolding with declining real wages affecting those in their 20s.",
-        "Tackling youth employment issues must take priority before discussions on extending retirement age.",
-        "Urgent calls for fundamental measures to address intergenerational job imbalances."
+        "Real wages for people in their twenties are the only group experiencing decline.",
+        "The youth employment problem must be resolved before discussing extended retirement ages.",
+        "Balancing job opportunities across generations is an urgent priority."
       ],
       "bodyTr": "",
-      "perspective": "청년 먼저, 순서 지켜야 함",
+      "perspective": "청년 구출 신호탄",
       "leanScore": {
         "score": 2,
         "label": "Lean progressive",
-        "rationale": "20대 실질임금 감소를 '심각한 경제 위기'로 프레임하고 청년일자리 문제를 우선적으로 해결해야 한다고 주장하며 세대 간 불균형을 구조적 문제로 진단하는 진보적 프레임을 사용."
+        "rationale": "20대의 실질임금 감소와 청년일자리 위기를 구조적 문제로 진단하고, 세대 간 불평등 개선을 정책 우선순위로 주장하는 진보적 프레임이 명확함."
       }
     },
     "editorials": [
@@ -988,9 +1037,9 @@
         "sourceUrl": "https://www.hankyung.com/article/2026120624391",
         "gated": false,
         "summary": [
-          "20대 실질임금만 감소하는 심각한 청년 경제 위기 발생.",
-          "정년연장 논의 전에 청년일자리 문제 우선 해결 필요.",
-          "세대 간 일자리 불균형을 개선하는 근본 대책 촉구."
+          "20대의 실질임금이 유일하게 감소하고 있다.",
+          "정년연장 논의 전에 청년일자리 문제를 먼저 해결해야 한다.",
+          "세대 간 일자리 균형을 맞추는 것이 시급하다."
         ],
         "tags": [
           "#청년일자리",
@@ -998,20 +1047,20 @@
           "#정년연장",
           "#세대갈등"
         ],
-        "stance": "청년층의 고용 악화 문제를 우선적으로 해결해야 정년연장을 논의해야 한다는 입장",
+        "stance": "청년층의 고용 위기를 먼저 개선한 후 정년연장을 추진해야 한다는 입장",
         "topic": null,
-        "titleTr": "Editorial: Only Workers in Their 20s See Real Wage Decline...Youth Employment Must Come First Before Raising Retirement Age",
+        "titleTr": "[Editorial] Only Workers in Their 20s See Real Wage Decline...Youth Employment Must Be Addressed Before Raising Retirement Age",
         "summaryTr": [
-          "A serious youth economic crisis is unfolding with declining real wages affecting those in their 20s.",
-          "Tackling youth employment issues must take priority before discussions on extending retirement age.",
-          "Urgent calls for fundamental measures to address intergenerational job imbalances."
+          "Real wages for people in their twenties are the only group experiencing decline.",
+          "The youth employment problem must be resolved before discussing extended retirement ages.",
+          "Balancing job opportunities across generations is an urgent priority."
         ],
         "bodyTr": "",
-        "perspective": "청년 먼저, 순서 지켜야 함",
+        "perspective": "청년 구출 신호탄",
         "leanScore": {
           "score": 2,
           "label": "Lean progressive",
-          "rationale": "20대 실질임금 감소를 '심각한 경제 위기'로 프레임하고 청년일자리 문제를 우선적으로 해결해야 한다고 주장하며 세대 간 불균형을 구조적 문제로 진단하는 진보적 프레임을 사용."
+          "rationale": "20대의 실질임금 감소와 청년일자리 위기를 구조적 문제로 진단하고, 세대 간 불평등 개선을 정책 우선순위로 주장하는 진보적 프레임이 명확함."
         }
       }
     ],
