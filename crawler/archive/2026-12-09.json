@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Interior minister nominee should clarify or step aside",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees as they submit their academic and...",
+      "pullQuote": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees.",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261208/ed-interior-minister-nominee-should-clarify-or-step-aside",
+      "gated": false,
+      "summary": [
+        "Interior minister nominee faces scrutiny over academic credentials during cabinet reshuffle.",
+        "Editorial demands clarity on qualifications or suggests stepping aside from consideration.",
+        "Cabinet-level appointments require transparent vetting of nominees' backgrounds and expertise."
+      ],
+      "tags": [
+        "#cabinet-reshuffle",
+        "#interior-minister",
+        "#nominee-scrutiny",
+        "#government-transparency"
+      ],
+      "stance": "Nominees must provide full transparency on credentials or withdraw from consideration.",
+      "topic": null,
+      "titleTr": "내무부장관 후보자, 입장 명확히 하거나 사퇴해야",
+      "summaryTr": [
+        "내무장관 후보자가 내각 개편 중 학력 자격을 둘러싼 정밀 조사에 직면하고 있다.",
+        "사설은 자격요건에 대한 명확한 설명을 요구하거나 고려 대상에서 물러날 것을 제안한다.",
+        "내각급 임명은 후보자들의 배경과 전문성에 대한 투명한 신원 조회를 필요로 한다."
+      ],
+      "bodyTr": "대통령의 인사 개편, 특히 장관급 인사에서 후보자들이 학력과 경력을 제출할 때 그들에 대한 집중적인 검증이 이루어지는 것은 흔한 일입니다.",
+      "perspective": "Resume red flags rising",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "Editorial applies generic democratic accountability standards (transparency, vetting, qualifications) to cabinet nominees without partisan framing, ideological positioning, or alignment with either progressive or conservative policy agendas."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Interior minister nominee should clarify or step aside",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees as they submit their academic and...",
+        "pullQuote": "It's common for a presidential reshuffle, especially at the Cabinet level, to invite intense scrutiny of nominees.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261208/ed-interior-minister-nominee-should-clarify-or-step-aside",
+        "gated": false,
+        "summary": [
+          "Interior minister nominee faces scrutiny over academic credentials during cabinet reshuffle.",
+          "Editorial demands clarity on qualifications or suggests stepping aside from consideration.",
+          "Cabinet-level appointments require transparent vetting of nominees' backgrounds and expertise."
+        ],
+        "tags": [
+          "#cabinet-reshuffle",
+          "#interior-minister",
+          "#nominee-scrutiny",
+          "#government-transparency"
+        ],
+        "stance": "Nominees must provide full transparency on credentials or withdraw from consideration.",
+        "topic": null,
+        "titleTr": "내무부장관 후보자, 입장 명확히 하거나 사퇴해야",
+        "summaryTr": [
+          "내무장관 후보자가 내각 개편 중 학력 자격을 둘러싼 정밀 조사에 직면하고 있다.",
+          "사설은 자격요건에 대한 명확한 설명을 요구하거나 고려 대상에서 물러날 것을 제안한다.",
+          "내각급 임명은 후보자들의 배경과 전문성에 대한 투명한 신원 조회를 필요로 한다."
+        ],
+        "bodyTr": "대통령의 인사 개편, 특히 장관급 인사에서 후보자들이 학력과 경력을 제출할 때 그들에 대한 집중적인 검증이 이루어지는 것은 흔한 일입니다.",
+        "perspective": "Resume red flags rising",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "Editorial applies generic democratic accountability standards (transparency, vetting, qualifications) to cabinet nominees without partisan framing, ideological positioning, or alignment with either progressive or conservative policy agendas."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 정부는 촉법소년 상한연령을 14세 미만에서 13세 미만으로 낮추는 법 개정을 추진하겠다고 밝혔습니다. ② 정부는 조숙 현상과 처벌 공백에 대한 불안을 이유로 들었으며 피해자 보호와 법 감정 반영을 강조했습니다. ③ 사설은 형사처벌 강화만으로는 재범을 줄이기 어렵다며 보호관찰과 소년시설을 늘리는 교정 인프라 개선을 요구했습니다.",
+      "summary": [
+        "정부, 촉법소년 상한연령을 14세에서 13세로 73년 만에 하향 추진.",
+        "조숙 현상과 처벌 공백 해소를 명분으로 피해자 보호 강조.",
+        "사설은 처벌 강화보다 교정 인프라 확대로 재범 방지해야 촉구."
+      ],
+      "pullQuote": "형사처벌 강화만으로는 재범을 줄이기 어렵다며 보호관찰과 소년시설을 늘리는 교정 인프라 개선을 요구했습니다.",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120815280001281",
+      "gated": false,
+      "tags": [
+        "#촉법소년",
+        "#형사처벌",
+        "#교정인프라",
+        "#소년법"
+      ],
+      "stance": "처벌 하향도 필요하지만 실질적 갱생을 위한 교정 시스템 개선이 병행되어야 한다.",
+      "topic": null,
+      "titleTr": "Lowering age of criminal responsibility to 13 for first time in 73 years requires parallel improvements in juvenile detention facilities",
+      "summaryTr": [
+        "Government pushes to lower age limit for juvenile delinquency law from 14 to 13 for first time in 73 years.",
+        "Emphasizes victim protection under the rationale of addressing early maturation and closing punishment gaps.",
+        "Editorial urges prevention of reoffending through expanded correctional infrastructure rather than harsher punishment."
+      ],
+      "bodyTr": "The government announced it will push forward with a legal amendment to lower the age limit for juvenile delinquency from under 14 to under 13 years old. The government cited concerns about premature development and gaps in punishment, while emphasizing victim protection and reflection of public sentiment in the law. The editorial argued that strengthening criminal punishment alone will make it difficult to reduce recidivism, calling instead for improvements to correctional infrastructure by expanding probation supervision and juvenile facilities.",
+      "perspective": "균형잡으려 애쓰는 중",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "처벌 강화보다 교정 인프라 확대와 재범 방지를 우선시하며 형사처벌의 한계를 지적하는 진보적 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "73년 만의 촉법소년 13세 하향, 교정 인프라 개선 병행돼야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 정부는 촉법소년 상한연령을 14세 미만에서 13세 미만으로 낮추는 법 개정을 추진하겠다고 밝혔습니다. ② 정부는 조숙 현상과 처벌 공백에 대한 불안을 이유로 들었으며 피해자 보호와 법 감정 반영을 강조했습니다. ③ 사설은 형사처벌 강화만으로는 재범을 줄이기 어렵다며 보호관찰과 소년시설을 늘리는 교정 인프라 개선을 요구했습니다.",
+        "summary": [
+          "정부, 촉법소년 상한연령을 14세에서 13세로 73년 만에 하향 추진.",
+          "조숙 현상과 처벌 공백 해소를 명분으로 피해자 보호 강조.",
+          "사설은 처벌 강화보다 교정 인프라 확대로 재범 방지해야 촉구."
+        ],
+        "pullQuote": "형사처벌 강화만으로는 재범을 줄이기 어렵다며 보호관찰과 소년시설을 늘리는 교정 인프라 개선을 요구했습니다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120815280001281",
+        "gated": false,
+        "tags": [
+          "#촉법소년",
+          "#형사처벌",
+          "#교정인프라",
+          "#소년법"
+        ],
+        "stance": "처벌 하향도 필요하지만 실질적 갱생을 위한 교정 시스템 개선이 병행되어야 한다.",
+        "topic": null,
+        "titleTr": "Lowering age of criminal responsibility to 13 for first time in 73 years requires parallel improvements in juvenile detention facilities",
+        "summaryTr": [
+          "Government pushes to lower age limit for juvenile delinquency law from 14 to 13 for first time in 73 years.",
+          "Emphasizes victim protection under the rationale of addressing early maturation and closing punishment gaps.",
+          "Editorial urges prevention of reoffending through expanded correctional infrastructure rather than harsher punishment."
+        ],
+        "bodyTr": "The government announced it will push forward with a legal amendment to lower the age limit for juvenile delinquency from under 14 to under 13 years old. The government cited concerns about premature development and gaps in punishment, while emphasizing victim protection and reflection of public sentiment in the law. The editorial argued that strengthening criminal punishment alone will make it difficult to reduce recidivism, calling instead for improvements to correctional infrastructure by expanding probation supervision and juvenile facilities.",
+        "perspective": "균형잡으려 애쓰는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "처벌 강화보다 교정 인프라 확대와 재범 방지를 우선시하며 형사처벌의 한계를 지적하는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "주 52시간 특례 전에 유연근로제 간소화부터",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① KDI 보고서는 주 52시간 상한제로 300인 이상 제조업에서 고용과 매출이 줄었다고 추정했습니다. ② 보고서는 전 산업으로 보면 규제 영향이 크지 않고 장시간 노동을 막는 이점도 뚜렷하다고 봤습니다. ③ 보고서는 탄력근로제와 선택근로제를 쓰는 사업체에서는 부작용이 줄었으니 절차를 간소화해 활용도를 높여야 한다고 했습니다.",
+        "summary": [
+          "KDI, 주52시간제로 대형 제조업 고용·매출 감소 추정",
+          "전산업 규제 영향 크지 않고 장시간 노동 억제 효과 확인",
+          "탄력·선택근로제 간소화로 활용도 높여야"
+        ],
+        "pullQuote": "탄력근로제와 선택근로제를 쓰는 사업체에서는 부작용이 줄었으니 절차를 간소화해 활용도를 높여야 한다",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120815080004393",
+        "gated": false,
+        "tags": [
+          "#근로시간제",
+          "#KDI보고서",
+          "#탄력근로제",
+          "#노동규제"
+        ],
+        "stance": "근로시간 규제 완화보다 기존 유연근로제 활성화로 기업과 노동자 모두 보호하자",
+        "topic": null,
+        "titleTr": "Streamline Flexible Work Rules Before Relaxing 52-Hour Week Exception",
+        "summaryTr": [
+          "KDI estimates decline in employment and sales at large manufacturers under 52-hour workweek",
+          "Regulatory impact across industries is limited, but suppression effect on long working hours confirmed",
+          "Simplification of flexible and optional work arrangements needed to boost utilization"
+        ],
+        "bodyTr": "The KDI report estimated that the 52-hour workweek cap reduced employment and sales in manufacturing firms with 300 or more employees. The report found that across all industries, the regulatory impact was not significant and the benefits of preventing excessive work hours were clear. The report stated that businesses using flexible working arrangements and selective work systems experienced fewer negative effects, and therefore procedures should be simplified to increase their utilization.",
+        "perspective": "현실적 단계론",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "주 52시간 상한제의 긍정적 효과(장시간 노동 억제)를 강조하면서 규제 완화보다 기존 유연근로제 활성화를 우선시하는 프레임으로, 노동자 보호와 기업 부담 조절의 균형을 노동자 쪽에 기울인 입장"
+        }
+      },
+      {
+        "title": "검색만 해도 나올 ‘짜깁기 이력’ 못 거른 靑 인사 검증",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 한준호 행정안전부 장관 후보자 의혹이 공개 기록에서 확인되면서 청와대 인사 검증 책임이 커졌습니다. ② 한 후보자는 이중 학적과 학력 표기 문제 등이 드러났지만 검증 과정에서 기본 사항이 걸러지지 않았습니다. ③ 이재명 정부에서 장관 후보자 낙마가 이어지자 측근에도 같은 기준을 적용하는 검증 재점검 요구가 커졌습니다.",
+        "summary": [
+          "한준호 장관 후보자 의혹이 공개 기록에서 적발됐다.",
+          "이중 학적·학력 표기 등 기본 사항이 검증에서 걸러지지 않았다.",
+          "청와대는 측근에도 같은 기준의 검증 재점검을 요구받고 있다."
+        ],
+        "pullQuote": "한 후보자는 이중 학적과 학력 표기 문제 등이 드러났지만 검증 과정에서 기본 사항이 걸러지지 않았습니다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120815010005071",
+        "gated": false,
+        "tags": [
+          "#인사검증",
+          "#한준호",
+          "#청와대",
+          "#이력위조"
+        ],
+        "stance": "청와대의 인사 검증 절차가 허술하며 공식 기록 확인 등 기본 검증을 강화해야 한다.",
+        "topic": null,
+        "titleTr": "Blue House Personnel Vetting Fails to Filter Out Fabricated Résumés Discoverable by Simple Search",
+        "summaryTr": [
+          "Allegations against ministerial nominee Han Joon-ho have been detected in public records.",
+          "Basic information such as dual academic records and educational credentials were not filtered out during verification.",
+          "The presidential office is facing demands to recheck verification standards applied to close associates."
+        ],
+        "bodyTr": "The suspicions surrounding Han Jun-ho, the nominee for minister of the Interior and Safety, have been confirmed in public records, heightening the presidential office's responsibility for personnel vetting. The nominee faced issues including dual academic records and inconsistencies in educational credentials, yet these fundamental matters were not filtered out during the vetting process. As the Lee Jae-myung administration has seen successive withdrawals of ministerial nominees, calls have grown louder for a re-examination of the vetting process to ensure the same standards are applied to close associates of the administration.",
+        "perspective": "청와대 한숨",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "청와대 인사 검증 체계의 절차적 허술함을 지적하며 정파적 비판 없이 제도 개선만을 촉구하는 중립적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "더불어민주당이 조희대 대법원장에 대한 탄핵소추안을 발의함. 주요 사유로 12·3 비상계엄 당시 대응 미흡과 재판 운영 문제를 지적했으나, 법관 사회는 이를 사법 독립을 침해하는 부당한 탄핵으로 규정하고 강하게 반발하고 있음.",
+      "pullQuote": "법관 사회는 이를 사법 독립을 침해하는 부당한 탄핵으로 규정하고 강하게 반발하고 있음",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/",
+      "gated": false,
+      "summary": [
+        "민주당, 조희대 대법원장 탄핵소추안 발의",
+        "12·3 비상계엄 대응 미흡과 재판 운영 문제 지적",
+        "법관 사회, 사법 독립 침해라며 강하게 반발"
+      ],
+      "tags": [
+        "#탄핵",
+        "#대법원장",
+        "#사법독립",
+        "#정치갈등"
+      ],
+      "stance": "탄핵안의 실질적 근거 부족과 사법부 독립권 침해 문제를 비판하는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] Impeachment Bill That Was \"Impossible to Dismiss Even if Resurrected\" Turns Out to Be Mere Political Trash",
+      "summaryTr": [
+        "Democratic Party files impeachment motion against Chief Justice Cho Hee-dae",
+        "Criticism over inadequate response to December 3rd emergency martial law and judicial operation issues",
+        "Legal community strongly opposes move, citing violation of judicial independence"
+      ],
+      "bodyTr": "The Democratic Party has introduced an impeachment motion against Chief Justice Cho Hee-dae, citing inadequate response during the December 3 emergency martial law and issues with trial operations as primary reasons. However, the judicial community is strongly opposing the move, characterizing it as an unwarranted impeachment that infringes on judicial independence.",
+      "perspective": "탄핵 소동에 한숨",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "사법 독립 침해라는 법관 사회의 입장을 타당하게 받아들이며 민주당의 탄핵안을 '너절한 잡동사니'로 폄하하는 것은 행정부 견제보다 사법부 독립과 법치를 우선시하는 보수적 입장을 반영한다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "더불어민주당이 조희대 대법원장에 대한 탄핵소추안을 발의함. 주요 사유로 12·3 비상계엄 당시 대응 미흡과 재판 운영 문제를 지적했으나, 법관 사회는 이를 사법 독립을 침해하는 부당한 탄핵으로 규정하고 강하게 반발하고 있음.",
+        "pullQuote": "법관 사회는 이를 사법 독립을 침해하는 부당한 탄핵으로 규정하고 강하게 반발하고 있음",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/",
+        "gated": false,
+        "summary": [
+          "민주당, 조희대 대법원장 탄핵소추안 발의",
+          "12·3 비상계엄 대응 미흡과 재판 운영 문제 지적",
+          "법관 사회, 사법 독립 침해라며 강하게 반발"
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#사법독립",
+          "#정치갈등"
+        ],
+        "stance": "탄핵안의 실질적 근거 부족과 사법부 독립권 침해 문제를 비판하는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Impeachment Bill That Was \"Impossible to Dismiss Even if Resurrected\" Turns Out to Be Mere Political Trash",
+        "summaryTr": [
+          "Democratic Party files impeachment motion against Chief Justice Cho Hee-dae",
+          "Criticism over inadequate response to December 3rd emergency martial law and judicial operation issues",
+          "Legal community strongly opposes move, citing violation of judicial independence"
+        ],
+        "bodyTr": "The Democratic Party has introduced an impeachment motion against Chief Justice Cho Hee-dae, citing inadequate response during the December 3 emergency martial law and issues with trial operations as primary reasons. However, the judicial community is strongly opposing the move, characterizing it as an unwarranted impeachment that infringes on judicial independence.",
+        "perspective": "탄핵 소동에 한숨",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법 독립 침해라는 법관 사회의 입장을 타당하게 받아들이며 민주당의 탄핵안을 '너절한 잡동사니'로 폄하하는 것은 행정부 견제보다 사법부 독립과 법치를 우선시하는 보수적 입장을 반영한다."
+        }
+      },
+      {
+        "title": "[사설] 이화영 변호인이 먼저 ‘거래’ 제안, 이래도 대북송금이 조작인가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이화영 전 부지사 변호인의 통화 녹취록을 통해 검찰의 회유 의혹이 제기됐으나, 오히려 변호인이 형량 감면 거래를 먼저 제안한 정황이 드러남. 민주당의 사건 조작 주장과 특검 추진의 근거가 논란에 휩싸임.",
+        "pullQuote": "이화영 변호인이 형량 감면 거래를 먼저 제안한 정황이 드러나면서 민주당의 사건 조작 주장 근거가 흔들리고 있다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/09/6IA5XCWOTZFK5OBKUPGBYCSH7Q/",
+        "gated": false,
+        "summary": [
+          "이화영 변호인이 형량 감면 거래를 먼저 제안한 것으로 드러남.",
+          "검찰 회유 의혹과 달리 변호인 측의 주도적 제안 정황 포착.",
+          "민주당의 사건 조작 주장과 특검 추진 근거가 흔들림."
+        ],
+        "tags": [
+          "#이화영",
+          "#검찰수사",
+          "#대북송금",
+          "#특검논란"
+        ],
+        "stance": "검찰 회유 의혹보다 변호인의 주도적 거래 제안이 먼저라는 사실이 사건 해석의 판도를 바꾸고 있다는 지적.",
+        "topic": null,
+        "titleTr": "[Opinion] Lee Hwa-young's Attorney Proposes 'Deal' First — Is the North Korea Remittance Still Fabricated?",
+        "summaryTr": [
+          "Lee Hwa-young's attorney is revealed to have first proposed a sentence reduction deal.",
+          "Unlike allegations of prosecutorial inducement, evidence points to an attorney-initiated proposal.",
+          "The Democratic Party's claim of case manipulation and the basis for pursuing a special prosecution are shaken."
+        ],
+        "bodyTr": "A call recording between former Vice Governor Lee Hwa-young's attorney and prosecutors raised suspicions of prosecutorial inducement, but instead revealed circumstances in which the attorney first proposed a sentence reduction deal. The Democratic Party's claims of case manipulation and the rationale for pursuing a special prosecution have become mired in controversy.",
+        "perspective": "검찰 옹호의 눈치작전",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "검찰 혐의를 약화시키고 민주당의 '조작 주장'을 의문시하며 법치와 검찰 정당성을 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "[사설] 일자리 지키려 ‘더 일하고 덜 받겠다’는  獨 벤츠 노조",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "한국개발연구원의 보고서를 통해 주 52시간 근로제가 국내 제조업에 미치는 부정적 영향을 분석하고, 생존을 위해 노동 시간을 연장한 독일 벤츠 노조 사례를 통해 국내 노동 시장의 유연화 필요성을 강조한 기사임.",
+        "pullQuote": "생존을 위해 노동 시간을 연장한 독일 벤츠 노조의 사례는 국내 노동 정책의 개선 필요성을 보여준다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/09/GPTJHZ7ANJECTEQ6FA7P4UR3VA/",
+        "gated": false,
+        "summary": [
+          "한국개발연구원이 주 52시간 근로제의 제조업 부정적 영향을 분석했다.",
+          "독일 벤츠 노조는 일자리 지키려 근로 시간을 연장하기로 결정했다.",
+          "국내 노동 시장의 유연화가 절실한 상황이다."
+        ],
+        "tags": [
+          "#52시간근무제",
+          "#노동유연화",
+          "#제조업",
+          "#독일벤츠노조"
+        ],
+        "stance": "경직된 근로 시간 규제보다 산업 현실에 맞는 노동 시장 유연화가 필요하다.",
+        "topic": null,
+        "titleTr": "German Mercedes Union Embraces \"Work More, Earn Less\" to Preserve Jobs",
+        "summaryTr": [
+          "The Korea Development Institute analyzed the negative impact of the 52-hour workweek on manufacturing.",
+          "Germany's Mercedes-Benz union decided to extend working hours to preserve jobs.",
+          "Labor market flexibility has become an urgent necessity in Korea."
+        ],
+        "bodyTr": "A recent Korea Development Institute report analyzes the negative impact of the 52-hour workweek on domestic manufacturing, while highlighting the necessity for labor market flexibility through the example of German autoworkers at Mercedes-Benz who extended working hours for survival.",
+        "perspective": "현실주의적 타협 촉구",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "주 52시간 근로제를 '경직된 규제'로 비판하고 노동 시간 연장을 '생존'과 '일자리 지키기'의 필요조건으로 프레이밍하며 노동 시장 유연화(규제 완화)를 강력히 옹호하는 전형적 보수 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 인터넷 검색만 해봤어도…안 한 것만도 못한 한준호 검증",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 30면 한준호 행정안전부 장관 후보자의 이력 의혹이 확산하면서 청와대의 공직 후보자 검증에 대한 의문이 커지고 있다. 이번 인사는 이재명 대통령이 지난 9월 기자회견에서 “인사시스템을 재점검해 보려 한다”고 한 뒤 처음으로 이뤄진 중폭 개각이었다. 당시 청와대는 김승원 전 법무부 장관 후보자와 용혜인 전 성평등가족부 장관 후보자에 대한 검증 실패를 인정하고 책임자인 강훈식 전 대통령비서실장을 현 임광현 실장으로 교체했다. 대대적 점검 뒤 다시 부실 인사 검증이 도마 위에 올랐으니 국가 시스템의 실패가 우려되는 상황이다. 어제는 “중학생 투포환 전북체전 1위” “(MBC 재직 때인) 2014년 한·중 FTA 때 직접 협상” 등 허언 의혹이 제기됐다. 의혹이 고구마 줄기처럼 나오는 건 인터넷 검색만으로도 쉽게 찾아지기 때문이다. 공식 검증을 담당한 청와대의 책임자들은 도대체 뭘 한 건가. 김승원·용혜인 후보자에 대한 검증이 공소 취소와 진영 통합이라는 정치적 계산에 후순위로 밀렸다면, 이번엔 야당 주장대로 ‘명픽’(이재명 대통령의 선택) 간판이 눈을 가린 것인가. 국민 앞에 “국정 철학에 대한 이해와 실행력을 갖춘 차세대 리더”라고 발표한 임 실장의 설명은 여전히 유효한가. 한준호 행정안전부 장관 후보자가 7일 오전 서울 종로구 인사청문회 준비 사무실로 출근하며 자신의 각종 의혹에 대한 입장문을 발표하기 전 인사하고 있다. 김경록 기자 한 후보자가 6·3 지방선거 경기지사 후보 당내 경선 때 ‘연세대(서울) 수학 졸업’이라고 학력을 기재한 사실이 공소시효가 지나서야 드러난 점도 여당으로서는 뼈아픈 실책이다. 의원직이 박탈될 수 있는 중범죄가 실무자 착오로 스크린되지 않는 실력으로 국정을 이끄는 것은 국가적 비상사태다. 이재명 대통령은 당 대표 시절 윤석열 정부 국가수사본부장 후보자가 아들 학폭 논란으로 28시간 만에 낙마하자 “대통령실은 본인이 말하지 않으면 알기 어렵다고 했는데, 인터넷 검색 한 번 하면 나오는 것 아니냐”며 책임 회피를 질타했다. 한 후보자는 당 최고위원 시절 김건희씨를 비판하며 ‘거짓말한 그 순간부터 뛰어난 기억력이 필요하게 된다’는 프랑스 작가의 말을 인용했다. 이젠 이재명 정부의 검증 시스템이 멘사 회원인 후보자의 뛰어난 기억력에 뚫렸는지 고백할 시간이다.",
+      "pullQuote": "인터넷 검색만으로도 쉽게 찾아지는 의혹들을 공식 검증을 담당한 청와대는 도대체 뭘 한 건가.",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.joongang.co.kr/article/25485839",
+      "gated": false,
+      "summary": [
+        "한준호 장관 후보자 이력 의혹이 확산하며 청와대 검증 체계 부실 도마에.",
+        "인터넷 검색만으로도 나오는 허언들을 공식 검증에서 놓친 책임 추궁.",
+        "이재명 정부, 자신이 과거 질타한 '인터넷 검색 불가' 같은 오류 반복."
+      ],
+      "tags": [
+        "#인사검증",
+        "#청와대실패",
+        "#한준호의혹",
+        "#공직검증시스템"
+      ],
+      "stance": "청와대의 허술한 검증 시스템은 국정 운영의 근본적 신뢰를 훼손하며 즉각적 개선이 필수적이다.",
+      "topic": null,
+      "titleTr": "[Editorial] Even a Basic Internet Search Would Have Sufficed...Han Jun-ho's Vetting Falls Short of Even That",
+      "summaryTr": [
+        "Questions over Han Jun-ho minister nominee's credentials spread as presidential office's vetting system faces scrutiny.",
+        "Responsibility questioned for missing false claims in official verification that could have been caught with simple internet searches.",
+        "Lee Jae-myung administration repeats same errors like 'inability to search the internet' that it had criticized in the past."
+      ],
+      "bodyTr": "The credibility of the presidential office's vetting process for public appointees is coming under increasing scrutiny as questions about the career history of Han Jun-ho, nominee for Minister of Public Administration and Security, continue to mount. This personnel reshuffle was the first major cabinet overhaul undertaken after President Lee Jae-myung held a press conference in September, stating he would \"review and strengthen the personnel system.\" At that time, the presidential office acknowledged verification failures regarding former Justice Minister nominee Kim Seung-won and former Minister of Gender Equality and Family nominee Yong Hye-in, and replaced the responsible official, then-Presidential Chief of Staff Kang Hun-sik, with current Chief of Staff Lim Kwang-hyun. After such extensive review, the same problem of inadequate vetting for personnel appointments has resurfaced, raising concerns about the failure of the national system. Yesterday, allegations of falsehoods emerged, including claims about winning first place in shot put at a middle school athletic competition in North Jeolla Province and directly negotiating the Korea-China FTA in 2014 during his time at MBC. These dubious claims emerge in rapid succession because they can easily be discovered through a simple internet search. What exactly did the presidential office officials responsible for official vetting accomplish? If the verification of Kim Seung-won and Yong Hye-in nominees was deprioritized by political calculations regarding prosecutorial dismissal and party unity, did the opposition claim of \"명픽\" — President Lee's personal selection — this time blind the eyes of those conducting the vetting? Does Chief of Staff Lim's explanation remain valid after publicly presenting the nominee as a \"next-generation leader with understanding of national governing philosophy and executive capability\"?\n\nIt is a painful mistake for the ruling party that Han's academic credentials — listed as a mathematics graduate from Yonsei University in Seoul during the primary election for Gyeonggi Province governor in the June 3 local elections — only came to light after the statute of limitations had expired. That the nation is being governed with the kind of competence that fails to screen out serious felonies that could result in loss of parliamentary seat due to administrative oversights is a national emergency. When the nominee for National Investigation Service chief under President Yoon Suk-yeol stepped down after 28 hours due to controversy over his son's school violence during his tenure as Democratic Party leader, President Lee criticized the presidential office, saying: \"You said it's hard to know unless the president tells you, but isn't this something that comes up with one internet search?\" During his time as party supreme council member, Han nominee criticized Kim Keon-hee, citing a French writer's observation that \"once you tell a lie, you need an excellent memory.\" Now is the time for the Lee Jae-myung administration to confess whether its vetting system has been penetrated by the Mensa member nominee's superior memory.",
+      "perspective": "검증 없는 검증",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "이재명 정부의 인사검증 부실을 비판하되, 윤석열 정부 인사검증 사례를 대비시키며 현 정부 책임자들의 무능을 강조하는 프레이밍으로 여당 내 개혁을 촉구하는 진보적 비판 성격"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 인터넷 검색만 해봤어도…안 한 것만도 못한 한준호 검증",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 한준호 행정안전부 장관 후보자의 이력 의혹이 확산하면서 청와대의 공직 후보자 검증에 대한 의문이 커지고 있다. 이번 인사는 이재명 대통령이 지난 9월 기자회견에서 “인사시스템을 재점검해 보려 한다”고 한 뒤 처음으로 이뤄진 중폭 개각이었다. 당시 청와대는 김승원 전 법무부 장관 후보자와 용혜인 전 성평등가족부 장관 후보자에 대한 검증 실패를 인정하고 책임자인 강훈식 전 대통령비서실장을 현 임광현 실장으로 교체했다. 대대적 점검 뒤 다시 부실 인사 검증이 도마 위에 올랐으니 국가 시스템의 실패가 우려되는 상황이다. 어제는 “중학생 투포환 전북체전 1위” “(MBC 재직 때인) 2014년 한·중 FTA 때 직접 협상” 등 허언 의혹이 제기됐다. 의혹이 고구마 줄기처럼 나오는 건 인터넷 검색만으로도 쉽게 찾아지기 때문이다. 공식 검증을 담당한 청와대의 책임자들은 도대체 뭘 한 건가. 김승원·용혜인 후보자에 대한 검증이 공소 취소와 진영 통합이라는 정치적 계산에 후순위로 밀렸다면, 이번엔 야당 주장대로 ‘명픽’(이재명 대통령의 선택) 간판이 눈을 가린 것인가. 국민 앞에 “국정 철학에 대한 이해와 실행력을 갖춘 차세대 리더”라고 발표한 임 실장의 설명은 여전히 유효한가. 한준호 행정안전부 장관 후보자가 7일 오전 서울 종로구 인사청문회 준비 사무실로 출근하며 자신의 각종 의혹에 대한 입장문을 발표하기 전 인사하고 있다. 김경록 기자 한 후보자가 6·3 지방선거 경기지사 후보 당내 경선 때 ‘연세대(서울) 수학 졸업’이라고 학력을 기재한 사실이 공소시효가 지나서야 드러난 점도 여당으로서는 뼈아픈 실책이다. 의원직이 박탈될 수 있는 중범죄가 실무자 착오로 스크린되지 않는 실력으로 국정을 이끄는 것은 국가적 비상사태다. 이재명 대통령은 당 대표 시절 윤석열 정부 국가수사본부장 후보자가 아들 학폭 논란으로 28시간 만에 낙마하자 “대통령실은 본인이 말하지 않으면 알기 어렵다고 했는데, 인터넷 검색 한 번 하면 나오는 것 아니냐”며 책임 회피를 질타했다. 한 후보자는 당 최고위원 시절 김건희씨를 비판하며 ‘거짓말한 그 순간부터 뛰어난 기억력이 필요하게 된다’는 프랑스 작가의 말을 인용했다. 이젠 이재명 정부의 검증 시스템이 멘사 회원인 후보자의 뛰어난 기억력에 뚫렸는지 고백할 시간이다.",
+        "pullQuote": "인터넷 검색만으로도 쉽게 찾아지는 의혹들을 공식 검증을 담당한 청와대는 도대체 뭘 한 건가.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.joongang.co.kr/article/25485839",
+        "gated": false,
+        "summary": [
+          "한준호 장관 후보자 이력 의혹이 확산하며 청와대 검증 체계 부실 도마에.",
+          "인터넷 검색만으로도 나오는 허언들을 공식 검증에서 놓친 책임 추궁.",
+          "이재명 정부, 자신이 과거 질타한 '인터넷 검색 불가' 같은 오류 반복."
+        ],
+        "tags": [
+          "#인사검증",
+          "#청와대실패",
+          "#한준호의혹",
+          "#공직검증시스템"
+        ],
+        "stance": "청와대의 허술한 검증 시스템은 국정 운영의 근본적 신뢰를 훼손하며 즉각적 개선이 필수적이다.",
+        "topic": null,
+        "titleTr": "[Editorial] Even a Basic Internet Search Would Have Sufficed...Han Jun-ho's Vetting Falls Short of Even That",
+        "summaryTr": [
+          "Questions over Han Jun-ho minister nominee's credentials spread as presidential office's vetting system faces scrutiny.",
+          "Responsibility questioned for missing false claims in official verification that could have been caught with simple internet searches.",
+          "Lee Jae-myung administration repeats same errors like 'inability to search the internet' that it had criticized in the past."
+        ],
+        "bodyTr": "The credibility of the presidential office's vetting process for public appointees is coming under increasing scrutiny as questions about the career history of Han Jun-ho, nominee for Minister of Public Administration and Security, continue to mount. This personnel reshuffle was the first major cabinet overhaul undertaken after President Lee Jae-myung held a press conference in September, stating he would \"review and strengthen the personnel system.\" At that time, the presidential office acknowledged verification failures regarding former Justice Minister nominee Kim Seung-won and former Minister of Gender Equality and Family nominee Yong Hye-in, and replaced the responsible official, then-Presidential Chief of Staff Kang Hun-sik, with current Chief of Staff Lim Kwang-hyun. After such extensive review, the same problem of inadequate vetting for personnel appointments has resurfaced, raising concerns about the failure of the national system. Yesterday, allegations of falsehoods emerged, including claims about winning first place in shot put at a middle school athletic competition in North Jeolla Province and directly negotiating the Korea-China FTA in 2014 during his time at MBC. These dubious claims emerge in rapid succession because they can easily be discovered through a simple internet search. What exactly did the presidential office officials responsible for official vetting accomplish? If the verification of Kim Seung-won and Yong Hye-in nominees was deprioritized by political calculations regarding prosecutorial dismissal and party unity, did the opposition claim of \"명픽\" — President Lee's personal selection — this time blind the eyes of those conducting the vetting? Does Chief of Staff Lim's explanation remain valid after publicly presenting the nominee as a \"next-generation leader with understanding of national governing philosophy and executive capability\"?\n\nIt is a painful mistake for the ruling party that Han's academic credentials — listed as a mathematics graduate from Yonsei University in Seoul during the primary election for Gyeonggi Province governor in the June 3 local elections — only came to light after the statute of limitations had expired. That the nation is being governed with the kind of competence that fails to screen out serious felonies that could result in loss of parliamentary seat due to administrative oversights is a national emergency. When the nominee for National Investigation Service chief under President Yoon Suk-yeol stepped down after 28 hours due to controversy over his son's school violence during his tenure as Democratic Party leader, President Lee criticized the presidential office, saying: \"You said it's hard to know unless the president tells you, but isn't this something that comes up with one internet search?\" During his time as party supreme council member, Han nominee criticized Kim Keon-hee, citing a French writer's observation that \"once you tell a lie, you need an excellent memory.\" Now is the time for the Lee Jae-myung administration to confess whether its vetting system has been penetrated by the Mensa member nominee's superior memory.",
+        "perspective": "검증 없는 검증",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "이재명 정부의 인사검증 부실을 비판하되, 윤석열 정부 인사검증 사례를 대비시키며 현 정부 책임자들의 무능을 강조하는 프레이밍으로 여당 내 개혁을 촉구하는 진보적 비판 성격"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Securing school grounds",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "School safety demands coordinated protection beyond campus gates to address external threats A school can look secure and remain exposed. That paradox emerged on Nov. 30, when a dismissed former education employee with a history of stalking scaled a wall to enter a middle school in Sejong and attacked two staff members, killing one and seriously injuring the other. He entered well before the school day began, apparently finding a gap in perimeter monitoring. The government responded Monday with a broad security package. An interagency task force led by the Education Ministry and the National Police Agency pledged at least one professional security officer at every school by 2030. The plan also calls for smarter cameras and remote door locks, mandatory visitor reservations and emergency alarms connected directly to police. These measures address clear weaknesses, but a more controlled entrance does not automatically make a school secure. Unauthorized entries rose from 75 in 2022 to 285 last year. Of those, 94, or nearly one-third, led to an incident or accident. Schools have about 410,000 surveillance cameras, but only 7.5 percent are actively monitored. Much of the system records trouble after it occurs rather than helping prevent it. The tragic episodes expose the limits of guards, many of them older and working only daytime hours. Pledging one officer per school by 2030 leaves an urgent gap until then. And uniform targets ignore campus size and layout since a single guard cannot watch every entrance at a large school. There is a danger in treating schools as places to be sealed off. They are community spaces used by families and external educational programs. Advance appointments and selective screening can make access more orderly. Metal detectors and locked doors may be warranted where local assessments justify them. But treating every visitor as a potential threat can impede education, while determined attackers may still enter under false pretexts. The proposal to give security personnel the right to refuse entry and order trespassers out needs clear limits. A school guard cannot reasonably be expected to confront a violent intruder alone. Teachers and guards should not become targets for blame when someone who passed required checks later turns violent. Rules must distinguish access control from duties requiring police intervention. Equally important is how to meet the financial demands. The ministry estimates that upgrades at about 12,000 schools will cost 180 billion won to 190 billion won ($136 million to $144 million), while staffing every school will eventually require 360 billion won annually. These commitments come as lawmakers have revised the local education grant system in response to declining student numbers. Safety cannot become a temporary project squeezed by personnel costs and other fixed obligations once public attention moves on. Because the Sejong attack stemmed from stalking and retaliatory violence against a victim's colleagues, the plan’s provisions to bar offenders from schools, impose electronic monitoring and notify victims and police when public employees are disciplined for stalking are essential. Protection should extend, where warranted, to others sharing a victim’s school environment. Police and education offices must exchange information on credible threats before they reach a campus. Emergency bells and remote locks will matter only if people know how to respond. Schools need regular drills for lockdowns and evacuation, with police and education officials involved. An upcoming security audit in February should direct immediate funding to campuses facing the greatest danger, rather than leave priorities to a uniform timetable. A wall can delay an intruder and a camera can record one. Neither can ensure that warning signs identified outside school reach the authorities in time to intervene. The school boundary is only as secure as the wider system responsible for addressing dangers that originate outside it. Samsung bets big on AI cooling with record $14.5b Modexus deal Samsung Electronics said Wednesday it has agreed to buy US data center cooling specialist Modexus Solutions for about $14.5 billion, its largest acquisition to date. Ruling party set to propose impeachment motion against Supreme Court chief Samsung lets Gentle Monster, Warby Parker own AI glasses rollout Does NewJeans' comeback as a duo signal the end? China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Costly controls [Editorial] Costly controls [Editorial] Bench under siege Real history behind ‘100 Days of Deception’ South Korea moves to make 13-year-olds criminally liable 'Korean family' targeted in alleged racist attack in New York: video BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa Inside the world of department store VVIPs",
+      "pullQuote": "A wall can delay an intruder and a camera can record one. Neither ensures warning signs reach authorities in time.",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.koreaherald.com/article/10963053",
+      "gated": false,
+      "summary": [
+        "South Korea pledges one security officer per school by 2030 after a former employee killed a staff member at a middle school.",
+        "New measures include smart cameras, remote locks, and visitor reservations, but experts warn these alone cannot prevent determined attackers.",
+        "Sustainable funding and coordination between police and schools are essential to address threats originating outside campus."
+      ],
+      "tags": [
+        "#school-safety",
+        "#security-measures",
+        "#threat-prevention",
+        "#public-funding"
+      ],
+      "stance": "Security upgrades are necessary but insufficient without coordinated threat intelligence, adequate staffing, and long-term funding commitments.",
+      "topic": null,
+      "titleTr": "학교 안전, 철저한 경계 필요",
+      "summaryTr": [
+        "남한은 중학교에서 전직원이 직원을 살해한 사건 이후 2030년까지 학교당 보안요원 1명을 배치하기로 약속했다.",
+        "스마트 카메라, 원격 잠금장치, 방문자 예약 시스템 등 새로운 조치가 포함되지만 전문가들은 이러한 조치만으로는 결연한 공격자를 막을 수 없다고 경고하고 있다.",
+        "캠퍼스 외부에서 발생하는 위협에 대응하기 위해서는 지속 가능한 자금 조달과 경찰과 학교 간의 조율이 필수적이다."
+      ],
+      "bodyTr": "학교 안전은 외부 위협에 대처하기 위해 교정 경계를 넘어 조정된 보호를 요구한다\n\n학교는 안전해 보이면서도 취약할 수 있다. 이러한 모순은 11월 30일 드러났다. 스토킹 전력이 있는 퇴직 교육청 직원이 담장을 넘어 세종의 한 중학교에 침입해 교직원 2명을 공격해 1명을 살해하고 다른 1명에게 중상을 입혔다. 그는 등교 시간 훨씬 전에 침입했으며, 교정 모니터링의 허점을 이용한 것으로 보인다. 정부는 월요일 광범위한 보안 패키지로 대응했다. 교육부와 경찰청이 주도하는 범정부 태스크포스는 2030년까지 모든 학교에 최소 1명 이상의 전문 보안 인력을 배치하겠다고 약속했다. 이 계획에는 더욱 정교한 카메라와 원격 도어락, 방문객 사전 예약 의무화, 경찰과 직접 연결되는 긴급 알람도 포함된다. 이러한 조치들은 명백한 약점을 해결하지만, 더욱 통제된 출입구가 반드시 학교를 안전하게 만드는 것은 아니다. 불법 침입은 2022년 75건에서 지난해 285건으로 증가했다. 이 중 94건, 즉 약 3분의 1이 사건이나 사고로 이어졌다. 학교에는 약 41만 대의 감시카메라가 있지만 활발히 모니터링되는 것은 7.5퍼센트에 불과하다. 대부분의 시스템은 사건 발생 후 기록할 뿐 예방에 도움이 되지 않는다. 비극적 사건들은 대부분 고령이고 주간 시간에만 근무하는 경비원들의 한계를 노출했다. 2030년까지 학교당 1명의 보안 인력 배치를 약속하는 것은 그때까지 긴급한 공백을 남긴다. 그리고 획일적 기준은 캠퍼스 규모와 배치를 무시하는데, 한 명의 경비원이 대규모 학교의 모든 출입구를 감시할 수 없기 때문이다. 학교를 봉쇄해야 할 장소로 취급하는 위험이 있다. 학교는 가족과 외부 교육 프로그램이 사용하는 커뮤니티 공간이다. 사전 예약과 선별적 스크리닝은 출입을 더욱 질서 있게 만들 수 있다. 금속 탐지기와 잠금 문은 지역 평가가 정당화하는 곳에서는 타당할 수 있다. 하지만 모든 방문객을 잠재적 위협으로 취급하는 것은 교육을 방해할 수 있으며, 결연한 공격자는 거짓 명목으로도 여전히 침입할 수 있다. 보안 인력에게 출입을 거부하고 불법 침입자를 내보낼 권리를 부여하는 제안은 명확한 한계가 필요하다. 학교 경비원이 폭력적 침입자에게 혼자 대처하기를 합리적으로 기대할 수 없다. 필수 검사를 통과한 사람이 나중에 폭력을 행사할 때 교사와 경비원이 비난의 대상이 되어서는 안 된다. 규정은 출입 통제와 경찰 개입이 필요한 업무를 구분해야 한다. 똑같이 중요한 것은 재정적 수요를 충족하는 방법이다. 교육부는 약 1만 2천 개 학교의 보안 업그레이드 비용이 1800억 원에서 1900억 원이 들 것으로 추정하며, 모든 학교에 인력을 배치하는 데에는 최종적으로 연 3600억 원이 필요할 것으로 보인다. 이러한 약속은 의원들이 학생 수 감소에 대응해 지방교육교부금 제도를 개편한 가운데 나온 것이다. 안전은 공중의 관심이 다른 곳으로 옮겨지면 인건비와 기타 고정 의무로 압박받는 임시 프로젝트가 될 수 없다. 세종 사건이 스토킹과 피해자의 동료들에 대한 보복 폭력에서 비롯되었기 때문에, 학교에서 가해자를 배제하고 전자감시를 부과하며 공무원이 스토킹으로 징계받을 때 피해자와 경찰에 통보하는 계획의 조항은 필수적이다. 보호는 필요한 경우 피해자와 같은 학교 환경을 공유하는 다른 사람들에게도 확대되어야 한다. 경찰과 교육청은 위협이 캠퍼스에 도달하기 전에 신뢰할 만한 위협 정보를 교환해야 한다. 긴급 벨과 원격 도어락은 사람들이 대응 방법을 알 때만 효과가 있다. 학교는 경찰과 교육 관계자가 참여하는 정기적인 대피 훈련과 대피 훈련이 필요하다. 2월의 예정된 보안 감사는 획일적 일정에 우선순위를 맡기기보다는 가장 큰 위험에 직면한 캠퍼스에 즉각적인 자금을 할당해야 한다. 담장은 침입자를 지연시킬 수 있고 카메라는 그를 기록할 수 있다. 둘 다 학교 밖에서 식별된 경고 신호가 적시에 당국에 전달되어 개입할 수 있도록 보장할 수 없다. 학교 경계는 그것의 외부에서 비롯되는 위험을 다루기 위해 책임 있는 더 넓은 시스템만큼만 안전하다.",
+      "perspective": "Hardware won't hug back",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "Editorial acknowledges security vulnerabilities and supports government measures while simultaneously cautioning against over-securitization, excessive restrictions on school access, and unrealistic burdens on individual guards—balancing practical safety concerns with civil liberties and fiscal responsibility without clear ideological tilt."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Securing school grounds",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "School safety demands coordinated protection beyond campus gates to address external threats A school can look secure and remain exposed. That paradox emerged on Nov. 30, when a dismissed former education employee with a history of stalking scaled a wall to enter a middle school in Sejong and attacked two staff members, killing one and seriously injuring the other. He entered well before the school day began, apparently finding a gap in perimeter monitoring. The government responded Monday with a broad security package. An interagency task force led by the Education Ministry and the National Police Agency pledged at least one professional security officer at every school by 2030. The plan also calls for smarter cameras and remote door locks, mandatory visitor reservations and emergency alarms connected directly to police. These measures address clear weaknesses, but a more controlled entrance does not automatically make a school secure. Unauthorized entries rose from 75 in 2022 to 285 last year. Of those, 94, or nearly one-third, led to an incident or accident. Schools have about 410,000 surveillance cameras, but only 7.5 percent are actively monitored. Much of the system records trouble after it occurs rather than helping prevent it. The tragic episodes expose the limits of guards, many of them older and working only daytime hours. Pledging one officer per school by 2030 leaves an urgent gap until then. And uniform targets ignore campus size and layout since a single guard cannot watch every entrance at a large school. There is a danger in treating schools as places to be sealed off. They are community spaces used by families and external educational programs. Advance appointments and selective screening can make access more orderly. Metal detectors and locked doors may be warranted where local assessments justify them. But treating every visitor as a potential threat can impede education, while determined attackers may still enter under false pretexts. The proposal to give security personnel the right to refuse entry and order trespassers out needs clear limits. A school guard cannot reasonably be expected to confront a violent intruder alone. Teachers and guards should not become targets for blame when someone who passed required checks later turns violent. Rules must distinguish access control from duties requiring police intervention. Equally important is how to meet the financial demands. The ministry estimates that upgrades at about 12,000 schools will cost 180 billion won to 190 billion won ($136 million to $144 million), while staffing every school will eventually require 360 billion won annually. These commitments come as lawmakers have revised the local education grant system in response to declining student numbers. Safety cannot become a temporary project squeezed by personnel costs and other fixed obligations once public attention moves on. Because the Sejong attack stemmed from stalking and retaliatory violence against a victim's colleagues, the plan’s provisions to bar offenders from schools, impose electronic monitoring and notify victims and police when public employees are disciplined for stalking are essential. Protection should extend, where warranted, to others sharing a victim’s school environment. Police and education offices must exchange information on credible threats before they reach a campus. Emergency bells and remote locks will matter only if people know how to respond. Schools need regular drills for lockdowns and evacuation, with police and education officials involved. An upcoming security audit in February should direct immediate funding to campuses facing the greatest danger, rather than leave priorities to a uniform timetable. A wall can delay an intruder and a camera can record one. Neither can ensure that warning signs identified outside school reach the authorities in time to intervene. The school boundary is only as secure as the wider system responsible for addressing dangers that originate outside it. Samsung bets big on AI cooling with record $14.5b Modexus deal Samsung Electronics said Wednesday it has agreed to buy US data center cooling specialist Modexus Solutions for about $14.5 billion, its largest acquisition to date. Ruling party set to propose impeachment motion against Supreme Court chief Samsung lets Gentle Monster, Warby Parker own AI glasses rollout Does NewJeans' comeback as a duo signal the end? China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Lee Byung-jong] Waiting for Korea's James Bond [Lee Byung-jong] Waiting for Korea's James Bond [Editorial] Costly controls [Editorial] Costly controls [Editorial] Bench under siege Real history behind ‘100 Days of Deception’ South Korea moves to make 13-year-olds criminally liable 'Korean family' targeted in alleged racist attack in New York: video BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa Inside the world of department store VVIPs",
+        "pullQuote": "A wall can delay an intruder and a camera can record one. Neither ensures warning signs reach authorities in time.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.koreaherald.com/article/10963053",
+        "gated": false,
+        "summary": [
+          "South Korea pledges one security officer per school by 2030 after a former employee killed a staff member at a middle school.",
+          "New measures include smart cameras, remote locks, and visitor reservations, but experts warn these alone cannot prevent determined attackers.",
+          "Sustainable funding and coordination between police and schools are essential to address threats originating outside campus."
+        ],
+        "tags": [
+          "#school-safety",
+          "#security-measures",
+          "#threat-prevention",
+          "#public-funding"
+        ],
+        "stance": "Security upgrades are necessary but insufficient without coordinated threat intelligence, adequate staffing, and long-term funding commitments.",
+        "topic": null,
+        "titleTr": "학교 안전, 철저한 경계 필요",
+        "summaryTr": [
+          "남한은 중학교에서 전직원이 직원을 살해한 사건 이후 2030년까지 학교당 보안요원 1명을 배치하기로 약속했다.",
+          "스마트 카메라, 원격 잠금장치, 방문자 예약 시스템 등 새로운 조치가 포함되지만 전문가들은 이러한 조치만으로는 결연한 공격자를 막을 수 없다고 경고하고 있다.",
+          "캠퍼스 외부에서 발생하는 위협에 대응하기 위해서는 지속 가능한 자금 조달과 경찰과 학교 간의 조율이 필수적이다."
+        ],
+        "bodyTr": "학교 안전은 외부 위협에 대처하기 위해 교정 경계를 넘어 조정된 보호를 요구한다\n\n학교는 안전해 보이면서도 취약할 수 있다. 이러한 모순은 11월 30일 드러났다. 스토킹 전력이 있는 퇴직 교육청 직원이 담장을 넘어 세종의 한 중학교에 침입해 교직원 2명을 공격해 1명을 살해하고 다른 1명에게 중상을 입혔다. 그는 등교 시간 훨씬 전에 침입했으며, 교정 모니터링의 허점을 이용한 것으로 보인다. 정부는 월요일 광범위한 보안 패키지로 대응했다. 교육부와 경찰청이 주도하는 범정부 태스크포스는 2030년까지 모든 학교에 최소 1명 이상의 전문 보안 인력을 배치하겠다고 약속했다. 이 계획에는 더욱 정교한 카메라와 원격 도어락, 방문객 사전 예약 의무화, 경찰과 직접 연결되는 긴급 알람도 포함된다. 이러한 조치들은 명백한 약점을 해결하지만, 더욱 통제된 출입구가 반드시 학교를 안전하게 만드는 것은 아니다. 불법 침입은 2022년 75건에서 지난해 285건으로 증가했다. 이 중 94건, 즉 약 3분의 1이 사건이나 사고로 이어졌다. 학교에는 약 41만 대의 감시카메라가 있지만 활발히 모니터링되는 것은 7.5퍼센트에 불과하다. 대부분의 시스템은 사건 발생 후 기록할 뿐 예방에 도움이 되지 않는다. 비극적 사건들은 대부분 고령이고 주간 시간에만 근무하는 경비원들의 한계를 노출했다. 2030년까지 학교당 1명의 보안 인력 배치를 약속하는 것은 그때까지 긴급한 공백을 남긴다. 그리고 획일적 기준은 캠퍼스 규모와 배치를 무시하는데, 한 명의 경비원이 대규모 학교의 모든 출입구를 감시할 수 없기 때문이다. 학교를 봉쇄해야 할 장소로 취급하는 위험이 있다. 학교는 가족과 외부 교육 프로그램이 사용하는 커뮤니티 공간이다. 사전 예약과 선별적 스크리닝은 출입을 더욱 질서 있게 만들 수 있다. 금속 탐지기와 잠금 문은 지역 평가가 정당화하는 곳에서는 타당할 수 있다. 하지만 모든 방문객을 잠재적 위협으로 취급하는 것은 교육을 방해할 수 있으며, 결연한 공격자는 거짓 명목으로도 여전히 침입할 수 있다. 보안 인력에게 출입을 거부하고 불법 침입자를 내보낼 권리를 부여하는 제안은 명확한 한계가 필요하다. 학교 경비원이 폭력적 침입자에게 혼자 대처하기를 합리적으로 기대할 수 없다. 필수 검사를 통과한 사람이 나중에 폭력을 행사할 때 교사와 경비원이 비난의 대상이 되어서는 안 된다. 규정은 출입 통제와 경찰 개입이 필요한 업무를 구분해야 한다. 똑같이 중요한 것은 재정적 수요를 충족하는 방법이다. 교육부는 약 1만 2천 개 학교의 보안 업그레이드 비용이 1800억 원에서 1900억 원이 들 것으로 추정하며, 모든 학교에 인력을 배치하는 데에는 최종적으로 연 3600억 원이 필요할 것으로 보인다. 이러한 약속은 의원들이 학생 수 감소에 대응해 지방교육교부금 제도를 개편한 가운데 나온 것이다. 안전은 공중의 관심이 다른 곳으로 옮겨지면 인건비와 기타 고정 의무로 압박받는 임시 프로젝트가 될 수 없다. 세종 사건이 스토킹과 피해자의 동료들에 대한 보복 폭력에서 비롯되었기 때문에, 학교에서 가해자를 배제하고 전자감시를 부과하며 공무원이 스토킹으로 징계받을 때 피해자와 경찰에 통보하는 계획의 조항은 필수적이다. 보호는 필요한 경우 피해자와 같은 학교 환경을 공유하는 다른 사람들에게도 확대되어야 한다. 경찰과 교육청은 위협이 캠퍼스에 도달하기 전에 신뢰할 만한 위협 정보를 교환해야 한다. 긴급 벨과 원격 도어락은 사람들이 대응 방법을 알 때만 효과가 있다. 학교는 경찰과 교육 관계자가 참여하는 정기적인 대피 훈련과 대피 훈련이 필요하다. 2월의 예정된 보안 감사는 획일적 일정에 우선순위를 맡기기보다는 가장 큰 위험에 직면한 캠퍼스에 즉각적인 자금을 할당해야 한다. 담장은 침입자를 지연시킬 수 있고 카메라는 그를 기록할 수 있다. 둘 다 학교 밖에서 식별된 경고 신호가 적시에 당국에 전달되어 개입할 수 있도록 보장할 수 없다. 학교 경계는 그것의 외부에서 비롯되는 위험을 다루기 위해 책임 있는 더 넓은 시스템만큼만 안전하다.",
+        "perspective": "Hardware won't hug back",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "Editorial acknowledges security vulnerabilities and supports government measures while simultaneously cautioning against over-securitization, excessive restrictions on school access, and unrealistic burdens on individual guards—balancing practical safety concerns with civil liberties and fiscal responsibility without clear ideological tilt."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 민주당은 탄핵소추 숙고하고, 조희대는 사퇴해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "더불어민주당이 8일 의원총회를 열고 조희대 대법원장에 대한 탄핵소추안을 공개했다. 민주당은 9일 이 탄핵소추안을 발의하고, 10~12일 사이에 표결 처리하는 방안을 검토하고 있다. 민주당이 밝힌 탄핵 사유는 모두 6가지에 이른다. 가장 먼저 12·3 비상계엄 당시 일반",
+      "pullQuote": "더불어민주당이 8일 의원총회를 열고 조희대 대법원장에 대한 탄핵소추안을 공개했다.",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291115.html",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵소추안을 공개했다.",
+        "9일 발의해 10~12일 사이 표결 처리를 검토 중이다.",
+        "탄핵 사유는 총 6가지에 이른다."
+      ],
+      "tags": [
+        "#탄핵소추",
+        "#조희대",
+        "#민주당",
+        "#대법원장"
+      ],
+      "stance": "민주당의 탄핵소추 결정에 신중한 검토와 조희대 대법원장의 책임 있는 대응을 촉구하는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] Democrats Should Reconsider Impeachment, Cho Hee-dae Must Resign",
+      "summaryTr": [
+        "The Democratic Party unveiled an impeachment motion against Chief Justice Cho Hee-dae.",
+        "It was introduced on the 9th, with a vote scheduled for consideration between the 10th and 12th.",
+        "The grounds for impeachment total six counts."
+      ],
+      "bodyTr": "The Democratic Party of Korea held a general assembly on the 8th and unveiled an impeachment motion against Chief Justice Cho Hee-dae of the Supreme Court. The party is reviewing plans to introduce the impeachment motion on the 9th and proceed with a vote between the 10th and 12th. The Democratic Party cited a total of six grounds for impeachment. First and foremost, during the December 3rd emergency martial law declaration, general",
+      "perspective": "양쪽 모두 견제하는 중",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "민주당의 탄핵소추를 기본적으로 정당화하면서 대법원장의 책임을 강조하는 프레이밍으로, 사법부에 대한 견제와 민주당의 헌정 행동을 옹호하는 진보적 성향을 보임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 민주당은 탄핵소추 숙고하고, 조희대는 사퇴해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당이 8일 의원총회를 열고 조희대 대법원장에 대한 탄핵소추안을 공개했다. 민주당은 9일 이 탄핵소추안을 발의하고, 10~12일 사이에 표결 처리하는 방안을 검토하고 있다. 민주당이 밝힌 탄핵 사유는 모두 6가지에 이른다. 가장 먼저 12·3 비상계엄 당시 일반",
+        "pullQuote": "더불어민주당이 8일 의원총회를 열고 조희대 대법원장에 대한 탄핵소추안을 공개했다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291115.html",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵소추안을 공개했다.",
+          "9일 발의해 10~12일 사이 표결 처리를 검토 중이다.",
+          "탄핵 사유는 총 6가지에 이른다."
+        ],
+        "tags": [
+          "#탄핵소추",
+          "#조희대",
+          "#민주당",
+          "#대법원장"
+        ],
+        "stance": "민주당의 탄핵소추 결정에 신중한 검토와 조희대 대법원장의 책임 있는 대응을 촉구하는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Democrats Should Reconsider Impeachment, Cho Hee-dae Must Resign",
+        "summaryTr": [
+          "The Democratic Party unveiled an impeachment motion against Chief Justice Cho Hee-dae.",
+          "It was introduced on the 9th, with a vote scheduled for consideration between the 10th and 12th.",
+          "The grounds for impeachment total six counts."
+        ],
+        "bodyTr": "The Democratic Party of Korea held a general assembly on the 8th and unveiled an impeachment motion against Chief Justice Cho Hee-dae of the Supreme Court. The party is reviewing plans to introduce the impeachment motion on the 9th and proceed with a vote between the 10th and 12th. The Democratic Party cited a total of six grounds for impeachment. First and foremost, during the December 3rd emergency martial law declaration, general",
+        "perspective": "양쪽 모두 견제하는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "민주당의 탄핵소추를 기본적으로 정당화하면서 대법원장의 책임을 강조하는 프레이밍으로, 사법부에 대한 견제와 민주당의 헌정 행동을 옹호하는 진보적 성향을 보임"
+        }
+      },
+      {
+        "title": "[사설] 촉법소년 연령 13살로 하향, 국회서 신중히 논의하길",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 촉법소년(형사미성년자) 나이 상한을 만 14살 미만에서 만 13살 미만으로 1살 낮추는 법 개정을 추진하기로 했다. 정부 방침대로 형법과 소년법이 개정되면, 지금까지 보호처분을 받던 만 13살 소년도 형사처벌 대상이 된다. 이재명 대통령 지시로 지난 3월 만들었",
+        "pullQuote": "지금까지 보호처분을 받던 만 13살 소년도 형사처벌 대상이 된다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291098.html",
+        "gated": false,
+        "summary": [
+          "정부가 촉법소년 연령을 14살 미만에서 13살 미만으로 하향하는 법 개정을 추진 중이다.",
+          "개정되면 만 13살 소년도 형사처벌 대상이 되어 보호처분에서 제외된다.",
+          "국회는 이 중대한 법안을 신중하게 논의해야 한다는 입장이다."
+        ],
+        "tags": [
+          "#촉법소년",
+          "#형사미성년자",
+          "#법 개정",
+          "#청소년 정책"
+        ],
+        "stance": "촉법소년 연령 하향은 신중한 사회적 논의와 국회의 세밀한 검토가 필요하다",
+        "topic": null,
+        "titleTr": "[Editorial] Lower the Age of Criminal Responsibility to 13, Parliament Should Deliberate Carefully",
+        "summaryTr": [
+          "The government is pushing forward with a legislative amendment to lower the age of juvenile delinquency from under 14 to under 13.",
+          "If amended, boys aged 13 would become subject to criminal punishment and excluded from protective measures.",
+          "The National Assembly has taken the position that this significant bill should be discussed carefully."
+        ],
+        "bodyTr": "The government has decided to push for a revision of the law that lowers the age limit for juveniles subject to criminal liability from under 14 to under 13 years old. If the Criminal Act and Juvenile Act are amended as the government intends, 13-year-old juveniles who currently receive protective dispositions will become subject to criminal punishment. Following President Lee Jae-myung's directive, a task force was formed last March to",
+        "perspective": "신중한 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "촉법소년 연령 하향을 '신중한 사회적 논의'와 '세밀한 검토'를 강조하며 보호처분 제외를 우려하는 톤으로, 소년 보호 입장에서 정부 정책을 견제하는 프레임을 보임."
+        }
+      },
+      {
+        "title": "[사설] 미국, 투자 압박만 말고 안보 협상에도 성의 보여야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 대미 전략투자 1호 프로젝트인 미국 텍사스 엔시날 가스복합화력발전소 건설에 76억달러(약 10조원)를 추가로 보내달라는 요청을 받고 이달 중 송금 여부를 결정한다고 한다. 미국의 요청을 따르면 1차분 송금액 24억달러를 합쳐 누적 송금액이 100억달러에 이르게",
+        "pullQuote": "미국의 요청을 따르면 1차분 송금액 24억달러를 합쳐 누적 송금액이 100억달러에 이르게 된다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291090.html",
+        "gated": false,
+        "summary": [
+          "미국이 텍사스 가스발전소 건설에 76억달러 추가 송금을 요청했다.",
+          "정부는 이달 중 송금 여부를 결정할 예정이다.",
+          "누적 투자액이 100억달러에 달할 전망이다."
+        ],
+        "tags": [
+          "#한미관계",
+          "#전략투자",
+          "#에너지",
+          "#외교"
+        ],
+        "stance": "투자 압박뿐 아니라 안보 협상에서도 미국이 성의 있는 태도를 보여야 한다.",
+        "topic": null,
+        "titleTr": "U.S. Must Show Good Faith in Security Talks, Not Just Investment Pressure",
+        "summaryTr": [
+          "The U.S. requested an additional $760 million in funding for the construction of a gas power plant in Texas.",
+          "The government plans to decide whether to transfer the funds this month.",
+          "Cumulative investment is expected to reach $1 billion."
+        ],
+        "bodyTr": "The government has received a request to send an additional 7.6 billion dollars (approximately 10 trillion won) for the construction of the Encinal gas combined-cycle power plant in Texas, a flagship strategic investment project in the United States, and plans to decide whether to remit the funds this month. If the government complies with the U.S. request, the cumulative remittance will reach 10 billion dollars when combined with the first tranche of 2.4 billion dollars.",
+        "perspective": "미국 무리수 지적",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "미국의 일방적 투자 압박을 비판하면서 한국의 대가 요구와 협상 대등성을 강조하는 프레임은 한미동맹의 비용/부담을 의문시하는 진보적 신호"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "의무공개매수제, 소액주주 보호하려다 M&A 위축시킬라",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "의무공개매수제 입법이 안갯속에 빠졌다. 대통령 직속 자본시장대전환위원회(자대위)가 유진투자증권의 다올투자증권 인수를 공개적으로 비판하면서, '50%+1주' 법안에 사실상 제동을 걸었기 때문이다. 이 법안은 지난 9월 정무위원회와 법제사법위원회를 통과했지만, 10월 본회의 상정이 보류된 뒤 두 달 넘게 표류하고 있다. 현재 법안의 골자는 상장사 지분 25% ..",
+      "pullQuote": "의무공개매수제 입법이 안갯속에 빠졌다. 대통령 직속 자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 공개적으로 비판하면서, '50%+1주' 법안에 사실상 제동을 걸었기 때문이다.",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12229097",
+      "gated": false,
+      "summary": [
+        "의무공개매수제 입법이 표류 중이다.",
+        "자본시장대전환위가 유진-다올 인수를 비판하며 제동을 걸었다.",
+        "'50%+1주' 법안은 소액주주 보호와 M&A 활성화 사이 갈등을 드러낸다."
+      ],
+      "tags": [
+        "#의무공개매수제",
+        "#M&A",
+        "#소액주주보호",
+        "#자본시장"
+      ],
+      "stance": "소액주주 보호도 중요하지만, 과도한 규제로 기업 인수합병 시장을 위축시켜서는 안 된다는 입장",
+      "topic": null,
+      "titleTr": "Mandatory Tender Offer Rule Risks Chilling M&A to Protect Minority Shareholders",
+      "summaryTr": [
+        "Legislation on mandatory tender offers is stalled.",
+        "The Capital Markets Transformation Committee applied the brakes, criticizing the Eugin-Daol acquisition.",
+        "The '50% plus one share' bill reveals the conflict between protecting minority shareholders and facilitating M&A activity."
+      ],
+      "bodyTr": "Legislation on mandatory tender offers has become shrouded in uncertainty. The Presidential Capital Markets Great Transformation Committee has effectively put the brakes on the \"50%+1 shares\" bill by publicly criticizing Eugene Investment Securities' acquisition of Daol Investment Securities. Though the bill passed through the Political Affairs Committee and the Judiciary Committee last September, it has been adrift for over two months since the October plenary session was postponed. The current bill's core provision stipulates that any party acquiring 25% of a listed company's shares...",
+      "perspective": "성장통 걱정하는 보수파",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "의무공개매수제 강화가 M&A를 '위축'시킨다며 시장경제와 기업 활동의 자유를 우선하는 프레임을 채택했고, 소액주주 보호 규제의 부작용을 강조하는 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "의무공개매수제, 소액주주 보호하려다 M&A 위축시킬라",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "의무공개매수제 입법이 안갯속에 빠졌다. 대통령 직속 자본시장대전환위원회(자대위)가 유진투자증권의 다올투자증권 인수를 공개적으로 비판하면서, '50%+1주' 법안에 사실상 제동을 걸었기 때문이다. 이 법안은 지난 9월 정무위원회와 법제사법위원회를 통과했지만, 10월 본회의 상정이 보류된 뒤 두 달 넘게 표류하고 있다. 현재 법안의 골자는 상장사 지분 25% ..",
+        "pullQuote": "의무공개매수제 입법이 안갯속에 빠졌다. 대통령 직속 자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 공개적으로 비판하면서, '50%+1주' 법안에 사실상 제동을 걸었기 때문이다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12229097",
+        "gated": false,
+        "summary": [
+          "의무공개매수제 입법이 표류 중이다.",
+          "자본시장대전환위가 유진-다올 인수를 비판하며 제동을 걸었다.",
+          "'50%+1주' 법안은 소액주주 보호와 M&A 활성화 사이 갈등을 드러낸다."
+        ],
+        "tags": [
+          "#의무공개매수제",
+          "#M&A",
+          "#소액주주보호",
+          "#자본시장"
+        ],
+        "stance": "소액주주 보호도 중요하지만, 과도한 규제로 기업 인수합병 시장을 위축시켜서는 안 된다는 입장",
+        "topic": null,
+        "titleTr": "Mandatory Tender Offer Rule Risks Chilling M&A to Protect Minority Shareholders",
+        "summaryTr": [
+          "Legislation on mandatory tender offers is stalled.",
+          "The Capital Markets Transformation Committee applied the brakes, criticizing the Eugin-Daol acquisition.",
+          "The '50% plus one share' bill reveals the conflict between protecting minority shareholders and facilitating M&A activity."
+        ],
+        "bodyTr": "Legislation on mandatory tender offers has become shrouded in uncertainty. The Presidential Capital Markets Great Transformation Committee has effectively put the brakes on the \"50%+1 shares\" bill by publicly criticizing Eugene Investment Securities' acquisition of Daol Investment Securities. Though the bill passed through the Political Affairs Committee and the Judiciary Committee last September, it has been adrift for over two months since the October plenary session was postponed. The current bill's core provision stipulates that any party acquiring 25% of a listed company's shares...",
+        "perspective": "성장통 걱정하는 보수파",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "의무공개매수제 강화가 M&A를 '위축'시킨다며 시장경제와 기업 활동의 자유를 우선하는 프레임을 채택했고, 소액주주 보호 규제의 부작용을 강조하는 보수적 입장"
+        }
+      },
+      {
+        "title": "15개 공장 셧다운 LG엔솔 해킹 사태 … 만약 '반도체 팹'이었다면",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "LG에너지솔루션이 랜섬웨어로 추정되는 사이버 공격에 대응해 세계 15개 공장의 가동을 중단했다. 다행히 악성코드가 확산하지 않아 공장 가동은 빠르게 정상화되고 있다. 그러나 한국을 대표하는 전기차 배터리 기업의 생산 설비가 동시에 셧다운됐다는 사실만으로 충격이 크다. 공격 목표가 K반도체 공장이었다면 어땠겠나. 그 충격이 세계 반도체 공급망으로 파급된다는 ..",
+        "pullQuote": "한국을 대표하는 전기차 배터리 기업의 생산 설비가 동시에 셧다운됐다는 사실만으로 충격이 크다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12229096",
+        "gated": false,
+        "summary": [
+          "LG에너지솔루션 15개 공장이 랜섬웨어 공격으로 셧다운됐다.",
+          "다행히 악성코드 확산은 막았으나 충격은 여전히 크다.",
+          "반도체 팹 공격이었다면 글로벌 공급망 위기로 번졌을 것이다."
+        ],
+        "tags": [
+          "#사이버보안",
+          "#LG에너지솔루션",
+          "#공급망위기",
+          "#반도체산업"
+        ],
+        "stance": "주요 산업 기반시설의 사이버 보안 강화가 국가 경제 안보의 필수 과제임을 경고한다.",
+        "topic": null,
+        "titleTr": "LG Energy Solution's 15 Plants Shut Down in Hacking Crisis ... What If It Had Been a Chip Fab?",
+        "summaryTr": [
+          "LG Energy Solution's 15 factories shut down in ransomware attack.",
+          "Fortunately, the spread of malware was contained, but the impact remains significant.",
+          "Had it been a semiconductor fab attack, it would have escalated into a global supply chain crisis."
+        ],
+        "bodyTr": "LG Energy Solution halted operations at 15 factories worldwide in response to a cyberattack suspected to be ransomware. Fortunately, the malicious code did not spread widely, and factory operations are normalizing quickly. However, the mere fact that the production facilities of South Korea's leading electric vehicle battery company were shut down simultaneously is deeply alarming. What if the attack had targeted a Korean semiconductor plant? The shockwaves would reverberate throughout the global semiconductor supply chain...",
+        "perspective": "아찔한 가정법",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "사이버 보안 위협에 대한 객관적 우려를 제시하며 정치적 이념보다는 국가 산업 안보라는 중립적 프레임으로 접근하되, 특정 집단이나 정책에 대한 명확한 비판 또는 옹호가 없음."
+        }
+      },
+      {
+        "title": "친명·친청 曺탄핵엔 한뜻 … 이러니 '그들만의 전쟁' 소리 듣는 것",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "\"단두대 공포정치\"라는 극언까지 하며 다투던 더불어민주당 내 친명(친이재명)·친청(친정청래)계가 조희대 대법원장 탄핵만큼은 한뜻이다. 8일 의원총회에서 탄핵소추안을 보고했다. 온라인으로 생중계까지 했다. 국회 본회의 보고는 9일 오전에 하기로 했다. 한 달여 전만 해도 이렇지는 않았다. 친명계인 김민석 대표는 '탄핵 전 국정조사'를 내세우며 속도 조절을 했..",
+        "pullQuote": "단두대 공포정치라는 극언까지 하며 다투던 더불어민주당 내 친명·친청계가 조희대 대법원장 탄핵만큼은 한뜻이다.",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12229095",
+        "gated": false,
+        "summary": [
+          "민주당 친명·친청계가 조희대 탄핵에 한뜻을 모았다.",
+          "의원총회에서 탄핵소추안 보고 후 국회 본회의 진행을 추진 중이다.",
+          "당내 갈등 속에서도 사법부 개혁에만 단합한 모습이다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#조희대",
+          "#민주당",
+          "#사법부"
+        ],
+        "stance": "당내 반목에도 불구하고 사법부 개혁이라는 명목 아래 결집하는 것이 계파 정치의 폐해가 아니냐는 비판",
+        "topic": null,
+        "titleTr": "Pro-MB and Pro-Park Factions Unite Against Cho Impeachment... Drawing Criticism as 'Their Private War",
+        "summaryTr": [
+          "Democratic Party members from pro-Moon and pro-Yoon factions united in support of impeaching Cho Hee-dae.",
+          "Following the report on the impeachment motion at the general assembly, the party is pushing to proceed with the plenary session of the National Assembly.",
+          "Despite internal party conflict, the party has shown unity solely on judicial reform."
+        ],
+        "bodyTr": "The pro-Lee (pro-Lee Jae-myung) and pro-Jung (pro-Jung Chul-ran) factions within the Democratic Party of Korea, who have been sparring over extreme rhetoric about \"guillotine terror politics,\" are of one mind when it comes to impeaching Chief Justice Cho Hee-dae. At a general meeting of lawmakers on the 8th, the impeachment motion was reported. It was even livestreamed online. The report to the National Assembly plenary session was scheduled for the morning of the 9th. Just over a month ago, things were not like this. Rep. Kim Min-seok, representing the pro-Lee faction, had called for speed control by insisting on \"a state inspection before impeachment\"...",
+        "perspective": "엘리트들의 자기 전쟁",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "조희대 대법원장 탄핵을 '그들만의 전쟁'으로 비판하며 민주당의 정치적 일관성 부재를 지적—검찰·사법부 견제보다 정치 집단의 도구화를 우려하는 보수적 관점"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] OECD 가입 30년…\"경제·혁신 선진국, 노동·규제 후진국\"",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] OECD 가입 30년…\"경제·혁신 선진국, 노동·규제 후진국\" , 오피니언",
+      "pullQuote": "경제·혁신 선진국, 노동·규제 후진국",
+      "date": "2026-12-08",
+      "sourceUrl": "https://www.hankyung.com/article/2026120874721",
+      "gated": false,
+      "summary": [
+        "OECD 가입 30년, 경제·혁신은 선진국 수준.",
+        "노동·규제 분야는 여전히 후진국 처지.",
+        "선진국 지위에 걸맞는 개혁 시급."
+      ],
+      "tags": [
+        "#OECD",
+        "#경제정책",
+        "#노동개혁",
+        "#규제완화"
+      ],
+      "stance": "경제 성과만큼 노동·규제 선진화가 필요하다는 비판적 지적",
+      "topic": null,
+      "titleTr": "[Opinion] 30 Years in the OECD...\"Advanced Economy and Innovation, Backward Labor and Regulation",
+      "summaryTr": [
+        "South Korea marks 30 years of OECD membership with economy and innovation at advanced nation levels.",
+        "Labor and regulatory sectors remain lagging behind developed nations.",
+        "Reforms befitting advanced nation status are urgently needed."
+      ],
+      "bodyTr": "",
+      "perspective": "반쪽짜리 선진국 걱정",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "노동·규제 분야를 '후진국 수준'으로 비판하며 노동·규제 선진화를 주장하는 것은 진보적 프레이밍으로, 규제 완화보다는 노동 보호 강화를 암시함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] OECD 가입 30년…\"경제·혁신 선진국, 노동·규제 후진국\"",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] OECD 가입 30년…\"경제·혁신 선진국, 노동·규제 후진국\" , 오피니언",
+        "pullQuote": "경제·혁신 선진국, 노동·규제 후진국",
+        "date": "2026-12-08",
+        "sourceUrl": "https://www.hankyung.com/article/2026120874721",
+        "gated": false,
+        "summary": [
+          "OECD 가입 30년, 경제·혁신은 선진국 수준.",
+          "노동·규제 분야는 여전히 후진국 처지.",
+          "선진국 지위에 걸맞는 개혁 시급."
+        ],
+        "tags": [
+          "#OECD",
+          "#경제정책",
+          "#노동개혁",
+          "#규제완화"
+        ],
+        "stance": "경제 성과만큼 노동·규제 선진화가 필요하다는 비판적 지적",
+        "topic": null,
+        "titleTr": "[Opinion] 30 Years in the OECD...\"Advanced Economy and Innovation, Backward Labor and Regulation",
+        "summaryTr": [
+          "South Korea marks 30 years of OECD membership with economy and innovation at advanced nation levels.",
+          "Labor and regulatory sectors remain lagging behind developed nations.",
+          "Reforms befitting advanced nation status are urgently needed."
+        ],
+        "bodyTr": "",
+        "perspective": "반쪽짜리 선진국 걱정",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "노동·규제 분야를 '후진국 수준'으로 비판하며 노동·규제 선진화를 주장하는 것은 진보적 프레이밍으로, 규제 완화보다는 노동 보호 강화를 암시함."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
