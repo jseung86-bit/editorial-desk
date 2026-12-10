@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Judicial independence under attack",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "The ruling Democratic Party of Korea (DPK)-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majori...",
+      "pullQuote": "The ruling DPK-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majority.",
+      "date": "2026-12-10",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261210/ed-judicial-independence-under-attack",
+      "gated": false,
+      "summary": [
+        "South Korea's ruling party is impeaching the Supreme Court Chief Justice.",
+        "The move represents judicial overreach and threatens democratic independence.",
+        "Courts must remain free from political pressure to preserve rule of law."
+      ],
+      "tags": [
+        "#judicial-independence",
+        "#south-korea",
+        "#impeachment",
+        "#democracy"
+      ],
+      "stance": "Editorial opposes the impeachment as an attack on judicial autonomy and democratic safeguards.",
+      "topic": null,
+      "titleTr": "사법부 독립성 위협받고 있다",
+      "summaryTr": [
+        "남한의 여당이 대법원장을 탄핵하고 있다.",
+        "이번 조치는 사법부의 월권을 의미하며 민주적 독립성을 위협한다.",
+        "법치주의를 유지하려면 법원은 정치적 압력으로부터 자유로워야 한다."
+      ],
+      "bodyTr": "한국민주당(민주당) 주도의 대법원장 조희대 탄핵 추진 운동은 최악의 다수파 폭정 형태이다.\n\n이는 사법부의 독립성을 훼손하고 삼권분립의 원칙을 훼손하는 것이다. 탄핵은 헌법에 명시된 절차이지만, 그것이 정치적 목적으로 남용되어서는 안 된다.\n\n조 대법원장의 판결과 정책 방향이 여당의 정치적 입장과 맞지 않는다고 해서 탄핵을 추진하는 것은 사법부에 대한 정치적 압박이다. 이는 민주주의의 근본을 흔드는 위험한 행동이다.\n\n사법부는 여론의 압박이나 정치적 계산에 흔들리지 않고 헌법과 법률에만 충실해야 한다. 대법원장도 마찬가지다. 그의 판결과 정책이 법에 근거한 것이라면 존중받아야 한다.\n\n여당이 정치적 이해관계로 사법부를 통제하려는 시도는 삼권분립 체제를 무너뜨리고 독재 체제로 복귀하려는 것과 다름없다. 이는 국민이 절대 용납할 수 없는 행동이다.\n\n민주당은 즉시 탄핵 추진을 중단해야 한다. 사법부의 독립성을 존중하고 헌법질서를 지켜야 한다.",
+      "perspective": "Robes versus partisan knives",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial defends judicial independence and rule of law against the ruling progressive party's impeachment attempt, a classic conservative framing that prioritizes institutional autonomy and legal process over majoritarian political pressure."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Judicial independence under attack",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The ruling Democratic Party of Korea (DPK)-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majori...",
+        "pullQuote": "The ruling DPK-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majority.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261210/ed-judicial-independence-under-attack",
+        "gated": false,
+        "summary": [
+          "South Korea's ruling party is impeaching the Supreme Court Chief Justice.",
+          "The move represents judicial overreach and threatens democratic independence.",
+          "Courts must remain free from political pressure to preserve rule of law."
+        ],
+        "tags": [
+          "#judicial-independence",
+          "#south-korea",
+          "#impeachment",
+          "#democracy"
+        ],
+        "stance": "Editorial opposes the impeachment as an attack on judicial autonomy and democratic safeguards.",
+        "topic": null,
+        "titleTr": "사법부 독립성 위협받고 있다",
+        "summaryTr": [
+          "남한의 여당이 대법원장을 탄핵하고 있다.",
+          "이번 조치는 사법부의 월권을 의미하며 민주적 독립성을 위협한다.",
+          "법치주의를 유지하려면 법원은 정치적 압력으로부터 자유로워야 한다."
+        ],
+        "bodyTr": "한국민주당(민주당) 주도의 대법원장 조희대 탄핵 추진 운동은 최악의 다수파 폭정 형태이다.\n\n이는 사법부의 독립성을 훼손하고 삼권분립의 원칙을 훼손하는 것이다. 탄핵은 헌법에 명시된 절차이지만, 그것이 정치적 목적으로 남용되어서는 안 된다.\n\n조 대법원장의 판결과 정책 방향이 여당의 정치적 입장과 맞지 않는다고 해서 탄핵을 추진하는 것은 사법부에 대한 정치적 압박이다. 이는 민주주의의 근본을 흔드는 위험한 행동이다.\n\n사법부는 여론의 압박이나 정치적 계산에 흔들리지 않고 헌법과 법률에만 충실해야 한다. 대법원장도 마찬가지다. 그의 판결과 정책이 법에 근거한 것이라면 존중받아야 한다.\n\n여당이 정치적 이해관계로 사법부를 통제하려는 시도는 삼권분립 체제를 무너뜨리고 독재 체제로 복귀하려는 것과 다름없다. 이는 국민이 절대 용납할 수 없는 행동이다.\n\n민주당은 즉시 탄핵 추진을 중단해야 한다. 사법부의 독립성을 존중하고 헌법질서를 지켜야 한다.",
+        "perspective": "Robes versus partisan knives",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial defends judicial independence and rule of law against the ruling progressive party's impeachment attempt, a classic conservative framing that prioritizes institutional autonomy and legal process over majoritarian political pressure."
+        }
+      },
+      {
+        "title": "Juvenile crime requires new approach",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Thirteen-year-olds, who currently enjoy legal immunity from criminal punishment, may soon face criminal charges if accused of breaking the law. The...",
+        "pullQuote": "Thirteen-year-olds, who currently enjoy legal immunity from criminal punishment, may soon face criminal charges.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261209/ed-juvenile-crime-requires-new-approach",
+        "gated": false,
+        "summary": [
+          "Thirteen-year-olds currently have legal immunity from criminal charges.",
+          "New legislation may strip that protection and allow prosecution of minors.",
+          "The shift signals a tougher stance on juvenile crime enforcement."
+        ],
+        "tags": [
+          "#juvenile-crime",
+          "#criminal-justice",
+          "#youth-law",
+          "#legal-reform"
+        ],
+        "stance": "Editorial argues the juvenile justice system requires fundamental reform to address rising youth crime.",
+        "topic": null,
+        "titleTr": "소년범죄, 새로운 대책 필요",
+        "summaryTr": [
+          "현재 13세 미만 아동들은 형사 소추로부터 법적 면책특권을 갖고 있다.",
+          "새로운 입법으로 인해 그 보호가 제거되고 미성년자 기소가 가능해질 수 있다.",
+          "이러한 변화는 소년 범죄 단속에 대한 강경한 입장을 시사한다."
+        ],
+        "bodyTr": "현재 형사처벌의 법적 면책특권을 누리고 있는 13세 아이들이 법을 어겼다는 혐의를 받으면 곧 형사기소에 직면할 수 있게 될 것 같다. 그...",
+        "perspective": "childhood's end approaching",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial advocates tougher law enforcement and criminal accountability for juveniles, signaling prioritization of public order and legal consequences over rehabilitation-focused or welfare-protective juvenile justice approaches."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "국제사회엔 망신, 법치엔 오점이 될 대법원장 탄핵 무리수",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 범여권 5당이 9일 조희대 대법원장 탄핵소추안을 공동 발의했으며 12일쯤 국회 통과가 예상됐습니다. ② 범여권은 여섯 가지 탄핵 사유를 제시했으나 글은 사실관계가 약하다는 비판과 헌재 인용 가능성이 낮다는 관측을 전했습니다. ③ 글은 탄핵 강행이 삼권분립과 사법부 독립을 흔들고 국제사회 신뢰와 국정 운영에 악영향을 줄 수 있다고 지적했습니다.",
+      "summary": [
+        "범여권 5당이 조희대 대법원장 탄핵소추안을 공동 발의했다.",
+        "탄핵 사유 6가지는 사실관계가 약하고 헌재 인용 가능성이 낮다.",
+        "탄핵 강행은 삼권분립 훼손과 국제 신뢰 추락을 초래할 수 있다."
+      ],
+      "pullQuote": "탄핵 강행이 삼권분립과 사법부 독립을 흔들고 국제사회 신뢰와 국정 운영에 악영향을 줄 수 있다",
+      "date": "2026-12-10",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120915450001141",
+      "gated": false,
+      "tags": [
+        "#대법원장탄핵",
+        "#삼권분립",
+        "#사법부독립",
+        "#정치갈등"
+      ],
+      "stance": "법치주의 훼손 위험으로 대법원장 탄핵을 무리수라 평가하는 비판적 입장",
+      "topic": null,
+      "titleTr": "Top Court Chief's Impeachment Would Embarrass Korea Globally, Taint Rule of Law",
+      "summaryTr": [
+        "Five opposition parties jointly proposed an impeachment motion against Chief Justice Jo Hee-dae.",
+        "The six grounds for impeachment are weak in factual basis and have low prospects of being upheld by the Constitutional Court.",
+        "Pushing through with impeachment could damage the separation of powers and cause a decline in international trust."
+      ],
+      "bodyTr": "Five opposition parties jointly introduced an impeachment bill against Chief Justice Jo Hee-dae on the 9th, with passage through the National Assembly expected around the 12th. The opposition presented six grounds for impeachment, but reports noted that the factual basis was weak and the likelihood of acceptance by the Constitutional Court was low. Reports pointed out that pushing forward with impeachment could shake the separation of powers and judicial independence, and could negatively affect international trust and state affairs.",
+      "perspective": "법치주의 위기 경고",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "법치주의와 삼권분립 강조, 범여권의 탄핵을 '무리수'로 비판하며 사법부 독립성 옹호 — 보수적 법치 담론을 우선시"
+      }
+    },
+    "editorials": [
+      {
+        "title": "국제사회엔 망신, 법치엔 오점이 될 대법원장 탄핵 무리수",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 범여권 5당이 9일 조희대 대법원장 탄핵소추안을 공동 발의했으며 12일쯤 국회 통과가 예상됐습니다. ② 범여권은 여섯 가지 탄핵 사유를 제시했으나 글은 사실관계가 약하다는 비판과 헌재 인용 가능성이 낮다는 관측을 전했습니다. ③ 글은 탄핵 강행이 삼권분립과 사법부 독립을 흔들고 국제사회 신뢰와 국정 운영에 악영향을 줄 수 있다고 지적했습니다.",
+        "summary": [
+          "범여권 5당이 조희대 대법원장 탄핵소추안을 공동 발의했다.",
+          "탄핵 사유 6가지는 사실관계가 약하고 헌재 인용 가능성이 낮다.",
+          "탄핵 강행은 삼권분립 훼손과 국제 신뢰 추락을 초래할 수 있다."
+        ],
+        "pullQuote": "탄핵 강행이 삼권분립과 사법부 독립을 흔들고 국제사회 신뢰와 국정 운영에 악영향을 줄 수 있다",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120915450001141",
+        "gated": false,
+        "tags": [
+          "#대법원장탄핵",
+          "#삼권분립",
+          "#사법부독립",
+          "#정치갈등"
+        ],
+        "stance": "법치주의 훼손 위험으로 대법원장 탄핵을 무리수라 평가하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Top Court Chief's Impeachment Would Embarrass Korea Globally, Taint Rule of Law",
+        "summaryTr": [
+          "Five opposition parties jointly proposed an impeachment motion against Chief Justice Jo Hee-dae.",
+          "The six grounds for impeachment are weak in factual basis and have low prospects of being upheld by the Constitutional Court.",
+          "Pushing through with impeachment could damage the separation of powers and cause a decline in international trust."
+        ],
+        "bodyTr": "Five opposition parties jointly introduced an impeachment bill against Chief Justice Jo Hee-dae on the 9th, with passage through the National Assembly expected around the 12th. The opposition presented six grounds for impeachment, but reports noted that the factual basis was weak and the likelihood of acceptance by the Constitutional Court was low. Reports pointed out that pushing forward with impeachment could shake the separation of powers and judicial independence, and could negatively affect international trust and state affairs.",
+        "perspective": "법치주의 위기 경고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "법치주의와 삼권분립 강조, 범여권의 탄핵을 '무리수'로 비판하며 사법부 독립성 옹호 — 보수적 법치 담론을 우선시"
+        }
+      },
+      {
+        "title": "숱한 허위로 얼룩진 한준호, 이 청문회 의미 있나",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 한준호 행정안전부 장관 후보자를 둘러싼 의혹이 학력과 경력 전반으로 번지면서 인사청문회가 사실 확인 자리로 바뀌었습니다. ② 육아휴직 중 해외 유학과 후원자 자녀 채용 의혹 등 추가 논란이 이어지면서 공정성과 신뢰성이 부족하다는 비판이 커졌습니다. ③ 여당이 정치공세라고 반발하는 가운데 기사에서는 10일 청문회가 국민 불신만 키울 수 있다고 지적했습니다.",
+        "summary": [
+          "한준호 장관 후보자 의혹이 학력·경력 전반으로 확대됐다.",
+          "육아휴직 중 해외유학, 후원자 자녀 채용 등 논란 계속.",
+          "청문회가 사실 확인 자리로 변했고 국민 불신만 커진다."
+        ],
+        "pullQuote": "청문회가 사실 확인 자리로 바뀌면서 공정성과 신뢰성이 부족하다는 비판이 커졌습니다.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120914110000145",
+        "gated": false,
+        "tags": [
+          "#인사청문회",
+          "#한준호",
+          "#검증",
+          "#신뢰성"
+        ],
+        "stance": "정치 공방을 떠나 허위 의혹들은 국민 신뢰를 훼손하므로 엄격한 검증이 필요하다.",
+        "topic": null,
+        "titleTr": "Han Joon-ho Stained by Countless Falsehoods: Does This Hearing Even Matter?",
+        "summaryTr": [
+          "Allegations against ministerial nominee Han Joon-ho have expanded across his entire educational and career background.",
+          "Controversies continue including overseas study leave during parental leave and hiring of a supporter's child.",
+          "The confirmation hearing has become a fact-checking session, only deepening public distrust."
+        ],
+        "bodyTr": "Controversy surrounding Han Jun-ho, the nominee for interior and safety minister, has expanded to encompass his entire educational background and career, transforming the confirmation hearing into a fact-checking session. Additional allegations have surfaced, including suspicions of overseas study during parental leave and preferential hiring of a donor's child, intensifying criticism that he lacks fairness and trustworthiness. While the ruling party pushes back, calling it a political attack, a report pointed out that the confirmation hearing scheduled for the 10th could only deepen public distrust.",
+        "perspective": "적폐 소탕 피로감",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "한준호 후보자의 허위·의혹을 집중 비판하고 공정성·신뢰성 부족을 강조하며, 여당의 '정치공세' 반발을 대비시켜 인사검증 강화를 암묵적으로 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "1인당 국민소득 5만 달러 문턱... 착시 경계, 체질 개선을",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 한국은행은 2026년에 1인당 국민총소득이 4만5000달러를 넘을 것으로 전망했습니다. ② 반도체 호황으로 GDP와 GNI가 크게 올랐지만 IT 부문 의존도가 높아 착시 우려가 제기됐습니다. ③ 민간소비가 줄어 내수 회복이 약하므로 산업 균형발전과 경제 체질 개선이 필요하다고 지적했습니다.",
+        "summary": [
+          "한국은행, 2026년 1인당 국민소득 4만5000달러 돌파 전망.",
+          "반도체 호황이 주도하면서 IT 의존도 심화, 착시 경계 필요.",
+          "민간소비 부진으로 내수 약화, 산업 균형과 체질 개선 시급."
+        ],
+        "pullQuote": "반도체 호황으로 GDP와 GNI가 크게 올랐지만 IT 부문 의존도가 높아 착시 우려가 제기됐습니다.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026120911200003484",
+        "gated": false,
+        "tags": [
+          "#국민소득",
+          "#경제구조",
+          "#산업균형",
+          "#내수회복"
+        ],
+        "stance": "소득 증가의 허상을 경계하고 지속가능한 경제 기초 마련을 촉구하는 태도",
+        "topic": null,
+        "titleTr": "Per capita income approaches $50,000 mark... beware the illusion, time to strengthen fundamentals",
+        "summaryTr": [
+          "Bank of Korea forecasts South Korea's per capita national income to surpass $45,000 in 2026.",
+          "Semiconductor boom leads the way, deepening IT dependency and raising concerns about optical illusions.",
+          "Weak private consumption undermines domestic demand, urgent need for industrial balance and structural improvement."
+        ],
+        "bodyTr": "The Bank of Korea projects that per capita gross national income will exceed $45,000 by 2026. While GDP and GNI have risen significantly due to the semiconductor boom, concerns have been raised about an illusion of growth given the high dependence on the IT sector. It has been pointed out that domestic consumption is declining, resulting in weak domestic demand recovery, making industrial balanced development and structural economic improvement necessary.",
+        "perspective": "반짝임 뒤 허상 경고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "반도체 대기업 중심 성장의 허상을 비판하고 민간소비 부진, 산업 불균형 등 구조적 경제 문제를 지적하며 체질 개선을 촉구하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 공무원 해고사유인 허위 학력 기재, 장관이면 괜찮은 건가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "한준호 행정안전부 장관 후보자의 반복적인 허위 학력 및 이력 기재 논란을 다룸. 공무원 임용령상 거짓 서류 제출은 해고 사유임에도 불구하고 후보자가 장관직을 고수하는 상황을 비판하며, 행정 및 수사 공정성에 대한 우려를 제기함.",
+      "pullQuote": "공무원 임용령상 거짓 서류 제출은 해고 사유임에도 불구하고 후보자가 장관직을 고수하는 상황",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/10/BM3MGI4TKJDT7MPK5X6IURR2WI/",
+      "gated": false,
+      "summary": [
+        "행정안전부 장관 후보자가 허위 학력 기재 논란에 휩싸였다.",
+        "공무원은 거짓 서류로 해고되는데 장관 후보자는 괜찮은가?",
+        "행정 공정성과 수사 신뢰도가 크게 훼손되고 있다."
+      ],
+      "tags": [
+        "#허위학력",
+        "#공직자윤리",
+        "#행정안전부",
+        "#공정성논란"
+      ],
+      "stance": "고위직이라도 거짓 이력에 대한 책임은 동등해야 하며, 투명한 검증 절차가 필수적이다.",
+      "topic": null,
+      "titleTr": "[Editorial] False Credentials Ground Civil Servants for Dismissal, But Not Ministers?",
+      "summaryTr": [
+        "A candidate for interior minister has become embroiled in controversy over falsified academic credentials.",
+        "Civil servants are fired for fraudulent documents, so why should a ministerial candidate be exempt?",
+        "Administrative fairness and investigative credibility are being significantly undermined."
+      ],
+      "bodyTr": "The repeated controversy surrounding Han Jun-ho, the nominee for Minister of Interior and Safety, over falsified academic credentials and work history raises serious concerns about accountability and integrity in government.\n\nUnder civil service regulations, submission of fraudulent documents constitutes grounds for dismissal. Yet the nominee continues to hold his position despite these allegations. This apparent contradiction undermines the legitimacy of the administrative process and raises troubling questions about whether the same standards are applied equally to all public officials.\n\nThe situation demands immediate clarification. If the allegations are substantiated, the nominee should face appropriate consequences consistent with existing regulations. Failure to do so would signal that rules governing public service integrity are selectively enforced based on political considerations rather than applied uniformly.\n\nThe government's handling of this matter will set an important precedent for how seriously it treats official misconduct and whether public trust in the civil service can be maintained. The credibility of investigative authorities and administrative oversight mechanisms depends on demonstrating that no one is above accountability, regardless of their position or political connections.",
+      "perspective": "이중잣대 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "공무원과 고위직의 이중 기준을 비판하며 행정 공정성과 투명성을 강조하는 프레이밍으로, 권력층에 대한 견제 의지를 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 공무원 해고사유인 허위 학력 기재, 장관이면 괜찮은 건가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "한준호 행정안전부 장관 후보자의 반복적인 허위 학력 및 이력 기재 논란을 다룸. 공무원 임용령상 거짓 서류 제출은 해고 사유임에도 불구하고 후보자가 장관직을 고수하는 상황을 비판하며, 행정 및 수사 공정성에 대한 우려를 제기함.",
+        "pullQuote": "공무원 임용령상 거짓 서류 제출은 해고 사유임에도 불구하고 후보자가 장관직을 고수하는 상황",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/10/BM3MGI4TKJDT7MPK5X6IURR2WI/",
+        "gated": false,
+        "summary": [
+          "행정안전부 장관 후보자가 허위 학력 기재 논란에 휩싸였다.",
+          "공무원은 거짓 서류로 해고되는데 장관 후보자는 괜찮은가?",
+          "행정 공정성과 수사 신뢰도가 크게 훼손되고 있다."
+        ],
+        "tags": [
+          "#허위학력",
+          "#공직자윤리",
+          "#행정안전부",
+          "#공정성논란"
+        ],
+        "stance": "고위직이라도 거짓 이력에 대한 책임은 동등해야 하며, 투명한 검증 절차가 필수적이다.",
+        "topic": null,
+        "titleTr": "[Editorial] False Credentials Ground Civil Servants for Dismissal, But Not Ministers?",
+        "summaryTr": [
+          "A candidate for interior minister has become embroiled in controversy over falsified academic credentials.",
+          "Civil servants are fired for fraudulent documents, so why should a ministerial candidate be exempt?",
+          "Administrative fairness and investigative credibility are being significantly undermined."
+        ],
+        "bodyTr": "The repeated controversy surrounding Han Jun-ho, the nominee for Minister of Interior and Safety, over falsified academic credentials and work history raises serious concerns about accountability and integrity in government.\n\nUnder civil service regulations, submission of fraudulent documents constitutes grounds for dismissal. Yet the nominee continues to hold his position despite these allegations. This apparent contradiction undermines the legitimacy of the administrative process and raises troubling questions about whether the same standards are applied equally to all public officials.\n\nThe situation demands immediate clarification. If the allegations are substantiated, the nominee should face appropriate consequences consistent with existing regulations. Failure to do so would signal that rules governing public service integrity are selectively enforced based on political considerations rather than applied uniformly.\n\nThe government's handling of this matter will set an important precedent for how seriously it treats official misconduct and whether public trust in the civil service can be maintained. The credibility of investigative authorities and administrative oversight mechanisms depends on demonstrating that no one is above accountability, regardless of their position or political connections.",
+        "perspective": "이중잣대 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "공무원과 고위직의 이중 기준을 비판하며 행정 공정성과 투명성을 강조하는 프레이밍으로, 권력층에 대한 견제 의지를 드러냄"
+        }
+      },
+      {
+        "title": "[사설] K 프리미엄 시대에 ‘K사법’만 南美 수준 만든 이재명 정권",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "마거릿 새터스웨이트 유엔 특별보고관이 민주당의 조희대 대법원장 탄핵소추 추진에 대해 사법부 독립과 삼권분립을 훼손하는 행위라고 비판하며, 국제적 우려를 담은 성명을 한국 정부에 전달한 사실을 보도함.",
+        "pullQuote": "마거릿 새터스웨이트 UN 특별보고관이 조희대 대법원장 탄핵소추 추진을 사법부 독립과 삼권분립 훼손이라 비판",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/10/SRUAIRGUDZHUPBJRYVWRUEH5RA/",
+        "gated": false,
+        "summary": [
+          "UN 특별보고관, 조희대 대법원장 탄핵소추를 삼권분립 훼손이라 비판",
+          "국제사회, 한국 사법부 독립성 문제로 우려 표명",
+          "이재명 정권의 'K사법'이 국제 기준 훼손한다는 지적"
+        ],
+        "tags": [
+          "#사법부독립",
+          "#탄핵논란",
+          "#삼권분립",
+          "#국제외교"
+        ],
+        "stance": "사법부 독립성 훼손은 국제적 신뢰 추락으로 이어지는 심각한 문제",
+        "topic": null,
+        "titleTr": "Editorial: Lee Jae-myung's Administration Dragged K-Justice Down to South American Standards While Korea Built K-Premium Era",
+        "summaryTr": [
+          "UN Special Rapporteur Criticizes Impeachment of Chief Justice Cho Hee-dae as Violation of Separation of Powers",
+          "International Community Expresses Concern Over Judicial Independence Issues in South Korea",
+          "Concerns Raised That Lee Jae-myung Administration's 'K-Justice' Undermines International Standards"
+        ],
+        "bodyTr": "The UN Special Rapporteur Margaret Satterthwaite has conveyed to the South Korean government a statement expressing international concerns, criticizing the Democratic Party's push to impeach Chief Justice Jo Hee-dae as an act that undermines judicial independence and the separation of powers.",
+        "perspective": "사법부 경찰관 역할 거부",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당 정권의 사법부 개입을 국제적 비판까지 동원해 삼권분립 훼손으로 프레이밍하며, 검찰·사법부 독립성 강화 측면에서 강경하게 비판하는 보수 진영의 전형적 입장"
+        }
+      },
+      {
+        "title": "[사설] 말따로 행동따로 ‘김성환 리스크’에 발목 잡힌 한국 경제",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "삼성전자 평택 반도체 공장의 전력 공급을 위한 LNG 열병합발전소 사업이 기후에너지부의 허가 지연으로 중단되었습니다. 장관의 정책적 발언과 실질적인 행정 집행 사이의 괴리가 발생하면서, 대한민국 핵심 산업인 반도체 생산 체계와 에너지 공급 계획의 예측 가능성이 훼손되고 있다는 비판이 제기되고 있습니다.",
+        "pullQuote": "장관의 정책적 발언과 실질적인 행정 집행 사이의 괴리가 발생하면서 핵심 산업의 예측 가능성이 훼손되고 있다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/10/CLCEXWKPZBFAXLGM2XHVOR2PUM/",
+        "gated": false,
+        "summary": [
+          "삼성전자 평택 공장 LNG 발전소 사업이 기후에너지부 허가 지연으로 중단됐다.",
+          "장관 발언과 행정 집행의 괴리로 반도체 생산 체계 예측 가능성이 훼손됐다.",
+          "에너지 공급 계획 불확실성이 한국 경제의 발목을 잡고 있다."
+        ],
+        "tags": [
+          "#반도체산업",
+          "#에너지정책",
+          "#행정일관성",
+          "#경제리스크"
+        ],
+        "stance": "정부는 말과 행동을 일치시켜 경제 정책의 신뢰성을 회복해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Korea's Economy Hobbled by 'Kim Sung-hwan Risk' of Words Divorced from Action",
+        "summaryTr": [
+          "Samsung Electronics' LNG power plant project at its Pyeongtaek factory has stalled due to delayed approval from the Ministry of Climate and Energy.",
+          "A disconnect between the minister's statements and administrative enforcement has undermined predictability in the semiconductor production system.",
+          "Uncertainty in energy supply planning is hampering the Korean economy."
+        ],
+        "bodyTr": "Samsung Electronics' LNG combined heat and power plant project to supply electricity to its Pyeongtaek semiconductor factory has stalled due to delayed approval from the Ministry of Climate and Energy. With a gap emerging between the minister's policy statements and actual administrative implementation, criticism is mounting that the predictability of South Korea's semiconductor production system—a core national industry—and energy supply planning is being compromised.",
+        "perspective": "말과 행동의 불일치 경고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대기업(삼성전자) 투자 환경 옹호, 규제 지연 비판, 시장 예측 가능성 강조 등 기업친화적 프레임으로 정부 정책을 견제하는 보수적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘조작기소’ 같은 탄핵안 발의…결국 대통령 유죄 판결 따진다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 30면 ‘탄핵열차’의 폭주는 멈추지 않았다. 더불어민주당 등 범여권 5당이 어제 조희대 대법원장 탄핵소추안을 발의했다. 국회 본회의장에서 국민의힘 의원들이 “탄핵 중단”을 외쳤지만 막지 못했다. 민주당(161석) 단독 처리가 가능해 이르면 오늘 탄핵안이 가결돼 조 대법원장의 직무가 정지될 수 있다. 대법원장 탄핵안 발의는 1985년 이후 두 번째지만, 가결되면 헌정 사상 첫 사례다. 2년 전 계엄을 막아내고 최근까지 민주주의 회복력을 자랑 삼던 나라에서 민주주의 헌정 질서가 어쩌다 다시 백척간두에 서게 됐는지 알다가도 모를 일이다. 현직 판사 집단을 포함한 법조계 대다수가 우려하고 여론의 절반 이상이 반대하는데도 거대 여당이 입장을 굽히지 않는 것은 정치공학으로밖에 설명되지 않는다. 계파 갈등을 강경 노선으로 극복하고 이재명 대통령을 무죄로 만드는 빌드업이라 의심하지 않을 수 없다. 탄핵안을 국회의 기소권에 비유한다면, 대법원장 탄핵안은 민주당이 그토록 혐오하는 ‘조작기소’라 불러도 과언이 아니다. 6개 탄핵 사유를 담은 260여 쪽의 탄핵안에 대해 법조계에선 “징계감도 아니다”는 해석이 지배적이다. 조희대 탄핵소추 공동추진단 양부남 더불어민주당 의원-김형연 조국혁신당 의원-손솔 진보당 의원-이승석 기본소득당 최고위원-배준호 사회민주당 최고위원이 9일 국회 의안과에 대법원장(조희대) 탄핵소추안을 제출하고 있다. 임현동 기자 ‘유력 야당 대통령 후보 공직선거법 위반 사건의 이례적 절차 운영’ 사유는 사실상 이 대통령 유죄 취지 파기환송 판결을 문제 삼고 있어서 위법 논란이 불가피하다. 당시 대법관들의 심판권이 침해받았는지 확인하기 위해 재판 전 과정을 조사할 태세다. 그런데 정작 당시 대법관들이 “철저히 중립적이고 신속한 절차 진행이 필요하다는 공감대가 다수 대법관 사이에 형성됐다”고 판시한 사실은 거론조차 않는다. 조 대법원장의 대법관 재제청 거부를 비판하는 근거로 권위주의 시대의 산물인 유신헌법을 끌어오고, 위법이 아니어도 탄핵이 가능하다는 근거로 피살 여고생 유족을 모욕한 일본 판사 사례를 제시한다. 침소봉대, 견강부회 등 조작의 전형적인 양태가 넘쳐난다. 그래서 진보 성향의 민주사회를 위한 변호사모임에서도 중대한 위법을 찾기 어렵다는 입장을 낸 게 아니겠나. 정치 보복성 탄핵이라는 의심은 또 다른 의심을 부른다. 그제 법제사법위원회에서 민주당 주도로 헌법재판소의 숙원인 연구원 정원 제한 삭제 법안이 통과하자 ‘입법 거래’ 의혹이 제기됐다. 이러니 국제사회도 한국의 사법권 독립과 법치주의를 걱정하는 것이다. 민주 시민의 자존감은 어디까지 떨어져야 하는가.",
+      "pullQuote": "탄핵안을 국회의 기소권에 비유한다면, 대법원장 탄핵안은 민주당이 그토록 혐오하는 '조작기소'라 불러도 과언이 아니다.",
+      "date": "2026-12-10",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486215",
+      "gated": false,
+      "summary": [
+        "더불어민주당 등 5당이 조희대 대법원장 탄핵안을 발의했으며 오늘 가결될 수 있다.",
+        "법조계 대다수와 여론 절반 이상이 반대하는데도 거대 여당이 강행하는 상황이다.",
+        "편집진은 이를 '조작기소'에 비유하며 이재명 대통령 무죄 판결을 위한 정치공학으로 의심한다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#대법원장",
+        "#정치보복",
+        "#법치주의"
+      ],
+      "stance": "정치 보복성 탄핵으로 사법권 독립과 법치주의를 훼손하고 있으며 민주 시민의 자존감 추락을 우려한다.",
+      "topic": null,
+      "titleTr": "Editorial: Impeachment motion like a 'fabricated indictment'...ultimately hinges on presidential guilty verdict",
+      "summaryTr": [
+        "Five parties, including the Democratic Party, have submitted an impeachment motion against Supreme Court Chief Justice Cho Hee-dae, which could be passed today.",
+        "Despite opposition from the majority of the legal community and more than half of public opinion, the ruling party is pushing it through.",
+        "The editorial board compares this to 'fabricated prosecution' and suspects it is political engineering aimed at acquitting President Lee Jae-myung."
+      ],
+      "bodyTr": "The runaway \"impeachment train\" shows no signs of stopping. Five parties from the ruling coalition, led by the Democratic Party, submitted an impeachment motion against Chief Justice Cho Hee-dae yesterday. Although ruling People Power Party lawmakers shouted \"stop the impeachment\" in the National Assembly chamber, they could not block it. With the Democratic Party holding 161 seats, it can process the motion alone, meaning the impeachment could pass as early as today and Chief Justice Cho's duties could be suspended. While the submission of an impeachment motion against a chief justice is only the second since 1985, its passage would mark the first such case in constitutional history. It is incomprehensible how a nation that blocked martial law two years ago and took pride in democracy's resilience until recently has found itself teetering on the brink once again. The fact that the ruling party majority refuses to budge despite concerns from most of the legal community, including sitting judges, and opposition from more than half of public opinion can only be explained as political maneuvering. It is hard not to suspect this is a strategy to overcome factional divisions through hardline tactics and exonerate President Lee Jae-myung. If an impeachment motion can be compared to the National Assembly's prosecutorial power, then the impeachment motion against the chief justice should rightly be called \"manufactured prosecution,\" the very thing the Democratic Party so abhors. Legal experts overwhelming interpret the 260-page impeachment motion containing six grounds for impeachment as \"not even warranting disciplinary action.\" The grounds citing \"irregular procedural operation in a case involving a prominent opposition presidential candidate's violation of election law\" essentially challenge the chief justice's decision to overturn and remand a ruling that found the sitting president guilty, making legal concerns inevitable. Investigators are preparing to examine the entire trial process to confirm whether the justices' adjudicatory powers were violated. Yet the fact that the justices themselves stated at the time that \"there was broad consensus among the justices that thorough neutrality and expedited proceedings were necessary\" is not mentioned at all. Critics invoke the Yushin Constitution, a product of the authoritarian era, as grounds for criticizing the chief justice's refusal to recommend justices for reappointment, and cite the example of a Japanese judge who insulted victims' families of a murdered high school girl as justification for the possibility of impeachment even without legal violations. This impeachment motion is rife with typical patterns of distortion and sophistry. This is likely why even the progressive Lawyers for a Democratic Society stated that it is difficult to find grave legal violations. The suspicion of politically retaliatory impeachment breeds yet another suspicion. When the Legislation and Judiciary Committee, led by the Democratic Party, recently passed a bill to remove the Constitutional Court's long-sought staffing caps for research institutes, speculation arose about \"legislative horse-trading.\" No wonder the international community worries about Korea's judicial independence and rule of law. How much further must the self-respect of democratic citizens fall?",
+      "perspective": "사법부 장악 경고음",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵안을 '조작기소'로 명명하고 사법부 독립 훼손, 정치 보복, 입법 거래 의혹을 강하게 비판하며 현 정부의 법치주의 위반을 집중 공격하는 보수적 프레임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘조작기소’ 같은 탄핵안 발의…결국 대통령 유죄 판결 따진다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 ‘탄핵열차’의 폭주는 멈추지 않았다. 더불어민주당 등 범여권 5당이 어제 조희대 대법원장 탄핵소추안을 발의했다. 국회 본회의장에서 국민의힘 의원들이 “탄핵 중단”을 외쳤지만 막지 못했다. 민주당(161석) 단독 처리가 가능해 이르면 오늘 탄핵안이 가결돼 조 대법원장의 직무가 정지될 수 있다. 대법원장 탄핵안 발의는 1985년 이후 두 번째지만, 가결되면 헌정 사상 첫 사례다. 2년 전 계엄을 막아내고 최근까지 민주주의 회복력을 자랑 삼던 나라에서 민주주의 헌정 질서가 어쩌다 다시 백척간두에 서게 됐는지 알다가도 모를 일이다. 현직 판사 집단을 포함한 법조계 대다수가 우려하고 여론의 절반 이상이 반대하는데도 거대 여당이 입장을 굽히지 않는 것은 정치공학으로밖에 설명되지 않는다. 계파 갈등을 강경 노선으로 극복하고 이재명 대통령을 무죄로 만드는 빌드업이라 의심하지 않을 수 없다. 탄핵안을 국회의 기소권에 비유한다면, 대법원장 탄핵안은 민주당이 그토록 혐오하는 ‘조작기소’라 불러도 과언이 아니다. 6개 탄핵 사유를 담은 260여 쪽의 탄핵안에 대해 법조계에선 “징계감도 아니다”는 해석이 지배적이다. 조희대 탄핵소추 공동추진단 양부남 더불어민주당 의원-김형연 조국혁신당 의원-손솔 진보당 의원-이승석 기본소득당 최고위원-배준호 사회민주당 최고위원이 9일 국회 의안과에 대법원장(조희대) 탄핵소추안을 제출하고 있다. 임현동 기자 ‘유력 야당 대통령 후보 공직선거법 위반 사건의 이례적 절차 운영’ 사유는 사실상 이 대통령 유죄 취지 파기환송 판결을 문제 삼고 있어서 위법 논란이 불가피하다. 당시 대법관들의 심판권이 침해받았는지 확인하기 위해 재판 전 과정을 조사할 태세다. 그런데 정작 당시 대법관들이 “철저히 중립적이고 신속한 절차 진행이 필요하다는 공감대가 다수 대법관 사이에 형성됐다”고 판시한 사실은 거론조차 않는다. 조 대법원장의 대법관 재제청 거부를 비판하는 근거로 권위주의 시대의 산물인 유신헌법을 끌어오고, 위법이 아니어도 탄핵이 가능하다는 근거로 피살 여고생 유족을 모욕한 일본 판사 사례를 제시한다. 침소봉대, 견강부회 등 조작의 전형적인 양태가 넘쳐난다. 그래서 진보 성향의 민주사회를 위한 변호사모임에서도 중대한 위법을 찾기 어렵다는 입장을 낸 게 아니겠나. 정치 보복성 탄핵이라는 의심은 또 다른 의심을 부른다. 그제 법제사법위원회에서 민주당 주도로 헌법재판소의 숙원인 연구원 정원 제한 삭제 법안이 통과하자 ‘입법 거래’ 의혹이 제기됐다. 이러니 국제사회도 한국의 사법권 독립과 법치주의를 걱정하는 것이다. 민주 시민의 자존감은 어디까지 떨어져야 하는가.",
+        "pullQuote": "탄핵안을 국회의 기소권에 비유한다면, 대법원장 탄핵안은 민주당이 그토록 혐오하는 '조작기소'라 불러도 과언이 아니다.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486215",
+        "gated": false,
+        "summary": [
+          "더불어민주당 등 5당이 조희대 대법원장 탄핵안을 발의했으며 오늘 가결될 수 있다.",
+          "법조계 대다수와 여론 절반 이상이 반대하는데도 거대 여당이 강행하는 상황이다.",
+          "편집진은 이를 '조작기소'에 비유하며 이재명 대통령 무죄 판결을 위한 정치공학으로 의심한다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#정치보복",
+          "#법치주의"
+        ],
+        "stance": "정치 보복성 탄핵으로 사법권 독립과 법치주의를 훼손하고 있으며 민주 시민의 자존감 추락을 우려한다.",
+        "topic": null,
+        "titleTr": "Editorial: Impeachment motion like a 'fabricated indictment'...ultimately hinges on presidential guilty verdict",
+        "summaryTr": [
+          "Five parties, including the Democratic Party, have submitted an impeachment motion against Supreme Court Chief Justice Cho Hee-dae, which could be passed today.",
+          "Despite opposition from the majority of the legal community and more than half of public opinion, the ruling party is pushing it through.",
+          "The editorial board compares this to 'fabricated prosecution' and suspects it is political engineering aimed at acquitting President Lee Jae-myung."
+        ],
+        "bodyTr": "The runaway \"impeachment train\" shows no signs of stopping. Five parties from the ruling coalition, led by the Democratic Party, submitted an impeachment motion against Chief Justice Cho Hee-dae yesterday. Although ruling People Power Party lawmakers shouted \"stop the impeachment\" in the National Assembly chamber, they could not block it. With the Democratic Party holding 161 seats, it can process the motion alone, meaning the impeachment could pass as early as today and Chief Justice Cho's duties could be suspended. While the submission of an impeachment motion against a chief justice is only the second since 1985, its passage would mark the first such case in constitutional history. It is incomprehensible how a nation that blocked martial law two years ago and took pride in democracy's resilience until recently has found itself teetering on the brink once again. The fact that the ruling party majority refuses to budge despite concerns from most of the legal community, including sitting judges, and opposition from more than half of public opinion can only be explained as political maneuvering. It is hard not to suspect this is a strategy to overcome factional divisions through hardline tactics and exonerate President Lee Jae-myung. If an impeachment motion can be compared to the National Assembly's prosecutorial power, then the impeachment motion against the chief justice should rightly be called \"manufactured prosecution,\" the very thing the Democratic Party so abhors. Legal experts overwhelming interpret the 260-page impeachment motion containing six grounds for impeachment as \"not even warranting disciplinary action.\" The grounds citing \"irregular procedural operation in a case involving a prominent opposition presidential candidate's violation of election law\" essentially challenge the chief justice's decision to overturn and remand a ruling that found the sitting president guilty, making legal concerns inevitable. Investigators are preparing to examine the entire trial process to confirm whether the justices' adjudicatory powers were violated. Yet the fact that the justices themselves stated at the time that \"there was broad consensus among the justices that thorough neutrality and expedited proceedings were necessary\" is not mentioned at all. Critics invoke the Yushin Constitution, a product of the authoritarian era, as grounds for criticizing the chief justice's refusal to recommend justices for reappointment, and cite the example of a Japanese judge who insulted victims' families of a murdered high school girl as justification for the possibility of impeachment even without legal violations. This impeachment motion is rife with typical patterns of distortion and sophistry. This is likely why even the progressive Lawyers for a Democratic Society stated that it is difficult to find grave legal violations. The suspicion of politically retaliatory impeachment breeds yet another suspicion. When the Legislation and Judiciary Committee, led by the Democratic Party, recently passed a bill to remove the Constitutional Court's long-sought staffing caps for research institutes, speculation arose about \"legislative horse-trading.\" No wonder the international community worries about Korea's judicial independence and rule of law. How much further must the self-respect of democratic citizens fall?",
+        "perspective": "사법부 장악 경고음",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵안을 '조작기소'로 명명하고 사법부 독립 훼손, 정치 보복, 입법 거래 의혹을 강하게 비판하며 현 정부의 법치주의 위반을 집중 공격하는 보수적 프레임."
+        }
+      },
+      {
+        "title": "[사설] 북핵이 ‘체제 생존용’이라는 강금실 국정원장 후보자",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 북한이 핵·미사일 능력을 고도화하며 핵보유국 지위까지 노리는 상황에서 강금실 국정원장 후보자의 안보 인식이 우려스럽다. 강 후보자는 어제 국회에 낸 서면 답변에서 북한의 핵·미사일 개발 목적을 “외부의 위협을 억제하고 체제 생존을 보장받기 위한 수단”이라고 했다. ‘대남 군사적 우위와 대외 협상력 확보 목적’도 언급했지만, ‘체제 생존’을 더 앞세웠다. 북한 핵무기를 두고 “최후 방어 무기”라고 말해 온 이재명 대통령과 인식을 같이한 셈이다. 우리 안보의 최대 위협인 북핵을 체제 생존용으로 보는 시각은 실체적 핵 위협의 본질을 과소평가하는 위험한 인식이다. 핵무기는 억제 수단인 동시에 발사되는 순간 상대를 절멸시킬 수 있는 가장 파괴적인 공격 무기다. 북한은 이미 핵무기 사용 조건을 법제화했고, 선제 핵 공격 가능성까지 열어둔 상태다. 전술핵 다종화 위협을 노골화하고, 비핵화 요구는 “선전포고로 간주하겠다”는 공언도 했다. 강금실 국가정보원장 후보자. 연합뉴스 북한은 어제도 동해상으로 단거리 탄도미사일 여러 발을 발사했다. 핵·미사일 능력을 부단히 고도화하면서 도발을 이어가고 있는 판에 정보기관 수장 후보자가 북한의 핵·미사일 개발을 방어적 생존 수단으로 규정하는 것은 엄중한 안보 현실과 동떨어진 발언이다. 김정은 국무위원장은 미국과의 대화가 재개되면 핵 보유를 기정사실화하고 제재 완화를 얻어내려 한다. 강 후보자의 발언은 이런 나쁜 거래의 위험성을 간과했을 뿐만 아니라 비핵화 대원칙의 후퇴라는 잘못된 신호를 주기에 충분하다. 강 후보자는 ‘총성 없는 정보전쟁’ 시대에 정보·방첩 분야의 경험도 일천하다. 이런 지적에 대해 그는 국정원장에게 필요한 덕목은 특정 분야 전문성보다 현안을 통합적으로 판단하고 조직을 이끄는 리더십이라고 했다. 하지만 통합적 판단도 적의 의도와 위협에 대한 냉철한 인식에서 출발한다. 북한의 핵 개발을 체제 생존의 관점에서, 대남 적대 전략을 평화 공존이라는 관점에서 판단하는 정보기관 수장이 어떻게 대한민국의 안보와 국익을 지킬 수 있을지 의문이다. 국민은 내일 열리는 강 후보자의 인사청문회를 엄중하게 지켜볼 것이다.",
+        "pullQuote": "북한의 핵 개발을 체제 생존의 관점에서 판단하는 정보기관 수장이 어떻게 대한민국의 안보와 국익을 지킬 수 있을지 의문이다.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486214",
+        "gated": false,
+        "summary": [
+          "강금실 국정원장 후보자가 북핵을 '체제 생존용'으로 평가해 안보 인식 우려",
+          "북한은 선제 핵 공격 가능성까지 열어둔 상황에서 방어적 판단은 현실과 동떨어져",
+          "정보기관 수장의 잘못된 인식은 비핵화 원칙 후퇴 신호로 작용할 수 있어"
+        ],
+        "tags": [
+          "#북핵",
+          "#국정원",
+          "#안보",
+          "#인사청문회"
+        ],
+        "stance": "북핵의 공격 위협을 간과하는 국정원 후보자의 안보 인식은 국가 방위에 부적절하므로 엄격한 검증이 필요하다",
+        "topic": null,
+        "titleTr": "Nominee for Intelligence Chief Says North Korea's Nuclear Program Is for 'Regime Survival",
+        "summaryTr": [
+          "Security concerns raised over spy agency chief nominee Kang Geun-sil's assessment of North Korea's nuclear weapons as a 'regime survival tool'",
+          "With North Korea keeping open the possibility of preemptive nuclear strikes, a defensive judgment is out of touch with reality",
+          "Misconceptions held by the intelligence chief could signal a retreat from denuclearization principles"
+        ],
+        "bodyTr": "North Korea's advancement of its nuclear and missile capabilities while pursuing recognition as a nuclear weapons state raises serious concerns about the security awareness of Kang Geum-sil, the nominee for National Intelligence Service director. In written answers submitted to the National Assembly yesterday, the nominee described North Korea's nuclear and missile development as \"a means to deter external threats and guarantee regime survival.\" While she also mentioned \"securing military superiority over South Korea and enhancing negotiating leverage,\" she prioritized \"regime survival.\" This aligns with the perspective of President Lee Jae-myung, who has consistently referred to North Korean nuclear weapons as a \"last resort defense weapon.\" Viewing the North Korean nuclear threat—our security's greatest challenge—through the lens of regime survival is a dangerously flawed assessment that underestimates the tangible nature of the nuclear threat. Nuclear weapons are both a deterrent and, once deployed, the most destructive attack weapon capable of annihilating an adversary. North Korea has already codified the conditions for nuclear weapon use and left open the possibility of preemptive nuclear strikes. It has openly threatened diverse tactical nuclear capabilities and declared that any demands for denuclearization will be \"considered a declaration of war.\"\n\nYesterday, North Korea launched multiple short-range ballistic missiles into the East Sea. For the nominee to head the intelligence agency to characterize North Korean nuclear and missile development as a defensive survival measure amid ongoing provocations and continuous capability enhancement is entirely disconnected from grave security realities. Chairman Kim Jong-un seeks to establish nuclear possession as a fait accompli if dialogue with the United States resumes and to secure sanctions relief. The nominee's remarks not only overlook the dangers of such a detrimental deal but are sufficient to send the wrong signal of retreating from the fundamental principle of denuclearization. The nominee also lacks extensive experience in intelligence and counterintelligence in an era of \"silent information warfare.\" Regarding such concerns, she has argued that the requisite quality for the intelligence chief is leadership to make integrated judgments on pending issues and lead the organization, rather than expertise in a specific field. However, integrated judgment must begin with a clear-eyed assessment of an adversary's intentions and threats. It is questionable how an intelligence chief who views North Korea's nuclear development through the lens of regime survival and interprets hostile strategies toward the South through the lens of peaceful coexistence can protect South Korea's security and national interests. The public will closely scrutinize the nominee's confirmation hearing, which opens tomorrow.",
+        "perspective": "안보 경각심 부족",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "북핵을 '방어적 생존 수단'으로 보는 관점을 '위험한 인식'으로 비판하고 대북 강경 입장과 한미동맹 중심의 안보관을 당연한 것으로 프레이밍하며, 비핵화 대원칙 고수를 절대시하는 보수적 안보 태도를 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "A German lesson",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Mercedes-Benz union makes concessions to save jobs; Korea must rethink rigid rules Mercedes-Benz and its German union have reached an extraordinary agreement aimed at restoring the automaker's global competitiveness and safeguarding jobs. The union reportedly agreed to abandon its long-standing 35-hour workweek, which it had maintained for more than three decades, and work an additional 2.5 hours a week without extra pay. It also agreed to cuts in bonuses. In return, the company pledged to invest more than 7 billion euros ($7.6 billion) in its German plants and preserve jobs. The Mercedes-Benz union, affiliated with IG Metall and long regarded as a symbol of militant trade unionism in Germany, has put jobs and the company's survival ahead of its own immediate interests. The agreement comes amid a deepening crisis in Germany's auto industry. Chinese automakers are eroding the competitiveness of their German rivals by flooding markets around the world, including Germany itself, with low-cost electric vehicles. Plunging sales in China, Mercedes-Benz's largest market, and labor costs as much as five times higher than those in Eastern Europe have compounded the company's woes. Volkswagen's decision to halt production at its Dresden plant is another sign of the industry's deepening troubles. The deal reflects a shared recognition by labor and management that German factories cannot remain viable under the current high-cost, low-productivity model. South Korea's auto industry is no exception. It, too, faces mounting challenges from intensifying price competition with Chinese automakers and slowing global demand. Hyundai Motor's global factory utilization rate averaged 86 percent from January to September, down 8.2 percentage points from the same period last year. The company also cut its annual sales target from 4.16 million vehicles to 4 million. Yet Hyundai Motor's union went on strike, disrupting production. Nor should it be overlooked that the company's average annual labor cost per employee has climbed 25 percent over the past three years to 131 million won ($99,224). If unions focus exclusively on higher wages and better working conditions while companies lose their competitive edge, jobs themselves could ultimately be put at risk. A report released Monday by the Korea Development Institute offered concrete evidence of the adverse effects of the 52-hour workweek. Since the system was introduced in 2018, regular employment at manufacturing companies with 300 or more employees is estimated to have fallen by 8.2 percent, while their sales declined by 13.7 percent. Regular employment at manufacturers with fewer than 300 employees also dropped by 6.6 percent. The declines in corporate performance and employment point to an inevitable erosion of industrial competitiveness. Against this backdrop, the KDI has proposed introducing more flexible and selective working-hour arrangements. The aim is to ease the constraints imposed by rigid regulations by allowing employees to work longer during peak periods and shorter hours when workloads are lighter. Yet only 5.02 percent of wage earners use the flexible working-hour system, while just 4.58 percent use the selective working-hour system. Under South Korea's flexible working-hour system, employers can average working hours over a specified period, allowing longer hours during busy periods to be offset by shorter hours when workloads ease. But the maximum averaging period is limited to six months. By contrast, 10 OECD member countries, including Germany and Sweden, allow periods of up to one year. Even when labor and management agree to flexible working arrangements in South Korea, weekly working hours cannot exceed the statutory ceiling of 52 hours. In high-tech industries such as semiconductors and artificial intelligence, certain stages of research and development require concentrated periods of intensive work. Uniform restrictions that fail to account for the specific needs of different industries could therefore undermine technological competitiveness. Waiting until companies have lost their competitive edge and factories have shut down before labor and management agree on longer working hours would be too late. South Korea must stop treating the rigidity of the 52-hour workweek as a taboo and undertake a comprehensive overhaul of labor regulations, with corporate survival and job protection as its guiding priorities. 'Abolish the Suneung': Creator of Korea's college entrance exam says it has failed For Park Do-soon, the 84-year-old architect of South Korea's main high school exam, the test he created more than three decades ago has become what it was designed to replace. Korea's under-15 population to halve by 2075: data [Exclusive] US bar association joins global warnings over push to impeach chief justice 'Possible Love,' 'American Hagwon' make Obama's 2026 favorites lists China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Editorial] Bench under siege [Editorial] Upgrade cybersecurity [Kim Seong-kon] There is no paradise to be found [Editorial] Securing school grounds [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Real history behind ‘100 Days of Deception’ 7 Hearts2Hearts fan clubs suspend group purchases amid Yuha dating rumors Karina’s Santa look reveals more than skin Korea, US weigh wartime command split: Gains for both, risks for alliance Korea on brink of first-ever chief justice impeachment trial",
+      "pullQuote": "If unions focus on higher wages while companies lose competitive edge, jobs themselves could be at risk.",
+      "date": "2026-12-10",
+      "sourceUrl": "https://www.koreaherald.com/article/10964511",
+      "gated": false,
+      "summary": [
+        "Mercedes-Benz union sacrificed the 35-hour workweek to save jobs and secure €7B investment.",
+        "South Korea's rigid 52-hour workweek rule has cut manufacturing jobs 6-8% since 2018.",
+        "Korea must adopt flexible work arrangements like Germany to restore industrial competitiveness."
+      ],
+      "tags": [
+        "#labor-unions",
+        "#auto-industry",
+        "#work-hours",
+        "#korea-germany"
+      ],
+      "stance": "South Korea should embrace flexible working-hour policies to balance worker protections with industrial survival.",
+      "topic": null,
+      "titleTr": "독일에서 배우는 교훈",
+      "summaryTr": [
+        "메르세데스-벤츠 노조가 일자리 보호와 70억 유로 투자 유치를 위해 35시간 주당 근무제를 포기했다.",
+        "한국의 경직된 52시간 주당 근무 규칙으로 2018년 이후 제조업 일자리가 6~8% 감소했다.",
+        "한국은 산업 경쟁력을 회복하기 위해 독일처럼 유연한 근무 체계를 도입해야 한다."
+      ],
+      "bodyTr": "메르세데스-벤츠 노조가 일자리 지키기 위해 양보…한국은 경직된 규제 재검토해야\n\n메르세데스-벤츠와 독일 노조가 자동차 제조사의 글로벌 경쟁력 회복과 일자리 보호를 목표로 하는 특단의 협약을 체결했다. 노조는 30년 이상 유지해온 주 35시간 근무제를 포기하고 추가 임금 없이 주 2.5시간을 더 일하기로 합의했다. 보너스 삭감도 수용했다. 대신 회사는 독일 공장에 70억 유로(76억 달러) 이상을 투자하고 일자리를 보존하기로 약속했다. IG 메탈 산하 메르세데스-벤츠 노조는 독일 투쟁적 노조주의의 상징으로 여겨져 왔지만, 회사의 생존과 일자리를 자신의 직접적인 이익보다 우선시했다. 이 협약은 독일 자동차산업의 심화된 위기 속에서 체결됐다. 중국 자동차 제조사들은 저가 전기자동차로 세계 시장은 물론 독일까지 잠식하며 독일 경쟁사들의 경쟁력을 갉아먹고 있다. 메르세데스-벤츠의 최대 시장인 중국에서의 판매 급락과 동유럽의 5배에 달하는 높은 노동비용은 회사의 어려움을 심화시켰다. 폭스바겐이 드레스덴 공장의 생산을 중단하기로 결정한 것은 산업 위기의 심각성을 보여주는 또 다른 신호다. 이번 협약은 현재의 고비용·저생산성 모델 하에서는 독일 공장이 존속할 수 없다는 노사의 공동 인식을 반영한다. 한국의 자동차산업도 예외가 아니다. 중국 자동차 제조사와의 가격 경쟁 심화와 글로벌 수요 둔화라는 도전에 직면해 있다. 현대자동차의 글로벌 공장 가동률은 1~9월 평균 86%로 작년 같은 기간보다 8.2%포인트 하락했다. 연간 판매 목표도 416만 대에서 400만 대로 낮췄다. 그런데도 현대자동차 노조는 파업을 단행해 생산을 중단했다. 회사의 근로자 1인당 연간 평균 노동비용이 지난 3년간 25% 올라 1억3,100만 원(9만9,224달러)에 달한 점도 간과할 수 없다. 노조가 임금 인상과 근무 여건 개선만 추구하면서 회사의 경쟁력이 약해지면, 결국 일자리 자체가 위협받을 수 있다. 한국개발연구원이 월요일 발표한 보고서는 주 52시간 근무제의 부작용을 구체적으로 보여줬다. 2018년 제도 도입 이후 종업원 300명 이상 제조업체의 정규직 고용이 8.2% 감소했으며 매출도 13.7% 줄었다. 종업원 300명 미만 제조업체의 정규직 고용도 6.6% 감소했다. 기업 실적과 고용의 감소는 산업 경쟁력의 불가피한 약화를 가리킨다. 이런 가운데 한국개발연구원은 보다 유연하고 선택적인 근무시간 제도 도입을 제안했다. 경기가 좋을 때는 더 길게, 일이 적을 때는 더 짧게 일할 수 있도록 허용해 경직된 규제의 제약을 완화하려는 취지다. 그러나 임금 근로자의 5.02%만이 유연근무 제도를 이용하고 있으며, 4.58%만이 선택근무 제도를 활용하고 있다. 한국의 유연근무제는 일정 기간 근무시간을 평균화해 바쁜 시기의 연장근무를 한가한 시기의 단축근무로 상계할 수 있도록 한다. 그러나 평균화 기간은 최대 6개월로 제한된다. 반면 독일과 스웨덴을 포함한 10개 OECD 회원국은 최대 1년까지 가능하다. 한국에서 노사가 유연근무제에 합의해도 주간 근무시간은 법정 한도인 52시간을 초과할 수 없다. 반도체·인공지능 등 첨단산업에서는 연구개발의 특정 단계에서 집중적 근무 기간이 필요하다. 산업별 특수성을 고려하지 않은 획일적 규제는 기술 경쟁력을 해칠 수 있다. 기업의 경쟁력이 이미 약해지고 공장이 문을 닫은 후에야 노사가 더 긴 근무시간에 합의하는 것으로는 너무 늦다. 한국은 주 52시간 근무제의 경직성을 금기시하는 태도를 버리고 기업 생존과 일자리 보호를 최우선으로 하는 노동규제의 전면적 개편을 단행해야 한다.",
+      "perspective": "pragmatic flexibility over dogma",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial frames labor unions as obstacles to competitiveness, praises unions for making wage/hour concessions, criticizes Korea's rigid labor regulations as economically harmful, and advocates for deregulation and flexibility favoring management interests."
+      }
+    },
+    "editorials": [
+      {
+        "title": "A German lesson",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Mercedes-Benz union makes concessions to save jobs; Korea must rethink rigid rules Mercedes-Benz and its German union have reached an extraordinary agreement aimed at restoring the automaker's global competitiveness and safeguarding jobs. The union reportedly agreed to abandon its long-standing 35-hour workweek, which it had maintained for more than three decades, and work an additional 2.5 hours a week without extra pay. It also agreed to cuts in bonuses. In return, the company pledged to invest more than 7 billion euros ($7.6 billion) in its German plants and preserve jobs. The Mercedes-Benz union, affiliated with IG Metall and long regarded as a symbol of militant trade unionism in Germany, has put jobs and the company's survival ahead of its own immediate interests. The agreement comes amid a deepening crisis in Germany's auto industry. Chinese automakers are eroding the competitiveness of their German rivals by flooding markets around the world, including Germany itself, with low-cost electric vehicles. Plunging sales in China, Mercedes-Benz's largest market, and labor costs as much as five times higher than those in Eastern Europe have compounded the company's woes. Volkswagen's decision to halt production at its Dresden plant is another sign of the industry's deepening troubles. The deal reflects a shared recognition by labor and management that German factories cannot remain viable under the current high-cost, low-productivity model. South Korea's auto industry is no exception. It, too, faces mounting challenges from intensifying price competition with Chinese automakers and slowing global demand. Hyundai Motor's global factory utilization rate averaged 86 percent from January to September, down 8.2 percentage points from the same period last year. The company also cut its annual sales target from 4.16 million vehicles to 4 million. Yet Hyundai Motor's union went on strike, disrupting production. Nor should it be overlooked that the company's average annual labor cost per employee has climbed 25 percent over the past three years to 131 million won ($99,224). If unions focus exclusively on higher wages and better working conditions while companies lose their competitive edge, jobs themselves could ultimately be put at risk. A report released Monday by the Korea Development Institute offered concrete evidence of the adverse effects of the 52-hour workweek. Since the system was introduced in 2018, regular employment at manufacturing companies with 300 or more employees is estimated to have fallen by 8.2 percent, while their sales declined by 13.7 percent. Regular employment at manufacturers with fewer than 300 employees also dropped by 6.6 percent. The declines in corporate performance and employment point to an inevitable erosion of industrial competitiveness. Against this backdrop, the KDI has proposed introducing more flexible and selective working-hour arrangements. The aim is to ease the constraints imposed by rigid regulations by allowing employees to work longer during peak periods and shorter hours when workloads are lighter. Yet only 5.02 percent of wage earners use the flexible working-hour system, while just 4.58 percent use the selective working-hour system. Under South Korea's flexible working-hour system, employers can average working hours over a specified period, allowing longer hours during busy periods to be offset by shorter hours when workloads ease. But the maximum averaging period is limited to six months. By contrast, 10 OECD member countries, including Germany and Sweden, allow periods of up to one year. Even when labor and management agree to flexible working arrangements in South Korea, weekly working hours cannot exceed the statutory ceiling of 52 hours. In high-tech industries such as semiconductors and artificial intelligence, certain stages of research and development require concentrated periods of intensive work. Uniform restrictions that fail to account for the specific needs of different industries could therefore undermine technological competitiveness. Waiting until companies have lost their competitive edge and factories have shut down before labor and management agree on longer working hours would be too late. South Korea must stop treating the rigidity of the 52-hour workweek as a taboo and undertake a comprehensive overhaul of labor regulations, with corporate survival and job protection as its guiding priorities. 'Abolish the Suneung': Creator of Korea's college entrance exam says it has failed For Park Do-soon, the 84-year-old architect of South Korea's main high school exam, the test he created more than three decades ago has become what it was designed to replace. Korea's under-15 population to halve by 2075: data [Exclusive] US bar association joins global warnings over push to impeach chief justice 'Possible Love,' 'American Hagwon' make Obama's 2026 favorites lists China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Stalked in Korea? Here's what you can do Survive & Thrive Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Editorial] Bench under siege [Editorial] Upgrade cybersecurity [Kim Seong-kon] There is no paradise to be found [Editorial] Securing school grounds [Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea Real history behind ‘100 Days of Deception’ 7 Hearts2Hearts fan clubs suspend group purchases amid Yuha dating rumors Karina’s Santa look reveals more than skin Korea, US weigh wartime command split: Gains for both, risks for alliance Korea on brink of first-ever chief justice impeachment trial",
+        "pullQuote": "If unions focus on higher wages while companies lose competitive edge, jobs themselves could be at risk.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.koreaherald.com/article/10964511",
+        "gated": false,
+        "summary": [
+          "Mercedes-Benz union sacrificed the 35-hour workweek to save jobs and secure €7B investment.",
+          "South Korea's rigid 52-hour workweek rule has cut manufacturing jobs 6-8% since 2018.",
+          "Korea must adopt flexible work arrangements like Germany to restore industrial competitiveness."
+        ],
+        "tags": [
+          "#labor-unions",
+          "#auto-industry",
+          "#work-hours",
+          "#korea-germany"
+        ],
+        "stance": "South Korea should embrace flexible working-hour policies to balance worker protections with industrial survival.",
+        "topic": null,
+        "titleTr": "독일에서 배우는 교훈",
+        "summaryTr": [
+          "메르세데스-벤츠 노조가 일자리 보호와 70억 유로 투자 유치를 위해 35시간 주당 근무제를 포기했다.",
+          "한국의 경직된 52시간 주당 근무 규칙으로 2018년 이후 제조업 일자리가 6~8% 감소했다.",
+          "한국은 산업 경쟁력을 회복하기 위해 독일처럼 유연한 근무 체계를 도입해야 한다."
+        ],
+        "bodyTr": "메르세데스-벤츠 노조가 일자리 지키기 위해 양보…한국은 경직된 규제 재검토해야\n\n메르세데스-벤츠와 독일 노조가 자동차 제조사의 글로벌 경쟁력 회복과 일자리 보호를 목표로 하는 특단의 협약을 체결했다. 노조는 30년 이상 유지해온 주 35시간 근무제를 포기하고 추가 임금 없이 주 2.5시간을 더 일하기로 합의했다. 보너스 삭감도 수용했다. 대신 회사는 독일 공장에 70억 유로(76억 달러) 이상을 투자하고 일자리를 보존하기로 약속했다. IG 메탈 산하 메르세데스-벤츠 노조는 독일 투쟁적 노조주의의 상징으로 여겨져 왔지만, 회사의 생존과 일자리를 자신의 직접적인 이익보다 우선시했다. 이 협약은 독일 자동차산업의 심화된 위기 속에서 체결됐다. 중국 자동차 제조사들은 저가 전기자동차로 세계 시장은 물론 독일까지 잠식하며 독일 경쟁사들의 경쟁력을 갉아먹고 있다. 메르세데스-벤츠의 최대 시장인 중국에서의 판매 급락과 동유럽의 5배에 달하는 높은 노동비용은 회사의 어려움을 심화시켰다. 폭스바겐이 드레스덴 공장의 생산을 중단하기로 결정한 것은 산업 위기의 심각성을 보여주는 또 다른 신호다. 이번 협약은 현재의 고비용·저생산성 모델 하에서는 독일 공장이 존속할 수 없다는 노사의 공동 인식을 반영한다. 한국의 자동차산업도 예외가 아니다. 중국 자동차 제조사와의 가격 경쟁 심화와 글로벌 수요 둔화라는 도전에 직면해 있다. 현대자동차의 글로벌 공장 가동률은 1~9월 평균 86%로 작년 같은 기간보다 8.2%포인트 하락했다. 연간 판매 목표도 416만 대에서 400만 대로 낮췄다. 그런데도 현대자동차 노조는 파업을 단행해 생산을 중단했다. 회사의 근로자 1인당 연간 평균 노동비용이 지난 3년간 25% 올라 1억3,100만 원(9만9,224달러)에 달한 점도 간과할 수 없다. 노조가 임금 인상과 근무 여건 개선만 추구하면서 회사의 경쟁력이 약해지면, 결국 일자리 자체가 위협받을 수 있다. 한국개발연구원이 월요일 발표한 보고서는 주 52시간 근무제의 부작용을 구체적으로 보여줬다. 2018년 제도 도입 이후 종업원 300명 이상 제조업체의 정규직 고용이 8.2% 감소했으며 매출도 13.7% 줄었다. 종업원 300명 미만 제조업체의 정규직 고용도 6.6% 감소했다. 기업 실적과 고용의 감소는 산업 경쟁력의 불가피한 약화를 가리킨다. 이런 가운데 한국개발연구원은 보다 유연하고 선택적인 근무시간 제도 도입을 제안했다. 경기가 좋을 때는 더 길게, 일이 적을 때는 더 짧게 일할 수 있도록 허용해 경직된 규제의 제약을 완화하려는 취지다. 그러나 임금 근로자의 5.02%만이 유연근무 제도를 이용하고 있으며, 4.58%만이 선택근무 제도를 활용하고 있다. 한국의 유연근무제는 일정 기간 근무시간을 평균화해 바쁜 시기의 연장근무를 한가한 시기의 단축근무로 상계할 수 있도록 한다. 그러나 평균화 기간은 최대 6개월로 제한된다. 반면 독일과 스웨덴을 포함한 10개 OECD 회원국은 최대 1년까지 가능하다. 한국에서 노사가 유연근무제에 합의해도 주간 근무시간은 법정 한도인 52시간을 초과할 수 없다. 반도체·인공지능 등 첨단산업에서는 연구개발의 특정 단계에서 집중적 근무 기간이 필요하다. 산업별 특수성을 고려하지 않은 획일적 규제는 기술 경쟁력을 해칠 수 있다. 기업의 경쟁력이 이미 약해지고 공장이 문을 닫은 후에야 노사가 더 긴 근무시간에 합의하는 것으로는 너무 늦다. 한국은 주 52시간 근무제의 경직성을 금기시하는 태도를 버리고 기업 생존과 일자리 보호를 최우선으로 하는 노동규제의 전면적 개편을 단행해야 한다.",
+        "perspective": "pragmatic flexibility over dogma",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial frames labor unions as obstacles to competitiveness, praises unions for making wage/hour concessions, criticizes Korea's rigid labor regulations as economically harmful, and advocates for deregulation and flexibility favoring management interests."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 한국 OECD 가입 30년, 새 이정표 세울 때",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "한국이 오는 12일 ‘선진국 클럽’으로 알려진 경제협력개발기구(OECD) 가입 30주년을 맞는다. 지난 30년 동안 한국은 1인당 국내총생산(GDP)이 2.6배 늘어날 만큼 괄목할 만한 성장을 달성했다. 그러나 여전히 우리 앞에는 많은 과제가 놓여 있다. 급변하는 통상",
+      "pullQuote": "지난 30년 동안 한국은 1인당 GDP가 2.6배 늘어날 만큼 괄목할 만한 성장을 달성했다.",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291285.html",
+      "gated": false,
+      "summary": [
+        "한국이 OECD 가입 30주년을 맞아 1인당 GDP 2.6배 성장을 달성했다.",
+        "선진국 클럽에서 경제적 성과는 눈에 띄지만 과제는 여전하다.",
+        "급변하는 국제통상 환경에 대응할 새로운 이정표 설정이 필요하다."
+      ],
+      "tags": [
+        "#OECD",
+        "#경제성장",
+        "#선진국",
+        "#국제통상"
+      ],
+      "stance": "OECD 가입 30년의 성과를 토대로 급변하는 국제질서에 대응하기 위한 새로운 전략 수립을 촉구한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Korea's 30 Years in the OECD: Time to Set a New Milestone",
+      "summaryTr": [
+        "South Korea has achieved a 2.6-fold increase in per capita GDP as it marks the 30th anniversary of its OECD membership.",
+        "While economic performance stands out in the club of developed nations, challenges remain.",
+        "New benchmarks need to be set to respond to the rapidly changing international trade environment."
+      ],
+      "bodyTr": "South Korea marks the 30th anniversary of joining the Organisation for Economic Cooperation and Development, known as the club of developed nations, on the 12th. Over the past 30 years, South Korea has achieved remarkable growth, with per capita gross domestic product increasing 2.6 times. However, many challenges still lie ahead of us. In the rapidly changing trade landscape...",
+      "perspective": "성과는 자랑, 숙제는 외면",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "경제성장 성과를 인정하면서도 구체적인 정책 비판이나 진보/보수 가치관을 명확히 드러내지 않고 국가 과제 대응의 필요성만 추상적으로 제시하는 중립적 톤"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 한국 OECD 가입 30년, 새 이정표 세울 때",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한국이 오는 12일 ‘선진국 클럽’으로 알려진 경제협력개발기구(OECD) 가입 30주년을 맞는다. 지난 30년 동안 한국은 1인당 국내총생산(GDP)이 2.6배 늘어날 만큼 괄목할 만한 성장을 달성했다. 그러나 여전히 우리 앞에는 많은 과제가 놓여 있다. 급변하는 통상",
+        "pullQuote": "지난 30년 동안 한국은 1인당 GDP가 2.6배 늘어날 만큼 괄목할 만한 성장을 달성했다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291285.html",
+        "gated": false,
+        "summary": [
+          "한국이 OECD 가입 30주년을 맞아 1인당 GDP 2.6배 성장을 달성했다.",
+          "선진국 클럽에서 경제적 성과는 눈에 띄지만 과제는 여전하다.",
+          "급변하는 국제통상 환경에 대응할 새로운 이정표 설정이 필요하다."
+        ],
+        "tags": [
+          "#OECD",
+          "#경제성장",
+          "#선진국",
+          "#국제통상"
+        ],
+        "stance": "OECD 가입 30년의 성과를 토대로 급변하는 국제질서에 대응하기 위한 새로운 전략 수립을 촉구한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Korea's 30 Years in the OECD: Time to Set a New Milestone",
+        "summaryTr": [
+          "South Korea has achieved a 2.6-fold increase in per capita GDP as it marks the 30th anniversary of its OECD membership.",
+          "While economic performance stands out in the club of developed nations, challenges remain.",
+          "New benchmarks need to be set to respond to the rapidly changing international trade environment."
+        ],
+        "bodyTr": "South Korea marks the 30th anniversary of joining the Organisation for Economic Cooperation and Development, known as the club of developed nations, on the 12th. Over the past 30 years, South Korea has achieved remarkable growth, with per capita gross domestic product increasing 2.6 times. However, many challenges still lie ahead of us. In the rapidly changing trade landscape...",
+        "perspective": "성과는 자랑, 숙제는 외면",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "경제성장 성과를 인정하면서도 구체적인 정책 비판이나 진보/보수 가치관을 명확히 드러내지 않고 국가 과제 대응의 필요성만 추상적으로 제시하는 중립적 톤"
+        }
+      },
+      {
+        "title": "[사설] G20 앞두고 안보실장 방미, 한-미 현안 돌파구 찾아야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "오는 14~15일 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의를 앞두고 위성락 국가안보실장이 미국을 전격 방문했다. 조현 외교부 장관의 교체가 예정된 상황에서 한반도를 둘러싼 여러 정세 변화에 대한 한-미 간의 평가를 공유하고, 정상회담 일정 등을 조율하기",
+        "pullQuote": "한반도를 둘러싼 여러 정세 변화에 대한 한-미 간의 평가를 공유하고, 정상회담 일정 등을 조율",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291282.html",
+        "gated": false,
+        "summary": [
+          "위성락 안보실장이 G20 정상회의 앞두고 미국 방문",
+          "한반도 정세 변화에 대한 한-미 평가 공유 추진",
+          "외교부 장관 교체 상황 속 정상회담 일정 조율"
+        ],
+        "tags": [
+          "#G20",
+          "#한미관계",
+          "#안보",
+          "#외교"
+        ],
+        "stance": "정부 지도부 교체 시기에 한-미 협력 체계를 강화해 한반도 현안의 돌파구를 마련해야 한다",
+        "topic": null,
+        "titleTr": "Editorial: National Security Advisor's U.S. Visit Ahead of G20 Must Chart Course on Korea-U.S. Issues",
+        "summaryTr": [
+          "National Security Advisor Wie Satellite-lock visits the US ahead of G20 summit",
+          "South Korea and US to share assessments on changes in Korean Peninsula situation",
+          "Coordinating summit schedule amid Foreign Minister replacement situation"
+        ],
+        "bodyTr": "Ahead of the Group of 20 summit scheduled for November 14-15 in Miami, National Security Advisor Wi Sung-lac made a surprise visit to the United States. With the replacement of Foreign Minister Cho Hyun already scheduled, the visit aims to share assessments between South Korea and the United States regarding various developments surrounding the Korean Peninsula and to coordinate schedules for the summit meeting.",
+        "perspective": "실리외교 재가동",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "한-미 협력 체계 강화와 '현안의 돌파구 마련'이라는 표현은 한미동맹 강화와 북한 대응의 체계적 관리를 강조하는 보수적 외교 프레임을 반영함"
+        }
+      },
+      {
+        "title": "[사설] AI 숨기고 가짜 번역자로 ‘딸깍 출판’, 대책 마련해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "인공지능(AI)으로 번역한 사실을 숨기고 가상의 번역자를 내세워 책을 출간한 사례가 확인됐다. 인공지능의 급격한 발전이 인간 사회 모든 영역의 질서를 송두리째 흔들고 있는 가운데, 출판 분야에서도 제도가 기술을 따라잡지 못하는 현상이 나타나고 있는 것이다. 출판사들이",
+        "pullQuote": "인공지능의 급격한 발전이 인간 사회 모든 영역의 질서를 송두리째 흔들고 있는 가운데, 출판 분야에서도 제도가 기술을 따라잡지 못하는 현상이 나타나고 있다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291276.html",
+        "gated": false,
+        "summary": [
+          "AI 번역을 숨기고 가짜 번역자를 내세워 책을 출간하는 사례가 적발됐다.",
+          "출판 업계에서 급속한 AI 발전에 대한 제도적 대응이 미흡한 상황이다.",
+          "AI 활용의 투명성과 윤리 기준 마련이 시급하다."
+        ],
+        "tags": [
+          "#AI",
+          "#출판",
+          "#투명성",
+          "#규제"
+        ],
+        "stance": "AI 활용의 투명성을 강제하고 출판 업계에 명확한 규제 기준을 수립해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] AI Translation Presented as Human Work: Publishers Must Act Now",
+        "summaryTr": [
+          "Cases have been uncovered of books being published with AI translation hidden behind fake translators.",
+          "The publishing industry has shown insufficient institutional response to rapid AI advancement.",
+          "There is an urgent need to establish transparency standards and ethical guidelines for AI use."
+        ],
+        "bodyTr": "Books have been published with AI translations while the fact was concealed and fictitious translators were credited instead. As artificial intelligence undergoes rapid development and shakes the very foundations of order across all sectors of human society, the publishing industry is showing signs of regulatory systems failing to keep pace with technological advancement. Publishers are",
+        "perspective": "투명성 경찰관",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "기업(출판사)의 부정직한 행위를 비판하고 투명성 강제와 규제 기준 수립을 요구하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "억지스러운 曺 탄핵안 강행 … 이런 권한남용이야말로 탄핵감",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "조희대 대법원장 탄핵소추안이 더불어민주당과 범여권 4개 정당에 소속된 국회의원 180명 명의로 9일 발의됐다. 여권은 이르면 10일 또는 11일 본회의를 열어 탄핵소추안을 의결할 예정이다. 지금 각 법원 판사가 연일 회의를 소집해 탄핵의 부당함을 규탄하고 있다. 재야 법조단체는 물론 진보 시민단체까지 탄핵 자제를 요구하는 입장문을 냈고 유엔 특별보고관, 국..",
+      "pullQuote": "지금 각 법원 판사가 연일 회의를 소집해 탄핵의 부당함을 규탄하고 있다.",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12230147",
+      "gated": false,
+      "summary": [
+        "민주당 등 4개 정당이 조희대 대법원장 탄핵소추안을 발의했다.",
+        "여권은 10~11일 본회의에서 탄핵소추안 의결을 추진 중이다.",
+        "판사들과 시민단체가 탄핵의 부당함을 규탄하고 있다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#조희대",
+        "#권한남용",
+        "#사법부"
+      ],
+      "stance": "정치적 압박으로 인한 탄핵 강행은 권력 남용이자 헌정 훼손",
+      "topic": null,
+      "titleTr": "Forced Impeachment Motion Against Cho Sparks Outcry Over Abuse of Power",
+      "summaryTr": [
+        "Four political parties, including the Democratic Party, have introduced an impeachment motion against Chief Justice Jo Hee-dae.",
+        "The ruling bloc is pushing for a vote on the impeachment motion at the plenary session on the 10th and 11th.",
+        "Judges and civic groups are denouncing the impeachment as unjust."
+      ],
+      "bodyTr": "An impeachment motion against Chief Justice Cho Hee-dae was submitted on the 9th under the names of 180 National Assembly members from the Democratic Party and four opposition parties. The opposition plans to hold a plenary session as early as the 10th or 11th to vote on the impeachment motion. Currently, judges at various courts are convening meetings day after day to condemn the impeachment as unjust. Not only civic legal organizations but also progressive civic groups have issued statements calling for restraint on impeachment, and UN special rapporteurs and...",
+      "perspective": "권력남용 경고음",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "조희대 대법원장 탄핵을 '억지스러운' '권한남용'으로 규정하고 야권의 탄핵 추진을 강경 비판하며, 판사·법조계·시민단체의 탄핵 반대 입장을 정당성 있는 저항으로 프레임하는 것은 사법부 독립과 법치를 강하게 옹호하는 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "억지스러운 曺 탄핵안 강행 … 이런 권한남용이야말로 탄핵감",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "조희대 대법원장 탄핵소추안이 더불어민주당과 범여권 4개 정당에 소속된 국회의원 180명 명의로 9일 발의됐다. 여권은 이르면 10일 또는 11일 본회의를 열어 탄핵소추안을 의결할 예정이다. 지금 각 법원 판사가 연일 회의를 소집해 탄핵의 부당함을 규탄하고 있다. 재야 법조단체는 물론 진보 시민단체까지 탄핵 자제를 요구하는 입장문을 냈고 유엔 특별보고관, 국..",
+        "pullQuote": "지금 각 법원 판사가 연일 회의를 소집해 탄핵의 부당함을 규탄하고 있다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12230147",
+        "gated": false,
+        "summary": [
+          "민주당 등 4개 정당이 조희대 대법원장 탄핵소추안을 발의했다.",
+          "여권은 10~11일 본회의에서 탄핵소추안 의결을 추진 중이다.",
+          "판사들과 시민단체가 탄핵의 부당함을 규탄하고 있다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#조희대",
+          "#권한남용",
+          "#사법부"
+        ],
+        "stance": "정치적 압박으로 인한 탄핵 강행은 권력 남용이자 헌정 훼손",
+        "topic": null,
+        "titleTr": "Forced Impeachment Motion Against Cho Sparks Outcry Over Abuse of Power",
+        "summaryTr": [
+          "Four political parties, including the Democratic Party, have introduced an impeachment motion against Chief Justice Jo Hee-dae.",
+          "The ruling bloc is pushing for a vote on the impeachment motion at the plenary session on the 10th and 11th.",
+          "Judges and civic groups are denouncing the impeachment as unjust."
+        ],
+        "bodyTr": "An impeachment motion against Chief Justice Cho Hee-dae was submitted on the 9th under the names of 180 National Assembly members from the Democratic Party and four opposition parties. The opposition plans to hold a plenary session as early as the 10th or 11th to vote on the impeachment motion. Currently, judges at various courts are convening meetings day after day to condemn the impeachment as unjust. Not only civic legal organizations but also progressive civic groups have issued statements calling for restraint on impeachment, and UN special rapporteurs and...",
+        "perspective": "권력남용 경고음",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "조희대 대법원장 탄핵을 '억지스러운' '권한남용'으로 규정하고 야권의 탄핵 추진을 강경 비판하며, 판사·법조계·시민단체의 탄핵 반대 입장을 정당성 있는 저항으로 프레임하는 것은 사법부 독립과 법치를 강하게 옹호하는 보수적 입장"
+        }
+      },
+      {
+        "title": "삼성 평택 발전소 석 달째 표류 … 반도체 전격전은 호남팹만인가",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "삼성전자가 경기 평택 반도체 캠퍼스의 전력 확보를 위해 추진해온 액화천연가스(LNG) 열병합발전소 건설 사업이 석 달째 표류하고 있다. 지난 9월 우선협상대상자까지 선정했지만, 신규 LNG 발전에 부정적인 정책 기류 탓에 아직 사업 허가 신청조차 하지 못하고 있는 실정이다. 한국전력의 변전소 건설이 늦어지자 삼성전자가 500㎿급 발전소 2기를 짓는 자구책을..",
+        "pullQuote": "지난 9월 우선협상대상자까지 선정했지만, 신규 LNG 발전에 부정적인 정책 기류 탓에 아직 사업 허가 신청조차 하지 못하고 있는 실정이다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12230148",
+        "gated": false,
+        "summary": [
+          "삼성 평택 반도체 캠퍼스 LNG 발전소 건설이 3개월째 지연 중이다.",
+          "신규 LNG 발전 정책 거부로 사업 허가 신청조차 미루고 있다.",
+          "한전 변전소 지연에 삼성이 독자적 발전소 2기 건설 추진 중이다."
+        ],
+        "tags": [
+          "#삼성전자",
+          "#평택반도체",
+          "#에너지정책",
+          "#전력난"
+        ],
+        "stance": "정책 불확실성이 반도체 산업 경쟁력을 해치고 있으며, 에너지 정책과 산업 육성의 균형이 필요하다.",
+        "topic": null,
+        "titleTr": "Samsung's Pyeongtaek Power Plant Adrift for Three Months... Is Honam Fab the Only Chip Battleground?",
+        "summaryTr": [
+          "Samsung's Pyeongtaek semiconductor campus LNG power plant construction is now three months behind schedule.",
+          "The company is delaying even its application for business permits due to rejection of new LNG power generation policies.",
+          "Amid delays in Korea Electric Power Corporation's substation work, Samsung is pushing ahead with construction of two independent power plants."
+        ],
+        "bodyTr": "Samsung Electronics' liquefied natural gas combined heat and power plant construction project, which has been pushing forward to secure electricity for its semiconductor campus in Pyeongtaek, Gyeonggi Province, has been stalled for three months. Although the company selected a preferred bidder in September, it has yet to file even a business permit application due to the negative policy climate surrounding new LNG power generation. As Korea Electric Power Corporation's substation construction has been delayed, Samsung Electronics has taken independent measures to build two 500-megawatt power plants as a workaround.",
+        "perspective": "삼성 볼모극 한숨",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "삼성의 에너지 자립 사업을 '자구책'으로 긍정 평가하고, 신규 LNG 발전 정책을 '부정적인 기류'로 비판하며 기업 입장에서 규제 완화를 암묵적으로 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "보는 국민이 더 부끄러운 청문회, 굳이 해야 하나",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "한준호 행정안전부 장관 후보자의 국회 인사청문회가 10일 열린다. 청문회는 장관으로서 자질과 정책 역량을 따지는 자리다. 그러나 지명 2주 남짓 동안 쏟아진 의혹을 보면, 장관으로서 역량을 묻기 전에 공직자로서 갖춰야 할 최소한의 요건부터 의심스럽다. 이런 상황에서 청문회를 굳이 해야 하는지 묻지 않을 수 없다. 학력과 이력을 부풀리거나 은폐한 정황에 이어..",
+        "pullQuote": "청문회는 장관으로서 자질과 정책 역량을 따지는 자리다. 그러나 지명 2주 남짓 동안 쏟아진 의혹을 보면, 장관으로서 역량을 묻기 전에 공직자로서 갖춰야 할 최소한의 요건부터 의심스럽다.",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12230149",
+        "gated": false,
+        "summary": [
+          "한준호 행정안전부 장관 후보자 국회 인사청문회가 10일 열린다.",
+          "지명 2주 만에 쏟아진 의혹들이 장관 자질을 근본적으로 의심케 한다.",
+          "학력·이력 부풀리기 의혹 속 청문회 개최 필요성 자체가 의문이다."
+        ],
+        "tags": [
+          "#인사청문회",
+          "#한준호",
+          "#공직자자질",
+          "#의혹논란"
+        ],
+        "stance": "의혹이 선행되면 청문회 자체가 형식에 불과하다는 비판적 관점",
+        "topic": null,
+        "titleTr": "Are Confirmation Hearings Worth the Embarrassment?",
+        "summaryTr": [
+          "Han Jun-ho's parliamentary confirmation hearing for the position of Minister of Public Administration and Security will be held on the 10th.",
+          "Suspicions that emerged just two weeks after his nomination fundamentally cast doubt on his qualifications to be minister.",
+          "The necessity of holding the hearing itself is in question amid allegations of inflating academic credentials and career history."
+        ],
+        "bodyTr": "Han Jun-ho, the nominee for interior and safety minister, will face a parliamentary confirmation hearing on the 10th. The hearing is meant to examine his qualifications and policy capabilities as a minister. However, given the flood of allegations that have emerged over the past two weeks since his nomination, there are doubts about whether he meets even the minimum requirements expected of a public official before questioning his competence as a minister. Under these circumstances, one cannot help but question whether the hearing should proceed at all. Following suspicions of inflating or concealing his academic credentials and career history...",
+        "perspective": "쇼는 그만하자",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "후보자의 자질 결여와 도덕적 문제를 강조하며 행정안전부 장관 임명에 비판적 입장을 취하고, 공직자의 기본 요건 충족을 엄격히 요구하는 프레임은 진보적 규범주의를 반영함"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나, 오피니언",
+      "pullQuote": "대기업 압박하면 상생 되나",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.hankyung.com/article/2026120901551",
+      "gated": false,
+      "summary": [
+        "정부가 대기업에 협력사 이익 보장을 압박하고 있다.",
+        "과연 대기업 규제만으로 진정한 상생이 가능할까?",
+        "정책 실효성에 대한 의문이 제기되고 있다."
+      ],
+      "tags": [
+        "#상생경영",
+        "#대기업규제",
+        "#협력사보호",
+        "#경제정책"
+      ],
+      "stance": "정부의 협력사 보호 정책은 취지는 좋으나 실질적 효과에 의문을 제기하는 입장",
+      "topic": null,
+      "titleTr": "Editorial: Government Tells Big Business \"Look After Suppliers\"…Will Pressure on Conglomerates Bring Real Win-Win?",
+      "summaryTr": [
+        "The government is pressuring large corporations to guarantee the interests of their suppliers.",
+        "Can true mutual prosperity really be achieved through regulation of large corporations alone?",
+        "Questions are being raised about the effectiveness of the policy."
+      ],
+      "bodyTr": "",
+      "perspective": "규제로 해결 안 된다는 투",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대기업 규제 정책의 실효성을 의문하고 '압박'이라는 부정적 표현으로 정부 개입을 비판하는 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나, 오피니언",
+        "pullQuote": "대기업 압박하면 상생 되나",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hankyung.com/article/2026120901551",
+        "gated": false,
+        "summary": [
+          "정부가 대기업에 협력사 이익 보장을 압박하고 있다.",
+          "과연 대기업 규제만으로 진정한 상생이 가능할까?",
+          "정책 실효성에 대한 의문이 제기되고 있다."
+        ],
+        "tags": [
+          "#상생경영",
+          "#대기업규제",
+          "#협력사보호",
+          "#경제정책"
+        ],
+        "stance": "정부의 협력사 보호 정책은 취지는 좋으나 실질적 효과에 의문을 제기하는 입장",
+        "topic": null,
+        "titleTr": "Editorial: Government Tells Big Business \"Look After Suppliers\"…Will Pressure on Conglomerates Bring Real Win-Win?",
+        "summaryTr": [
+          "The government is pressuring large corporations to guarantee the interests of their suppliers.",
+          "Can true mutual prosperity really be achieved through regulation of large corporations alone?",
+          "Questions are being raised about the effectiveness of the policy."
+        ],
+        "bodyTr": "",
+        "perspective": "규제로 해결 안 된다는 투",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대기업 규제 정책의 실효성을 의문하고 '압박'이라는 부정적 표현으로 정부 개입을 비판하는 프레임"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
