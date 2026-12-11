@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Confirmation hearing agonizing to watch",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Interior minister nominee Han Jun-ho's confirmation hearing — held Thursday at the National Assembly — instead of giving full clarity to questions...",
+      "pullQuote": "Interior minister nominee Han Jun-ho's confirmation hearing instead of giving full clarity to questions",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261211/ed-confirmation-hearing-agonizing-to-watch",
+      "gated": false,
+      "summary": [
+        "Interior minister nominee Han Jun-ho faced a confirmation hearing Thursday.",
+        "The hearing failed to provide clear answers to key questions raised.",
+        "The proceeding was difficult to watch unfold at the National Assembly."
+      ],
+      "tags": [
+        "#politics",
+        "#confirmation-hearing",
+        "#interior-minister",
+        "#south-korea"
+      ],
+      "stance": "Editorial criticizes the nominee's hearing for lack of transparency and substantive answers.",
+      "topic": null,
+      "titleTr": "확인 청문회, 보는 것만으로도 고통스럽다",
+      "summaryTr": [
+        "내무부 장관 후보자 한준호는 목요일 인준 청문회에 출석했다.",
+        "청문회는 제기된 핵심 질문들에 대한 명확한 답변을 제공하지 못했다.",
+        "국회에서 진행된 청문회는 보기 어려운 상황으로 흘러갔다."
+      ],
+      "bodyTr": "한준호 행정안전부 장관 후보자의 인준청문회는 지난 목요일 국회에서 열렸지만, 의원들의 질문에 대해 명확한 답변을 제시하지 못했다.",
+      "perspective": "procedural dismay, substance absent",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes a government nominee (Interior minister) for lack of transparency and evasive answers at confirmation hearing, reflecting progressive skepticism toward executive accountability and institutional oversight."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Confirmation hearing agonizing to watch",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Interior minister nominee Han Jun-ho's confirmation hearing — held Thursday at the National Assembly — instead of giving full clarity to questions...",
+        "pullQuote": "Interior minister nominee Han Jun-ho's confirmation hearing instead of giving full clarity to questions",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261211/ed-confirmation-hearing-agonizing-to-watch",
+        "gated": false,
+        "summary": [
+          "Interior minister nominee Han Jun-ho faced a confirmation hearing Thursday.",
+          "The hearing failed to provide clear answers to key questions raised.",
+          "The proceeding was difficult to watch unfold at the National Assembly."
+        ],
+        "tags": [
+          "#politics",
+          "#confirmation-hearing",
+          "#interior-minister",
+          "#south-korea"
+        ],
+        "stance": "Editorial criticizes the nominee's hearing for lack of transparency and substantive answers.",
+        "topic": null,
+        "titleTr": "확인 청문회, 보는 것만으로도 고통스럽다",
+        "summaryTr": [
+          "내무부 장관 후보자 한준호는 목요일 인준 청문회에 출석했다.",
+          "청문회는 제기된 핵심 질문들에 대한 명확한 답변을 제공하지 못했다.",
+          "국회에서 진행된 청문회는 보기 어려운 상황으로 흘러갔다."
+        ],
+        "bodyTr": "한준호 행정안전부 장관 후보자의 인준청문회는 지난 목요일 국회에서 열렸지만, 의원들의 질문에 대해 명확한 답변을 제시하지 못했다.",
+        "perspective": "procedural dismay, substance absent",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes a government nominee (Interior minister) for lack of transparency and evasive answers at confirmation hearing, reflecting progressive skepticism toward executive accountability and institutional oversight."
+        }
+      },
+      {
+        "title": "Judicial independence under attack",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The ruling Democratic Party of Korea (DPK)-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majori...",
+        "pullQuote": "The ruling Democratic Party of Korea-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majority.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261210/ed-judicial-independence-under-attack",
+        "gated": false,
+        "summary": [
+          "South Korea's ruling DPK launches impeachment campaign against Supreme Court Chief Justice Jo Hee-de.",
+          "Editorial argues the move represents dangerous majoritarian tyranny threatening judicial independence.",
+          "Attack on courts undermines democratic checks and balances essential to rule of law."
+        ],
+        "tags": [
+          "#judicial-independence",
+          "#south-korea",
+          "#impeachment",
+          "#democracy"
+        ],
+        "stance": "Opposes the impeachment as a threat to judicial autonomy and democratic governance.",
+        "topic": null,
+        "titleTr": "사법부 독립성 위협받다",
+        "summaryTr": [
+          "한국 여당 민주당이 조희대 대법원장에 대한 탄핵 소추 운동을 개시했다.",
+          "사설은 이번 조치가 사법부 독립을 위협하는 위험한 다수파 전제를 대표한다고 주장한다.",
+          "법원에 대한 공격은 법치주의에 필수적인 민주적 견제와 균형을 훼손한다."
+        ],
+        "bodyTr": "한국 민주당(민주당)이 주도하는 조희대 대법원장 탄핵 캠프인은 최악의 다수당 폭주입니다. 헌법을 무시하고 삼권분립 원칙을 훼손하는 행위로, 민주주의 국가의 사법부 독립이라는 기본을 벗어나고 있습니다.\n\n대법원장 탄핵은 단순한 정치 투쟁을 넘어 헌정 질서 자체에 대한 도전입니다. 한 정당이 국회 다수당이라는 이유만으로 사법부 최고 지도자를 제거하려는 시도는 권력 분립의 본질을 무시하는 것입니다. 이는 한국 민주주의가 얼마나 취약한지를 보여주는 사례가 될 수 있습니다.\n\n야당이 약한 상황에서 여당의 일방적 탄핵 추진은 더욱 우려스럽습니다. 충분한 검토와 합의 과정 없이 정치적 보복의 도구로 탄핵을 악용하는 것 아닌지 하는 의문이 제기됩니다. 사법부의 결정이 여당의 정치적 의사와 충돌할 때마다 탄핵이 반복된다면 사법부의 독립성은 형骨화될 수밖에 없습니다.\n\n국민의 신뢰를 받는 민주주의는 법치주의에 기초해야 합니다. 여당은 탄핵 추진을 멈추고 헌법과 삼권분립의 의미를 다시 생각해야 합니다.",
+        "perspective": "Judiciary under siege",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Defends judicial independence and rule of law against the ruling progressive party's impeachment attempt, framing the DPK action as 'tyranny of the majority' threatening democratic checks and balances—a core conservative institutional defense."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "궤변과 무지… 최소한의 염치라도 보여야 할 한준호",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 국회 인사청문회에서 한준호 행정안전부 장관 후보자는 거짓말 지적을 부인하며 의구심을 해소하지 못했습니다. ② 후보자는 학력과 경력 부풀리기 의혹에 변명으로 대응하며 책임을 분명히 인정하지 않았습니다. ③ 후보자는 경찰 계급과 지방재정 개념을 제대로 설명하지 못해 장관 자질이 부족하다는 비판이 나왔습니다.",
+      "summary": [
+        "한준호 장관 후보자, 인사청문회에서 거짓말 의혹 부인",
+        "학력·경력 부풀리기 의혹에 변명으로 일관, 책임 회피",
+        "경찰 계급·지방재정 개념 미숙으로 장관 자질 부족 지적"
+      ],
+      "pullQuote": "후보자는 학력과 경력 부풀리기 의혹에 변명으로 대응하며 책임을 분명히 인정하지 않았습니다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121015410001058",
+      "gated": false,
+      "tags": [
+        "#인사청문회",
+        "#한준호",
+        "#행안부장관",
+        "#자질부족"
+      ],
+      "stance": "장관 후보자로서 최소한의 성실성과 책임감을 보여야 한다는 비판",
+      "topic": null,
+      "titleTr": "Sophistry and Ignorance... Han Joon-ho Should Show at Least a Shred of Shame",
+      "summaryTr": [
+        "Ministerial nominee Han Jun-ho denies allegations of lying at confirmation hearing",
+        "Consistently offers excuses over suspicions of inflating academic and career credentials, evading responsibility",
+        "Concerns raised about ministerial qualifications due to lack of understanding of police ranks and local finance concepts"
+      ],
+      "bodyTr": "At the parliamentary confirmation hearing, Han Joon-ho, the nominee for minister of the interior and safety, denied accusations of dishonesty and failed to alleviate public doubts. The nominee responded to allegations of inflating his academic credentials and career with excuses rather than taking clear responsibility for his actions. The nominee struggled to properly explain police ranks and local finance concepts, prompting criticism that he lacks the qualifications to serve as minister.",
+      "perspective": "염치 없는 궤변꾼",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "편집진이 특정 정치 진영을 옹호하지 않고 후보자의 구체적인 결격 사유(거짓말, 무지, 책임회피)를 사실적으로 비판하며 보편적 행정 윤리 기준을 적용하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "궤변과 무지… 최소한의 염치라도 보여야 할 한준호",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 국회 인사청문회에서 한준호 행정안전부 장관 후보자는 거짓말 지적을 부인하며 의구심을 해소하지 못했습니다. ② 후보자는 학력과 경력 부풀리기 의혹에 변명으로 대응하며 책임을 분명히 인정하지 않았습니다. ③ 후보자는 경찰 계급과 지방재정 개념을 제대로 설명하지 못해 장관 자질이 부족하다는 비판이 나왔습니다.",
+        "summary": [
+          "한준호 장관 후보자, 인사청문회에서 거짓말 의혹 부인",
+          "학력·경력 부풀리기 의혹에 변명으로 일관, 책임 회피",
+          "경찰 계급·지방재정 개념 미숙으로 장관 자질 부족 지적"
+        ],
+        "pullQuote": "후보자는 학력과 경력 부풀리기 의혹에 변명으로 대응하며 책임을 분명히 인정하지 않았습니다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121015410001058",
+        "gated": false,
+        "tags": [
+          "#인사청문회",
+          "#한준호",
+          "#행안부장관",
+          "#자질부족"
+        ],
+        "stance": "장관 후보자로서 최소한의 성실성과 책임감을 보여야 한다는 비판",
+        "topic": null,
+        "titleTr": "Sophistry and Ignorance... Han Joon-ho Should Show at Least a Shred of Shame",
+        "summaryTr": [
+          "Ministerial nominee Han Jun-ho denies allegations of lying at confirmation hearing",
+          "Consistently offers excuses over suspicions of inflating academic and career credentials, evading responsibility",
+          "Concerns raised about ministerial qualifications due to lack of understanding of police ranks and local finance concepts"
+        ],
+        "bodyTr": "At the parliamentary confirmation hearing, Han Joon-ho, the nominee for minister of the interior and safety, denied accusations of dishonesty and failed to alleviate public doubts. The nominee responded to allegations of inflating his academic credentials and career with excuses rather than taking clear responsibility for his actions. The nominee struggled to properly explain police ranks and local finance concepts, prompting criticism that he lacks the qualifications to serve as minister.",
+        "perspective": "염치 없는 궤변꾼",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "편집진이 특정 정치 진영을 옹호하지 않고 후보자의 구체적인 결격 사유(거짓말, 무지, 책임회피)를 사실적으로 비판하며 보편적 행정 윤리 기준을 적용하고 있음."
+        }
+      },
+      {
+        "title": "가짜 번역자에 '딸깍 번역' ...무방비 AI 출판 안 된다",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 국내 한 출판사가 AI로 책을 번역하고 가짜 번역자 이름으로 출판했으며 저자에게도 알리지 않았습니다. ② 출판계 전반에 AI 활용이 늘었으나 사람의 검토와 책임이 빠지면 번역 품질과 신뢰가 떨어질 수 있다고 지적했습니다. ③ 독자가 AI 사용 정도를 알 수 있는 표시 기준과 이를 강제할 제도를 마련해야 한다고 주장했습니다.",
+        "summary": [
+          "출판사가 AI 번역을 가짜 번역자 이름으로 출판하고 저자에게 미통보.",
+          "AI 검토 없이 사용하면 번역 품질과 신뢰도가 급락한다.",
+          "AI 사용 표시 의무화와 제도적 규제가 필요하다."
+        ],
+        "pullQuote": "출판계 전반에 AI 활용이 늘었으나 사람의 검토와 책임이 빠지면 번역 품질과 신뢰가 떨어질 수 있다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121018130005101",
+        "gated": false,
+        "tags": [
+          "#AI번역",
+          "#출판윤리",
+          "#가짜번역자",
+          "#투명성규제"
+        ],
+        "stance": "AI 활용은 허용하되 투명성 공시와 인적 검수를 의무화해야 한다.",
+        "topic": null,
+        "titleTr": "Fake Translators Using 'Click Translation'...Unregulated AI Publishing Won't Cut It",
+        "summaryTr": [
+          "A publisher released AI-translated work under a fake translator's name without notifying the author.",
+          "Using AI without review causes translation quality and credibility to plummet.",
+          "Mandatory disclosure of AI use and institutional regulation are necessary."
+        ],
+        "bodyTr": "A domestic publishing house translated a book using AI and published it under a fictitious translator's name without notifying the author. The publishing industry's use of AI has increased overall, but it has been pointed out that when human review and accountability are absent, translation quality and credibility can decline. It has been argued that standards for labeling that allow readers to know the extent of AI usage should be established, along with systems to enforce them.",
+        "perspective": "AI에 경고음 울리는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "기업(출판사)의 투명성 부족과 노동자(번역자) 권리 침해를 비판하며 규제와 의무화를 주장하는 소비자/노동자 보호 프레임을 보임"
+        }
+      },
+      {
+        "title": "삼권분립 무너졌다...헌정 첫 대법원장 탄핵소추·직무정지",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 범여권 5당이 국회에서 조희대 대법원장 탄핵소추안을 가결해 헌정 사상 처음으로 직무정지가 이뤄졌습니다. ② 탄핵 사유가 중대한 헌법 위반인지 논란이 크고 이재명 대통령 선거법 사건을 포함해 정치 보복 의심도 제기됐습니다. ③ 대법원장 공백으로 주요 사건 심리가 지연될 수 있으며 헌재 판단이 사법부 독립과 삼권분립의 분수령이 됐습니다.",
+        "summary": [
+          "범여권 5당이 조희대 대법원장 탄핵소추안 가결, 헌정 첫 직무정지.",
+          "탄핵 사유 헌법 위반 논란, 정치 보복 의심 제기됐다.",
+          "대법원장 공백으로 주요 사건 지연, 삼권분립 위기 초래."
+        ],
+        "pullQuote": "헌재 판단이 사법부 독립과 삼권분립의 분수령이 됐습니다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121016090000072",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#삼권분립",
+          "#대법원장",
+          "#헌정사상"
+        ],
+        "stance": "정치적 보복 의심과 헌법 위반 논란 속 삼권분립의 근간이 흔들렸다는 우려.",
+        "topic": null,
+        "titleTr": "Constitutional Crisis: First Chief Justice in History Impeached and Suspended from Duty",
+        "summaryTr": [
+          "Five opposition parties pass impeachment motion against Chief Justice Cho Hee-dae, marking first suspension of duty in constitutional history.",
+          "Impeachment grounds spark controversy over constitutional violations, with suspicions of political retaliation raised.",
+          "Vacancy at chief justice post delays major cases, triggering crisis in separation of powers."
+        ],
+        "bodyTr": "The five opposition parties passed an impeachment motion against Chief Justice Jo Hee-dae in the National Assembly, resulting in a suspension of duties for the first time in constitutional history. There is significant controversy over whether the grounds for impeachment constitute a serious constitutional violation, and suspicions of political retaliation have been raised, including in connection with President Lee Jae-myung's election law case. The vacancy at the helm of the Supreme Court could delay proceedings in major cases, and the Constitutional Court's ruling has become a watershed moment for judicial independence and the separation of powers.",
+        "perspective": "헌정 위기 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대법원장 탄핵을 '삼권분립 붕괴', '정치 보복 의심'으로 프레임하며 사법부 독립과 법치를 강조하고 여권의 권력남용을 비판하는 보수적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "민주당의 조희대 대법원장 탄핵안 가결에 대해 대통령이 헌법 수호 의무를 다하지 않고 방조했다는 비판이 제기됨. 사법부 독립과 삼권 분립을 침해하는 위헌적 행위에 대해 대통령의 적극적인 대응이 부족했다는 지적과 함께 헌법 수호 의무 위반 여부가 논란이 되고 있음.",
+      "pullQuote": "사법부 독립과 삼권 분립을 침해하는 위헌적 행위에 대해 대통령의 적극적인 대응이 부족했다",
+      "date": "2026-12-10",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/11/ELGTGIBPXBEMHP72CG33JIPFMU/",
+      "gated": false,
+      "summary": [
+        "민주당의 조희대 대법원장 탄핵안 가결에 대통령이 방조했다는 비판 제기",
+        "사법부 독립과 삼권분립 침해 위헌행위에 대통령 대응 부족",
+        "대통령의 헌법수호 의무 위반 여부가 핵심 논란으로 대두"
+      ],
+      "tags": [
+        "#탄핵",
+        "#헌법수호",
+        "#사법부독립",
+        "#삼권분립"
+      ],
+      "stance": "대통령이 헌법 수호의 책무를 다하지 못하고 대법원장 탄핵을 방조한 것으로 비판",
+      "topic": null,
+      "titleTr": "[Opinion] Did President Shirk Constitutional Duty by Enabling Chief Justice Impeachment?",
+      "summaryTr": [
+        "Critics contend the president enabled the Democratic Party's passage of an impeachment bill against Chief Justice Jo Hee-dae",
+        "Insufficient presidential response to alleged unconstitutional acts violating judicial independence and separation of powers",
+        "Whether the president breached constitutional duties to uphold the Constitution emerges as the core point of contention"
+      ],
+      "bodyTr": "The Democratic Party's passage of an impeachment bill against Chief Justice Cho Hee-dae has drawn criticism that the president failed to fulfill his constitutional duty to uphold the constitution and instead condoned the action. Concerns have been raised that the president's response was insufficient in addressing what critics characterize as an unconstitutional act that infringes upon judicial independence and the separation of powers. The question of whether the president violated his constitutional duty to protect the constitution has become a subject of debate.",
+      "perspective": "헌법 수호 촉구",
+      "leanScore": {
+        "score": 1,
+        "label": "Strongly progressive",
+        "rationale": "대통령의 사법부 견제 부족을 헌법 위반으로 프레이밍하며 행정부의 강한 개입을 암묵적으로 옹호하고, 민주당의 탄핵 추진을 정당성 있는 것으로 전제하여 진행"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "민주당의 조희대 대법원장 탄핵안 가결에 대해 대통령이 헌법 수호 의무를 다하지 않고 방조했다는 비판이 제기됨. 사법부 독립과 삼권 분립을 침해하는 위헌적 행위에 대해 대통령의 적극적인 대응이 부족했다는 지적과 함께 헌법 수호 의무 위반 여부가 논란이 되고 있음.",
+        "pullQuote": "사법부 독립과 삼권 분립을 침해하는 위헌적 행위에 대해 대통령의 적극적인 대응이 부족했다",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/11/ELGTGIBPXBEMHP72CG33JIPFMU/",
+        "gated": false,
+        "summary": [
+          "민주당의 조희대 대법원장 탄핵안 가결에 대통령이 방조했다는 비판 제기",
+          "사법부 독립과 삼권분립 침해 위헌행위에 대통령 대응 부족",
+          "대통령의 헌법수호 의무 위반 여부가 핵심 논란으로 대두"
+        ],
+        "tags": [
+          "#탄핵",
+          "#헌법수호",
+          "#사법부독립",
+          "#삼권분립"
+        ],
+        "stance": "대통령이 헌법 수호의 책무를 다하지 못하고 대법원장 탄핵을 방조한 것으로 비판",
+        "topic": null,
+        "titleTr": "[Opinion] Did President Shirk Constitutional Duty by Enabling Chief Justice Impeachment?",
+        "summaryTr": [
+          "Critics contend the president enabled the Democratic Party's passage of an impeachment bill against Chief Justice Jo Hee-dae",
+          "Insufficient presidential response to alleged unconstitutional acts violating judicial independence and separation of powers",
+          "Whether the president breached constitutional duties to uphold the Constitution emerges as the core point of contention"
+        ],
+        "bodyTr": "The Democratic Party's passage of an impeachment bill against Chief Justice Cho Hee-dae has drawn criticism that the president failed to fulfill his constitutional duty to uphold the constitution and instead condoned the action. Concerns have been raised that the president's response was insufficient in addressing what critics characterize as an unconstitutional act that infringes upon judicial independence and the separation of powers. The question of whether the president violated his constitutional duty to protect the constitution has become a subject of debate.",
+        "perspective": "헌법 수호 촉구",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "대통령의 사법부 견제 부족을 헌법 위반으로 프레이밍하며 행정부의 강한 개입을 암묵적으로 옹호하고, 민주당의 탄핵 추진을 정당성 있는 것으로 전제하여 진행"
+        }
+      },
+      {
+        "title": "[사설] 이런 청문회 지켜보는 것 자체가 고통이다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "한준호 행정안전부 장관 후보자의 인사청문회에서 불거진 학력 및 경력 허위 기재 의혹과 공직 수행을 위한 전문 지식 부족 문제를 다룬 사설이다. 후보자의 책임 회피적인 태도와 거짓 해명이 청문회 현장에서 지적받았음을 비판적으로 서술하고 있다.",
+        "pullQuote": "불거진 학력 및 경력 허위 기재 의혹과 공직 수행을 위한 전문 지식 부족 문제",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/11/N3CG47SXI5GLFBJNC37Q6F3D5E/",
+        "gated": false,
+        "summary": [
+          "한준호 장관 후보자, 학력·경력 허위 기재 의혹 받아",
+          "공직 수행 전문 지식 부족 문제 지적됨",
+          "책임 회피 및 거짓 해명으로 청문회 신뢰성 훼손"
+        ],
+        "tags": [
+          "#인사청문회",
+          "#한준호",
+          "#허위기재",
+          "#공직적격성"
+        ],
+        "stance": "청문회에서 드러난 후보자의 책임 회피와 거짓 해명은 공직 임용의 정당성을 심각하게 훼손한다",
+        "topic": null,
+        "titleTr": "[Editorial] Watching a Hearing Like This Is Pure Agony",
+        "summaryTr": [
+          "Minister nominee Han Jun-ho faces allegations of falsifying educational and career credentials",
+          "Lack of specialized knowledge for public service performance highlighted",
+          "Credibility of confirmation hearing undermined by responsibility avoidance and false explanations"
+        ],
+        "bodyTr": "The confirmation hearing for Han Jun-ho, the nominee for minister of the Ministry of Interior and Safety, raised serious questions about alleged misrepresentations in his academic and professional credentials, as well as insufficient expertise for public service. The editorial critically describes how the nominee's evasive attitude and false explanations were called out during the hearing.",
+        "perspective": "답답함을 못 참음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "공직자의 도덕적 해이와 책임 회피를 강력히 비판하고 국가 행정 기관의 신뢰성 훼손을 지적하는 등 권력 감시와 법치주의를 강조하는 진보적 프레임"
+        }
+      },
+      {
+        "title": "[사설] 中 자동차 수출 1000만 대 돌파, 韓 제조업 생존을 묻는 경고",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "중국이 세계 최초로 자동차 수출 1000만 대 시대를 열며 글로벌 시장을 장악하고 있습니다. 한국은 낮은 관세로 중국산 전기차의 공략 대상이 되었으며, 국내 완성차 업계의 부품 및 기술 의존도가 높아지며 제조 생태계 위기가 가속화되고 있습니다. 정부와 기업의 체질 개선이 절실한 시점입니다.",
+        "pullQuote": "중국이 세계 최초로 자동차 수출 1000만 대 시대를 열며 글로벌 시장을 장악하고 있습니다.",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/11/G6OTSVXL2RDMLI5MHDJ7WBZEXY/",
+        "gated": false,
+        "summary": [
+          "중국이 자동차 수출 1000만 대 돌파, 글로벌 시장 장악.",
+          "한국은 낮은 관세로 중국산 전기차 공략 대상 전락.",
+          "국내 제조업 부품·기술 의존도 심화, 생태계 위기 심각."
+        ],
+        "tags": [
+          "#중국자동차산업",
+          "#전기차경쟁",
+          "#한국제조업위기",
+          "#산업정책"
+        ],
+        "stance": "정부와 기업의 적극적 체질 개선으로 제조업 경쟁력 회복이 필수",
+        "topic": null,
+        "titleTr": "China's Auto Exports Surpass 10 Million Units, A Warning for Korea's Manufacturing Survival",
+        "summaryTr": [
+          "China surpasses 10 million vehicle exports, tightening its grip on global markets.",
+          "South Korea becomes a target for Chinese electric vehicles due to low tariffs.",
+          "Domestic manufacturing's reliance on imported parts and technology deepens, posing serious threats to the industrial ecosystem."
+        ],
+        "bodyTr": "China has become the first country in the world to enter the era of exporting 10 million vehicles, dominating the global market. South Korea has become a target for Chinese electric vehicles due to its low tariffs, while the domestic automotive industry's dependence on imported components and technology continues to intensify, accelerating a crisis in the manufacturing ecosystem. This is a critical moment when government and business alike must fundamentally reform their practices.",
+        "perspective": "긴급 경보음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "중국 경쟁 위협에 대응하기 위해 정부·기업의 '체질 개선'과 제조업 경쟁력 회복을 강조하며 시장경제 활성화와 산업 경쟁력 강화를 옹호하는 보수적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+      "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+        "헌법적 근거 부족하며 정치적 의도의 권한 남용이라는 비판이다.",
+        "사법부 독립과 삼권분립 훼손으로 국민 피해 우려된다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#삼권분립",
+        "#민주주의"
+      ],
+      "stance": "민주당의 탄핵은 헌법적 정당성이 부족하며 삼권분립을 훼손하는 반민주적 횡포다.",
+      "topic": null,
+      "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+      "summaryTr": [
+        "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae in the plenary session.",
+        "Critics argue it lacks constitutional grounds and represents an abuse of power with political intent.",
+        "There are concerns that judicial independence and the separation of powers will be undermined, potentially harming the public."
+      ],
+      "bodyTr": "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by majority vote. While an impeachment bill against the chief justice was previously initiated in 1985 by the New Korea Democratic Party and rejected in a plenary vote, this is the first time such a bill has been passed in constitutional history. Under constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues that this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the Constitution. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual but the values of democracy and constitutional order. History will record December 10, 2026 as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted by our Constitution to the legislative branch. There is no particular reason to exclude the chief justice from impeachment proceedings since he is also a public official. However, according to legal principles established by the Constitutional Court, specific violations of the Constitution and laws must be proven. Moreover, the degree of such violations must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards.\n\nThe Democratic Party pointed to the unusually early remand of President Lee Jae-myung's election law violation case before the presidential election. Fundamentally, the conduct of trials is within the discretion of the court, but the law specifies that election law cases must be adjudicated promptly. At that time, the president's trial had been delayed for more than two years in violation of such provisions, so conducting the appeals hearing expeditiously cannot be deemed illegal. The argument that the chief justice failed to declare the emergency martial law unconstitutional is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can his failure to do so constitute a constitutional violation. The issues of delayed recommendation of justices and refusal to recommend again involve conflicting constitutional interpretations, and one cannot unilaterally declare unconstitutionality based on an opposing interpretation. The remaining reasons, such as refusal to attend National Assembly hearings and execution of operational expenses, are matters hardly worth discussing at all. For these reasons, considerable skepticism existed even within the Democratic Party about the likelihood of the impeachment bill being upheld.\n\nUltimately, the Democratic Party's forced passage of the impeachment bill at breakneck speed can only be seen as politically motivated. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election to remand President Lee's case. Impeaching the head of the judiciary because one is displeased with a ruling or because the chief justice did not comply with the president's will regarding appointment authority constitutes an abuse of power. Furthermore, it undermines the foundation of separation of powers established by the Constitution. If impeaching the head of the judiciary occurs without consequence, can judicial independence truly be protected? This is precisely why overseas figures and organizations, including the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers, express concern that this threatens judicial independence and rule of law.\n\nThe suspension of Chief Justice Cho's duties is likely to result in a vacuum in judicial administration and case adjudication. For full court deliberations, a minimum of ten justices must participate, but currently one seat is vacant, and the justice serving as head of the Court Administration Bureau does not participate in judicial proceedings. If the suspension of Chief Justice Cho's duties coincides with any grounds for disqualification or recusal of specific justices related to certain cases, the quorum requirement could fail, and the final judgment on major national cases could come to a halt.\n\nAs a vacancy in the chief justice position persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their livelihoods fairly and expeditiously. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays deliberations, the very opportunity for a constitutional judgment on the anti-democratic abuse of power by the parliamentary majority will disappear. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible, guided solely by the Constitution, laws, and reason, without wavering under political pressure, and reach a conclusion.",
+      "perspective": "삼권분립 경고음",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 훼손'으로 규정하며 사법부 독립과 법치주의 수호를 강하게 옹호하고, 이재명 대통령 사건의 판결 불만에 따른 정치적 보복으로 단정하는 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+          "헌법적 근거 부족하며 정치적 의도의 권한 남용이라는 비판이다.",
+          "사법부 독립과 삼권분립 훼손으로 국민 피해 우려된다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#삼권분립",
+          "#민주주의"
+        ],
+        "stance": "민주당의 탄핵은 헌법적 정당성이 부족하며 삼권분립을 훼손하는 반민주적 횡포다.",
+        "topic": null,
+        "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae in the plenary session.",
+          "Critics argue it lacks constitutional grounds and represents an abuse of power with political intent.",
+          "There are concerns that judicial independence and the separation of powers will be undermined, potentially harming the public."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by majority vote. While an impeachment bill against the chief justice was previously initiated in 1985 by the New Korea Democratic Party and rejected in a plenary vote, this is the first time such a bill has been passed in constitutional history. Under constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues that this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the Constitution. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual but the values of democracy and constitutional order. History will record December 10, 2026 as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted by our Constitution to the legislative branch. There is no particular reason to exclude the chief justice from impeachment proceedings since he is also a public official. However, according to legal principles established by the Constitutional Court, specific violations of the Constitution and laws must be proven. Moreover, the degree of such violations must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards.\n\nThe Democratic Party pointed to the unusually early remand of President Lee Jae-myung's election law violation case before the presidential election. Fundamentally, the conduct of trials is within the discretion of the court, but the law specifies that election law cases must be adjudicated promptly. At that time, the president's trial had been delayed for more than two years in violation of such provisions, so conducting the appeals hearing expeditiously cannot be deemed illegal. The argument that the chief justice failed to declare the emergency martial law unconstitutional is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can his failure to do so constitute a constitutional violation. The issues of delayed recommendation of justices and refusal to recommend again involve conflicting constitutional interpretations, and one cannot unilaterally declare unconstitutionality based on an opposing interpretation. The remaining reasons, such as refusal to attend National Assembly hearings and execution of operational expenses, are matters hardly worth discussing at all. For these reasons, considerable skepticism existed even within the Democratic Party about the likelihood of the impeachment bill being upheld.\n\nUltimately, the Democratic Party's forced passage of the impeachment bill at breakneck speed can only be seen as politically motivated. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election to remand President Lee's case. Impeaching the head of the judiciary because one is displeased with a ruling or because the chief justice did not comply with the president's will regarding appointment authority constitutes an abuse of power. Furthermore, it undermines the foundation of separation of powers established by the Constitution. If impeaching the head of the judiciary occurs without consequence, can judicial independence truly be protected? This is precisely why overseas figures and organizations, including the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers, express concern that this threatens judicial independence and rule of law.\n\nThe suspension of Chief Justice Cho's duties is likely to result in a vacuum in judicial administration and case adjudication. For full court deliberations, a minimum of ten justices must participate, but currently one seat is vacant, and the justice serving as head of the Court Administration Bureau does not participate in judicial proceedings. If the suspension of Chief Justice Cho's duties coincides with any grounds for disqualification or recusal of specific justices related to certain cases, the quorum requirement could fail, and the final judgment on major national cases could come to a halt.\n\nAs a vacancy in the chief justice position persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their livelihoods fairly and expeditiously. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays deliberations, the very opportunity for a constitutional judgment on the anti-democratic abuse of power by the parliamentary majority will disappear. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible, guided solely by the Constitution, laws, and reason, without wavering under political pressure, and reach a conclusion.",
+        "perspective": "삼권분립 경고음",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 훼손'으로 규정하며 사법부 독립과 법치주의 수호를 강하게 옹호하고, 이재명 대통령 사건의 판결 불만에 따른 정치적 보복으로 단정하는 보수적 입장"
+        }
+      },
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용이자 삼권분립의 기초를 허무는 일이다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599",
+        "gated": false,
+        "summary": [
+          "더불어민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+          "헌법재판소 판례 기준상 구체적 위반 입증이 부족하다는 평가다.",
+          "사법부 독립과 삼권분립 훼손이 우려되는 상황이다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#정치공방",
+          "#헌법질서"
+        ],
+        "stance": "정치적 의도로 인한 탄핵은 민주주의와 법치주의를 위협하며 헌법재판소는 신속한 심리로 헌법적 판단을 해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] December 10, 2026: Democracy Itself Was Impeached",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae in the plenary session.",
+          "Legal experts assess that there is insufficient evidence of concrete constitutional violations under Constitutional Court precedent.",
+          "There are concerns that judicial independence and the separation of powers could be undermined."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae through a majority vote at the National Assembly plenary session yesterday. While an impeachment motion against a chief justice was previously initiated in 1985 under the leadership of the New Democratic Republican Party but failed in a floor vote, this is the first time such a motion has been passed in constitutional history. Under constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues that this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the constitution. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual, but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted by our constitution to the legislative branch. Since a chief justice is also a public official, there is no special reason to exclude them from impeachment proceedings. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven, and the degree of violation must be serious enough to warrant removal from office. The reasons cited by the Democratic Party for impeaching Chief Justice Cho, however, do not meet these standards.\n\nThe Democratic Party pointed to the chief justice's unusual early remand of President Lee Jae-myung's election law violation case before the presidential election. While the conduct of trials is fundamentally within the discretion of the court, the law specifically requires swift trials only in election law violations. Since President Lee's trial had been delayed for over two years in violation of that provision, conducting the appellate review promptly cannot be deemed unlawful. The claim that he failed to declare the emergency martial law unconstitutional is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can failing to do so constitute a constitutional violation. The issue of delays in recommending justices and refusal to recommend again involves conflicting constitutional interpretations, and one cannot unilaterally declare unconstitutionality based on the opposing interpretation. The remaining reasons—refusal to appear as a witness before the National Assembly and execution of operational expenses—hardly merit discussion.\n\nGiven such weak grounds, even some within the Democratic Party expressed skepticism about the likelihood of impeachment being upheld. Ultimately, the Democratic Party's expedited passage of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election to remand the Lee case. Impeaching the head of the judiciary because a verdict is displeasing or because the judiciary did not follow the president's will regarding personnel appointments actually constitutes abuse of power and undermines the foundation of separation of powers enshrined in the constitution. If impeaching the head of the judiciary becomes an ordinary occurrence, how can judicial independence possibly be preserved? This is precisely why international organizations and figures such as the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that this threatens judicial independence and the rule of law.\n\nThe suspension of Chief Justice Cho's duties carries significant risk of creating a vacuum in judicial administration and trial proceedings. A minimum of ten justices must participate in a full bench deliberation of the Supreme Court, but currently one seat is vacant and the justice serving as head of the Court Administration Bureau does not participate in trials. If the suspension of Chief Justice Cho's duties coincides with any circumstances requiring the recusal or challenge of specific justices related to particular cases, the lack of quorum could halt final judicial determination of major national cases.\n\nAs a prolonged vacancy in the chief justice position drags on, the burden will fall squarely on the people. What the people need is not political confrontation but for the judiciary to fairly and swiftly resolve disputes related to their lives. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, an opportunity for constitutional judgment on the undemocratic overreach of the parliamentary majority could be forfeited entirely. Therefore, the Constitutional Court must conduct hearings as swiftly as possible in accordance with the constitution, law, and common sense, free from political pressure, and render a decision.",
+        "perspective": "민주주의 자해 경고",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '권한 남용', '삼권분립 훼손', '민주주의 탄핵'으로 프레임하며 사법부 독립과 법치주의 수호 입장에서 강하게 비판하고, 대법원장 개인의 판결 거부와 인사권 행사 거부를 정당화하는 보수적 입장을 일관되게 주장함."
+        }
+      },
+      {
+        "title": "[사설] 정직성도, 자질도 못 보여준 한준호 후보자, 감싸기만 한 여당",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 한준호 행정안전부 장관 후보자의 어제 인사청문회에서는 후보자의 이력 등에 관한 거짓·과장 의혹에 대한 공방이 도돌이표처럼 반복됐다. 포괄적인 사과로 청문회를 시작하긴 했지만, 잡다한 여러 의혹에 대해 한 후보자가 정직하지 못한 답변 태도를 보이자 야당 청문위원들의 목소리가 높아졌다. ‘태권도 3단’ ‘중학교 투포환 1위’ 등의 이력이 사실상 거짓으로 드러났는데도 “과장이 있었다” “송구하다” 등의 간접 시인만 하자 범여권인 조국혁신당 정춘생 의원이 “거짓과 과장은 다르다. 거짓을 묻는 자리에서 왜 말을 빙빙 돌리느냐”며 사퇴를 촉구했다. 공직 후보자로서의 정직성과 자질을 확인하고 싶었던 많은 국민이 비슷한 갑갑함을 느꼈을 것이다. 앞서 여당의 한 의원이 라디오에서 “콩으로 메주를 쑨다고 해도 안 믿는 형국”이라고 우려했는데, 한 후보자는 청문회에서 상황을 반전시킬 해명을 내놓지 못했다. 한 후보자는 학력을 연세대 원주캠퍼스가 아닌 서울캠퍼스로 기재한 것과 관련해 “학력에 대한 콤플렉스가 있었다”고 답변했다. 학력이 다소 부족하더라도 정직하고 성실하게 살아가는 국민을 바보로 느끼게 하는 발언이 아닐 수 없다. 공무원이나 회사원들에겐 해고 사유가 되는 잘못을 저지르고도 뉘우치기에 앞서 학벌 중시 사회를 탓하는 태도를 보이는 후보자에게 국민의 생명과 안전을 책임지는 공직을 맡겨도 되는 것인가. MBC 근무 시절 육아휴직을 받아놓고 싱가포르 유학을 간 일, 민주당 최고위원 시절 김병기 당시 원내대표의 의혹 관련 뉴스타파 보도를 무마하려 한 의혹 등도 국민의 눈높이를 한참 벗어났다. 경찰청이 소속된 행안부의 장관 후보자가 순경 바로 위 계급을 경위라고 답하는 장면엔 말문이 막힌다. 도덕성과 전문성 모두 낙제점인 셈이다. 한준호 행정안전부 장관 후보자가 10일 국회 행정안전위원회에서 열린 인사청문회에서 입을 굳게 다물고 있다. 임현동 기자 한 후보자의 모두발언과 여당 청문위원들의 행태도 국민의 분노를 자아낼 만했다. 한 후보자가 “공직 수행 능력과 직접 관련이 없는 어린 시절이나 과거의 개인적인 이력까지 다뤄지는 점은 조심스럽다”고 하자 여당 위원들은 맞장구를 치듯이 비호로 일관했다. 과연 한 나라의 장관 후보자에 대해 도덕성과 정직성의 거울이 되는 과거 경력을 빼놓고 검증할 수 있는가. 그런데도 더불어민주당 의원들은 “청년과 미래 세대에게 희망의 증거” “도전과 극복의 치열한 삶”이라는 낯뜨거운 표현까지 써가며 ‘의혹 물타기’를 했다. 대통령이 고른 ‘명픽’ 후보자와 여당이 한마음 한뜻으로 국민을 무시하는 게 아니고 무엇인가. 한 후보자는 거짓과 위선으로 콤플렉스를 극복하고 꿈꾸던 자리에 올랐을지 모르지만, 청문회를 지켜본 정직한 청년들이 사회에 대한 신뢰와 목표를 잃을까 두렵다.",
+        "pullQuote": "거짓과 과장은 다르다. 거짓을 묻는 자리에서 왜 말을 빙빙 돌리느냐 - 조국혁신당 정춘생 의원",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486598",
+        "gated": false,
+        "summary": [
+          "한준호 후보자, 거짓 의혹에 '과장'으로만 답변해 정직성 논란",
+          "태권도·투포환 이력 조작, 학력 위조 등 도덕성·전문성 모두 낙제",
+          "여당, '의혹 물타기'로 비호…국민 신뢰와 청년들의 희망 훼손"
+        ],
+        "tags": [
+          "#인사청문회",
+          "#정직성논란",
+          "#공직자자질",
+          "#여당비호"
+        ],
+        "stance": "도덕성 없는 후보자를 감싸는 여당의 행태는 국민을 기만하는 행위",
+        "topic": null,
+        "titleTr": "Opinion: Ruling Party Shields Han Jun-ho Candidate Despite Failures to Demonstrate Integrity and Competence",
+        "summaryTr": [
+          "Candidate Han Jun-ho Faces Integrity Controversy for Responding to False Allegations Only with 'Exaggeration'",
+          "Fabricated Taekwondo and Shot Put Record, Forged Academic Credentials Fail Both Morality and Expertise Tests",
+          "Ruling Party Shields Candidate with 'Muddying the Waters'… Undermining Public Trust and Youth's Hope"
+        ],
+        "bodyTr": "Yesterday's confirmation hearing for Han Jun-ho, the nominee for interior minister, saw repetitive back-and-forth arguments over allegations of falsehoods and exaggerations in the nominee's career history. While Han began the hearing with a sweeping apology, opposition committee members grew increasingly vocal as he gave evasive responses to various allegations. When his credentials—such as \"third-degree taekwondo black belt\" and \"first place in middle school shot put\"—were revealed to be essentially false, yet he only indirectly acknowledged them by saying there had been \"exaggeration\" and expressing regret, Rep. Jung Chun-sung of the ruling Democratic Innovation Party urged him to resign, saying \"falsehood and exaggeration are different. Why are you speaking in circles when asked about lies?\" Many citizens who wanted to verify the honesty and qualifications of a public sector nominee likely felt similar frustration. Earlier, a ruling party lawmaker expressed concern on the radio that the situation had reached a point where \"people wouldn't believe it even if you said soybeans make soy sauce,\" but Han failed to provide a convincing explanation at the hearing that could turn things around. Regarding listing his education as Yonsei University's Seoul campus rather than the Wonju campus, Han responded that \"he had a complex about his academic background.\" Such a statement cannot help but make ordinary citizens who live honestly and diligently despite modest educational backgrounds feel foolish. Can we entrust a public position responsible for citizens' lives and safety to a nominee who commits mistakes serious enough to warrant dismissal for ordinary civil servants and company employees, yet blames an education-obsessed society rather than showing remorse? His taking a parental leave while employed at MBC and then studying abroad in Singapore, and allegations that he attempted to suppress news coverage by News Tapa regarding suspicions about Kim Byung-gi, then Democratic Party floor leader, during his time as party vice chairman, fall far short of public expectations. The scene in which the nominee for interior minister—a position overseeing the police—answers that the rank above patrol officer is \"gyeongwi\" leaves one speechless. In both moral character and expertise, he has failed. Han's opening remarks and the ruling party committee members' behavior also sparked public outrage. When Han said he was \"cautious about past personal histories from childhood and past individual careers unrelated to the ability to perform public duties being addressed,\" ruling party members readily backed him up with protective rhetoric. Can a minister nominee's past career—which serves as a mirror for morality and honesty—truly be verified while ignoring it? Yet Democratic Party lawmakers engaged in \"muddying the waters\" by using embarrassing phrases like \"proof of hope for youth and future generations\" and \"a fierce life of challenge and overcoming.\" Is it not the case that the president's handpicked nominee and the ruling party are collectively disrespecting the people? Though Han may have overcome his complex through falsehood and hypocrisy and reached his desired position, one fears that honest young people who witnessed this hearing will lose their trust in society and their goals.",
+        "perspective": "여당 감싸기에 염증",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "야당 청문위원을 옹호하고 여당의 '비호'를 강력히 비판하며 권력자의 도덕성과 투명성 부족을 집중 질타하는 프레이밍이 진보적 가치관을 반영함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "It takes a village",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Justice should be paired with rehabilitation as Korea weighs prosecution at 13 Statutes rely on fixed boundaries, but adolescence rarely follows them. South Korea now seeks to redraw one line, by lowering the age of criminal responsibility from 14 to 13. The proposal answers a genuine public grievance. Yet legislative change will accomplish little without institutions capable of rehabilitation. At a Cabinet meeting chaired by President Lee Jae Myung on Tuesday, the Justice Ministry reported plans to revise the Criminal Act and the Juvenile Act. The next day, Justice Minister Lee Yong-cheol formally announced the proposal. Parliamentary approval would alter a threshold dating to the Criminal Act of 1953 and the Juvenile Act of 1958. Pressure for change has long been mounting. Police apprehensions of children aged 10 to 13 rose 80.7 percent, from 11,677 in 2021 to 21,095 in 2025. Among the 6,718 children aged 10 to 13 who received protective dispositions last year, 4,407 were 13, or 65.6 percent. Serious offenses by young teenagers and accounts of offenders taunting victims by invoking their age have fed public anger. An August ministry poll found 80.8 percent public support for a lower threshold. The government chose a uniform one-year reduction rather than crime-specific age limits, which could invite disputes over unequal treatment. It says most 13-year-olds would remain in protective procedures, with prosecution confined to exceptional cases involving grave or repeated offenses. That distinction must hold in practice. A lower age should not turn an adolescent mistake into a lasting criminal record by default. Yet evidence of deterrence is uncertain. After two months of deliberation, a government-led dialogue body recommended keeping the age at 14. The UN Committee on the Rights of the Child urged countries in 2019 to set the minimum at 14 or higher, citing evidence that reasoning and impulse control continue to develop at 12 and 13. National rules vary: The age is 10 in England and Wales, 12 in Canada and the Netherlands, and 14 in Japan and several European countries. Denmark lowered its threshold from 15 to 14 in 2010, then restored it in 2012. A Danish study found no general deterrent effect and a 10 percent rise in reoffending among 14-year-olds processed by the justice system. Victims deserve accountability, and the prospect of prosecution may deter repeat offenses. Yet giving 13-year-olds criminal records could disrupt schooling and hinder social reintegration. Prosecution should be reserved for grave or repeated offenses, with other young offenders directed toward guidance and rehabilitation. The juvenile justice system is already under strain. Korea’s 10 juvenile reformatories operate at 112 percent of capacity. Each juvenile probation officer oversees about 55 youths, and juveniles on probation reoffend at roughly three times the adult rate. Adding criminal liability without more specialist care and reintegration support would put extra pressure on institutions that are already struggling to rehabilitate. The ministry’s parallel push for life imprisonment without parole, intended to fill the gap between the death penalty and life terms eligible for parole after 20 years, reflects the same appetite for tougher penalties. But the proposal raises separate human-rights and constitutional questions. Neither that measure nor a lower age threshold can replace the work of preventing crime before it reaches a courtroom. Lawmakers should define narrow, transparent prosecution standards and require child-sensitive procedures. The government must address overcrowding and probation caseloads. Families and schools, working with local governments, need a system for recognizing troubled children early and intervening together. These are costly commitments, but they are essential to the policy’s credibility. The National Assembly must now decide whether to redraw the legal boundary at 13. The harder work begins much earlier, when the people closest to a troubled child recognize warning signs and act together. Impeached, but not removed: The legal battle ahead for Korea's chief justice Experts question whether allegations meet the high bar for removal, with dispute over judicial appointments emerging as a potential vulnerability Samsung, Meta's fashion AI glasses a 'shallow shortcut': ex-Apple manager Samsung chairman's son gave up US citizenship. Now he's volunteering for UAE deployment Need to find a restroom in Korea? Here's how Need a restroom in Korea? Here's how to find one China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Wang Son-taek] Xi Jinping and constructive ambiguity [Kim Seong-kon] There is no paradise to be found [Editorial] A German lesson [Editorial] Upgrade cybersecurity [Editorial] Bench under siege Real history behind ‘100 Days of Deception’ Assembly votes to impeach chief justice for first time in history His book was translated by AI. His Korean publisher invented a translator After Unis, Filipina K-pop idol Gehlee finds new fame back home 7 Hearts2Hearts fan clubs suspend group purchases amid Yuha dating rumors",
+      "pullQuote": "A lower age should not turn an adolescent mistake into a lasting criminal record by default.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.koreaherald.com/article/10965965",
+      "gated": false,
+      "summary": [
+        "South Korea proposes lowering criminal responsibility age from 14 to 13, citing rising youth crime and 81% public support.",
+        "Evidence from Denmark and UN experts shows lower thresholds don't deter crime and increase reoffending rates.",
+        "Editorial warns prosecution without robust rehabilitation infrastructure risks permanent harm to young offenders."
+      ],
+      "tags": [
+        "#juvenile-justice",
+        "#south-korea",
+        "#criminal-law",
+        "#rehabilitation"
+      ],
+      "stance": "Support narrowly-defined prosecution only for grave crimes, but prioritize prevention and rehabilitation over lowering age thresholds.",
+      "topic": null,
+      "titleTr": "마을이 필요하다",
+      "summaryTr": [
+        "한국이 청소년 범죄 증가와 81% 국민 지지를 근거로 형사책임 나이를 14세에서 13세로 낮추는 방안을 제안했다.",
+        "덴마크의 증거와 UN 전문가 의견에 따르면 낮은 기준이 범죄를 억제하지 못하며 재범률을 높인다.",
+        "사설은 견고한 갱생 기반시설 없이 소년을 기소하는 것이 어린 범죄자에게 영구적인 해를 끼칠 위험이 있다고 경고했다."
+      ],
+      "bodyTr": "사법부는 한국이 13세 기소를 검토하면서 재활과 함께 이루어져야 한다\n\n법령은 고정된 경계에 의존하지만, 청소년기는 좀처럼 그 경계를 따르지 않는다. 대한민국은 현재 형사 책임 연령을 14세에서 13세로 낮추어 이 선을 다시 그으려 하고 있다. 이 제안은 실질적인 국민의 불만에 답하는 것이다. 그러나 입법 변화는 재활이 가능한 기관 없이는 거의 성과를 거두지 못할 것이다. 이재명 대통령이 의장을 맡은 화요일 국무회의에서 법무부는 형법과 소년법을 개정할 계획을 보고했다. 그 다음 날 이용철 법무부 장관이 공식적으로 이 제안을 발표했다. 국회의 승인은 1953년 형법과 1958년 소년법에서 비롯된 기준을 변경할 것이다. 변화에 대한 압력은 오랫동안 커져왔다. 10세부터 13세 아동의 경찰 적발은 2021년 1만1천677명에서 2025년 2만1천95명으로 80.7퍼센트 증가했다. 지난해 보호 처분을 받은 10세부터 13세 아동 6천718명 중 4천407명이 13세였으며, 이는 65.6퍼센트에 해당한다. 청소년의 중범죄와 가해자들이 자신의 나이를 내세우며 피해자를 조롱한다는 보도가 국민의 분노를 키웠다. 8월 부처 여론조사에서는 낮은 기준에 대해 80.8퍼센트의 국민이 찬성했다. 정부는 불평등한 대우를 초래할 수 있는 범죄별 연령 제한보다는 균일한 1년 인하를 선택했다. 정부는 대부분의 13세 아동이 보호 절차에 남아있을 것이며, 기소는 중대 또는 반복 범죄와 관련된 예외적인 경우에만 한정될 것이라고 말한다. 이 구분은 실제로 지켜져야 한다. 더 낮은 연령대는 청소년의 실수를 기본적으로 영구적인 범죄 기록으로 바뀌게 해서는 안 된다. 그러나 억제력의 증거는 불확실하다. 2개월의 심의 후 정부 주도 대화기구는 연령을 14세로 유지할 것을 권고했다. UN 아동권리위원회는 2019년 12세와 13세에 추론과 충동 조절이 계속 발달한다는 증거를 들며 각국이 최저 연령을 14세 이상으로 설정할 것을 촉구했다. 국가별 규정은 다양하다. 영국과 웨일스에서는 10세, 캐나다와 네덜란드에서는 12세, 일본과 여러 유럽 국가에서는 14세이다. 덴마크는 2010년 기준을 15세에서 14세로 낮췄다가 2012년 복원했다. 덴마크의 한 연구에서는 일반적인 억제 효과가 없었으며 사법 체계에 의해 처리된 14세 아동의 재범률이 10퍼센트 증가했다. 피해자들은 책임을 요구할 자격이 있으며, 기소의 전망이 반복 범죄를 억제할 수 있다. 그러나 13세 아동에게 범죄 기록을 주는 것은 학업을 방해하고 사회 복귀를 어렵게 할 수 있다. 기소는 중대 또는 반복 범죄로 국한되어야 하며, 다른 청소년 범죄자는 지도와 재활로 향하게 해야 한다. 소년사법 체계는 이미 긴장 상태에 있다. 한국의 10개 소년교도소는 정원의 112퍼센트로 운영되고 있다. 각 소년 보호관찰관은 약 55명의 청소년을 감시하고 있으며, 보호관찰 중인 청소년의 재범률은 성인 재범률의 약 3배이다. 전문 보호와 사회 복귀 지원을 더하지 않고 형사 책임을 추가하는 것은 이미 재활에 어려움을 겪고 있는 기관에 추가 부담을 줄 것이다. 사형제와 20년 후 가석방이 가능한 무기징역 사이의 격차를 메우기 위해 의도된 종신형 무기징역의 병행 추진은 더 엄격한 처벌에 대한 같은 욕구를 반영한다. 그러나 이 제안은 별도의 인권 및 헌법 문제를 제기한다. 그 조치나 더 낮은 연령 기준 모두 범죄가 법정에 도달하기 전에 이를 방지하는 작업을 대체할 수 없다. 의원들은 좁고 투명한 기소 기준을 정의하고 아동 친화적 절차를 요구해야 한다. 정부는 과밀화와 보호관찰 사건을 해결해야 한다. 가족과 학교는 지방정부와 함께 문제 있는 아동을 조기에 인식하고 함께 개입할 수 있는 체계가 필요하다. 이는 비용이 많이 드는 약속이지만, 이 정책의 신뢰성을 위해 필수적이다. 국회는 이제 법적 경계를 13세로 다시 그을지 여부를 결정해야 한다. 더 어려운 작업은 훨씬 더 일찍 시작되는데, 문제 있는 아동과 가장 가까운 사람들이 경고 신호를 인식하고 함께 행동할 때이다.",
+      "perspective": "Rehabilitation over retribution",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial prioritizes rehabilitation over punishment, cites UN child development evidence against lowering age threshold, criticizes system capacity/resource failures, and frames tougher penalties as inadequate without preventive social investment—all progressive framings."
+      }
+    },
+    "editorials": [
+      {
+        "title": "It takes a village",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Justice should be paired with rehabilitation as Korea weighs prosecution at 13 Statutes rely on fixed boundaries, but adolescence rarely follows them. South Korea now seeks to redraw one line, by lowering the age of criminal responsibility from 14 to 13. The proposal answers a genuine public grievance. Yet legislative change will accomplish little without institutions capable of rehabilitation. At a Cabinet meeting chaired by President Lee Jae Myung on Tuesday, the Justice Ministry reported plans to revise the Criminal Act and the Juvenile Act. The next day, Justice Minister Lee Yong-cheol formally announced the proposal. Parliamentary approval would alter a threshold dating to the Criminal Act of 1953 and the Juvenile Act of 1958. Pressure for change has long been mounting. Police apprehensions of children aged 10 to 13 rose 80.7 percent, from 11,677 in 2021 to 21,095 in 2025. Among the 6,718 children aged 10 to 13 who received protective dispositions last year, 4,407 were 13, or 65.6 percent. Serious offenses by young teenagers and accounts of offenders taunting victims by invoking their age have fed public anger. An August ministry poll found 80.8 percent public support for a lower threshold. The government chose a uniform one-year reduction rather than crime-specific age limits, which could invite disputes over unequal treatment. It says most 13-year-olds would remain in protective procedures, with prosecution confined to exceptional cases involving grave or repeated offenses. That distinction must hold in practice. A lower age should not turn an adolescent mistake into a lasting criminal record by default. Yet evidence of deterrence is uncertain. After two months of deliberation, a government-led dialogue body recommended keeping the age at 14. The UN Committee on the Rights of the Child urged countries in 2019 to set the minimum at 14 or higher, citing evidence that reasoning and impulse control continue to develop at 12 and 13. National rules vary: The age is 10 in England and Wales, 12 in Canada and the Netherlands, and 14 in Japan and several European countries. Denmark lowered its threshold from 15 to 14 in 2010, then restored it in 2012. A Danish study found no general deterrent effect and a 10 percent rise in reoffending among 14-year-olds processed by the justice system. Victims deserve accountability, and the prospect of prosecution may deter repeat offenses. Yet giving 13-year-olds criminal records could disrupt schooling and hinder social reintegration. Prosecution should be reserved for grave or repeated offenses, with other young offenders directed toward guidance and rehabilitation. The juvenile justice system is already under strain. Korea’s 10 juvenile reformatories operate at 112 percent of capacity. Each juvenile probation officer oversees about 55 youths, and juveniles on probation reoffend at roughly three times the adult rate. Adding criminal liability without more specialist care and reintegration support would put extra pressure on institutions that are already struggling to rehabilitate. The ministry’s parallel push for life imprisonment without parole, intended to fill the gap between the death penalty and life terms eligible for parole after 20 years, reflects the same appetite for tougher penalties. But the proposal raises separate human-rights and constitutional questions. Neither that measure nor a lower age threshold can replace the work of preventing crime before it reaches a courtroom. Lawmakers should define narrow, transparent prosecution standards and require child-sensitive procedures. The government must address overcrowding and probation caseloads. Families and schools, working with local governments, need a system for recognizing troubled children early and intervening together. These are costly commitments, but they are essential to the policy’s credibility. The National Assembly must now decide whether to redraw the legal boundary at 13. The harder work begins much earlier, when the people closest to a troubled child recognize warning signs and act together. Impeached, but not removed: The legal battle ahead for Korea's chief justice Experts question whether allegations meet the high bar for removal, with dispute over judicial appointments emerging as a potential vulnerability Samsung, Meta's fashion AI glasses a 'shallow shortcut': ex-Apple manager Samsung chairman's son gave up US citizenship. Now he's volunteering for UAE deployment Need to find a restroom in Korea? Here's how Need a restroom in Korea? Here's how to find one China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Wang Son-taek] Xi Jinping and constructive ambiguity [Kim Seong-kon] There is no paradise to be found [Editorial] A German lesson [Editorial] Upgrade cybersecurity [Editorial] Bench under siege Real history behind ‘100 Days of Deception’ Assembly votes to impeach chief justice for first time in history His book was translated by AI. His Korean publisher invented a translator After Unis, Filipina K-pop idol Gehlee finds new fame back home 7 Hearts2Hearts fan clubs suspend group purchases amid Yuha dating rumors",
+        "pullQuote": "A lower age should not turn an adolescent mistake into a lasting criminal record by default.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.koreaherald.com/article/10965965",
+        "gated": false,
+        "summary": [
+          "South Korea proposes lowering criminal responsibility age from 14 to 13, citing rising youth crime and 81% public support.",
+          "Evidence from Denmark and UN experts shows lower thresholds don't deter crime and increase reoffending rates.",
+          "Editorial warns prosecution without robust rehabilitation infrastructure risks permanent harm to young offenders."
+        ],
+        "tags": [
+          "#juvenile-justice",
+          "#south-korea",
+          "#criminal-law",
+          "#rehabilitation"
+        ],
+        "stance": "Support narrowly-defined prosecution only for grave crimes, but prioritize prevention and rehabilitation over lowering age thresholds.",
+        "topic": null,
+        "titleTr": "마을이 필요하다",
+        "summaryTr": [
+          "한국이 청소년 범죄 증가와 81% 국민 지지를 근거로 형사책임 나이를 14세에서 13세로 낮추는 방안을 제안했다.",
+          "덴마크의 증거와 UN 전문가 의견에 따르면 낮은 기준이 범죄를 억제하지 못하며 재범률을 높인다.",
+          "사설은 견고한 갱생 기반시설 없이 소년을 기소하는 것이 어린 범죄자에게 영구적인 해를 끼칠 위험이 있다고 경고했다."
+        ],
+        "bodyTr": "사법부는 한국이 13세 기소를 검토하면서 재활과 함께 이루어져야 한다\n\n법령은 고정된 경계에 의존하지만, 청소년기는 좀처럼 그 경계를 따르지 않는다. 대한민국은 현재 형사 책임 연령을 14세에서 13세로 낮추어 이 선을 다시 그으려 하고 있다. 이 제안은 실질적인 국민의 불만에 답하는 것이다. 그러나 입법 변화는 재활이 가능한 기관 없이는 거의 성과를 거두지 못할 것이다. 이재명 대통령이 의장을 맡은 화요일 국무회의에서 법무부는 형법과 소년법을 개정할 계획을 보고했다. 그 다음 날 이용철 법무부 장관이 공식적으로 이 제안을 발표했다. 국회의 승인은 1953년 형법과 1958년 소년법에서 비롯된 기준을 변경할 것이다. 변화에 대한 압력은 오랫동안 커져왔다. 10세부터 13세 아동의 경찰 적발은 2021년 1만1천677명에서 2025년 2만1천95명으로 80.7퍼센트 증가했다. 지난해 보호 처분을 받은 10세부터 13세 아동 6천718명 중 4천407명이 13세였으며, 이는 65.6퍼센트에 해당한다. 청소년의 중범죄와 가해자들이 자신의 나이를 내세우며 피해자를 조롱한다는 보도가 국민의 분노를 키웠다. 8월 부처 여론조사에서는 낮은 기준에 대해 80.8퍼센트의 국민이 찬성했다. 정부는 불평등한 대우를 초래할 수 있는 범죄별 연령 제한보다는 균일한 1년 인하를 선택했다. 정부는 대부분의 13세 아동이 보호 절차에 남아있을 것이며, 기소는 중대 또는 반복 범죄와 관련된 예외적인 경우에만 한정될 것이라고 말한다. 이 구분은 실제로 지켜져야 한다. 더 낮은 연령대는 청소년의 실수를 기본적으로 영구적인 범죄 기록으로 바뀌게 해서는 안 된다. 그러나 억제력의 증거는 불확실하다. 2개월의 심의 후 정부 주도 대화기구는 연령을 14세로 유지할 것을 권고했다. UN 아동권리위원회는 2019년 12세와 13세에 추론과 충동 조절이 계속 발달한다는 증거를 들며 각국이 최저 연령을 14세 이상으로 설정할 것을 촉구했다. 국가별 규정은 다양하다. 영국과 웨일스에서는 10세, 캐나다와 네덜란드에서는 12세, 일본과 여러 유럽 국가에서는 14세이다. 덴마크는 2010년 기준을 15세에서 14세로 낮췄다가 2012년 복원했다. 덴마크의 한 연구에서는 일반적인 억제 효과가 없었으며 사법 체계에 의해 처리된 14세 아동의 재범률이 10퍼센트 증가했다. 피해자들은 책임을 요구할 자격이 있으며, 기소의 전망이 반복 범죄를 억제할 수 있다. 그러나 13세 아동에게 범죄 기록을 주는 것은 학업을 방해하고 사회 복귀를 어렵게 할 수 있다. 기소는 중대 또는 반복 범죄로 국한되어야 하며, 다른 청소년 범죄자는 지도와 재활로 향하게 해야 한다. 소년사법 체계는 이미 긴장 상태에 있다. 한국의 10개 소년교도소는 정원의 112퍼센트로 운영되고 있다. 각 소년 보호관찰관은 약 55명의 청소년을 감시하고 있으며, 보호관찰 중인 청소년의 재범률은 성인 재범률의 약 3배이다. 전문 보호와 사회 복귀 지원을 더하지 않고 형사 책임을 추가하는 것은 이미 재활에 어려움을 겪고 있는 기관에 추가 부담을 줄 것이다. 사형제와 20년 후 가석방이 가능한 무기징역 사이의 격차를 메우기 위해 의도된 종신형 무기징역의 병행 추진은 더 엄격한 처벌에 대한 같은 욕구를 반영한다. 그러나 이 제안은 별도의 인권 및 헌법 문제를 제기한다. 그 조치나 더 낮은 연령 기준 모두 범죄가 법정에 도달하기 전에 이를 방지하는 작업을 대체할 수 없다. 의원들은 좁고 투명한 기소 기준을 정의하고 아동 친화적 절차를 요구해야 한다. 정부는 과밀화와 보호관찰 사건을 해결해야 한다. 가족과 학교는 지방정부와 함께 문제 있는 아동을 조기에 인식하고 함께 개입할 수 있는 체계가 필요하다. 이는 비용이 많이 드는 약속이지만, 이 정책의 신뢰성을 위해 필수적이다. 국회는 이제 법적 경계를 13세로 다시 그을지 여부를 결정해야 한다. 더 어려운 작업은 훨씬 더 일찍 시작되는데, 문제 있는 아동과 가장 가까운 사람들이 경고 신호를 인식하고 함께 행동할 때이다.",
+        "perspective": "Rehabilitation over retribution",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial prioritizes rehabilitation over punishment, cites UN child development evidence against lowering age threshold, criticizes system capacity/resource failures, and frames tougher penalties as inadequate without preventive social investment—all progressive framings."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘비핵 3원칙’ 허무는 일본, 향후 움직임 주시해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 ‘비핵 3원칙’을 완화하는 쪽으로 방향을 잡았다. 그와 동시에 방위비(국방예산)를 국내총생산(GDP)의 3%대로 올리고 핵추진 잠수함 보유를 진지하게 검토하기로 하는 등 전후 ‘평화국가’로서 유지해온 여러 원칙을",
+      "pullQuote": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 '비핵 3원칙'을 완화하는 쪽으로 방향을 잡았다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291671.html",
+      "gated": false,
+      "summary": [
+        "일본이 60년간 유지해온 '비핵 3원칙'을 완화하기로 결정했다.",
+        "방위비를 GDP 3%대로 인상하고 핵추진 잠수함 보유를 검토 중이다.",
+        "전후 평화국가의 원칙들이 흔들리고 있는 상황이다."
+      ],
+      "tags": [
+        "#일본외교",
+        "#핵무장",
+        "#방위력강화",
+        "#평화원칙"
+      ],
+      "stance": "일본의 기본 원칙 이완에 대한 우려를 표하며 향후 움직임 주시 필요",
+      "topic": null,
+      "titleTr": "Japan's Nuclear Reversal Demands Close Scrutiny",
+      "summaryTr": [
+        "Japan has decided to ease its 'Three Non-Nuclear Principles' that it has maintained for 60 years.",
+        "It is increasing defense spending to over 3 percent of GDP and is considering acquiring nuclear-powered submarines.",
+        "The principles of a postwar pacifist nation are being shaken."
+      ],
+      "bodyTr": "Japan's government has set a course toward relaxing the \"Three Non-Nuclear Principles,\" a cornerstone national policy it has upheld for over 60 years. Simultaneously, it is moving to raise defense spending to the 3 percent range of gross domestic product, seriously considering the acquisition of nuclear-powered submarines, and abandoning various other principles it has maintained as a \"peace nation\" since the end of World War II.",
+      "perspective": "일본 재무장 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "일본의 군사력 강화와 핵무장 추진을 '평화국가 원칙 훼손'으로 비판하며 대북/지역 군사화에 대한 우려 프레임 사용"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘비핵 3원칙’ 허무는 일본, 향후 움직임 주시해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 ‘비핵 3원칙’을 완화하는 쪽으로 방향을 잡았다. 그와 동시에 방위비(국방예산)를 국내총생산(GDP)의 3%대로 올리고 핵추진 잠수함 보유를 진지하게 검토하기로 하는 등 전후 ‘평화국가’로서 유지해온 여러 원칙을",
+        "pullQuote": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 '비핵 3원칙'을 완화하는 쪽으로 방향을 잡았다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291671.html",
+        "gated": false,
+        "summary": [
+          "일본이 60년간 유지해온 '비핵 3원칙'을 완화하기로 결정했다.",
+          "방위비를 GDP 3%대로 인상하고 핵추진 잠수함 보유를 검토 중이다.",
+          "전후 평화국가의 원칙들이 흔들리고 있는 상황이다."
+        ],
+        "tags": [
+          "#일본외교",
+          "#핵무장",
+          "#방위력강화",
+          "#평화원칙"
+        ],
+        "stance": "일본의 기본 원칙 이완에 대한 우려를 표하며 향후 움직임 주시 필요",
+        "topic": null,
+        "titleTr": "Japan's Nuclear Reversal Demands Close Scrutiny",
+        "summaryTr": [
+          "Japan has decided to ease its 'Three Non-Nuclear Principles' that it has maintained for 60 years.",
+          "It is increasing defense spending to over 3 percent of GDP and is considering acquiring nuclear-powered submarines.",
+          "The principles of a postwar pacifist nation are being shaken."
+        ],
+        "bodyTr": "Japan's government has set a course toward relaxing the \"Three Non-Nuclear Principles,\" a cornerstone national policy it has upheld for over 60 years. Simultaneously, it is moving to raise defense spending to the 3 percent range of gross domestic product, seriously considering the acquisition of nuclear-powered submarines, and abandoning various other principles it has maintained as a \"peace nation\" since the end of World War II.",
+        "perspective": "일본 재무장 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "일본의 군사력 강화와 핵무장 추진을 '평화국가 원칙 훼손'으로 비판하며 대북/지역 군사화에 대한 우려 프레임 사용"
+        }
+      },
+      {
+        "title": "[사설] 출범 1년 국민성장펀드, 대기업·반도체 쏠림 바로잡아야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "국민성장펀드가 출범 1년을 맞아 그간 투자실적과 향후 투자방향을 내놨다. 이 펀드는 12개 첨단전략산업에 5년간 200조원을 투입하는 초대형 프로젝트로, 이재명 정부 국정과제인 ‘생산적 금융’의 핵심 수단이다. 올해에만 반도체·인공지능(AI)·해상풍력 등에 32조4천억",
+        "pullQuote": "12개 첨단전략산업에 5년간 200조원을 투입하는 초대형 프로젝트로, 이재명 정부 국정과제인 '생산적 금융'의 핵심 수단이다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291669.html",
+        "gated": false,
+        "summary": [
+          "국민성장펀드가 출범 1년을 맞아 투자실적을 공개했다.",
+          "12개 첨단산업에 5년간 200조원을 투입하는 초대형 프로젝트다.",
+          "반도체·AI 등에 편중된 투자 구조를 개선해야 한다."
+        ],
+        "tags": [
+          "#국민성장펀드",
+          "#첨단산업",
+          "#투자전략",
+          "#산업정책"
+        ],
+        "stance": "국민성장펀드의 대기업·반도체 중심 투자 편중을 바로잡고 균형 있는 산업 육성이 필요하다.",
+        "topic": null,
+        "titleTr": "Editorial: National Growth Fund at One Year Mark Must Correct Heavy Tilt Toward Large Firms and Semiconductors",
+        "summaryTr": [
+          "The National Growth Fund marked its first anniversary by disclosing its investment performance.",
+          "It is a mega-project that will invest 200 trillion won over five years across 12 cutting-edge industries.",
+          "The fund needs to improve its investment structure, which is heavily concentrated in semiconductors and AI."
+        ],
+        "bodyTr": "The National Growth Fund marked its first anniversary by releasing its investment performance to date and outlining future investment directions. The fund is a mega-project that will channel 200 trillion won over five years into twelve advanced strategic industries, serving as a core instrument of the Lee Jae-myung administration's state policy initiative on \"productive finance.\" In this year alone, the fund has invested 32.4 trillion won in semiconductors, artificial intelligence, and offshore wind power, among other sectors.",
+        "perspective": "쏠림 현상 질책",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대기업·반도체 중심 투자 편중을 비판하며 균형 있는 산업 육성을 주장하는 것은 대기업 우대 정책에 대한 진보적 비판으로 볼 수 있음."
+        }
+      },
+      {
+        "title": "[사설] 신뢰·권위 훼손된 한준호, 장관직 수행 어렵지 않겠나",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한준호 행정안전부 장관 후보자 인사청문회가 10일 국회에서 열렸다. 한 후보자는 이 자리에서 자신의 학력·경력과 관련해 제기된 여러 의혹과 논란에 대해 해명했으나 냉담한 여론을 돌려세우기엔 여전히 부족해 보인다. 스스로를 돋보이려 이어왔을 허위·과장 발언들은 그 자체로",
+        "pullQuote": "스스로를 돋보이려 이어왔을 허위·과장 발언들은 그 자체로 신뢰를 훼손한다",
+        "date": "2026-12-10",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291478.html",
+        "gated": false,
+        "summary": [
+          "한준호 행안부 장관 후보자 인사청문회에서 의혹 해명했으나 부족",
+          "학력·경력 관련 허위·과장 발언으로 신뢰도 추락",
+          "논란 많은 상태로 장관직 수행 어려울 것 우려"
+        ],
+        "tags": [
+          "#인사청문회",
+          "#한준호장관",
+          "#신뢰도추락",
+          "#행정안전부"
+        ],
+        "stance": "신뢰와 권위가 손상된 후보자로서는 장관직 수행이 어렵다",
+        "topic": null,
+        "titleTr": "Editorial: Han Joon-ho's Damaged Credibility and Authority May Make Cabinet Role Untenable",
+        "summaryTr": [
+          "Han Jun-ho, nominee for interior minister, addressed suspicions at confirmation hearing but explanations fell short",
+          "Credibility plummeted due to false and exaggerated statements regarding education and career",
+          "Concerns that he will struggle to perform ministerial duties amid continued controversy"
+        ],
+        "bodyTr": "Han Joon-ho, the nominee for minister of the Ministry of Interior and Safety, held a confirmation hearing at the National Assembly on the 10th. During the hearing, Han addressed various suspicions and controversies raised regarding his academic credentials and career; however, his explanations appear insufficient to reverse the cold public sentiment. The false and exaggerated statements he has made in an attempt to present himself favorably are problematic in themselves,",
+        "perspective": "신뢰 깨진 임명 반대",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "장관 후보자의 자질 문제를 순수하게 비판하며 좌우 이념적 입장보다는 신뢰성과 국정 수행 능력이라는 중립적 기준을 적용"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 원전 공론화",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다. 12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다. 하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다. 시민 대표들은 미래 전력수급과 ..",
+      "pullQuote": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12232194",
+      "gated": false,
+      "summary": [
+        "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다.",
+        "12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다.",
+        "하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다."
+      ],
+      "tags": [],
+      "stance": "",
+      "topic": null,
+      "titleTr": "Nuclear Debate Asks Citizens to Solve in Four Days What Experts Find Difficult",
+      "summaryTr": [
+        "The Ministry of Climate, Energy and Environment's nuclear power public deliberation committee began citizen participation group discussions starting on the 11th.",
+        "It is an occasion to gather public opinion before deciding the nuclear power generation ratio for 2040 to be included in the 12th Basic Electricity Supply and Demand Plan.",
+        "However, the process has been rocky from the start due to repeated absences and returns of expert committee members, and controversy over hasty procedures is growing as explanatory materials on the nuclear power ratio were distributed just three days before."
+      ],
+      "bodyTr": "The Ministry of Climate, Energy and Environment's Nuclear Power Public Deliberation Committee began its citizen participation panel deliberation on the 11th. This is a forum to gather public opinion before determining the proportion of nuclear power generation in 2040 to be included in the 12th Basic Electricity Supply and Demand Plan. However, the committee got off to a rocky start with repeated absences and returns of expert members, and controversy over hasty procedures is growing as explanatory materials on nuclear power proportions were distributed only three days prior. Citizen representatives are grappling with questions about future power supply and demand...",
+      "perspective": "졸속 민주주의 풍자",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "정부의 원전 공론화 과정을 '졸속', '순탄치 않음', 시민에게 충분한 검토 시간을 주지 않는 문제로 비판하며 에너지 정책 결정에 대한 절차적 투명성과 민주적 참여를 강조하는 진보적 프레이밍을 보임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 원전 공론화",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다. 12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다. 하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다. 시민 대표들은 미래 전력수급과 ..",
+        "pullQuote": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12232194",
+        "gated": false,
+        "summary": [
+          "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다.",
+          "12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다.",
+          "하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다."
+        ],
+        "tags": [],
+        "stance": "",
+        "topic": null,
+        "titleTr": "Nuclear Debate Asks Citizens to Solve in Four Days What Experts Find Difficult",
+        "summaryTr": [
+          "The Ministry of Climate, Energy and Environment's nuclear power public deliberation committee began citizen participation group discussions starting on the 11th.",
+          "It is an occasion to gather public opinion before deciding the nuclear power generation ratio for 2040 to be included in the 12th Basic Electricity Supply and Demand Plan.",
+          "However, the process has been rocky from the start due to repeated absences and returns of expert committee members, and controversy over hasty procedures is growing as explanatory materials on the nuclear power ratio were distributed just three days before."
+        ],
+        "bodyTr": "The Ministry of Climate, Energy and Environment's Nuclear Power Public Deliberation Committee began its citizen participation panel deliberation on the 11th. This is a forum to gather public opinion before determining the proportion of nuclear power generation in 2040 to be included in the 12th Basic Electricity Supply and Demand Plan. However, the committee got off to a rocky start with repeated absences and returns of expert members, and controversy over hasty procedures is growing as explanatory materials on nuclear power proportions were distributed only three days prior. Citizen representatives are grappling with questions about future power supply and demand...",
+        "perspective": "졸속 민주주의 풍자",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 원전 공론화 과정을 '졸속', '순탄치 않음', 시민에게 충분한 검토 시간을 주지 않는 문제로 비판하며 에너지 정책 결정에 대한 절차적 투명성과 민주적 참여를 강조하는 진보적 프레이밍을 보임."
+        }
+      },
+      {
+        "title": "각계서 분출하는 曺탄핵 성토 … 국민 자존심 상처 입었다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "여권이 조희대 대법원장에 대한 탄핵소추안을 가결시킨 다음날인 11일 각계에서 성토 목소리가 분출했다. 각 대학 온라인 커뮤니티에는 실명 대자보가 줄이어 올라왔고 많게는 수천 개의 댓글이 달렸다. 고려대, 울산과학기술원, 전북대, 동아대 총학생회 등이 시국선언문을 발표했다. 주요 대학 학생 대표들이 모인 한국대학총학생회공동포럼은 긴급회의를 열었다. 헌법재판소..",
+        "pullQuote": "여권이 조희대 대법원장에 대한 탄핵소추안을 가결시킨 다음날인 11일 각계에서 성토 목소리가 분출했다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12232195",
+        "gated": false,
+        "summary": [
+          "여권이 조희대 대법원장 탄핵소추안을 가결시켰다.",
+          "대학가에서 실명 대자보와 시국선언문이 잇따랐다.",
+          "국민 자존심이 상처 입었다는 비판이 분출했다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#조희대",
+          "#대법원장",
+          "#국민여론"
+        ],
+        "stance": "정치적 분열로 인한 국가 위상 추락을 우려하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Outcry across society over Cho's impeachment ... National pride wounded",
+        "summaryTr": [
+          "The ruling party passed an impeachment motion against Chief Justice Cho Hee-dae.",
+          "On college campuses, signed petition posters and statements on the state of affairs followed in succession.",
+          "Criticism erupted that national pride had been wounded."
+        ],
+        "bodyTr": "The day after the ruling party passed an impeachment motion against Chief Justice Cho Hee-dae, voices of condemnation erupted across all sectors on the 11th. Real-name posters lined the online communities of various universities, with some attracting thousands of comments. The student councils of Korea University, Ulsan National Institute of Science and Technology, Jeonbuk National University, and Dong-A University issued statements on the current situation. The Korean University Students' Council Joint Forum, which brings together student representatives from major universities, held an emergency meeting. The Constitutional Court...",
+        "perspective": "국민감정 활용하는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조희대 대법원장 탄핵을 '국민 자존심 상처'로 프레이밍하고 대학생·학생회의 반발을 광범위하게 보도함으로써 현 정부의 사법부 견제 움직임을 비판적으로 조명"
+        }
+      },
+      {
+        "title": "범여권서도 자진사퇴 촉구 … 한준호 임명은 국정 부담만 키울 것",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "한준호 행정안전부 장관 후보자 인사청문회가 끝났다. 의혹 해소는커녕 부적격 사유를 조목조목 확신하게 한 15시간이란 평가다. 범여권마저 사퇴를 요구하는 데서 알 수 있다. 청문회에 참여한 범여권 의원이 \"준비한 정책 질의를 못 할 정도로 새로운 의혹들이 막 나왔다\"고 토로할 정도다. 조국혁신당은 11일 \"국민이 후보자의 정직성과 신뢰성에 큰 의문을 갖게 됐..",
+        "pullQuote": "준비한 정책 질의를 못 할 정도로 새로운 의혹들이 막 나왔다",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12232196",
+        "gated": false,
+        "summary": [
+          "한준호 장관 후보자 청문회, 의혹 해소 실패로 부적격 판정",
+          "범여권까지 자진사퇴 촉구, 새로운 의혹 계속 노출",
+          "임명 강행 시 국정 운영에 큰 부담 초래할 것"
+        ],
+        "tags": [
+          "#인사청문회",
+          "#한준호",
+          "#자진사퇴",
+          "#행정안전부"
+        ],
+        "stance": "정직성과 신뢰성이 의심되는 후보자 임명은 국정 운영을 더욱 어렵게 할 것",
+        "topic": null,
+        "titleTr": "Even ruling bloc urges voluntary resignation ... Han Jun-ho appointment will only burden state affairs",
+        "summaryTr": [
+          "Ministerial nominee Han Jun-ho's confirmation hearing deemed unqualified as suspicions fail to be cleared",
+          "Even ruling bloc urges voluntary resignation as new allegations continue to surface",
+          "Pushing ahead with appointment would impose significant burden on state affairs"
+        ],
+        "bodyTr": "The confirmation hearing for Han Jun-ho, nominee for minister of the interior and safety, has concluded. The assessment is that the 15-hour session did little to dispel suspicions and instead systematically confirmed reasons for disqualification. The fact that even ruling bloc lawmakers are calling for his withdrawal speaks volumes. A ruling bloc lawmaker who participated in the hearing expressed frustration, saying \"new suspicions kept emerging to the point where we couldn't even ask the prepared policy questions.\" The Innovation Party for Nation Building stated on the 11th that \"the public has developed serious doubts about the nominee's honesty and trustworthiness..",
+        "perspective": "임명강행 말려도 되나",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "행정부 장관 후보자의 부적격성을 비판하고 사퇴를 촉구하며 국정 부담을 우려하는 프레임은 현 보수 정부의 인사 운영을 견제하는 진보적 입장을 반영함"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나, 오피니언",
+      "pullQuote": "대기업 압박하면 상생 되나",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.hankyung.com/article/2026120901551",
+      "gated": false,
+      "summary": [
+        "정부가 대기업에 협력사 이익 보장을 압박하고 있다.",
+        "과연 대기업 규제만으로 진정한 상생이 가능할까?",
+        "정책 실효성에 대한 의문이 제기되고 있다."
+      ],
+      "tags": [
+        "#상생경영",
+        "#대기업규제",
+        "#협력사보호",
+        "#경제정책"
+      ],
+      "stance": "정부의 협력사 보호 정책은 취지는 좋으나 실질적 효과에 의문을 제기하는 입장",
+      "topic": null,
+      "titleTr": "Editorial: Government Tells Big Business \"Look After Suppliers\"…Will Pressure on Conglomerates Bring Real Win-Win?",
+      "summaryTr": [
+        "The government is pressuring large corporations to guarantee the interests of their suppliers.",
+        "Can true mutual prosperity really be achieved through regulation of large corporations alone?",
+        "Questions are being raised about the effectiveness of the policy."
+      ],
+      "bodyTr": "",
+      "perspective": "규제로 해결 안 된다는 투",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대기업 규제 정책의 실효성을 의문하고 '압박'이라는 부정적 표현으로 정부 개입을 비판하는 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 정부 \"협력사 이익 챙겨라\"…대기업 압박하면 상생 되나, 오피니언",
+        "pullQuote": "대기업 압박하면 상생 되나",
+        "date": "2026-12-09",
+        "sourceUrl": "https://www.hankyung.com/article/2026120901551",
+        "gated": false,
+        "summary": [
+          "정부가 대기업에 협력사 이익 보장을 압박하고 있다.",
+          "과연 대기업 규제만으로 진정한 상생이 가능할까?",
+          "정책 실효성에 대한 의문이 제기되고 있다."
+        ],
+        "tags": [
+          "#상생경영",
+          "#대기업규제",
+          "#협력사보호",
+          "#경제정책"
+        ],
+        "stance": "정부의 협력사 보호 정책은 취지는 좋으나 실질적 효과에 의문을 제기하는 입장",
+        "topic": null,
+        "titleTr": "Editorial: Government Tells Big Business \"Look After Suppliers\"…Will Pressure on Conglomerates Bring Real Win-Win?",
+        "summaryTr": [
+          "The government is pressuring large corporations to guarantee the interests of their suppliers.",
+          "Can true mutual prosperity really be achieved through regulation of large corporations alone?",
+          "Questions are being raised about the effectiveness of the policy."
+        ],
+        "bodyTr": "",
+        "perspective": "규제로 해결 안 된다는 투",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대기업 규제 정책의 실효성을 의문하고 '압박'이라는 부정적 표현으로 정부 개입을 비판하는 프레임"
+        }
+      }
+    ],
+    "top3": [],
+    "_stale": true
+  }
+]
