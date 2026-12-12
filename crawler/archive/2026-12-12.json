@@ -1,0 +1,866 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Confirmation hearing agonizing to watch",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Interior minister nominee Han Jun-ho's confirmation hearing — held Thursday at the National Assembly — instead of giving full clarity to questions...",
+      "pullQuote": "Instead of giving full clarity to questions...",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261211/ed-confirmation-hearing-agonizing-to-watch",
+      "gated": false,
+      "summary": [
+        "Interior minister nominee Han Jun-ho faced a confirmation hearing Thursday.",
+        "The hearing failed to provide clear answers to key questions.",
+        "The proceedings proved difficult and unsatisfying to observe."
+      ],
+      "tags": [
+        "#politics",
+        "#confirmation-hearing",
+        "#interior-minister",
+        "#south-korea"
+      ],
+      "stance": "Editorial expresses frustration with lack of transparency in nominee's hearing.",
+      "topic": null,
+      "titleTr": "인준 청문회, 보는 것만으로도 고통스러워",
+      "summaryTr": [
+        "내무부 장관 후보자 한준호가 목요일 인준청문회에 출석했다.",
+        "청문회에서 주요 질문에 대한 명확한 답변을 얻지 못했다.",
+        "청문회 절차는 관찰하기에 어렵고 불만족스러웠다."
+      ],
+      "bodyTr": "한준호 행정안전부 장관 후보자의 인사청문회가 지난 목요일 국회에서 열렸지만, 의원들의 의문에 명확한 답변을 제시하지 못했다.",
+      "perspective": "Procedural theater frustration",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes lack of transparency and accountability from a government nominee, reflecting progressive demand for oversight of executive power and institutional checks."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Confirmation hearing agonizing to watch",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Interior minister nominee Han Jun-ho's confirmation hearing — held Thursday at the National Assembly — instead of giving full clarity to questions...",
+        "pullQuote": "Instead of giving full clarity to questions...",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261211/ed-confirmation-hearing-agonizing-to-watch",
+        "gated": false,
+        "summary": [
+          "Interior minister nominee Han Jun-ho faced a confirmation hearing Thursday.",
+          "The hearing failed to provide clear answers to key questions.",
+          "The proceedings proved difficult and unsatisfying to observe."
+        ],
+        "tags": [
+          "#politics",
+          "#confirmation-hearing",
+          "#interior-minister",
+          "#south-korea"
+        ],
+        "stance": "Editorial expresses frustration with lack of transparency in nominee's hearing.",
+        "topic": null,
+        "titleTr": "인준 청문회, 보는 것만으로도 고통스러워",
+        "summaryTr": [
+          "내무부 장관 후보자 한준호가 목요일 인준청문회에 출석했다.",
+          "청문회에서 주요 질문에 대한 명확한 답변을 얻지 못했다.",
+          "청문회 절차는 관찰하기에 어렵고 불만족스러웠다."
+        ],
+        "bodyTr": "한준호 행정안전부 장관 후보자의 인사청문회가 지난 목요일 국회에서 열렸지만, 의원들의 의문에 명확한 답변을 제시하지 못했다.",
+        "perspective": "Procedural theater frustration",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes lack of transparency and accountability from a government nominee, reflecting progressive demand for oversight of executive power and institutional checks."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "일선 판사와 언론에도 으름장, 與 왜 이러나",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 민주당 강경파가 대법원장 탄핵소추안 처리 뒤에 법관 처벌과 징계 강화를 내걸었습니다. ② 김용민 의원은 지귀연 판사 징계 결론 전에도 국회가 탄핵소추를 서둘러야 한다고 말했습니다. ③ 탄핵 비판 보도에 법적 대응을 예고하는 움직임이 나오자 언론 자유와 사법 독립 훼손 우려가 커졌습니다.",
+      "summary": [
+        "민주당 강경파, 대법원장 탄핵 후 법관 처벌 강화 추진",
+        "탄핵 비판 보도에 법적 대응 예고로 논란 확산",
+        "사법 독립과 언론 자유 훼손 우려 커진 상황"
+      ],
+      "pullQuote": "탄핵 비판 보도에 법적 대응을 예고하는 움직임이 나오자 언론 자유와 사법 독립 훼손 우려가 커졌다",
+      "date": "2026-12-12",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121116020003801",
+      "gated": false,
+      "tags": [
+        "#대법원장탄핵",
+        "#사법독립",
+        "#언론자유",
+        "#민주당"
+      ],
+      "stance": "정치권의 사법부 압박과 언론 위협은 민주주의 기본가치를 훼손하는 행동",
+      "topic": null,
+      "titleTr": "Ruling Party Flexes Muscle Against Judges, Press",
+      "summaryTr": [
+        "Democratic Party hardliners push for stricter judicial punishment following chief justice impeachment",
+        "Controversy spreads as legal action threatened against critical impeachment coverage",
+        "Growing concerns over damage to judicial independence and press freedom"
+      ],
+      "bodyTr": "Democratic Party hardliners have made strengthening judicial punishment and discipline a priority following the impeachment of the Chief Justice of the Supreme Court. Rep. Kim Yong-min stated that the National Assembly should expedite the impeachment process even before the conclusion of disciplinary proceedings against Judge Ji Gui-yeon. As moves to signal legal action against critical reporting on the impeachment have emerged, concerns have grown about damage to press freedom and judicial independence.",
+      "perspective": "민주당에 경고음",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "민주당 강경파의 사법부 압박과 언론 위협을 민주주의 기본가치 훼손으로 비판하며 사법 독립과 언론 자유 수호라는 보수적 가치를 옹호함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "일선 판사와 언론에도 으름장, 與 왜 이러나",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 민주당 강경파가 대법원장 탄핵소추안 처리 뒤에 법관 처벌과 징계 강화를 내걸었습니다. ② 김용민 의원은 지귀연 판사 징계 결론 전에도 국회가 탄핵소추를 서둘러야 한다고 말했습니다. ③ 탄핵 비판 보도에 법적 대응을 예고하는 움직임이 나오자 언론 자유와 사법 독립 훼손 우려가 커졌습니다.",
+        "summary": [
+          "민주당 강경파, 대법원장 탄핵 후 법관 처벌 강화 추진",
+          "탄핵 비판 보도에 법적 대응 예고로 논란 확산",
+          "사법 독립과 언론 자유 훼손 우려 커진 상황"
+        ],
+        "pullQuote": "탄핵 비판 보도에 법적 대응을 예고하는 움직임이 나오자 언론 자유와 사법 독립 훼손 우려가 커졌다",
+        "date": "2026-12-12",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121116020003801",
+        "gated": false,
+        "tags": [
+          "#대법원장탄핵",
+          "#사법독립",
+          "#언론자유",
+          "#민주당"
+        ],
+        "stance": "정치권의 사법부 압박과 언론 위협은 민주주의 기본가치를 훼손하는 행동",
+        "topic": null,
+        "titleTr": "Ruling Party Flexes Muscle Against Judges, Press",
+        "summaryTr": [
+          "Democratic Party hardliners push for stricter judicial punishment following chief justice impeachment",
+          "Controversy spreads as legal action threatened against critical impeachment coverage",
+          "Growing concerns over damage to judicial independence and press freedom"
+        ],
+        "bodyTr": "Democratic Party hardliners have made strengthening judicial punishment and discipline a priority following the impeachment of the Chief Justice of the Supreme Court. Rep. Kim Yong-min stated that the National Assembly should expedite the impeachment process even before the conclusion of disciplinary proceedings against Judge Ji Gui-yeon. As moves to signal legal action against critical reporting on the impeachment have emerged, concerns have grown about damage to press freedom and judicial independence.",
+        "perspective": "민주당에 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당 강경파의 사법부 압박과 언론 위협을 민주주의 기본가치 훼손으로 비판하며 사법 독립과 언론 자유 수호라는 보수적 가치를 옹호함."
+        }
+      },
+      {
+        "title": "정보 전문성 우려 불식 못 시킨 강금실 후보자",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 강금실 국가정보원장 후보자는 중국 핵잠수함 보유 여부 질문에 명확히 답하지 못했습니다. ② 후보자는 경력 부족 논란 속에서 한미 정보협력 강화와 한미동맹 유지를 강조했습니다. ③ 전문성과 조직 장악력을 빠르게 보완하지 못하면 국정원 운영에 어려움이 커진다고 지적했습니다.",
+        "summary": [
+          "강금실 국정원장 후보, 중국 핵잠수함 보유 여부에 명확한 답 못함",
+          "경력 부족 논란 속에 한미동맹 강화만 반복 강조",
+          "전문성 부족 시 국정원 운영에 심각한 차질 우려"
+        ],
+        "pullQuote": "전문성과 조직 장악력을 빠르게 보완하지 못하면 국정원 운영에 어려움이 커진다",
+        "date": "2026-12-12",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121115240003829",
+        "gated": false,
+        "tags": [
+          "#국정원장후보",
+          "#정보전문성",
+          "#강금실",
+          "#인사청문"
+        ],
+        "stance": "후보자의 정보 전문성 부재가 국가 정보기관 운영의 근본적 위험 요소",
+        "topic": null,
+        "titleTr": "Kang Geum-sil Nominee Fails to Allay Concerns Over Information Expertise",
+        "summaryTr": [
+          "Kang Geum-sil, nominee for National Intelligence Service director, fails to give clear answer on whether China possesses nuclear submarines",
+          "Amid controversy over insufficient career experience, repeatedly emphasizes only strengthening Korea-U.S. alliance",
+          "Concerns raised that lack of expertise could cause serious disruptions in National Intelligence Service operations"
+        ],
+        "bodyTr": "Kang Geum-shil, the nominee for director of the National Intelligence Service, failed to provide a clear answer to a question about whether China possesses nuclear submarines. Amid controversy over her lack of experience, the nominee emphasized strengthening Korea-U.S. intelligence cooperation and maintaining the Korea-U.S. alliance. It was noted that if she fails to quickly shore up her expertise and organizational command capabilities, difficulties in running the intelligence agency will grow.",
+        "perspective": "전문성 경고등",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "국정원장 후보의 정보 전문성 부족을 비판하면서 한미동맹 강화와 국가 안보 체계의 안정성을 중시하는 보수적 프레이밍"
+        }
+      },
+      {
+        "title": "대통령 지지율 최저치, 인사 실패·국정 난맥 돌아봐야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 여론조사에서 대통령 지지율이 취임 후 최저치로 떨어졌으며 부정평가가 더 늘었습니다. ② 부정평가 이유로 경제와 민생 문제 및 부동산 정책 불만이 크다고 응답했습니다. ③ 한준호 장관 후보자 인사 논란과 대법원장 탄핵 추진이 갈등을 키웠으니 대통령과 여당은 국정 기조와 인사를 재점검해야 합니다.",
+        "summary": [
+          "대통령 지지율이 취임 후 최저치로 급락했다.",
+          "경제·민생·부동산 정책 불만이 주요 원인이다.",
+          "인사 논란과 대법원장 탄핵이 갈등을 심화시켰다."
+        ],
+        "pullQuote": "대통령과 여당은 국정 기조와 인사를 재점검해야 합니다.",
+        "date": "2026-12-12",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121115230002396",
+        "gated": false,
+        "tags": [
+          "#지지율하락",
+          "#인사논란",
+          "#국정난맥",
+          "#민생경제"
+        ],
+        "stance": "정부는 경제민생 중심의 국정 운영과 투명한 인사를 통해 국정 신뢰를 회복해야 한다.",
+        "topic": null,
+        "titleTr": "President's Approval Rating Hits New Low as Personnel Missteps, Policy Discord Mount",
+        "summaryTr": [
+          "The president's approval rating has plummeted to its lowest point since taking office.",
+          "Discontent with economic, livelihood, and real estate policies is the primary cause.",
+          "Personnel controversies and the impeachment of the chief justice have intensified conflict."
+        ],
+        "bodyTr": "Presidential approval ratings have fallen to their lowest point since taking office, with disapproving assessments increasing further. Respondents cited economic concerns, livelihood issues, and dissatisfaction with real estate policies as the primary reasons for their disapproval. The controversy surrounding the nomination of Minister candidate Han Jun-ho and the push to impeach the chief justice of the Supreme Court have intensified conflict, requiring the president and ruling party to reassess their governing direction and personnel decisions.",
+        "perspective": "경고음 울리는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵 추진을 갈등 심화 요인으로 언급하며 사법부 견제를 암묵적으로 지지하고, 부동산·경제민생 정책 불만을 주요 비판 근거로 삼아 현 정부의 정책 기조 전환을 요구하는 진보적 프레이밍을 보임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "조희대 대법원장 탄핵안이 헌법재판소로 넘어감에 따라 사법부의 공백을 막기 위한 신속한 심판의 중요성이 강조되고 있다. 탄핵 사유의 법적 타당성을 두고 논란이 일고 있으며, 헌재의 판단이 헌정 질서 수호와 삼권분립의 핵심 기준이 될 것으로 전망된다.",
+      "pullQuote": "헌재의 판단이 헌정 질서 수호와 삼권분립의 핵심 기준이 될 것으로 전망된다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/12/7LXDLVHYPNDEJDDMB6QENPBMFE/",
+      "gated": false,
+      "summary": [
+        "조희대 대법원장 탄핵안이 헌법재판소로 넘어갔다.",
+        "신속한 심판으로 사법부 공백을 막아야 한다.",
+        "헌재 판단이 헌정질서와 삼권분립의 기준이 된다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#헌법재판소",
+        "#사법부",
+        "#삼권분립"
+      ],
+      "stance": "탄핵 심판의 신속한 진행으로 사법부 공백을 최소화하고 헌정질서를 지켜야 한다.",
+      "topic": null,
+      "titleTr": "Constitutional Court Must Rule Swiftly on Chief Justice Impeachment",
+      "summaryTr": [
+        "Chief Justice Cho Hee-dae's impeachment motion has been transferred to the Constitutional Court.",
+        "Swift proceedings must prevent a judicial vacuum.",
+        "The Constitutional Court's ruling will set the standard for constitutional order and the separation of powers."
+      ],
+      "bodyTr": "As the impeachment motion against Chief Justice Jo Hee-dae has been forwarded to the Constitutional Court, the importance of swift proceedings to prevent a vacuum in the judiciary is being emphasized. There is controversy over the legal validity of the grounds for impeachment, and the Constitutional Court's ruling is expected to become a key standard for upholding constitutional order and the separation of powers.",
+      "perspective": "절차 우선주의자",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "사설은 탄핵 심판의 신속성과 헌정질서 수호라는 절차적 가치에만 초점을 맞추고 있으며, 탄핵 사유의 법적 타당성이나 조희대 대법원장에 대한 명확한 비판/옹호 없이 양쪽 논란을 인정하면서 중립적으로 헌재의 판단 역할만을 강조하고 있다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "조희대 대법원장 탄핵안이 헌법재판소로 넘어감에 따라 사법부의 공백을 막기 위한 신속한 심판의 중요성이 강조되고 있다. 탄핵 사유의 법적 타당성을 두고 논란이 일고 있으며, 헌재의 판단이 헌정 질서 수호와 삼권분립의 핵심 기준이 될 것으로 전망된다.",
+        "pullQuote": "헌재의 판단이 헌정 질서 수호와 삼권분립의 핵심 기준이 될 것으로 전망된다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/12/7LXDLVHYPNDEJDDMB6QENPBMFE/",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵안이 헌법재판소로 넘어갔다.",
+          "신속한 심판으로 사법부 공백을 막아야 한다.",
+          "헌재 판단이 헌정질서와 삼권분립의 기준이 된다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#헌법재판소",
+          "#사법부",
+          "#삼권분립"
+        ],
+        "stance": "탄핵 심판의 신속한 진행으로 사법부 공백을 최소화하고 헌정질서를 지켜야 한다.",
+        "topic": null,
+        "titleTr": "Constitutional Court Must Rule Swiftly on Chief Justice Impeachment",
+        "summaryTr": [
+          "Chief Justice Cho Hee-dae's impeachment motion has been transferred to the Constitutional Court.",
+          "Swift proceedings must prevent a judicial vacuum.",
+          "The Constitutional Court's ruling will set the standard for constitutional order and the separation of powers."
+        ],
+        "bodyTr": "As the impeachment motion against Chief Justice Jo Hee-dae has been forwarded to the Constitutional Court, the importance of swift proceedings to prevent a vacuum in the judiciary is being emphasized. There is controversy over the legal validity of the grounds for impeachment, and the Constitutional Court's ruling is expected to become a key standard for upholding constitutional order and the separation of powers.",
+        "perspective": "절차 우선주의자",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "사설은 탄핵 심판의 신속성과 헌정질서 수호라는 절차적 가치에만 초점을 맞추고 있으며, 탄핵 사유의 법적 타당성이나 조희대 대법원장에 대한 명확한 비판/옹호 없이 양쪽 논란을 인정하면서 중립적으로 헌재의 판단 역할만을 강조하고 있다."
+        }
+      },
+      {
+        "title": "[사설] “무엇이 내란인가” 묻는 대학가 시국선언 봇물",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "민주당의 대법원장 탄핵소추안 처리에 반발해 고려대, 연세대, 중앙대 등 주요 대학에서 삼권분립 훼손을 규탄하는 시국선언이 잇따르고 있음. 학생들은 사법부 독립성 침해를 우려하며 정치권의 독주를 비판하고 있음.",
+        "pullQuote": "학생들은 사법부 독립성 침해를 우려하며 정치권의 독주를 비판",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/12/EMWTUVO3RZB2HFV7RQSN6H5Z34/",
+        "gated": false,
+        "summary": [
+          "민주당의 대법원장 탄핵소추에 반발해 주요 대학가서 시국선언 봇물",
+          "학생들이 삼권분립 훼손과 사법부 독립성 침해 우려 표시",
+          "정치권의 독주에 대한 대학가의 집단 비판 확산"
+        ],
+        "tags": [
+          "#탄핵",
+          "#시국선언",
+          "#삼권분립",
+          "#사법부독립"
+        ],
+        "stance": "정치 권력의 사법부 간섭은 민주주의 기본 원칙 위배",
+        "topic": null,
+        "titleTr": "Editorial: Campus Declarations Flood In, Questioning \"What Constitutes Insurrection?",
+        "summaryTr": [
+          "Major university campuses flood with statements of national concern in backlash against the Democratic Party's impeachment motion against the Chief Justice",
+          "Students express concerns over violations of the separation of powers and threats to judicial independence",
+          "Collective criticism from university communities spreads against unchecked political power"
+        ],
+        "bodyTr": "In response to the Democratic Party's impeachment motion against the Chief Justice of the Supreme Court, major universities including Korea University, Yonsei University, and Chungang University have issued successive statements condemning the erosion of separation of powers. Students are expressing concerns about violations of judicial independence and criticizing the political establishment's unchecked actions.",
+        "perspective": "사법부 방어 모드",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 대법원장 탄핵소추를 정치권의 독주 및 삼권분립 훼손으로 프레이밍하며 사법부 독립성 보호를 강조하는 것은 검찰·사법부 견제보다 법치와 권력 견제를 우선하는 보수적 입장의 신호"
+        }
+      },
+      {
+        "title": "[사설] 결국 새로 뽑은 적십자 회장, ‘포용’ 말도 꺼내지 마라",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "대한적십자사가 대통령 인준 지연으로 취임이 무산된 인요한 전 회장 선출인 대신 이재정 전 통일부 장관을 신임 회장으로 선출했다. 정치적 이유로 인한 파행과 대통령의 인사 원칙 부재를 비판하며 적십자사의 인도주의적 본질이 훼손되었음을 지적하는 사설이다.",
+        "pullQuote": "정치적 이유로 인한 파행과 대통령의 인사 원칙 부재를 비판하며 적십자사의 인도주의적 본질이 훼손되었다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/12/GO2FVCYS75C5ZH3MH6ALZ7A3TM/",
+        "gated": false,
+        "summary": [
+          "대한적십자사가 인요한 전 회장 대신 이재정 전 통일부 장관을 신임 회장으로 선출했다.",
+          "정치적 이유로 인한 인사 파행이 적십자사의 인도주의적 본질을 훼손했다.",
+          "대통령의 일관된 인사 원칙 부재가 국제 구호기구의 신뢰성을 손상시켰다."
+        ],
+        "tags": [
+          "#적십자사",
+          "#정치화",
+          "#인도주의",
+          "#인사논란"
+        ],
+        "stance": "정치 논리로 국제 구호기구를 훼손하는 것은 절대 용납할 수 없다.",
+        "topic": null,
+        "titleTr": "Editorial: New Red Cross Chief Should Drop Talk of 'Inclusion",
+        "summaryTr": [
+          "The Korean Red Cross elected Lee Jae-jung, former unification minister, as its new chairman, replacing former chairman In Yo-han.",
+          "Personnel turmoil caused by political reasons has damaged the Red Cross's humanitarian essence.",
+          "The president's lack of consistent personnel principles has undermined the credibility of the international relief organization."
+        ],
+        "bodyTr": "The Korean Red Cross has elected former Unification Minister Lee Jae-jung as its new chairman, instead of In Yo-han, the previously selected former chairman whose inauguration fell through due to delayed presidential approval. This editorial criticizes the dysfunction caused by political reasons and the president's lack of personnel appointment principles, pointing out that the humanitarian essence of the Red Cross has been compromised.\n\nThe Korean Red Cross has elected former Unification Minister Lee Jae-jung as its new chairman, replacing In Yo-han, the former chairman-elect whose inauguration never materialized due to delayed presidential approval. This editorial criticizes the organizational dysfunction stemming from political considerations and the absence of clear principles in presidential appointments, noting that the fundamental humanitarian mission of the Red Cross has been undermined.",
+        "perspective": "인도주의 훼손 경고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령의 인사 원칙 부재를 비판하고 정치적 이유로 국제 구호기구가 훼손되었다고 지적하며 행정부 권력을 견제하는 진보적 프레임을 사용."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 38면 2026.12.12 17:51 2026.12.12 01:45 2026.12.12 00:34 한국갤럽 조사에서 이재명 대통령의 국정운영 지지율이 취임 후 최저치를 기록했다. 지난 8~10일 성인 1003명을 상대로 조사했더니 이 대통령이 잘하고 있다는 응답은 35%로 취임 후 가장 낮은 수치를 찍었다. 반면 잘못하고 있다는 응답은 54%에 달했다. 가장 강력한 지원군이던 40~50대마저 지지율은 40%대 초반에 그쳤다. 정당 지지도도 더불어민주당 34%로, 현 정부 출범 후 최저였다. 대통령 지지율이 한 주 사이 5%포인트 하락했다는 점은 눈여겨볼 대목이다. 대통령의 국정 운영을 부정적으로 평가하는 이유에 기존 항목이던 경제·민생(19%), 부동산 정책(15%)에 이어 인사(7%)와 대법원장 탄핵 및 사법부 압박(5%)이 새로 등장했다. 조희대 대법원장 탄핵 발의와 한준호 행정안전부 장관 후보자, 강금실 국가정보원장 후보자 등의 인사 문제가 일주일 사이에 대통령 지지율을 5%포인트나 갉아먹었다는 이야기다. 여기에 도덕성 문제 및 본인 재판 회피(7%), 독재·독단(2%) 사유까지 고려하면 여론을 등져가며 여권이 밀어붙인 사안들이 대통령과 민주당의 발목을 잡은 것이란 해석 외에는 달리 설명이 안 된다. 조희대 대법원장이 10일 오후 서울 서초구 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 마친 후 인사하고 있다. 김경록기자 이 대통령과 민주당이 지금과 같은 국정 운영 기조를 이어간다면 더 혹독한 심판에 직면할 것이다. 최우선적으로 한준호 후보자의 지명부터 철회해야 한다. 각종 거짓말 의혹으로 민심을 들끓게 한 한준호 후보자의 경우, 민주당 최고위원 시절 김병기 당시 원내대표의 가족 비리 의혹 보도를 무마해달라고 언론 매체에 연락한 일까지 청문회 과정에서 드러났다. 이런 부적절한 처신을 한 인사가 중립성이 필수인 경찰과 중대범죄수사청을 관장하는 부처의 수장이 될 순 없는 법이다. 한 후보자에 대한 민심의 거부는 갤럽 여론조사에서 고스란히 드러난다. 한 후보자가 장관으로 적합하다는 응답은 17%에 그쳐 인준 과정에서 낙마한 용혜인·이혜훈 후보자에 버금가는 바닥권이었고 부적합 여론은 54%에 달했다. 후보자가 정치 입문 전의 일이라는 변명 아닌 변명으로 버틴다면, 이 대통령이 결자해지해야 한다. 강금실 국정원장 후보자도 마찬가지다. 적합 여론은 25%에 그쳤고, 적합하지 않다는 반응이 40%에 달했다. 법조인 출신으로 정보 분야 경력이나 안보 문제에 대한 인식과 소양으로 볼 때 강 후보자가 국외·북한 정보 수집과 방첩, 사이버 안보 등을 총괄할 적임자로 부적격이란 여론이 다수다. 어제 청문회에서는 중국이 핵잠수함을 보유하고 있는지의 초보적인 사실조차 모르고 있다는 것이 드러났다. 국가안보의 최전선인 정보기관 수장으로 심대한 결격 사유다. 여권 인사들조차 “왜 시켰는지 도저히 모르겠다”는데 국민이 어떻게 수긍하겠나. 대법원장 탄핵과 조작기소 특검 등 무리하게 밀어붙인 일련의 사안들에 대해서도 이 대통령과 민주당의 진지한 성찰과 입장 전환이 필요하다. 국민은 삼권분립을 해치는 초유의 대법원장 탄핵 의결을 심대하게 보고 있다. 대법원장 탄핵은 절차적으로는 국회 의결에 따른 것이지만 탄핵 사유 속에 대통령 관련 사건들이 포함되어 있다. 이에 대한 여론이 악화하면 할수록 비판의 화살이 대통령에게 돌아갈 수 있는 구조인 것이다. 무엇보다 필요한 것은 독선적 국정 운영 기조의 전환이다. 여권이 국민으로부터 위임받은 한시적 권력을 절대 권력으로 오인하고 다수 의석의 힘으로 밀어붙인 일련의 일방통행식 처사들이 쌓여 취임 초 70%를 넘보던 대통령 지지율을 반토막 냈다는 사실을 겸허히 받아들여야 한다. 대통령과 여당은 민심의 경고를 두려워해야 한다.",
+      "pullQuote": "여권이 국민으로부터 위임받은 한시적 권력을 절대 권력으로 오인하고 밀어붙인 일방통행식 처사들이 지지율을 반토막 냈다.",
+      "date": "2026-12-12",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486881",
+      "gated": false,
+      "summary": [
+        "이재명 대통령 지지율이 취임 후 최저인 35%로 급락했다.",
+        "한준호 장관 후보자와 대법원장 탄핵이 민심을 돌렸다.",
+        "독선적 국정 운영 기조 전환이 절실하다."
+      ],
+      "tags": [
+        "#지지율하락",
+        "#인사논란",
+        "#탄핵논쟁",
+        "#민심이반"
+      ],
+      "stance": "정부는 국민의 경고를 겸허히 받아들이고 독선적 국정 운영을 즉시 개선해야 한다.",
+      "topic": null,
+      "titleTr": "Opinion: Presidential Approval Hits Rock Bottom as Public Turns Against Impeachment and Han Joon-ho",
+      "summaryTr": [
+        "President Lee Jae-myung's approval rating has plummeted to 35%, the lowest since taking office.",
+        "The nomination of Minister Han Jun-ho and the impeachment of the Chief Justice of the Supreme Court have shifted public sentiment.",
+        "An urgent shift away from autocratic governance is necessary."
+      ],
+      "bodyTr": "President Lee Jae-myung's approval rating for his job performance has fallen to its lowest point since taking office, according to a Gallup Korea survey. In a poll of 1,003 adults conducted August 10th, only 35 percent said the president was doing well, marking the lowest figure since his inauguration. Meanwhile, 54 percent said he was doing poorly. Even his strongest support base, those in their 40s and 50s, saw approval ratings dip to the low 40s. Support for the Democratic Party also fell to 34 percent, the lowest since the current administration took office. Notably, the president's approval rating dropped 5 percentage points in just one week.\n\nNew reasons for negatively evaluating the president's governance have emerged alongside existing concerns about the economy and livelihoods (19 percent) and real estate policy (15 percent). These new factors include personnel appointments (7 percent) and pressure on the judiciary, including the impeachment of Chief Justice Cho Hee-dae (5 percent). In the span of just one week, the impeachment motion against Chief Justice Cho and personnel issues involving Han Jun-ho, the nominee for interior minister, and Kang Geum-shil, the nominee for National Intelligence Service director, have eaten away 5 percentage points from the president's approval rating. When factoring in concerns about moral integrity and his avoidance of his own trial (7 percent) as well as accusations of authoritarianism and unilateralism (2 percent), there is no explanation other than that policies the ruling party has pushed forward in defiance of public opinion have become an albatross around the neck of both the president and the Democratic Party.\n\nIf President Lee and the Democratic Party continue their current approach to governance, they will face harsher judgment. As the top priority, they must withdraw Han Jun-ho's nomination. Han, whose nomination has roiled public sentiment with various allegations of falsehoods, was even revealed during his confirmation hearing to have contacted media outlets while serving as the party's top official to suppress reporting on corruption allegations involving the family of Kim Byung-gi, then the party's floor leader. A person guilty of such inappropriate conduct cannot possibly head a ministry overseeing police and the Serious Crimes Investigation Office, where neutrality is essential. Public opinion's rejection of Han is clearly reflected in the Gallup poll. Only 17 percent said Han is qualified to be minister, putting him at rock bottom comparable to Yong Hye-in and Lee Hye-hoon, who failed confirmation votes, while 54 percent said he is unqualified. If the nominee hides behind the excuse that his actions occurred before entering politics, the president must resolve this himself. The same applies to National Intelligence Service nominee Kang Geum-shil. Only 25 percent said she is qualified, while 40 percent said she is not. Many believe that given her background as a legal professional and her lack of experience in intelligence or understanding of security issues, Kang is ill-suited to oversee foreign and North Korean intelligence gathering, counterintelligence, and cybersecurity. Yesterday's confirmation hearing revealed that she did not even know basic facts, such as whether China possesses nuclear submarines. This is a serious disqualification for someone heading an intelligence agency at the front lines of national security. When even ruling party figures say \"I have no idea why she was nominated,\" how can the people accept it?\n\nThe ruling party and the president must also engage in serious self-reflection and shift their position regarding the impeachment of the chief justice and other initiatives they have recklessly forced through. The public views the unprecedented impeachment of the chief justice as a grave breach of the separation of powers. While the impeachment was procedurally decided by the National Assembly, the grounds for impeachment include cases related to the president. As public opinion worsens on this matter, the arrows of criticism could well turn toward the president himself. What is most urgently needed is a shift away from the administration's unilateral and self-serving approach to governance. The ruling party must humbly accept the fact that a series of one-way actions driven by their legislative majority and rooted in mistaking their temporary mandate from the people for absolute power have halved the president's approval rating from above 70 percent at the start of his term. The president and his party must fear the people's warning.",
+      "perspective": "위기의 신호탄",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대통령 비판과 삼권분립 훼손, 독선적 국정 운영 지적은 진보적 가치관을 반영하지만, 특정 인사의 부적격성과 국가안보 소양 부족을 중립적으로 평가하는 톤이 순수 진보 논조보다는 완화되어 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 대통령 지지율 최저, 탄핵과 한준호에 돌아선 민심",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 38면 2026.12.12 17:51 2026.12.12 01:45 2026.12.12 00:34 한국갤럽 조사에서 이재명 대통령의 국정운영 지지율이 취임 후 최저치를 기록했다. 지난 8~10일 성인 1003명을 상대로 조사했더니 이 대통령이 잘하고 있다는 응답은 35%로 취임 후 가장 낮은 수치를 찍었다. 반면 잘못하고 있다는 응답은 54%에 달했다. 가장 강력한 지원군이던 40~50대마저 지지율은 40%대 초반에 그쳤다. 정당 지지도도 더불어민주당 34%로, 현 정부 출범 후 최저였다. 대통령 지지율이 한 주 사이 5%포인트 하락했다는 점은 눈여겨볼 대목이다. 대통령의 국정 운영을 부정적으로 평가하는 이유에 기존 항목이던 경제·민생(19%), 부동산 정책(15%)에 이어 인사(7%)와 대법원장 탄핵 및 사법부 압박(5%)이 새로 등장했다. 조희대 대법원장 탄핵 발의와 한준호 행정안전부 장관 후보자, 강금실 국가정보원장 후보자 등의 인사 문제가 일주일 사이에 대통령 지지율을 5%포인트나 갉아먹었다는 이야기다. 여기에 도덕성 문제 및 본인 재판 회피(7%), 독재·독단(2%) 사유까지 고려하면 여론을 등져가며 여권이 밀어붙인 사안들이 대통령과 민주당의 발목을 잡은 것이란 해석 외에는 달리 설명이 안 된다. 조희대 대법원장이 10일 오후 서울 서초구 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 마친 후 인사하고 있다. 김경록기자 이 대통령과 민주당이 지금과 같은 국정 운영 기조를 이어간다면 더 혹독한 심판에 직면할 것이다. 최우선적으로 한준호 후보자의 지명부터 철회해야 한다. 각종 거짓말 의혹으로 민심을 들끓게 한 한준호 후보자의 경우, 민주당 최고위원 시절 김병기 당시 원내대표의 가족 비리 의혹 보도를 무마해달라고 언론 매체에 연락한 일까지 청문회 과정에서 드러났다. 이런 부적절한 처신을 한 인사가 중립성이 필수인 경찰과 중대범죄수사청을 관장하는 부처의 수장이 될 순 없는 법이다. 한 후보자에 대한 민심의 거부는 갤럽 여론조사에서 고스란히 드러난다. 한 후보자가 장관으로 적합하다는 응답은 17%에 그쳐 인준 과정에서 낙마한 용혜인·이혜훈 후보자에 버금가는 바닥권이었고 부적합 여론은 54%에 달했다. 후보자가 정치 입문 전의 일이라는 변명 아닌 변명으로 버틴다면, 이 대통령이 결자해지해야 한다. 강금실 국정원장 후보자도 마찬가지다. 적합 여론은 25%에 그쳤고, 적합하지 않다는 반응이 40%에 달했다. 법조인 출신으로 정보 분야 경력이나 안보 문제에 대한 인식과 소양으로 볼 때 강 후보자가 국외·북한 정보 수집과 방첩, 사이버 안보 등을 총괄할 적임자로 부적격이란 여론이 다수다. 어제 청문회에서는 중국이 핵잠수함을 보유하고 있는지의 초보적인 사실조차 모르고 있다는 것이 드러났다. 국가안보의 최전선인 정보기관 수장으로 심대한 결격 사유다. 여권 인사들조차 “왜 시켰는지 도저히 모르겠다”는데 국민이 어떻게 수긍하겠나. 대법원장 탄핵과 조작기소 특검 등 무리하게 밀어붙인 일련의 사안들에 대해서도 이 대통령과 민주당의 진지한 성찰과 입장 전환이 필요하다. 국민은 삼권분립을 해치는 초유의 대법원장 탄핵 의결을 심대하게 보고 있다. 대법원장 탄핵은 절차적으로는 국회 의결에 따른 것이지만 탄핵 사유 속에 대통령 관련 사건들이 포함되어 있다. 이에 대한 여론이 악화하면 할수록 비판의 화살이 대통령에게 돌아갈 수 있는 구조인 것이다. 무엇보다 필요한 것은 독선적 국정 운영 기조의 전환이다. 여권이 국민으로부터 위임받은 한시적 권력을 절대 권력으로 오인하고 다수 의석의 힘으로 밀어붙인 일련의 일방통행식 처사들이 쌓여 취임 초 70%를 넘보던 대통령 지지율을 반토막 냈다는 사실을 겸허히 받아들여야 한다. 대통령과 여당은 민심의 경고를 두려워해야 한다.",
+        "pullQuote": "여권이 국민으로부터 위임받은 한시적 권력을 절대 권력으로 오인하고 밀어붙인 일방통행식 처사들이 지지율을 반토막 냈다.",
+        "date": "2026-12-12",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486881",
+        "gated": false,
+        "summary": [
+          "이재명 대통령 지지율이 취임 후 최저인 35%로 급락했다.",
+          "한준호 장관 후보자와 대법원장 탄핵이 민심을 돌렸다.",
+          "독선적 국정 운영 기조 전환이 절실하다."
+        ],
+        "tags": [
+          "#지지율하락",
+          "#인사논란",
+          "#탄핵논쟁",
+          "#민심이반"
+        ],
+        "stance": "정부는 국민의 경고를 겸허히 받아들이고 독선적 국정 운영을 즉시 개선해야 한다.",
+        "topic": null,
+        "titleTr": "Opinion: Presidential Approval Hits Rock Bottom as Public Turns Against Impeachment and Han Joon-ho",
+        "summaryTr": [
+          "President Lee Jae-myung's approval rating has plummeted to 35%, the lowest since taking office.",
+          "The nomination of Minister Han Jun-ho and the impeachment of the Chief Justice of the Supreme Court have shifted public sentiment.",
+          "An urgent shift away from autocratic governance is necessary."
+        ],
+        "bodyTr": "President Lee Jae-myung's approval rating for his job performance has fallen to its lowest point since taking office, according to a Gallup Korea survey. In a poll of 1,003 adults conducted August 10th, only 35 percent said the president was doing well, marking the lowest figure since his inauguration. Meanwhile, 54 percent said he was doing poorly. Even his strongest support base, those in their 40s and 50s, saw approval ratings dip to the low 40s. Support for the Democratic Party also fell to 34 percent, the lowest since the current administration took office. Notably, the president's approval rating dropped 5 percentage points in just one week.\n\nNew reasons for negatively evaluating the president's governance have emerged alongside existing concerns about the economy and livelihoods (19 percent) and real estate policy (15 percent). These new factors include personnel appointments (7 percent) and pressure on the judiciary, including the impeachment of Chief Justice Cho Hee-dae (5 percent). In the span of just one week, the impeachment motion against Chief Justice Cho and personnel issues involving Han Jun-ho, the nominee for interior minister, and Kang Geum-shil, the nominee for National Intelligence Service director, have eaten away 5 percentage points from the president's approval rating. When factoring in concerns about moral integrity and his avoidance of his own trial (7 percent) as well as accusations of authoritarianism and unilateralism (2 percent), there is no explanation other than that policies the ruling party has pushed forward in defiance of public opinion have become an albatross around the neck of both the president and the Democratic Party.\n\nIf President Lee and the Democratic Party continue their current approach to governance, they will face harsher judgment. As the top priority, they must withdraw Han Jun-ho's nomination. Han, whose nomination has roiled public sentiment with various allegations of falsehoods, was even revealed during his confirmation hearing to have contacted media outlets while serving as the party's top official to suppress reporting on corruption allegations involving the family of Kim Byung-gi, then the party's floor leader. A person guilty of such inappropriate conduct cannot possibly head a ministry overseeing police and the Serious Crimes Investigation Office, where neutrality is essential. Public opinion's rejection of Han is clearly reflected in the Gallup poll. Only 17 percent said Han is qualified to be minister, putting him at rock bottom comparable to Yong Hye-in and Lee Hye-hoon, who failed confirmation votes, while 54 percent said he is unqualified. If the nominee hides behind the excuse that his actions occurred before entering politics, the president must resolve this himself. The same applies to National Intelligence Service nominee Kang Geum-shil. Only 25 percent said she is qualified, while 40 percent said she is not. Many believe that given her background as a legal professional and her lack of experience in intelligence or understanding of security issues, Kang is ill-suited to oversee foreign and North Korean intelligence gathering, counterintelligence, and cybersecurity. Yesterday's confirmation hearing revealed that she did not even know basic facts, such as whether China possesses nuclear submarines. This is a serious disqualification for someone heading an intelligence agency at the front lines of national security. When even ruling party figures say \"I have no idea why she was nominated,\" how can the people accept it?\n\nThe ruling party and the president must also engage in serious self-reflection and shift their position regarding the impeachment of the chief justice and other initiatives they have recklessly forced through. The public views the unprecedented impeachment of the chief justice as a grave breach of the separation of powers. While the impeachment was procedurally decided by the National Assembly, the grounds for impeachment include cases related to the president. As public opinion worsens on this matter, the arrows of criticism could well turn toward the president himself. What is most urgently needed is a shift away from the administration's unilateral and self-serving approach to governance. The ruling party must humbly accept the fact that a series of one-way actions driven by their legislative majority and rooted in mistaking their temporary mandate from the people for absolute power have halved the president's approval rating from above 70 percent at the start of his term. The president and his party must fear the people's warning.",
+        "perspective": "위기의 신호탄",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령 비판과 삼권분립 훼손, 독선적 국정 운영 지적은 진보적 가치관을 반영하지만, 특정 인사의 부적격성과 국가안보 소양 부족을 중립적으로 평가하는 톤이 순수 진보 논조보다는 완화되어 있음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "It takes a village",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Justice should be paired with rehabilitation as Korea weighs prosecution at 13 Statutes rely on fixed boundaries, but adolescence rarely follows them. South Korea now seeks to redraw one line, by lowering the age of criminal responsibility from 14 to 13. The proposal answers a genuine public grievance. Yet legislative change will accomplish little without institutions capable of rehabilitation. At a Cabinet meeting chaired by President Lee Jae Myung on Tuesday, the Justice Ministry reported plans to revise the Criminal Act and the Juvenile Act. The next day, Justice Minister Lee Yong-cheol formally announced the proposal. Parliamentary approval would alter a threshold dating to the Criminal Act of 1953 and the Juvenile Act of 1958. Pressure for change has long been mounting. Police apprehensions of children aged 10 to 13 rose 80.7 percent, from 11,677 in 2021 to 21,095 in 2025. Among the 6,718 children aged 10 to 13 who received protective dispositions last year, 4,407 were 13, or 65.6 percent. Serious offenses by young teenagers and accounts of offenders taunting victims by invoking their age have fed public anger. An August ministry poll found 80.8 percent public support for a lower threshold. The government chose a uniform one-year reduction rather than crime-specific age limits, which could invite disputes over unequal treatment. It says most 13-year-olds would remain in protective procedures, with prosecution confined to exceptional cases involving grave or repeated offenses. That distinction must hold in practice. A lower age should not turn an adolescent mistake into a lasting criminal record by default. Yet evidence of deterrence is uncertain. After two months of deliberation, a government-led dialogue body recommended keeping the age at 14. The UN Committee on the Rights of the Child urged countries in 2019 to set the minimum at 14 or higher, citing evidence that reasoning and impulse control continue to develop at 12 and 13. National rules vary: The age is 10 in England and Wales, 12 in Canada and the Netherlands, and 14 in Japan and several European countries. Denmark lowered its threshold from 15 to 14 in 2010, then restored it in 2012. A Danish study found no general deterrent effect and a 10 percent rise in reoffending among 14-year-olds processed by the justice system. Victims deserve accountability, and the prospect of prosecution may deter repeat offenses. Yet giving 13-year-olds criminal records could disrupt schooling and hinder social reintegration. Prosecution should be reserved for grave or repeated offenses, with other young offenders directed toward guidance and rehabilitation. The juvenile justice system is already under strain. Korea’s 10 juvenile reformatories operate at 112 percent of capacity. Each juvenile probation officer oversees about 55 youths, and juveniles on probation reoffend at roughly three times the adult rate. Adding criminal liability without more specialist care and reintegration support would put extra pressure on institutions that are already struggling to rehabilitate. The ministry’s parallel push for life imprisonment without parole, intended to fill the gap between the death penalty and life terms eligible for parole after 20 years, reflects the same appetite for tougher penalties. But the proposal raises separate human-rights and constitutional questions. Neither that measure nor a lower age threshold can replace the work of preventing crime before it reaches a courtroom. Lawmakers should define narrow, transparent prosecution standards and require child-sensitive procedures. The government must address overcrowding and probation caseloads. Families and schools, working with local governments, need a system for recognizing troubled children early and intervening together. These are costly commitments, but they are essential to the policy’s credibility. The National Assembly must now decide whether to redraw the legal boundary at 13. The harder work begins much earlier, when the people closest to a troubled child recognize warning signs and act together. Impeached, but not removed: The legal battle ahead for Korea's chief justice Experts question whether allegations meet the high bar for removal, with dispute over judicial appointments emerging as a potential vulnerability Why golf courses are becoming harder to sell in Korea Saunas: Gen Z's new favorite place to let off some steam Need to find a restroom in Korea? Here's how Samsung, Meta's fashion AI glasses a 'shallow shortcut': ex-Apple manager Need a restroom in Korea? Here's how to find one China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Wang Son-taek] Xi Jinping and constructive ambiguity [Editorial] A German lesson [Kim Seong-kon] There is no paradise to be found [Editorial] It takes a village [Editorial] Upgrade cybersecurity Samsung chairman's son gave up US citizenship. Now he's volunteering for UAE deployment After Unis, Filipina K-pop idol Gehlee finds new fame back home Real history behind ‘100 Days of Deception’ Need a restroom in Korea? Here's how to find one Impeached, but not removed: The legal battle ahead for Korea's chief justice",
+      "pullQuote": "A lower age should not turn an adolescent mistake into a lasting criminal record by default.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.koreaherald.com/article/10965965",
+      "gated": false,
+      "summary": [
+        "South Korea proposes lowering the criminal age of responsibility from 14 to 13, backed by 80% public support amid rising youth crime.",
+        "The editorial warns that prosecution without robust rehabilitation infrastructure will fail and damage young offenders' futures.",
+        "The government must prioritize early intervention, narrow prosecution standards, and address overcrowded juvenile facilities to make reform work."
+      ],
+      "tags": [
+        "#juvenile-justice",
+        "#criminal-reform",
+        "#south-korea",
+        "#rehabilitation"
+      ],
+      "stance": "Support lowering the age threshold only if paired with serious investment in rehabilitation, early intervention, and strict prosecution limits.",
+      "topic": null,
+      "titleTr": "마을 전체가 나서야 한다",
+      "summaryTr": [
+        "한국이 청소년 범죄 증가 속에 국민 80%의 지지를 받으며 형사책임 나이를 14세에서 13세로 낮추기를 제안했다.",
+        "사설은 견고한 재활 인프라 없이 기소하면 실패하고 소년범죄자들의 미래를 훼손할 것이라고 경고했다.",
+        "정부는 조기 개입, 기소 기준 축소, 과밀한 소년원 시설 개선을 우선시해 개혁이 작동하도록 해야 한다."
+      ],
+      "bodyTr": "정의는 한국이 형사책임 나이를 13세로 낮추는 방안을 검토하면서 재활과 함께 이루어져야 한다. 법령은 고정된 경계에 의존하지만, 청소년기는 좀처럼 그 경계를 따르지 않는다. 한국은 이제 형사책임 나이를 14세에서 13세로 낮춤으로써 이 선을 다시 그으려 하고 있다. 이 제안은 실제 국민의 불만을 반영한 것이다. 그러나 입법 변화는 재활이 가능한 제도 없이는 거의 성과를 거두지 못할 것이다. 이준석 대통령이 의장인 국무회의에서 법무부는 형법과 소년법 개정 계획을 보고했다. 그 다음날 이용철 법무부 장관이 공식적으로 이 안을 발표했다. 국회의 승인은 1953년 형법과 1958년 소년법에서 비롯된 기준선을 바꿀 것이다. 변화에 대한 압력은 오랫동안 쌓여왔다. 10세에서 13세 아동의 경찰 적발은 2021년 1만 1,677명에서 2025년 2만 1,095명으로 80.7퍼센트 증가했다. 지난해 보호처분을 받은 10세에서 13세 아동 6,718명 중 13세는 4,407명으로 65.6퍼센트를 차지했다. 청소년들의 중대 범죄와 가해자들이 나이를 내세우며 피해자를 조롱하는 사건들이 국민의 분노를 키워왔다. 8월 부처 여론조사에서는 낮은 기준선에 대해 80.8퍼센트의 국민 지지를 보였다. 정부는 불공평한 대우에 대한 논쟁을 초래할 수 있는 범죄별 나이 제한보다는 균등한 1년 감소를 선택했다. 정부는 대부분의 13세 아동은 보호절차에 머물러 있을 것이며, 기소는 중대하거나 반복된 범죄와 관련된 예외적 경우에만 한정될 것이라고 말했다. 이러한 구분이 실제로 지켜져야 한다. 더 낮은 나이가 청소년의 실수를 기본적으로 영구적인 범죄 기록으로 바꾸어서는 안 된다. 그러나 억제력에 대한 증거는 불확실하다. 2개월의 심의 후 정부 주도의 대화기구는 나이를 14세로 유지할 것을 권고했다. 유엔 아동권리위원회는 2019년 각 국가에 최소 나이를 14세 이상으로 설정할 것을 촉구했으며, 12세와 13세에서 추론과 충동 조절이 계속 발달한다는 증거를 제시했다. 국가별 규칙은 다양하다. 영국과 웨일스에서는 10세, 캐나다와 네덜란드에서는 12세, 일본과 여러 유럽 국가에서는 14세다. 덴마크는 2010년 기준을 15세에서 14세로 낮췄다가 2012년 복구했다. 덴마크 연구에 따르면 일반적인 억제 효과는 없었으며 사법 체계로 처리된 14세 아동들 중 재범률이 10퍼센트 증가했다. 피해자는 책임을 받을 자격이 있으며, 기소 가능성은 재범을 억제할 수도 있다. 그러나 13세 아동에게 범죄 기록을 주는 것은 학교 교육을 방해하고 사회 복귀를 어렵게 할 수 있다. 기소는 중대하거나 반복된 범죄에만 국한되어야 하며, 다른 청소년 범죄자는 지도와 재활로 향해야 한다. 소년사법 체계는 이미 긴장 상태에 있다. 한국의 10개 소년교도소는 정원의 112퍼센트로 운영 중이다. 각 소년보호관은 약 55명의 청소년을 감독하고 있으며, 보호 관찰 중인 소년들의 재범률은 성인의 약 3배다. 더 많은 전문가 돌봄과 사회 복귀 지원 없이 형사 책임을 추가하면 이미 재활에 어려움을 겪고 있는 기관에 더 큰 부담을 줄 것이다. 사형과 20년 후 가석방 대상이 되는 무기징역 사이의 간극을 채우기 위해 도입하려는 무기징역 불가석방 제도에 대한 부처의 병행 추진은 더 엄한 형벌에 대한 같은 욕구를 반영한다. 그러나 이 안은 별도의 인권과 헌법 문제를 야기한다. 나이 기준 인하든 무기징역 불가석방 제도든 범죄가 법정에 도달하기 전에 범죄를 예방하는 일을 대체할 수 없다. 국회의원들은 좁고 투명한 기소 기준을 정의하고 아동 친화적 절차를 요구해야 한다. 정부는 과밀화와 보호관찰 담당 현황을 해결해야 한다. 가정과 학교가 지방자치단체와 함께 문제 있는 아동을 조기에 인식하고 함께 개입할 수 있는 체계를 필요로 한다. 이들은 비용이 많이 드는 약속이지만 정책의 신뢰성을 위해 필수적이다. 국회는 이제 법적 경계선을 13세로 다시 그을지를 결정해야 한다. 더 어려운 일은 훨씬 더 일찍, 문제 있는 아동 주변의 가장 가까운 사람들이 경고 신호를 인식하고 함께 행동할 때 시작된다.",
+      "perspective": "pragmatism over panic",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial prioritizes rehabilitation over punishment, cites UN child development evidence against lowering age threshold, criticizes system capacity/resource failures, and frames harsh penalties as ineffective while emphasizing early intervention and social reintegration over criminal liability."
+      }
+    },
+    "editorials": [
+      {
+        "title": "It takes a village",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Justice should be paired with rehabilitation as Korea weighs prosecution at 13 Statutes rely on fixed boundaries, but adolescence rarely follows them. South Korea now seeks to redraw one line, by lowering the age of criminal responsibility from 14 to 13. The proposal answers a genuine public grievance. Yet legislative change will accomplish little without institutions capable of rehabilitation. At a Cabinet meeting chaired by President Lee Jae Myung on Tuesday, the Justice Ministry reported plans to revise the Criminal Act and the Juvenile Act. The next day, Justice Minister Lee Yong-cheol formally announced the proposal. Parliamentary approval would alter a threshold dating to the Criminal Act of 1953 and the Juvenile Act of 1958. Pressure for change has long been mounting. Police apprehensions of children aged 10 to 13 rose 80.7 percent, from 11,677 in 2021 to 21,095 in 2025. Among the 6,718 children aged 10 to 13 who received protective dispositions last year, 4,407 were 13, or 65.6 percent. Serious offenses by young teenagers and accounts of offenders taunting victims by invoking their age have fed public anger. An August ministry poll found 80.8 percent public support for a lower threshold. The government chose a uniform one-year reduction rather than crime-specific age limits, which could invite disputes over unequal treatment. It says most 13-year-olds would remain in protective procedures, with prosecution confined to exceptional cases involving grave or repeated offenses. That distinction must hold in practice. A lower age should not turn an adolescent mistake into a lasting criminal record by default. Yet evidence of deterrence is uncertain. After two months of deliberation, a government-led dialogue body recommended keeping the age at 14. The UN Committee on the Rights of the Child urged countries in 2019 to set the minimum at 14 or higher, citing evidence that reasoning and impulse control continue to develop at 12 and 13. National rules vary: The age is 10 in England and Wales, 12 in Canada and the Netherlands, and 14 in Japan and several European countries. Denmark lowered its threshold from 15 to 14 in 2010, then restored it in 2012. A Danish study found no general deterrent effect and a 10 percent rise in reoffending among 14-year-olds processed by the justice system. Victims deserve accountability, and the prospect of prosecution may deter repeat offenses. Yet giving 13-year-olds criminal records could disrupt schooling and hinder social reintegration. Prosecution should be reserved for grave or repeated offenses, with other young offenders directed toward guidance and rehabilitation. The juvenile justice system is already under strain. Korea’s 10 juvenile reformatories operate at 112 percent of capacity. Each juvenile probation officer oversees about 55 youths, and juveniles on probation reoffend at roughly three times the adult rate. Adding criminal liability without more specialist care and reintegration support would put extra pressure on institutions that are already struggling to rehabilitate. The ministry’s parallel push for life imprisonment without parole, intended to fill the gap between the death penalty and life terms eligible for parole after 20 years, reflects the same appetite for tougher penalties. But the proposal raises separate human-rights and constitutional questions. Neither that measure nor a lower age threshold can replace the work of preventing crime before it reaches a courtroom. Lawmakers should define narrow, transparent prosecution standards and require child-sensitive procedures. The government must address overcrowding and probation caseloads. Families and schools, working with local governments, need a system for recognizing troubled children early and intervening together. These are costly commitments, but they are essential to the policy’s credibility. The National Assembly must now decide whether to redraw the legal boundary at 13. The harder work begins much earlier, when the people closest to a troubled child recognize warning signs and act together. Impeached, but not removed: The legal battle ahead for Korea's chief justice Experts question whether allegations meet the high bar for removal, with dispute over judicial appointments emerging as a potential vulnerability Why golf courses are becoming harder to sell in Korea Saunas: Gen Z's new favorite place to let off some steam Need to find a restroom in Korea? Here's how Samsung, Meta's fashion AI glasses a 'shallow shortcut': ex-Apple manager Need a restroom in Korea? Here's how to find one China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor A Cannes winner and Korean screen icon, Jeon Do-yeon now eyes the Oscars Stars Up Close Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Wang Son-taek] Xi Jinping and constructive ambiguity [Editorial] A German lesson [Kim Seong-kon] There is no paradise to be found [Editorial] It takes a village [Editorial] Upgrade cybersecurity Samsung chairman's son gave up US citizenship. Now he's volunteering for UAE deployment After Unis, Filipina K-pop idol Gehlee finds new fame back home Real history behind ‘100 Days of Deception’ Need a restroom in Korea? Here's how to find one Impeached, but not removed: The legal battle ahead for Korea's chief justice",
+        "pullQuote": "A lower age should not turn an adolescent mistake into a lasting criminal record by default.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.koreaherald.com/article/10965965",
+        "gated": false,
+        "summary": [
+          "South Korea proposes lowering the criminal age of responsibility from 14 to 13, backed by 80% public support amid rising youth crime.",
+          "The editorial warns that prosecution without robust rehabilitation infrastructure will fail and damage young offenders' futures.",
+          "The government must prioritize early intervention, narrow prosecution standards, and address overcrowded juvenile facilities to make reform work."
+        ],
+        "tags": [
+          "#juvenile-justice",
+          "#criminal-reform",
+          "#south-korea",
+          "#rehabilitation"
+        ],
+        "stance": "Support lowering the age threshold only if paired with serious investment in rehabilitation, early intervention, and strict prosecution limits.",
+        "topic": null,
+        "titleTr": "마을 전체가 나서야 한다",
+        "summaryTr": [
+          "한국이 청소년 범죄 증가 속에 국민 80%의 지지를 받으며 형사책임 나이를 14세에서 13세로 낮추기를 제안했다.",
+          "사설은 견고한 재활 인프라 없이 기소하면 실패하고 소년범죄자들의 미래를 훼손할 것이라고 경고했다.",
+          "정부는 조기 개입, 기소 기준 축소, 과밀한 소년원 시설 개선을 우선시해 개혁이 작동하도록 해야 한다."
+        ],
+        "bodyTr": "정의는 한국이 형사책임 나이를 13세로 낮추는 방안을 검토하면서 재활과 함께 이루어져야 한다. 법령은 고정된 경계에 의존하지만, 청소년기는 좀처럼 그 경계를 따르지 않는다. 한국은 이제 형사책임 나이를 14세에서 13세로 낮춤으로써 이 선을 다시 그으려 하고 있다. 이 제안은 실제 국민의 불만을 반영한 것이다. 그러나 입법 변화는 재활이 가능한 제도 없이는 거의 성과를 거두지 못할 것이다. 이준석 대통령이 의장인 국무회의에서 법무부는 형법과 소년법 개정 계획을 보고했다. 그 다음날 이용철 법무부 장관이 공식적으로 이 안을 발표했다. 국회의 승인은 1953년 형법과 1958년 소년법에서 비롯된 기준선을 바꿀 것이다. 변화에 대한 압력은 오랫동안 쌓여왔다. 10세에서 13세 아동의 경찰 적발은 2021년 1만 1,677명에서 2025년 2만 1,095명으로 80.7퍼센트 증가했다. 지난해 보호처분을 받은 10세에서 13세 아동 6,718명 중 13세는 4,407명으로 65.6퍼센트를 차지했다. 청소년들의 중대 범죄와 가해자들이 나이를 내세우며 피해자를 조롱하는 사건들이 국민의 분노를 키워왔다. 8월 부처 여론조사에서는 낮은 기준선에 대해 80.8퍼센트의 국민 지지를 보였다. 정부는 불공평한 대우에 대한 논쟁을 초래할 수 있는 범죄별 나이 제한보다는 균등한 1년 감소를 선택했다. 정부는 대부분의 13세 아동은 보호절차에 머물러 있을 것이며, 기소는 중대하거나 반복된 범죄와 관련된 예외적 경우에만 한정될 것이라고 말했다. 이러한 구분이 실제로 지켜져야 한다. 더 낮은 나이가 청소년의 실수를 기본적으로 영구적인 범죄 기록으로 바꾸어서는 안 된다. 그러나 억제력에 대한 증거는 불확실하다. 2개월의 심의 후 정부 주도의 대화기구는 나이를 14세로 유지할 것을 권고했다. 유엔 아동권리위원회는 2019년 각 국가에 최소 나이를 14세 이상으로 설정할 것을 촉구했으며, 12세와 13세에서 추론과 충동 조절이 계속 발달한다는 증거를 제시했다. 국가별 규칙은 다양하다. 영국과 웨일스에서는 10세, 캐나다와 네덜란드에서는 12세, 일본과 여러 유럽 국가에서는 14세다. 덴마크는 2010년 기준을 15세에서 14세로 낮췄다가 2012년 복구했다. 덴마크 연구에 따르면 일반적인 억제 효과는 없었으며 사법 체계로 처리된 14세 아동들 중 재범률이 10퍼센트 증가했다. 피해자는 책임을 받을 자격이 있으며, 기소 가능성은 재범을 억제할 수도 있다. 그러나 13세 아동에게 범죄 기록을 주는 것은 학교 교육을 방해하고 사회 복귀를 어렵게 할 수 있다. 기소는 중대하거나 반복된 범죄에만 국한되어야 하며, 다른 청소년 범죄자는 지도와 재활로 향해야 한다. 소년사법 체계는 이미 긴장 상태에 있다. 한국의 10개 소년교도소는 정원의 112퍼센트로 운영 중이다. 각 소년보호관은 약 55명의 청소년을 감독하고 있으며, 보호 관찰 중인 소년들의 재범률은 성인의 약 3배다. 더 많은 전문가 돌봄과 사회 복귀 지원 없이 형사 책임을 추가하면 이미 재활에 어려움을 겪고 있는 기관에 더 큰 부담을 줄 것이다. 사형과 20년 후 가석방 대상이 되는 무기징역 사이의 간극을 채우기 위해 도입하려는 무기징역 불가석방 제도에 대한 부처의 병행 추진은 더 엄한 형벌에 대한 같은 욕구를 반영한다. 그러나 이 안은 별도의 인권과 헌법 문제를 야기한다. 나이 기준 인하든 무기징역 불가석방 제도든 범죄가 법정에 도달하기 전에 범죄를 예방하는 일을 대체할 수 없다. 국회의원들은 좁고 투명한 기소 기준을 정의하고 아동 친화적 절차를 요구해야 한다. 정부는 과밀화와 보호관찰 담당 현황을 해결해야 한다. 가정과 학교가 지방자치단체와 함께 문제 있는 아동을 조기에 인식하고 함께 개입할 수 있는 체계를 필요로 한다. 이들은 비용이 많이 드는 약속이지만 정책의 신뢰성을 위해 필수적이다. 국회는 이제 법적 경계선을 13세로 다시 그을지를 결정해야 한다. 더 어려운 일은 훨씬 더 일찍, 문제 있는 아동 주변의 가장 가까운 사람들이 경고 신호를 인식하고 함께 행동할 때 시작된다.",
+        "perspective": "pragmatism over panic",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial prioritizes rehabilitation over punishment, cites UN child development evidence against lowering age threshold, criticizes system capacity/resource failures, and frames harsh penalties as ineffective while emphasizing early intervention and social reintegration over criminal liability."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘비핵 3원칙’ 허무는 일본, 향후 움직임 주시해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 ‘비핵 3원칙’을 완화하는 쪽으로 방향을 잡았다. 그와 동시에 방위비(국방예산)를 국내총생산(GDP)의 3%대로 올리고 핵추진 잠수함 보유를 진지하게 검토하기로 하는 등 전후 ‘평화국가’로서 유지해온 여러 원칙을",
+      "pullQuote": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 '비핵 3원칙'을 완화하는 쪽으로 방향을 잡았다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291671.html",
+      "gated": false,
+      "summary": [
+        "일본이 60년간 지켜온 '비핵 3원칙'을 완화하기로 결정했다.",
+        "방위비를 GDP의 3%대로 증액하고 핵추진 잠수함 보유를 검토 중이다.",
+        "전후 평화국가의 원칙들을 잇따라 포기하고 있는 상황이다."
+      ],
+      "tags": [
+        "#일본",
+        "#비핵정책",
+        "#국방력강화",
+        "#동아시아정세"
+      ],
+      "stance": "일본의 평화국가 원칙 포기는 지역 안보에 우려를 낳으며 향후 움직임을 면밀히 주시해야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: Japan's Abandonment of Non-Nuclear Principles Warrants Careful Monitoring",
+      "summaryTr": [
+        "Japan has decided to ease its 'Three Non-Nuclear Principles' that it has maintained for 60 years.",
+        "It is increasing defense spending to over 3 percent of GDP and reviewing the acquisition of nuclear-powered submarines.",
+        "It is successively abandoning the principles of a postwar pacifist nation."
+      ],
+      "bodyTr": "The Japanese government has begun to shift course toward relaxing the \"Three Non-Nuclear Principles,\" a core national doctrine it has maintained for over 60 years. At the same time, it is raising defense spending to over 3 percent of gross domestic product and seriously considering the acquisition of nuclear-powered submarines, fundamentally undermining several principles that Japan has upheld as a \"peaceful nation\" in the postwar era.",
+      "perspective": "경계하는 한숨",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "일본의 군비 증강과 핵무장 검토를 '평화국가 원칙 포기'로 비판하며 지역 안보 우려를 제기하는 대북 강경 및 군사주의에 대한 진보적 비판 기조"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘비핵 3원칙’ 허무는 일본, 향후 움직임 주시해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 ‘비핵 3원칙’을 완화하는 쪽으로 방향을 잡았다. 그와 동시에 방위비(국방예산)를 국내총생산(GDP)의 3%대로 올리고 핵추진 잠수함 보유를 진지하게 검토하기로 하는 등 전후 ‘평화국가’로서 유지해온 여러 원칙을",
+        "pullQuote": "일본 정부가 60여년 넘게 지켜온 국가의 중요 원칙이었던 '비핵 3원칙'을 완화하는 쪽으로 방향을 잡았다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1291671.html",
+        "gated": false,
+        "summary": [
+          "일본이 60년간 지켜온 '비핵 3원칙'을 완화하기로 결정했다.",
+          "방위비를 GDP의 3%대로 증액하고 핵추진 잠수함 보유를 검토 중이다.",
+          "전후 평화국가의 원칙들을 잇따라 포기하고 있는 상황이다."
+        ],
+        "tags": [
+          "#일본",
+          "#비핵정책",
+          "#국방력강화",
+          "#동아시아정세"
+        ],
+        "stance": "일본의 평화국가 원칙 포기는 지역 안보에 우려를 낳으며 향후 움직임을 면밀히 주시해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Japan's Abandonment of Non-Nuclear Principles Warrants Careful Monitoring",
+        "summaryTr": [
+          "Japan has decided to ease its 'Three Non-Nuclear Principles' that it has maintained for 60 years.",
+          "It is increasing defense spending to over 3 percent of GDP and reviewing the acquisition of nuclear-powered submarines.",
+          "It is successively abandoning the principles of a postwar pacifist nation."
+        ],
+        "bodyTr": "The Japanese government has begun to shift course toward relaxing the \"Three Non-Nuclear Principles,\" a core national doctrine it has maintained for over 60 years. At the same time, it is raising defense spending to over 3 percent of gross domestic product and seriously considering the acquisition of nuclear-powered submarines, fundamentally undermining several principles that Japan has upheld as a \"peaceful nation\" in the postwar era.",
+        "perspective": "경계하는 한숨",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "일본의 군비 증강과 핵무장 검토를 '평화국가 원칙 포기'로 비판하며 지역 안보 우려를 제기하는 대북 강경 및 군사주의에 대한 진보적 비판 기조"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 원전 공론화",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다. 12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다. 하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다. 시민 대표들은 미래 전력수급과 ..",
+      "pullQuote": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 것",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12232194",
+      "gated": false,
+      "summary": [
+        "원전 공론화위가 시민참여단 숙의에 들어갔으나 출발부터 순탄치 않다.",
+        "전문위원 불참과 복귀가 반복되며 위원회 운영이 불안정하다.",
+        "사흘 전 배포된 자료로 졸속 논란이 커지고 있다."
+      ],
+      "tags": [
+        "#원전공론화",
+        "#에너지정책",
+        "#시민참여",
+        "#졸속논란"
+      ],
+      "stance": "충분한 준비 없는 졸속 공론화로는 국가 에너지 정책을 결정할 수 없다",
+      "topic": null,
+      "titleTr": "Nuclear Power Debate Asks Citizens to Solve in Four Days What Experts Find Difficult",
+      "summaryTr": [
+        "The nuclear energy deliberation committee has begun its citizen participation panel discussions, but the process has been rocky from the start.",
+        "The committee's operations remain unstable as expert members repeatedly skip sessions and return.",
+        "Controversy over hasty preparation is growing as materials distributed just four days ago fuel concerns."
+      ],
+      "bodyTr": "The Ministry of Climate, Energy and Environment's Nuclear Power Public Deliberation Committee began citizen panel deliberations on the 11th. This is a forum to gather public opinion before determining the nuclear power generation ratio for 2040 to be included in the 12th Basic Electricity Supply and Demand Plan. However, the process has been rocky from the start, with repeated absences and returns of expert committee members, and controversy over hasty procedures is growing as materials explaining nuclear power ratios were distributed just four days prior. Citizen representatives are grappling with..",
+      "perspective": "졸속 행정 질타",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "정부의 졸속적 절차와 전문성 부족을 비판하며 에너지 정책 결정 과정의 민주성과 투명성 강화를 암묵적으로 요구하는 진보적 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 원전 공론화",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "기후에너지환경부 원전 공론화위원회가 11일부터 시민참여단 숙의 토론에 들어갔다. 12차 전력수급기본계획(전기본)에 담길 2040년 원전 발전 비중을 정하기 전 여론을 수렴하는 자리다. 하지만 전문위원의 불참과 복귀가 되풀이되면서 출발부터 순탄치 않았고, 원전 비중 설명 자료가 사흘 전에 배포되는 등 졸속 논란이 커지고 있다. 시민 대표들은 미래 전력수급과 ..",
+        "pullQuote": "전문가도 어려운 문제를 사흘만에 시민에 풀라는 것",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12232194",
+        "gated": false,
+        "summary": [
+          "원전 공론화위가 시민참여단 숙의에 들어갔으나 출발부터 순탄치 않다.",
+          "전문위원 불참과 복귀가 반복되며 위원회 운영이 불안정하다.",
+          "사흘 전 배포된 자료로 졸속 논란이 커지고 있다."
+        ],
+        "tags": [
+          "#원전공론화",
+          "#에너지정책",
+          "#시민참여",
+          "#졸속논란"
+        ],
+        "stance": "충분한 준비 없는 졸속 공론화로는 국가 에너지 정책을 결정할 수 없다",
+        "topic": null,
+        "titleTr": "Nuclear Power Debate Asks Citizens to Solve in Four Days What Experts Find Difficult",
+        "summaryTr": [
+          "The nuclear energy deliberation committee has begun its citizen participation panel discussions, but the process has been rocky from the start.",
+          "The committee's operations remain unstable as expert members repeatedly skip sessions and return.",
+          "Controversy over hasty preparation is growing as materials distributed just four days ago fuel concerns."
+        ],
+        "bodyTr": "The Ministry of Climate, Energy and Environment's Nuclear Power Public Deliberation Committee began citizen panel deliberations on the 11th. This is a forum to gather public opinion before determining the nuclear power generation ratio for 2040 to be included in the 12th Basic Electricity Supply and Demand Plan. However, the process has been rocky from the start, with repeated absences and returns of expert committee members, and controversy over hasty procedures is growing as materials explaining nuclear power ratios were distributed just four days prior. Citizen representatives are grappling with..",
+        "perspective": "졸속 행정 질타",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 졸속적 절차와 전문성 부족을 비판하며 에너지 정책 결정 과정의 민주성과 투명성 강화를 암묵적으로 요구하는 진보적 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 60대보다 낮은 20대 '지속일자리' 비중…위기의 청년 고용",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 60대보다 낮은 20대 '지속일자리' 비중…위기의 청년 고용, 오피니언",
+      "pullQuote": "20대보다 낮은 지속일자리 비중이 청년층의 고용 위기를 드러낸다",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.hankyung.com/article/2026121151471",
+      "gated": false,
+      "summary": [
+        "20대 지속일자리 비중이 60대보다 낮은 심각한 현실",
+        "청년층의 불안정한 고용 상황이 경제 위기로 악화",
+        "구조적 개선 없이는 세대 간 양극화 심화 불가피"
+      ],
+      "tags": [
+        "#청년고용",
+        "#일자리",
+        "#세대격차",
+        "#노동시장"
+      ],
+      "stance": "청년 고용 안정화를 위한 근본적인 정책 개선이 시급하다",
+      "topic": null,
+      "titleTr": "Opinion: Youth Employment in Crisis as Young Adults' Stable Job Share Falls Below 60s",
+      "summaryTr": [
+        "The serious reality that the proportion of stable jobs for people in their 20s is lower than for those in their 60s",
+        "Young people's unstable employment situation worsens amid economic crisis",
+        "Without structural improvements, widening generational inequality is inevitable"
+      ],
+      "bodyTr": "",
+      "perspective": "청년 절망 신호탄",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "청년 고용 불안정을 '구조적' 문제로 진단하고 세대 간 양극화를 강조하며 정책 개선을 촉구하는 프레임은 진보적 불평등 인식과 국가 개입을 함축한다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 60대보다 낮은 20대 '지속일자리' 비중…위기의 청년 고용",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 60대보다 낮은 20대 '지속일자리' 비중…위기의 청년 고용, 오피니언",
+        "pullQuote": "20대보다 낮은 지속일자리 비중이 청년층의 고용 위기를 드러낸다",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.hankyung.com/article/2026121151471",
+        "gated": false,
+        "summary": [
+          "20대 지속일자리 비중이 60대보다 낮은 심각한 현실",
+          "청년층의 불안정한 고용 상황이 경제 위기로 악화",
+          "구조적 개선 없이는 세대 간 양극화 심화 불가피"
+        ],
+        "tags": [
+          "#청년고용",
+          "#일자리",
+          "#세대격차",
+          "#노동시장"
+        ],
+        "stance": "청년 고용 안정화를 위한 근본적인 정책 개선이 시급하다",
+        "topic": null,
+        "titleTr": "Opinion: Youth Employment in Crisis as Young Adults' Stable Job Share Falls Below 60s",
+        "summaryTr": [
+          "The serious reality that the proportion of stable jobs for people in their 20s is lower than for those in their 60s",
+          "Young people's unstable employment situation worsens amid economic crisis",
+          "Without structural improvements, widening generational inequality is inevitable"
+        ],
+        "bodyTr": "",
+        "perspective": "청년 절망 신호탄",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "청년 고용 불안정을 '구조적' 문제로 진단하고 세대 간 양극화를 강조하며 정책 개선을 촉구하는 프레임은 진보적 불평등 인식과 국가 개입을 함축한다."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
