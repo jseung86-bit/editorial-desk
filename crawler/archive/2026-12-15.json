@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Vance's misplaced view on globalism",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners. But...",
+      "pullQuote": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners.",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261215/ed-vances-misplaced-view-on-globalism",
+      "gated": false,
+      "summary": [
+        "Trump's trade policies pursue aggressive, transactional deals globally.",
+        "VP Vance's globalism critique misses economic complexity and interdependence.",
+        "Isolationist approach risks undermining U.S. strategic interests."
+      ],
+      "tags": [
+        "#trade-policy",
+        "#globalism",
+        "#trump-administration",
+        "#foreign-policy"
+      ],
+      "stance": "Editorial challenges Vance's anti-globalism stance as strategically shortsighted.",
+      "topic": null,
+      "titleTr": "밴스의 엇갈린 세계화관",
+      "summaryTr": [
+        "트럼프의 통상정책은 전 세계적으로 공격적이고 거래 중심의 합의를 추구한다.",
+        "밴스 부통령의 세계주의 비판은 경제적 복잡성과 상호의존성을 간과한다.",
+        "고립주의적 접근은 미국의 전략적 이익을 훼손할 위험이 있다."
+      ],
+      "bodyTr": "도널드 트럼프 미국 대통령의 2기 행정부가 추진하는 공격적이고 거래 중심적인 무역 정책은 이제 국제 파트너들에게 익숙해진 상태다. 하지만...",
+      "perspective": "Globalism's cautious defender",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes Trump administration's aggressive trade policies and isolationist approach as strategically flawed, favoring international economic interdependence over protectionism—a progressive framing of globalism as necessary rather than harmful."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Vance's misplaced view on globalism",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners. But...",
+        "pullQuote": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261215/ed-vances-misplaced-view-on-globalism",
+        "gated": false,
+        "summary": [
+          "Trump's trade policies pursue aggressive, transactional deals globally.",
+          "VP Vance's globalism critique misses economic complexity and interdependence.",
+          "Isolationist approach risks undermining U.S. strategic interests."
+        ],
+        "tags": [
+          "#trade-policy",
+          "#globalism",
+          "#trump-administration",
+          "#foreign-policy"
+        ],
+        "stance": "Editorial challenges Vance's anti-globalism stance as strategically shortsighted.",
+        "topic": null,
+        "titleTr": "밴스의 엇갈린 세계화관",
+        "summaryTr": [
+          "트럼프의 통상정책은 전 세계적으로 공격적이고 거래 중심의 합의를 추구한다.",
+          "밴스 부통령의 세계주의 비판은 경제적 복잡성과 상호의존성을 간과한다.",
+          "고립주의적 접근은 미국의 전략적 이익을 훼손할 위험이 있다."
+        ],
+        "bodyTr": "도널드 트럼프 미국 대통령의 2기 행정부가 추진하는 공격적이고 거래 중심적인 무역 정책은 이제 국제 파트너들에게 익숙해진 상태다. 하지만...",
+        "perspective": "Globalism's cautious defender",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes Trump administration's aggressive trade policies and isolationist approach as strategically flawed, favoring international economic interdependence over protectionism—a progressive framing of globalism as necessary rather than harmful."
+        }
+      },
+      {
+        "title": "Court must protect judicial independence now",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The ruling Democratic Party of Korea (DPK) learned a dangerous lesson from the Yoon Suk Yeol administration: Impeachment is a powerful political we...",
+        "pullQuote": "Impeachment is a powerful political weapon that must not become routine.",
+        "date": "2026-12-14",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261214/ed-court-must-protect-judicial-independence-now",
+        "gated": false,
+        "summary": [
+          "The DPK learned impeachment is a potent political tool from the Yoon administration.",
+          "Courts face pressure to protect judicial independence amid escalating partisan conflict.",
+          "Democratic institutions require safeguards against weaponizing legal processes for politics."
+        ],
+        "tags": [
+          "#judicial-independence",
+          "#south-korea-politics",
+          "#impeachment",
+          "#democratic-institutions"
+        ],
+        "stance": "Editorial warns against politicizing courts and urges judicial independence protection.",
+        "topic": null,
+        "titleTr": "법원, 사법부 독립성 지금 지켜야 한다",
+        "summaryTr": [
+          "더불어민주당은 윤석열 행정부로부터 탄핵이 강력한 정치적 도구임을 배웠다.",
+          "법원은 심화되는 당파적 갈등 속에서 사법부 독립성을 지켜야 한다는 압박에 직면해 있다.",
+          "민주주의 제도는 법적 절차를 정치적으로 악용하는 것에 대한 안전장치가 필요하다."
+        ],
+        "bodyTr": "I notice the text appears to be cut off mid-sentence (\"Impeachment is a powerful political we...\"). Could you please provide the complete editorial text so I can give you an accurate, full translation? \n\nOnce you share the complete passage, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure as requested.",
+        "perspective": "Judicial alarm bells ringing",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes the Yoon administration's weaponization of legal/impeachment processes and defends judicial independence against partisan political pressure, a classic progressive framing of institutional threats from conservative executive power."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "민심과 정면으로 맞서겠다는 대통령의 한준호 임명",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 이재명 대통령은 국회 보고서 채택 뒤 약 4시간 만에 한준호 행정안전부 장관 임명안을 재가했습니다. ② 한 장관은 학력과 경력 허위 논란과 육아휴직 부정 수급 의혹 등으로 부적합 여론이 컸습니다. ③ 사설은 행안부 수사기관과 안전 업무를 맡는 장관에 대한 불신이 정부 신뢰와 지지율에 악영향을 줄 수 있다고 지적했습니다.",
+      "summary": [
+        "이재명 대통령이 논란 많은 한준호를 행안부 장관으로 임명했다.",
+        "한 장관은 학력 위조와 육아휴직 부정 수급 의혹을 받고 있다.",
+        "행안부 장관 불신이 정부 신뢰도와 지지율 하락으로 이어질 수 있다."
+      ],
+      "pullQuote": "행안부 수사기관과 안전 업무를 맡는 장관에 대한 불신이 정부 신뢰와 지지율에 악영향을 줄 수 있다",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121415430005169",
+      "gated": false,
+      "tags": [
+        "#한준호",
+        "#행정안전부",
+        "#정부신뢰",
+        "#민심"
+      ],
+      "stance": "민심을 외면한 임명 강행으로 정부 신뢰가 훼손될 우려를 제기한다",
+      "topic": null,
+      "titleTr": "President's Appointment of Han Jun-ho Signals Head-On Confrontation with Public Opinion",
+      "summaryTr": [
+        "President Lee Jae-myung appointed controversial Han Jun-ho as interior minister.",
+        "Minister Han faces allegations of academic credential fraud and improper receipt of parental leave benefits.",
+        "Distrust in the interior minister could lead to declining government credibility and approval ratings."
+      ],
+      "bodyTr": "President Lee Jae-myung approved the nomination of Han Jun-ho as Minister of Interior and Safety approximately four hours after the National Assembly adopted its report. Minister Han faced significant public opposition due to controversies over falsified academic and professional credentials as well as allegations of fraudulently receiving parental leave benefits. The editorial pointed out that public distrust in the minister overseeing investigative agencies and safety affairs could negatively impact government credibility and approval ratings.",
+      "perspective": "민심 역행 선언",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대통령의 인사 결정을 '민심과 정면으로 맞서겠다'는 비판적 프레임으로 비판하며 정부 신뢰도 훼손을 우려하는 진보적 비판론"
+      }
+    },
+    "editorials": [
+      {
+        "title": "민심과 정면으로 맞서겠다는 대통령의 한준호 임명",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 이재명 대통령은 국회 보고서 채택 뒤 약 4시간 만에 한준호 행정안전부 장관 임명안을 재가했습니다. ② 한 장관은 학력과 경력 허위 논란과 육아휴직 부정 수급 의혹 등으로 부적합 여론이 컸습니다. ③ 사설은 행안부 수사기관과 안전 업무를 맡는 장관에 대한 불신이 정부 신뢰와 지지율에 악영향을 줄 수 있다고 지적했습니다.",
+        "summary": [
+          "이재명 대통령이 논란 많은 한준호를 행안부 장관으로 임명했다.",
+          "한 장관은 학력 위조와 육아휴직 부정 수급 의혹을 받고 있다.",
+          "행안부 장관 불신이 정부 신뢰도와 지지율 하락으로 이어질 수 있다."
+        ],
+        "pullQuote": "행안부 수사기관과 안전 업무를 맡는 장관에 대한 불신이 정부 신뢰와 지지율에 악영향을 줄 수 있다",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121415430005169",
+        "gated": false,
+        "tags": [
+          "#한준호",
+          "#행정안전부",
+          "#정부신뢰",
+          "#민심"
+        ],
+        "stance": "민심을 외면한 임명 강행으로 정부 신뢰가 훼손될 우려를 제기한다",
+        "topic": null,
+        "titleTr": "President's Appointment of Han Jun-ho Signals Head-On Confrontation with Public Opinion",
+        "summaryTr": [
+          "President Lee Jae-myung appointed controversial Han Jun-ho as interior minister.",
+          "Minister Han faces allegations of academic credential fraud and improper receipt of parental leave benefits.",
+          "Distrust in the interior minister could lead to declining government credibility and approval ratings."
+        ],
+        "bodyTr": "President Lee Jae-myung approved the nomination of Han Jun-ho as Minister of Interior and Safety approximately four hours after the National Assembly adopted its report. Minister Han faced significant public opposition due to controversies over falsified academic and professional credentials as well as allegations of fraudulently receiving parental leave benefits. The editorial pointed out that public distrust in the minister overseeing investigative agencies and safety affairs could negatively impact government credibility and approval ratings.",
+        "perspective": "민심 역행 선언",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령의 인사 결정을 '민심과 정면으로 맞서겠다'는 비판적 프레임으로 비판하며 정부 신뢰도 훼손을 우려하는 진보적 비판론"
+        }
+      },
+      {
+        "title": "언론 ‘입틀막’ 시도 전 행안장관 첫 12·3 내란 단죄",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 대법원은 12·3 비상계엄 때 언론사 단전단수를 지시한 이상민 전 장관에게 징역 9년을 확정했습니다. ② 법원은 단전단수 실행 여부와 무관하게 언론 자유 봉쇄 시도 자체가 내란에서 중요하다고 판단했습니다. ③ 사설은 내란 재판이 지나치게 늦어 불신이 커진다며 남은 사건도 엄정하게 신속히 진행해야 한다고 주장했습니다.",
+        "summary": [
+          "대법원, 12·3 비상계엄 때 언론 단전단수 지시한 이상민 전 장관에 징역 9년 확정",
+          "법원은 실행 여부 무관하게 언론 자유 봉쇄 시도 자체를 내란으로 판단",
+          "사설은 재판 지연으로 인한 불신 해소, 남은 사건 신속 진행 촉구"
+        ],
+        "pullQuote": "법원은 단전단수 실행 여부와 무관하게 언론 자유 봉쇄 시도 자체가 내란에서 중요하다고 판단했습니다.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121415430002414",
+        "gated": false,
+        "tags": [
+          "#내란죄",
+          "#언론자유",
+          "#비상계엄",
+          "#사법부"
+        ],
+        "stance": "정치 사건의 신속하고 엄정한 사법 처리로 국민 신뢰 회복이 시급하다",
+        "topic": null,
+        "titleTr": "Former Interior Minister Faces First Sedition Conviction Over Dec. 3 Martial Law",
+        "summaryTr": [
+          "Supreme Court confirms 9-year prison sentence for former Interior Minister Lee Sang-min for ordering media blackout during December 3 martial law",
+          "Court rules attempt to suppress press freedom itself constitutes rebellion, regardless of whether it was implemented",
+          "Editorial calls for resolving distrust caused by trial delays and urges swift proceedings in remaining cases"
+        ],
+        "bodyTr": "The Supreme Court confirmed a nine-year prison sentence for former Interior Minister Lee Sang-min for ordering media power and water shutoffs during the December 3 emergency martial law. The court determined that the attempt itself to suppress press freedom, regardless of whether the power and water shutoffs were actually carried out, constitutes an important element of insurrection. The editorial argues that the insurrection trial has been delayed excessively, causing growing public distrust, and contends that remaining cases must proceed with strict scrutiny and without delay.",
+        "perspective": "언론 자유 수호의 승리",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "언론 자유 침해를 내란으로 단죄하고 사법 신속 처리를 촉구하는 등 국가권력의 자의적 행사를 비판하는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "“시국선언은 일부의 오해”라는 여당, 탄핵 심각성 못 느끼나",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 조희대 대법원장 탄핵소추에 반대하거나 삼권분립 침해를 우려하는 대학가 시국선언이 전국적으로 잇따랐습니다. ② 탄핵소추 가결 뒤 14일까지 127개 대학에서 258개 선언이 나왔으며 반대가 215개로 다수를 차지했습니다. ③ 사설은 청와대와 여당이 이를 일부 오해로 축소하지 말고 절박한 민심으로 받아들여야 한다고 주장했습니다.",
+        "summary": [
+          "대법원장 탄핵 반대 시국선언이 127개 대학에서 258개 나왔다.",
+          "반대 선언이 215개로 다수를 차지했으며 삼권분립 침해를 우려했다.",
+          "여당은 이를 일부 오해로 축소할 게 아니라 민심으로 받아들여야 한다."
+        ],
+        "pullQuote": "청와대와 여당이 이를 일부 오해로 축소하지 말고 절박한 민심으로 받아들여야 한다",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121414190004160",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#시국선언",
+          "#여당",
+          "#삼권분립"
+        ],
+        "stance": "탄핵의 심각성을 인식하고 광범위한 대학가 반발을 무시해서는 안 된다는 입장",
+        "topic": null,
+        "titleTr": "Ruling Party Says Civic Declaration Was \"Misunderstood,\" Failing to Grasp Gravity of Impeachment",
+        "summaryTr": [
+          "Statements opposing the impeachment of the Chief Justice of the Supreme Court were issued 258 times across 127 universities.",
+          "Opposition statements numbered 215, constituting the majority, expressing concerns about violations of the separation of powers.",
+          "The ruling party should accept these as the voice of the people rather than downplaying them as mere misunderstandings."
+        ],
+        "bodyTr": "University statements from academic circles opposing the impeachment of Supreme Court Chief Justice Cho Hee-dae or expressing concerns about violations of separation of powers have continued nationwide. As of 14 days after the impeachment passed, 258 statements were issued from 127 universities, with 215 of them in opposition constituting the majority. Editorials argued that the Blue House and the ruling party should not dismiss these as partial misunderstandings but rather accept them as an urgent expression of public sentiment.",
+        "perspective": "여당 한심 타령",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "탄핵 소추를 비판하고 여당의 대응을 비난하며, 광범위한 대학 시위를 '절박한 민심'으로 프레이밍하여 사법부 견제 논리를 옹호함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 들불처럼 번지는 탄핵 반대, 국민들도 “잘 모른다” 가르칠 건가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "조희대 대법원장 탄핵소추에 반대하는 대학가와 법조계의 시국선언이 확산하고 있습니다. 국민의힘은 온라인 서명 운동으로 맞서고 있으며, 민주당은 법원을 견제 대상으로 규정하며 탄핵을 정당화하고 있습니다. 사법부 독립을 우려하는 국민 여론이 거세지는 가운데, 정치권의 갈등은 더욱 깊어지고 있습니다.",
+      "pullQuote": "사법부 독립을 우려하는 국민 여론이 거세지는 가운데, 정치권의 갈등은 더욱 깊어지고 있습니다.",
+      "date": "2026-12-14",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/15/OPMUDHYVXVCQ5FPS3JBS5RTERA/",
+      "gated": false,
+      "summary": [
+        "조희대 대법원장 탄핵 반대 시위가 확산 중이다.",
+        "국민의힘은 서명운동으로, 민주당은 법원 견제로 맞선다.",
+        "사법부 독립 우려 속 정치권 갈등이 심화되고 있다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#정치갈등",
+        "#조희대"
+      ],
+      "stance": "정치적 이념 대립으로 사법부 독립성이 훼손되는 현실을 비판하며 균형 잡힌 논의를 촉구한다.",
+      "topic": null,
+      "titleTr": "[Editorial] As Impeachment Opposition Spreads Like Wildfire, Will the Public Learn \"We Don't Know\"?",
+      "summaryTr": [
+        "Protests opposing the impeachment of Chief Justice Cho Hee-dae are spreading.",
+        "The People Power Party counters with a petition drive, while the Democratic Party confronts it through judicial restraint.",
+        "Political conflict is intensifying amid concerns over judicial independence."
+      ],
+      "bodyTr": "Statements of political position opposing the impeachment of Chief Justice Cho Hee-dae are spreading throughout universities and the legal community. The People Power Party is countering with an online petition campaign, while the Democratic Party has designated the judiciary as a target for oversight and is justifying the impeachment. As public concern over judicial independence grows more intense, the conflict within the political sphere is deepening further.",
+      "perspective": "대중 선동 우려",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "사법부 독립성 훼손을 비판하며 민주당의 법원 견제를 문제시하는 프레이밍으로, 검찰·법원 견제를 우려하는 보수적 입장을 반영"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 들불처럼 번지는 탄핵 반대, 국민들도 “잘 모른다” 가르칠 건가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "조희대 대법원장 탄핵소추에 반대하는 대학가와 법조계의 시국선언이 확산하고 있습니다. 국민의힘은 온라인 서명 운동으로 맞서고 있으며, 민주당은 법원을 견제 대상으로 규정하며 탄핵을 정당화하고 있습니다. 사법부 독립을 우려하는 국민 여론이 거세지는 가운데, 정치권의 갈등은 더욱 깊어지고 있습니다.",
+        "pullQuote": "사법부 독립을 우려하는 국민 여론이 거세지는 가운데, 정치권의 갈등은 더욱 깊어지고 있습니다.",
+        "date": "2026-12-14",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/15/OPMUDHYVXVCQ5FPS3JBS5RTERA/",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵 반대 시위가 확산 중이다.",
+          "국민의힘은 서명운동으로, 민주당은 법원 견제로 맞선다.",
+          "사법부 독립 우려 속 정치권 갈등이 심화되고 있다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#정치갈등",
+          "#조희대"
+        ],
+        "stance": "정치적 이념 대립으로 사법부 독립성이 훼손되는 현실을 비판하며 균형 잡힌 논의를 촉구한다.",
+        "topic": null,
+        "titleTr": "[Editorial] As Impeachment Opposition Spreads Like Wildfire, Will the Public Learn \"We Don't Know\"?",
+        "summaryTr": [
+          "Protests opposing the impeachment of Chief Justice Cho Hee-dae are spreading.",
+          "The People Power Party counters with a petition drive, while the Democratic Party confronts it through judicial restraint.",
+          "Political conflict is intensifying amid concerns over judicial independence."
+        ],
+        "bodyTr": "Statements of political position opposing the impeachment of Chief Justice Cho Hee-dae are spreading throughout universities and the legal community. The People Power Party is countering with an online petition campaign, while the Democratic Party has designated the judiciary as a target for oversight and is justifying the impeachment. As public concern over judicial independence grows more intense, the conflict within the political sphere is deepening further.",
+        "perspective": "대중 선동 우려",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립성 훼손을 비판하며 민주당의 법원 견제를 문제시하는 프레이밍으로, 검찰·법원 견제를 우려하는 보수적 입장을 반영"
+        }
+      },
+      {
+        "title": "[사설] 국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이재명 대통령이 해외 순방 중 한준호 행정안전부 장관 임명을 강행하며 논란이 일고 있음. 낮은 지지율과 거짓 학력 및 이력 의혹 속에서 이루어진 이번 인사는 장관 개인의 권위 실추는 물론, 임명권자인 정권까지 정치적 수모와 비판을 피하기 어려운 상황을 맞이하게 되었음.",
+        "pullQuote": "장관 개인의 권위 실추는 물론, 임명권자인 정권까지 정치적 수모와 비판을 피하기 어려운 상황을 맞이하게 되었음.",
+        "date": "2026-12-14",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/15/V2TX3UGKOBHKVKH7SSEYRDNMDI/",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 해외 순방 중 논란 많은 한준호 장관 임명을 강행했다.",
+          "낮은 지지율과 학력 의혹 속 이루어진 인사로 장관의 권위가 실추됐다.",
+          "정권까지 정치적 수모와 비판에 직면하게 될 것으로 예상된다."
+        ],
+        "tags": [
+          "#장관임명",
+          "#정치논란",
+          "#이재명정부",
+          "#인사논쟁"
+        ],
+        "stance": "논란 많은 인사를 강행한 정권의 판단이 국정 신뢰도만 떨어뜨릴 것이라는 비판적 입장",
+        "topic": null,
+        "titleTr": "Opinion: Minister Turned Laughingstock Will Bring Shame on Administration That Appointed Him",
+        "summaryTr": [
+          "President Lee Jae-myung pushed through the appointment of controversial Minister Han Jun-ho while on an overseas trip.",
+          "The personnel decision, made amid low approval ratings and academic credential allegations, has undermined the minister's authority.",
+          "The administration is expected to face political embarrassment and criticism as a result."
+        ],
+        "bodyTr": "President Lee Jae-myung has forced through the appointment of Han Jun-ho as Minister of Public Administration and Security while abroad on an official visit, sparking considerable controversy. The personnel decision, made amid low approval ratings and suspicions of falsified academic credentials and work history, has not only undermined the minister's personal authority but has left the administration itself facing unavoidable political embarrassment and criticism.",
+        "perspective": "정권과 운명 공동체",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "이재명 정권의 인사 강행을 비판하며 정당성 부족을 지적하는 진보적 비판론이지만, 특정 정책 대안이나 구조적 비판보다는 개별 인사 적절성 문제로 프레이밍하고 있음."
+        }
+      },
+      {
+        "title": "[사설] 해외 언론에 “한국 주식 싸게 살 수 있다”고 홍보한 대통령",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이재명 대통령이 해외 언론 인터뷰에서 한국 증시 매수를 권유한 것을 두고 사설은 시장 왜곡 우려와 정부의 정책 실패 책임을 비판함. 대통령의 발언이 갖는 무게를 강조하며 주가 전망보다는 시장의 신뢰 회복을 위한 정책적 절제가 필요하다고 주장함.",
+        "pullQuote": "주가 전망보다는 시장의 신뢰 회복을 위한 정책적 절제가 필요하다.",
+        "date": "2026-12-14",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/15/GSGREEM37RDVPADJYOWV6QUKMA/",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 해외 언론에 한국 주식 매수를 권유했다.",
+          "시장 왜곡 우려와 정부 정책 실패 책임을 비판받고 있다.",
+          "주가 전망보다 시장 신뢰 회복을 위한 정책적 절제가 필요하다."
+        ],
+        "tags": [
+          "#대통령발언",
+          "#증시논란",
+          "#시장신뢰",
+          "#정책실패"
+        ],
+        "stance": "대통령의 무분별한 시장 개입은 자제하고 정책 신뢰도 회복에 집중해야 한다.",
+        "topic": null,
+        "titleTr": "Opinion: President Pitches Korean Stocks as Bargain Buy to Foreign Media",
+        "summaryTr": [
+          "Lee Jae-myung, as president, recommended purchasing Korean stocks to foreign media outlets.",
+          "He faces criticism over concerns about market distortion and responsibility for failed government policies.",
+          "Rather than stock price forecasts, policy restraint is needed to restore market confidence."
+        ],
+        "bodyTr": "President Lee Jae-myung's recommendation to buy Korean stocks during a foreign media interview raises concerns about market distortion and shirking of government responsibility for policy failures. The editorial emphasizes the weight of a president's words and argues that policy restraint aimed at restoring market confidence is more necessary than stock price forecasts.",
+        "perspective": "정책 무능 한탄",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대통령의 시장 개입을 비판하고 시장경제 원리와 정부의 정책적 절제를 강조하는 보수적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] “국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 30면 이재명 대통령이 어제 한준호 행정안전부 장관 임명안을 재가했다. G20 회의 참석을 위해 미국에 도착한 첫날 현지시간으로 자정이 막 지나서였다. 재가 4시간 전 국회 행안위에서 더불어민주당 주도로 인사청문경과보고서가 채택됐다. 범여권인 조국혁신당도 “정직성과 신뢰성, 전문성 어느 것 하나도 입증하지 못했다”며 한 후보자의 자진 사퇴를 촉구했지만, 청와대와 여당은 정해진 수순처럼 임명 절차를 강행했다. 그사이 발표된 여론조사에서 이 대통령 국정수행 지지율은 취임 후 최저치(33.2%)를 찍었다. 여론이 부적격이라고 웅변하는데도 한 장관을 속전속결로 임명한 장면은 이재명 정부가 국민을 대하는 자세를 보여준다. 국민이 무섭지 않은 것이다. 국민의힘은 “민심과의 전쟁 선포”라고 했다. 조희대 대법원장 탄핵소추와 한 장관 청문회가 진행된 지난 10일 직후 국정수행 지지율 30%가 무너져 29.6%를 나타냈다고 한다. 앞선 다른 여론조사에서 한 후보자가 행안부 장관에 적합하다는 응답이 17%로 신약 임상시험 승인 청탁 의혹 등으로 낙마한 김승원 전 법무부 장관 후보자 때(22%)보다 낮았고, 부적합 응답은 적합 응답의 3배를 넘었다. 이쯤 되면 민심의 판단은 더 물을 것도 없다. 이재명 더불어민주당 대표가 2024년 9월 9일 국회에서 열린 최고위원회의 도중 한준호 최고위원과 대화하고 있다. 김성룡 기자. 국민은 한 장관의 거짓 의혹 ‘속편’을 속 썩이며 지켜봐야 한다. 학력 허위 기재 의혹은 행안부 장관이 관할하는 중대범죄수사청이 업무방해 혐의에 대한 수사로 진행하게 된다. 한 장관의 진정성, 중수청의 신뢰성이 시험대에 오른다. 그런 장관의 말이 휘하 공무원들에게 영이 설지도 의문이다. 결과적으로 국민 안전이라는 행안부 업무 역시 신뢰도가 떨어질 수밖에 없다. 한 장관에게 가려진 강금실 국정원장의 전문성 부족, 강유정 문화체육관광부 장관의 도덕성 논란 등도 당사자에겐 행운이었을지 몰라도 국가 검증 시스템 차원에서는 손실이 아닐 수 없다. 민심을 거스르는 이 대통령의 선택은 본인의 말과도 상충한다. 그는 지난 9월 기자회견에서 지방선거 패배 뒤의 성찰을 언급하며 “언제나 국민은 옳다”고 했다. 당시 강조하던 ‘국민에 대한 두려움’이 지금은 사라진 게 내년에 선거가 없기 때문인가. 진실되지 않은 말로 당장의 이익을 취하는 한 장관식 해법은 결국 민심 이반이라는 최악의 결과로 이어질 수 있음을 정부는 경계해야 한다.",
+      "pullQuote": "\"국민은 한 장관의 거짓 의혹을 속 썩이며 지켜봐야 한다. 결과적으로 국민 안전이라는 행안부 업무 역시 신뢰도가 떨어질 수밖에 없다.\"",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.joongang.co.kr/article/25487528",
+      "gated": false,
+      "summary": [
+        "이재명 대통령이 국민 여론을 무시하고 한준호 행안부 장관 임명을 강행했다.",
+        "여론조사에서 부적합 응답이 적합의 3배를 넘었지만 청와대는 임명을 추진했다.",
+        "\"국민은 언제나 옳다\"던 말과 달리 민심을 거스르는 선택으로 신뢰도 추락이 우려된다."
+      ],
+      "tags": [
+        "#한준호임명",
+        "#민심이반",
+        "#국정수행지지율",
+        "#정부신뢰도"
+      ],
+      "stance": "국민의 명확한 반대 의사를 무시한 임명 강행은 정부 신뢰도 추락과 민심 이반을 초래할 위험한 결정이다.",
+      "topic": null,
+      "titleTr": "[Editorial] \"The People Are Always Right\"—Yet Forcing Through Han Jun-ho's Appointment Against Public Will",
+      "summaryTr": [
+        "President Lee Jae-myung pushed through the appointment of Han Jun-ho as Interior Minister, ignoring public opinion.",
+        "Despite surveys showing disapproval exceeding approval by threefold, the presidential office proceeded with the appointment.",
+        "Contrary to the motto that \"the people are always right,\" the decision to go against public sentiment raises concerns about plummeting credibility."
+      ],
+      "bodyTr": "President Lee Jae-myung ratified the appointment of Han Joon-ho as Minister of the Interior and Safety yesterday. It was just past midnight local time on his first day after arriving in the United States to attend the G20 meeting. Four hours before the ratification, the parliamentary Committee on Administration and Safety adopted a personnel hearing report led by the Democratic Party. The Cho Kook Innovation Party, part of the broader ruling coalition, also urged Han's voluntary withdrawal, saying he had \"failed to demonstrate integrity, trustworthiness, or expertise in any respect.\" Yet the presidential office and the ruling party pushed through the appointment as if following a predetermined script. In the meantime, a poll released showed President Lee's approval rating for state affairs had hit a post-inauguration low of 33.2 percent. Despite public opinion eloquently declaring him unfit, the government appointed Minister Han with breakneck speed, revealing how the Lee Jae-myung administration views its people. The people do not frighten it. The People Power Party called it a \"declaration of war against public sentiment.\" Following the impeachment motion against Chief Justice Jo Hee-dae and Han's confirmation hearing on the 10th, approval ratings are said to have plummeted to 29.6 percent from the 30 percent level. In another earlier poll, only 17 percent said Han was suitable for the position of interior minister—lower than the 22 percent for former Justice Minister nominee Kim Seung-won, who fell from grace amid allegations of requesting approval for clinical drug trials—while those deeming him unsuitable exceeded those deeming him suitable by more than threefold. At this point, the people's judgment requires no further scrutiny. The public must now watch with heartburn as the next chapter of allegations about Minister Han's dishonesty unfolds. The suspicions of academic credential falsification will be investigated by the High-Level Crime Investigation Office, which falls under the interior minister's jurisdiction, in connection with business interference charges. Minister Han's sincerity and the investigation office's credibility will be put to the test. It is questionable whether such a minister's words will carry weight with his subordinates. As a result, public trust in the Interior Ministry's core mission of public safety cannot help but decline. The lack of expertise attributed to National Intelligence Service Director Kang Geum-sil, overshadowed by Minister Han's appointment, and moral controversies surrounding Culture, Sports and Tourism Minister Kang Yu-jeong may have been fortunate for those individuals, but they represent a loss for the nation's verification systems. The president's choice, which goes against public sentiment, contradicts his own words. At a press conference in September, he spoke of reflection following the local election defeat and said, \"The people are always right.\" Has the \"fear of the people\" he emphasized then disappeared now simply because there are no elections next year? The government must be wary that the Han minister-style approach of pursuing immediate gains through false words can ultimately lead to the worst outcome: the people turning away.",
+      "perspective": "말과 행동의 불일치",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "여론조사 수치를 반복 강조하며 정부의 민심 무시를 비판하고, 임명 강행으로 인한 국정 신뢰도 추락을 경고하는 프레임은 현 정부 정당성을 의문시하는 진보적 비판"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] “국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 이재명 대통령이 어제 한준호 행정안전부 장관 임명안을 재가했다. G20 회의 참석을 위해 미국에 도착한 첫날 현지시간으로 자정이 막 지나서였다. 재가 4시간 전 국회 행안위에서 더불어민주당 주도로 인사청문경과보고서가 채택됐다. 범여권인 조국혁신당도 “정직성과 신뢰성, 전문성 어느 것 하나도 입증하지 못했다”며 한 후보자의 자진 사퇴를 촉구했지만, 청와대와 여당은 정해진 수순처럼 임명 절차를 강행했다. 그사이 발표된 여론조사에서 이 대통령 국정수행 지지율은 취임 후 최저치(33.2%)를 찍었다. 여론이 부적격이라고 웅변하는데도 한 장관을 속전속결로 임명한 장면은 이재명 정부가 국민을 대하는 자세를 보여준다. 국민이 무섭지 않은 것이다. 국민의힘은 “민심과의 전쟁 선포”라고 했다. 조희대 대법원장 탄핵소추와 한 장관 청문회가 진행된 지난 10일 직후 국정수행 지지율 30%가 무너져 29.6%를 나타냈다고 한다. 앞선 다른 여론조사에서 한 후보자가 행안부 장관에 적합하다는 응답이 17%로 신약 임상시험 승인 청탁 의혹 등으로 낙마한 김승원 전 법무부 장관 후보자 때(22%)보다 낮았고, 부적합 응답은 적합 응답의 3배를 넘었다. 이쯤 되면 민심의 판단은 더 물을 것도 없다. 이재명 더불어민주당 대표가 2024년 9월 9일 국회에서 열린 최고위원회의 도중 한준호 최고위원과 대화하고 있다. 김성룡 기자. 국민은 한 장관의 거짓 의혹 ‘속편’을 속 썩이며 지켜봐야 한다. 학력 허위 기재 의혹은 행안부 장관이 관할하는 중대범죄수사청이 업무방해 혐의에 대한 수사로 진행하게 된다. 한 장관의 진정성, 중수청의 신뢰성이 시험대에 오른다. 그런 장관의 말이 휘하 공무원들에게 영이 설지도 의문이다. 결과적으로 국민 안전이라는 행안부 업무 역시 신뢰도가 떨어질 수밖에 없다. 한 장관에게 가려진 강금실 국정원장의 전문성 부족, 강유정 문화체육관광부 장관의 도덕성 논란 등도 당사자에겐 행운이었을지 몰라도 국가 검증 시스템 차원에서는 손실이 아닐 수 없다. 민심을 거스르는 이 대통령의 선택은 본인의 말과도 상충한다. 그는 지난 9월 기자회견에서 지방선거 패배 뒤의 성찰을 언급하며 “언제나 국민은 옳다”고 했다. 당시 강조하던 ‘국민에 대한 두려움’이 지금은 사라진 게 내년에 선거가 없기 때문인가. 진실되지 않은 말로 당장의 이익을 취하는 한 장관식 해법은 결국 민심 이반이라는 최악의 결과로 이어질 수 있음을 정부는 경계해야 한다.",
+        "pullQuote": "\"국민은 한 장관의 거짓 의혹을 속 썩이며 지켜봐야 한다. 결과적으로 국민 안전이라는 행안부 업무 역시 신뢰도가 떨어질 수밖에 없다.\"",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.joongang.co.kr/article/25487528",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 국민 여론을 무시하고 한준호 행안부 장관 임명을 강행했다.",
+          "여론조사에서 부적합 응답이 적합의 3배를 넘었지만 청와대는 임명을 추진했다.",
+          "\"국민은 언제나 옳다\"던 말과 달리 민심을 거스르는 선택으로 신뢰도 추락이 우려된다."
+        ],
+        "tags": [
+          "#한준호임명",
+          "#민심이반",
+          "#국정수행지지율",
+          "#정부신뢰도"
+        ],
+        "stance": "국민의 명확한 반대 의사를 무시한 임명 강행은 정부 신뢰도 추락과 민심 이반을 초래할 위험한 결정이다.",
+        "topic": null,
+        "titleTr": "[Editorial] \"The People Are Always Right\"—Yet Forcing Through Han Jun-ho's Appointment Against Public Will",
+        "summaryTr": [
+          "President Lee Jae-myung pushed through the appointment of Han Jun-ho as Interior Minister, ignoring public opinion.",
+          "Despite surveys showing disapproval exceeding approval by threefold, the presidential office proceeded with the appointment.",
+          "Contrary to the motto that \"the people are always right,\" the decision to go against public sentiment raises concerns about plummeting credibility."
+        ],
+        "bodyTr": "President Lee Jae-myung ratified the appointment of Han Joon-ho as Minister of the Interior and Safety yesterday. It was just past midnight local time on his first day after arriving in the United States to attend the G20 meeting. Four hours before the ratification, the parliamentary Committee on Administration and Safety adopted a personnel hearing report led by the Democratic Party. The Cho Kook Innovation Party, part of the broader ruling coalition, also urged Han's voluntary withdrawal, saying he had \"failed to demonstrate integrity, trustworthiness, or expertise in any respect.\" Yet the presidential office and the ruling party pushed through the appointment as if following a predetermined script. In the meantime, a poll released showed President Lee's approval rating for state affairs had hit a post-inauguration low of 33.2 percent. Despite public opinion eloquently declaring him unfit, the government appointed Minister Han with breakneck speed, revealing how the Lee Jae-myung administration views its people. The people do not frighten it. The People Power Party called it a \"declaration of war against public sentiment.\" Following the impeachment motion against Chief Justice Jo Hee-dae and Han's confirmation hearing on the 10th, approval ratings are said to have plummeted to 29.6 percent from the 30 percent level. In another earlier poll, only 17 percent said Han was suitable for the position of interior minister—lower than the 22 percent for former Justice Minister nominee Kim Seung-won, who fell from grace amid allegations of requesting approval for clinical drug trials—while those deeming him unsuitable exceeded those deeming him suitable by more than threefold. At this point, the people's judgment requires no further scrutiny. The public must now watch with heartburn as the next chapter of allegations about Minister Han's dishonesty unfolds. The suspicions of academic credential falsification will be investigated by the High-Level Crime Investigation Office, which falls under the interior minister's jurisdiction, in connection with business interference charges. Minister Han's sincerity and the investigation office's credibility will be put to the test. It is questionable whether such a minister's words will carry weight with his subordinates. As a result, public trust in the Interior Ministry's core mission of public safety cannot help but decline. The lack of expertise attributed to National Intelligence Service Director Kang Geum-sil, overshadowed by Minister Han's appointment, and moral controversies surrounding Culture, Sports and Tourism Minister Kang Yu-jeong may have been fortunate for those individuals, but they represent a loss for the nation's verification systems. The president's choice, which goes against public sentiment, contradicts his own words. At a press conference in September, he spoke of reflection following the local election defeat and said, \"The people are always right.\" Has the \"fear of the people\" he emphasized then disappeared now simply because there are no elections next year? The government must be wary that the Han minister-style approach of pursuing immediate gains through false words can ultimately lead to the worst outcome: the people turning away.",
+        "perspective": "말과 행동의 불일치",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "여론조사 수치를 반복 강조하며 정부의 민심 무시를 비판하고, 임명 강행으로 인한 국정 신뢰도 추락을 경고하는 프레임은 현 정부 정당성을 의문시하는 진보적 비판"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "FSS' double standard",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "While regulator stresses governance, senior official seeks job under its watch The Financial Supervisory Service, which has long called for transparency in financial institutions’ corporate governance and independence in CEO appointments, has now embroiled itself in a conflict-of-interest controversy. Lee Se-hoon, the FSS’ first senior deputy governor, has been shortlisted for the chairmanship of NongHyup Financial Group, a financial holding company subject to the agency’s oversight. A senior regulator charged with inspecting financial institutions and sanctioning misconduct should not seek to lead one of the very companies his agency supervises. Such a move runs counter to public-sector ethics and the principles of impartial financial oversight. According to reports, the NongHyup Financial Group committee recommending candidates for executive positions narrowed its list for the next chairman to three on Friday: incumbent Chairman Lee Chan-woo, Lee Se-hoon and Choi Joon-woo, former president of the Korea Housing Finance Corp. The candidacy is especially troubling because Lee Se-hoon chairs the FSS sanctions review committee, which determines the severity of penalties imposed on financial institutions and their executives. In effect, the official overseeing the review of misconduct and sanctions at regulated institutions is vying to become the chief executive of one of them. The FSS has inspected NongHyup Financial Group affiliates and imposed sanctions on them. It investigated allegations of embezzlement and breach of trust involving NongHyup Life Insurance’s purchase of promotional items last year, referring an employee to prosecutors for possible criminal charges. In October, it issued an institutional warning to NongHyup Bank for submitting false information during an inspection. The candidacy of a sitting senior regulator for the top post at a company under his agency’s supervision inevitably raises questions about the impartiality of financial oversight. It could also place considerable pressure on NongHyup Financial Group, given Lee’s position as the regulator’s second-highest official. Nor is it convincing to dismiss these concerns on the grounds that Lee will have left office by the time the next chairman is appointed. His term as first senior deputy governor expires on Dec. 25, but both his application and his selection for the final shortlist — two crucial stages of the appointment process — took place while he was still in office. The prospect of government influence over NongHyup Financial Group’s management also deserves scrutiny. Since the group's launch in 2012, six of its eight chairmen have come from government or regulatory agencies, reflecting its continued reliance on outside appointees with bureaucratic backgrounds. The current chairman, Lee Chan-woo, also formerly served as the FSS’ first senior deputy governor. But he was tapped for the chairmanship two years and five months after leaving the regulator. By contrast, Lee Se-hoon was nominated while still serving as the FSS’ first senior deputy governor. The revolving door between financial regulators and the industry has thus gone a step further: A sitting regulator is seeking to lead an institution subject to his own agency’s oversight. This is particularly deplorable at a time when financial holding companies should be gaining greater managerial independence and autonomy. Instead, the ills of government-directed finance are resurfacing. The FSS’ double standards are equally troubling. It has long criticized financial holding company chairmen for perpetuating their own tenures and maintaining governance structures dominated by closed insider networks. It has also stressed the need for transparency and independence in CEO succession. In 2024, the FSS pressured another NongHyup subsidiary, NH Investment & Securities, to improve its governance, taking issue with intervention in its selection of its president by the National Agricultural Cooperative Federation, which owns NongHyup Financial Group. If the FSS imposes strict standards on financial institutions but turns a blind eye when one of its own senior officials seeks to head a company under its supervision, how can it expect those institutions to trust its principles and demands? The legitimacy of financial oversight cannot be established simply by imposing principles on financial institutions. A regulator can earn trust only when it leads by example and abides by those principles itself. When AI calls, humans want to hang up Personal AI agents strain Korea's call center workers, raising questions about their workload, privacy and future employment [Exclusive] Brokerage MTS usage plunges from peak as Kospi retreats New interior minister vows to prove himself on the job 'Can I stay in Korea after divorce?' Inside a helpline for migrants Samsung restricts smart glasses at chip facilities days after launching its own The do's and don'ts of walking in Korea Need a restroom in Korea? Here's how to find one Survive & Thrive China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Robert J. Fouser] Three questions for 2027 [Editorial] It takes a village [Editorial] A German lesson [Wang Son-taek] Xi Jinping and constructive ambiguity [James A. Goldston] ICC is worth fighting for Real history behind ‘100 Days of Deception’ North Korea wants open trade, not open minds Korean man arrested after two weeks with woman's body in Pattaya After Unis, Filipina K-pop idol Gehlee finds new fame back home When AI calls, humans want to hang up",
+      "pullQuote": "A senior regulator charged with inspecting financial institutions should not seek to lead one of the very companies his agency supervises.",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.koreaherald.com/article/10969106",
+      "gated": false,
+      "summary": [
+        "FSS senior deputy governor Lee Se-hoon is shortlisted to chair NongHyup Financial Group, a company his agency regulates.",
+        "Lee heads the FSS sanctions committee while seeking the chairmanship, creating a severe conflict of interest.",
+        "The move contradicts FSS' own governance standards and signals government control over financial institutions."
+      ],
+      "tags": [
+        "#conflict-of-interest",
+        "#financial-regulation",
+        "#corporate-governance",
+        "#fss"
+      ],
+      "stance": "FSS' hypocrisy undermines financial oversight credibility and resurrects discredited government-directed finance practices.",
+      "topic": null,
+      "titleTr": "FSS의 이중기준",
+      "summaryTr": [
+        "금융감독원 고위급 부지사 이세훈이 자신의 기관이 규제하는 농협금융그룹 의장 후보에 올랐다.",
+        "이 부지사는 의장직을 추진하는 와중에도 금융감독원 제재위원회를 이끌고 있어 심각한 이해충돌을 빚고 있다.",
+        "이번 인사는 금융감독원 자체 지배구조 기준에 모순되며 정부의 금융기관 통제 의도를 드러낸다."
+      ],
+      "bodyTr": "규제 당국이 지배구조를 강조하면서 고위 관계자는 감시 대상 기관 취직 추진\n\n금융감독서는 금융기관의 투명한 지배구조와 최고경영자 임명의 독립성을 오랫동안 강조해왔다. 그런데 이제 금융감독서 자신이 이해 충돌 논란에 빠져 있다. 금융감독서의 첫 번째 부원장인 이세훈이 금융감독서의 감시 대상인 금융지주사 농협금융지주의 회장 후보로 이름을 올렸다. 금융기관을 검사하고 위법 행위에 제재를 가하는 고위 규제 담당자가 자신의 기관이 감시하는 바로 그 금융사의 지도자가 되려고 해서는 안 된다. 이러한 움직임은 공공부문 윤리와 공정한 금융 감시 원칙에 어긋난다.\n\n보도에 따르면 농협금융지주 임원 추천 위원회는 금요일 차기 회장 후보를 3명으로 압축했다. 현직 회장인 이찬우, 이세훈, 그리고 한국주택금융공사 전 사장인 최준우다. 이 후보 추천은 특히 문제가 있는데, 이세훈이 금융감독서의 제재심의위원회 위원장을 맡고 있기 때문이다. 이 위원회는 금융기관과 임직원에 대한 제재 수준을 결정한다. 사실상 규제 대상 기관들의 위법 행위와 제재를 심의하는 담당자가 그들 중 한 기관의 최고경영자 자리를 노리고 있는 셈이다.\n\n금융감독서는 농협금융지주 계열사들을 검사했고 제재를 부과했다. 지난해 농협생명이 홍보물 구입과 관련해 횡령 및 배임 혐의에 대한 수사를 진행했고, 한 직원을 검찰에 고발했다. 10월에는 농협은행이 검사 과정에서 거짓 정보를 제출한 혐의로 기관주의를 발령했다.\n\n현직 고위 규제 담당자가 자신의 기관이 감시하는 금융사의 최고 자리를 노린다는 사실은 금융 감시의 공정성에 의문을 불러일으킨다. 또한 이세훈의 금융감독서 내 지위 때문에 농협금융지주에 상당한 압력을 미칠 수도 있다.\n\n이 우려를 차기 회장 임명 시점에는 이세훈이 이미 퇴직해 있을 것이라는 이유로 무시하기는 어렵다. 그의 부원장 임기는 12월 25일 만료되지만, 지원과 최종 후보 압축이라는 임명 절차의 두 단계 모두 그가 재직 중에 이루어졌다.\n\n농협금융지주 경영에 대한 정부 영향력의 가능성도 살펴봐야 한다. 지주사가 2012년 출범한 이후 8명의 회장 중 6명이 정부 또는 규제 기관 출신이다. 이는 관료 배경을 가진 외부 인사에 대한 지속적인 의존을 보여준다. 현 회장 이찬우도 금융감독서 첫 번째 부원장을 역임했다. 하지만 그는 금융감독서를 떠난 지 2년 5개월 후에 회장으로 추천되었다. 반면 이세훈은 금융감독서 첫 번째 부원장으로 재직 중에 추천되었다. 금융 규제자와 산업 간의 회전문 현상이 더욱 심해졌다는 의미다. 현직 규제 담당자가 자신의 기관이 감시하는 기관의 지도자가 되려고 한다. 금융지주사가 더 큰 경영 독립성과 자율성을 갖춰야 할 시점에 이는 특히 나쁘다. 오히려 정부 주도 금융의 폐해가 다시 나타나고 있다.\n\n금융감독서의 이중 잣대도 문제다. 금융지주 회장들이 자신의 재임을 연장하고 폐쇄적인 내부자 중심의 지배구조를 유지한다고 오랫동안 비판해왔다. 또한 최고경영자 승계의 투명성과 독립성의 필요성을 강조했다. 2024년 금융감독서는 농협금융지주의 계열사인 농협투자증권에 지배구조 개선을 압박했다. 농협금융지주를 소유한 전국농협중앙회의 회장 선임 개입을 문제 삼았다. 금융감독서가 금융기관에는 엄격한 기준을 적용하면서도 자신의 고위 임직원이 감시 대상 기관의 지도자가 되려고 할 때는 눈을 감는다면, 금융기관들이 어떻게 금융감독서의 원칙과 요구를 신뢰할 수 있겠는가?\n\n금융 감시의 정당성은 단순히 금융기관에 원칙을 강요한다고 해서 확립되지 않는다. 규제 기관이 신뢰를 얻으려면 솔선해서 그 원칙을 지켜야 한다.",
+      "perspective": "Foxes guarding henhouses",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes regulatory capture, revolving-door government-business collusion, and lack of transparency in corporate governance—classic progressive anti-establishment framing—while attacking a government official's self-dealing and institutional hypocrisy."
+      }
+    },
+    "editorials": [
+      {
+        "title": "FSS' double standard",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "While regulator stresses governance, senior official seeks job under its watch The Financial Supervisory Service, which has long called for transparency in financial institutions’ corporate governance and independence in CEO appointments, has now embroiled itself in a conflict-of-interest controversy. Lee Se-hoon, the FSS’ first senior deputy governor, has been shortlisted for the chairmanship of NongHyup Financial Group, a financial holding company subject to the agency’s oversight. A senior regulator charged with inspecting financial institutions and sanctioning misconduct should not seek to lead one of the very companies his agency supervises. Such a move runs counter to public-sector ethics and the principles of impartial financial oversight. According to reports, the NongHyup Financial Group committee recommending candidates for executive positions narrowed its list for the next chairman to three on Friday: incumbent Chairman Lee Chan-woo, Lee Se-hoon and Choi Joon-woo, former president of the Korea Housing Finance Corp. The candidacy is especially troubling because Lee Se-hoon chairs the FSS sanctions review committee, which determines the severity of penalties imposed on financial institutions and their executives. In effect, the official overseeing the review of misconduct and sanctions at regulated institutions is vying to become the chief executive of one of them. The FSS has inspected NongHyup Financial Group affiliates and imposed sanctions on them. It investigated allegations of embezzlement and breach of trust involving NongHyup Life Insurance’s purchase of promotional items last year, referring an employee to prosecutors for possible criminal charges. In October, it issued an institutional warning to NongHyup Bank for submitting false information during an inspection. The candidacy of a sitting senior regulator for the top post at a company under his agency’s supervision inevitably raises questions about the impartiality of financial oversight. It could also place considerable pressure on NongHyup Financial Group, given Lee’s position as the regulator’s second-highest official. Nor is it convincing to dismiss these concerns on the grounds that Lee will have left office by the time the next chairman is appointed. His term as first senior deputy governor expires on Dec. 25, but both his application and his selection for the final shortlist — two crucial stages of the appointment process — took place while he was still in office. The prospect of government influence over NongHyup Financial Group’s management also deserves scrutiny. Since the group's launch in 2012, six of its eight chairmen have come from government or regulatory agencies, reflecting its continued reliance on outside appointees with bureaucratic backgrounds. The current chairman, Lee Chan-woo, also formerly served as the FSS’ first senior deputy governor. But he was tapped for the chairmanship two years and five months after leaving the regulator. By contrast, Lee Se-hoon was nominated while still serving as the FSS’ first senior deputy governor. The revolving door between financial regulators and the industry has thus gone a step further: A sitting regulator is seeking to lead an institution subject to his own agency’s oversight. This is particularly deplorable at a time when financial holding companies should be gaining greater managerial independence and autonomy. Instead, the ills of government-directed finance are resurfacing. The FSS’ double standards are equally troubling. It has long criticized financial holding company chairmen for perpetuating their own tenures and maintaining governance structures dominated by closed insider networks. It has also stressed the need for transparency and independence in CEO succession. In 2024, the FSS pressured another NongHyup subsidiary, NH Investment & Securities, to improve its governance, taking issue with intervention in its selection of its president by the National Agricultural Cooperative Federation, which owns NongHyup Financial Group. If the FSS imposes strict standards on financial institutions but turns a blind eye when one of its own senior officials seeks to head a company under its supervision, how can it expect those institutions to trust its principles and demands? The legitimacy of financial oversight cannot be established simply by imposing principles on financial institutions. A regulator can earn trust only when it leads by example and abides by those principles itself. When AI calls, humans want to hang up Personal AI agents strain Korea's call center workers, raising questions about their workload, privacy and future employment [Exclusive] Brokerage MTS usage plunges from peak as Kospi retreats New interior minister vows to prove himself on the job 'Can I stay in Korea after divorce?' Inside a helpline for migrants Samsung restricts smart glasses at chip facilities days after launching its own The do's and don'ts of walking in Korea Need a restroom in Korea? Here's how to find one Survive & Thrive China’s YMTC projected to overtake SK hynix in NAND wafer use by late 2027 China Factor Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Inside Gen Z Giving Korea's new generation a voice [Robert J. Fouser] Three questions for 2027 [Editorial] It takes a village [Editorial] A German lesson [Wang Son-taek] Xi Jinping and constructive ambiguity [James A. Goldston] ICC is worth fighting for Real history behind ‘100 Days of Deception’ North Korea wants open trade, not open minds Korean man arrested after two weeks with woman's body in Pattaya After Unis, Filipina K-pop idol Gehlee finds new fame back home When AI calls, humans want to hang up",
+        "pullQuote": "A senior regulator charged with inspecting financial institutions should not seek to lead one of the very companies his agency supervises.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.koreaherald.com/article/10969106",
+        "gated": false,
+        "summary": [
+          "FSS senior deputy governor Lee Se-hoon is shortlisted to chair NongHyup Financial Group, a company his agency regulates.",
+          "Lee heads the FSS sanctions committee while seeking the chairmanship, creating a severe conflict of interest.",
+          "The move contradicts FSS' own governance standards and signals government control over financial institutions."
+        ],
+        "tags": [
+          "#conflict-of-interest",
+          "#financial-regulation",
+          "#corporate-governance",
+          "#fss"
+        ],
+        "stance": "FSS' hypocrisy undermines financial oversight credibility and resurrects discredited government-directed finance practices.",
+        "topic": null,
+        "titleTr": "FSS의 이중기준",
+        "summaryTr": [
+          "금융감독원 고위급 부지사 이세훈이 자신의 기관이 규제하는 농협금융그룹 의장 후보에 올랐다.",
+          "이 부지사는 의장직을 추진하는 와중에도 금융감독원 제재위원회를 이끌고 있어 심각한 이해충돌을 빚고 있다.",
+          "이번 인사는 금융감독원 자체 지배구조 기준에 모순되며 정부의 금융기관 통제 의도를 드러낸다."
+        ],
+        "bodyTr": "규제 당국이 지배구조를 강조하면서 고위 관계자는 감시 대상 기관 취직 추진\n\n금융감독서는 금융기관의 투명한 지배구조와 최고경영자 임명의 독립성을 오랫동안 강조해왔다. 그런데 이제 금융감독서 자신이 이해 충돌 논란에 빠져 있다. 금융감독서의 첫 번째 부원장인 이세훈이 금융감독서의 감시 대상인 금융지주사 농협금융지주의 회장 후보로 이름을 올렸다. 금융기관을 검사하고 위법 행위에 제재를 가하는 고위 규제 담당자가 자신의 기관이 감시하는 바로 그 금융사의 지도자가 되려고 해서는 안 된다. 이러한 움직임은 공공부문 윤리와 공정한 금융 감시 원칙에 어긋난다.\n\n보도에 따르면 농협금융지주 임원 추천 위원회는 금요일 차기 회장 후보를 3명으로 압축했다. 현직 회장인 이찬우, 이세훈, 그리고 한국주택금융공사 전 사장인 최준우다. 이 후보 추천은 특히 문제가 있는데, 이세훈이 금융감독서의 제재심의위원회 위원장을 맡고 있기 때문이다. 이 위원회는 금융기관과 임직원에 대한 제재 수준을 결정한다. 사실상 규제 대상 기관들의 위법 행위와 제재를 심의하는 담당자가 그들 중 한 기관의 최고경영자 자리를 노리고 있는 셈이다.\n\n금융감독서는 농협금융지주 계열사들을 검사했고 제재를 부과했다. 지난해 농협생명이 홍보물 구입과 관련해 횡령 및 배임 혐의에 대한 수사를 진행했고, 한 직원을 검찰에 고발했다. 10월에는 농협은행이 검사 과정에서 거짓 정보를 제출한 혐의로 기관주의를 발령했다.\n\n현직 고위 규제 담당자가 자신의 기관이 감시하는 금융사의 최고 자리를 노린다는 사실은 금융 감시의 공정성에 의문을 불러일으킨다. 또한 이세훈의 금융감독서 내 지위 때문에 농협금융지주에 상당한 압력을 미칠 수도 있다.\n\n이 우려를 차기 회장 임명 시점에는 이세훈이 이미 퇴직해 있을 것이라는 이유로 무시하기는 어렵다. 그의 부원장 임기는 12월 25일 만료되지만, 지원과 최종 후보 압축이라는 임명 절차의 두 단계 모두 그가 재직 중에 이루어졌다.\n\n농협금융지주 경영에 대한 정부 영향력의 가능성도 살펴봐야 한다. 지주사가 2012년 출범한 이후 8명의 회장 중 6명이 정부 또는 규제 기관 출신이다. 이는 관료 배경을 가진 외부 인사에 대한 지속적인 의존을 보여준다. 현 회장 이찬우도 금융감독서 첫 번째 부원장을 역임했다. 하지만 그는 금융감독서를 떠난 지 2년 5개월 후에 회장으로 추천되었다. 반면 이세훈은 금융감독서 첫 번째 부원장으로 재직 중에 추천되었다. 금융 규제자와 산업 간의 회전문 현상이 더욱 심해졌다는 의미다. 현직 규제 담당자가 자신의 기관이 감시하는 기관의 지도자가 되려고 한다. 금융지주사가 더 큰 경영 독립성과 자율성을 갖춰야 할 시점에 이는 특히 나쁘다. 오히려 정부 주도 금융의 폐해가 다시 나타나고 있다.\n\n금융감독서의 이중 잣대도 문제다. 금융지주 회장들이 자신의 재임을 연장하고 폐쇄적인 내부자 중심의 지배구조를 유지한다고 오랫동안 비판해왔다. 또한 최고경영자 승계의 투명성과 독립성의 필요성을 강조했다. 2024년 금융감독서는 농협금융지주의 계열사인 농협투자증권에 지배구조 개선을 압박했다. 농협금융지주를 소유한 전국농협중앙회의 회장 선임 개입을 문제 삼았다. 금융감독서가 금융기관에는 엄격한 기준을 적용하면서도 자신의 고위 임직원이 감시 대상 기관의 지도자가 되려고 할 때는 눈을 감는다면, 금융기관들이 어떻게 금융감독서의 원칙과 요구를 신뢰할 수 있겠는가?\n\n금융 감시의 정당성은 단순히 금융기관에 원칙을 강요한다고 해서 확립되지 않는다. 규제 기관이 신뢰를 얻으려면 솔선해서 그 원칙을 지켜야 한다.",
+        "perspective": "Foxes guarding henhouses",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes regulatory capture, revolving-door government-business collusion, and lack of transparency in corporate governance—classic progressive anti-establishment framing—while attacking a government official's self-dealing and institutional hypocrisy."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "14일 개막한 주요 20개국(G20) 정상회의에서 각국 정상들이 인공지능(AI)의 위험성을 경고했다. 영국을 필두로 한 주요국들은 인공지능 안전을 위한 국제협약 마련에도 나섰다. 인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황에서 환영",
+      "pullQuote": "인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+      "gated": false,
+      "summary": [
+        "G20 정상들이 AI 위험성에 한목소리로 경고했다.",
+        "영국 주도로 AI 안전 국제협약 마련에 나섰다.",
+        "사이버 공격·자율무기·인류 멸망까지 우려 상황이다."
+      ],
+      "tags": [
+        "#AI안전",
+        "#G20정상회의",
+        "#국제협약",
+        "#기술규제"
+      ],
+      "stance": "AI 위협에 대한 국제협력 강화가 시급하며, 미·중 등 주요국의 동참이 필수적이다.",
+      "topic": null,
+      "titleTr": "Editorial: G20 Leaders Unite on AI Catastrophe Prevention, U.S. and China Must Join In",
+      "summaryTr": [
+        "G20 leaders issued a unified warning about the dangers of AI.",
+        "Led by the UK, efforts are underway to establish an international AI safety agreement.",
+        "Concerns range from cyberattacks and autonomous weapons to existential threats to humanity."
+      ],
+      "bodyTr": "At the G20 summit that opened on the 14th, leaders from the world's 20 major economies warned of the dangers posed by artificial intelligence. Led by Britain, major nations are moving to establish an international agreement on AI safety. This is welcome news at a time when concerns extend beyond cyberattacks using artificial intelligence and the proliferation of autonomous weapons to existential risks to humanity itself.",
+      "perspective": "AI 위험 경각심 공유",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "AI 안전 협력을 옹호하되 특정 이념, 정당, 국내 정책 대립에 대한 명확한 입장 표시 없이 국제협력 필요성만 중립적으로 주장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "14일 개막한 주요 20개국(G20) 정상회의에서 각국 정상들이 인공지능(AI)의 위험성을 경고했다. 영국을 필두로 한 주요국들은 인공지능 안전을 위한 국제협약 마련에도 나섰다. 인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황에서 환영",
+        "pullQuote": "인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+        "gated": false,
+        "summary": [
+          "G20 정상들이 AI 위험성에 한목소리로 경고했다.",
+          "영국 주도로 AI 안전 국제협약 마련에 나섰다.",
+          "사이버 공격·자율무기·인류 멸망까지 우려 상황이다."
+        ],
+        "tags": [
+          "#AI안전",
+          "#G20정상회의",
+          "#국제협약",
+          "#기술규제"
+        ],
+        "stance": "AI 위협에 대한 국제협력 강화가 시급하며, 미·중 등 주요국의 동참이 필수적이다.",
+        "topic": null,
+        "titleTr": "Editorial: G20 Leaders Unite on AI Catastrophe Prevention, U.S. and China Must Join In",
+        "summaryTr": [
+          "G20 leaders issued a unified warning about the dangers of AI.",
+          "Led by the UK, efforts are underway to establish an international AI safety agreement.",
+          "Concerns range from cyberattacks and autonomous weapons to existential threats to humanity."
+        ],
+        "bodyTr": "At the G20 summit that opened on the 14th, leaders from the world's 20 major economies warned of the dangers posed by artificial intelligence. Led by Britain, major nations are moving to establish an international agreement on AI safety. This is welcome news at a time when concerns extend beyond cyberattacks using artificial intelligence and the proliferation of autonomous weapons to existential risks to humanity itself.",
+        "perspective": "AI 위험 경각심 공유",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "AI 안전 협력을 옹호하되 특정 이념, 정당, 국내 정책 대립에 대한 명확한 입장 표시 없이 국제협력 필요성만 중립적으로 주장"
+        }
+      },
+      {
+        "title": "[사설] ‘한준호 직언’ 못 하다 이제 와 청문제도 탓하는 민주당",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한병도 더불어민주당 원내대표가 15일 원내대책회의에서 “무분별한 인신공격으로 청문회 본연의 취지가 훼손되는 현실을 바로잡기 위해 인사청문 제도 전반을 점검하고 개선 방안을 마련하겠다”고 밝혔다. 하지만 한 원내대표는 청문 제도 문제를 거론하기 전에, 민주당이 한준호 행",
+        "pullQuote": "무분별한 인신공격으로 청문회 본연의 취지가 훼손되는 현실을 바로잡기 위해 인사청문 제도 전반을 점검하겠다.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292141.html",
+        "gated": false,
+        "summary": [
+          "민주당 한병도 원내대표가 청문제도 개선을 언급했다.",
+          "무분별한 인신공격으로 청문회 취지가 훼손된다고 지적했다.",
+          "한준호 사건에 대한 책임 회피 논란이 제기된다."
+        ],
+        "tags": [
+          "#청문회",
+          "#민주당",
+          "#인사청문제도",
+          "#한준호"
+        ],
+        "stance": "민주당이 자신들의 문제는 외면한 채 제도 탓만 하려는 것 아니냐는 비판",
+        "topic": null,
+        "titleTr": "Editorial: Democratic Party Blames Confirmation Hearing System After Failing to Counter Han Jun-ho's Candid Remarks",
+        "summaryTr": [
+          "Democratic Party floor leader Han Byung-do mentioned improvements to the confirmation hearing system.",
+          "He pointed out that the purpose of confirmation hearings is being undermined by indiscriminate personal attacks.",
+          "Controversy has been raised over attempts to evade responsibility regarding the Han Jun-ho case."
+        ],
+        "bodyTr": "I notice the text appears to be incomplete—it cuts off mid-sentence at \"민주당이 한준호 행\". Without the complete editorial body text, I cannot provide an accurate full translation. \n\nCould you please provide the complete text so I can deliver a proper translation that preserves the full meaning, tone, and structure of the editorial?",
+        "perspective": "늑장 핑계 대기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 책임 회피를 직접 비판하고 제도 탓하기를 질책하는 프레이밍으로, 야당(보수진영)의 주요 정치적 주장을 옹호하는 입장을 보임."
+        }
+      },
+      {
+        "title": "[사설] 정년 연장 입법, 숙의 필요하지만 계속 미룰 순 없어",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당이 지난 3일 법정 정년을 현행 60살에서 65살로 단계적으로 늘리는 법안을 발의했으나, 경영계 반발로 애초 예상했던 연내 법안 처리가 어려워질 것으로 보인다. 정년 연장은 충분한 숙의가 필요한 사회적 과제다. 하지만 법정 정년과 국민연금 수급 개시 연령 사",
+        "pullQuote": "정년 연장은 충분한 숙의가 필요한 사회적 과제다. 하지만 계속 미룰 순 없어",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292139.html",
+        "gated": false,
+        "summary": [
+          "더불어민주당이 정년을 60세에서 65세로 연장하는 법안을 발의했다.",
+          "경영계 반발로 연내 법안 처리가 어려울 전망이다.",
+          "정년 연장은 충분한 숙의가 필요하지만 계속 미룰 수 없다."
+        ],
+        "tags": [
+          "#정년연장",
+          "#노동정책",
+          "#정년제도",
+          "#사회정책"
+        ],
+        "stance": "충분한 논의는 필요하지만 더 이상 지연 없이 결단해야 한다는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Raising the Mandatory Retirement Age Needs Deliberation, but Delay Is No Longer an Option",
+        "summaryTr": [
+          "The Democratic Party of Korea introduced a bill to extend the mandatory retirement age from 60 to 65 years old.",
+          "It is unlikely that the bill will be processed within the year due to opposition from the business community.",
+          "While extending the retirement age requires sufficient deliberation, it can no longer be postponed."
+        ],
+        "bodyTr": "The Democratic Party of Korea introduced a bill on the 3rd to gradually raise the mandatory retirement age from the current 60 to 65, but business circles' opposition suggests the bill will be difficult to process within this year as originally anticipated. Extending the mandatory retirement age is a social issue requiring sufficient deliberation. However, the mandatory retirement age and the age at which citizens begin receiving national pensions are",
+        "perspective": "미루되 밀어붙이기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정년 연장 정책을 옹호하면서 경영계 반발을 문제 삼고 '더 이상 지연 없이 결단'을 촉구하는 것은 노동자 보호와 복지 확대를 지향하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "'국민배당'이어 '국가수저'… 돈풀기로 민심 달래려 하나",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "여권이 막대한 세금이 들어가는 선심성 정책 카드를 연일 꺼내 보이고 있다. 조희대 대법원장 탄핵소추안 통과로 들끓는 민심을 돈으로 무마하려 한다는 비판이 나온다. 실정도 문제지만 그로 인한 지지율 하락을 나랏돈으로 수습하려 한다면 실정을 실정으로 덮는 꼴이다. 김민석 더불어민주당 대표는 지난 14일 최고위원회의에서 반도체 호황으로 더 걷힌 초과세수 일부를 ..",
+      "pullQuote": "실정도 문제지만 그로 인한 지지율 하락을 나랏돈으로 수습하려 한다면 실정을 실정으로 덮는 꼴이다.",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12234879",
+      "gated": false,
+      "summary": [
+        "여권이 국민배당·국가수저 등 선심성 정책으로 민심 달래기에 나섰다.",
+        "대법원장 탄핵 등 실정으로 떨어진 지지율을 돈풀기로 수습하려 한다는 비판이다.",
+        "실책을 국고로 덮으려는 것 아니냐는 지적이 제기되고 있다."
+      ],
+      "tags": [
+        "#국민배당",
+        "#포퓰리즘",
+        "#지지율",
+        "#재정정책"
+      ],
+      "stance": "정부의 선심성 재정정책은 근본적인 실정 해결 대신 국고 낭비로 이어질 우려가 있다.",
+      "topic": null,
+      "titleTr": "From 'Universal Basic Income' to 'State Spoon'... Government Seeks to Win Hearts with Cash Handouts",
+      "summaryTr": [
+        "The government has embarked on appeasing public sentiment through populist policies such as citizen dividends and state-sponsored benefits.",
+        "Critics argue it is attempting to shore up sagging approval ratings damaged by missteps, including the impeachment of the Chief Justice, through monetary stimulus.",
+        "Questions are being raised as to whether the administration is trying to cover up its mistakes with government coffers."
+      ],
+      "bodyTr": "The ruling party has been rolling out populist policy cards that require massive tax expenditures day after day. Critics argue it is attempting to placate public sentiment roiled by the passage of impeachment charges against Chief Justice Cho Hee-dae by throwing money at the problem. While the government's mismanagement is problematic in itself, if it seeks to address the resulting drop in approval ratings with public funds, it amounts to covering one failure with another. Democratic Party leader Kim Min-seok said at a supreme council meeting on the 14th that some of the excess tax revenues collected due to semiconductor industry boom should be...",
+      "perspective": "돈으로 때우는 정치",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "정부의 재정 지출 정책을 '선심성', '돈풀기', '돈으로 무마'하려는 행위로 비판하고 있으며, 나랏돈 사용을 비효율적이라고 프레이밍하는 보수적 재정 규율 입장을 보임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "'국민배당'이어 '국가수저'… 돈풀기로 민심 달래려 하나",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "여권이 막대한 세금이 들어가는 선심성 정책 카드를 연일 꺼내 보이고 있다. 조희대 대법원장 탄핵소추안 통과로 들끓는 민심을 돈으로 무마하려 한다는 비판이 나온다. 실정도 문제지만 그로 인한 지지율 하락을 나랏돈으로 수습하려 한다면 실정을 실정으로 덮는 꼴이다. 김민석 더불어민주당 대표는 지난 14일 최고위원회의에서 반도체 호황으로 더 걷힌 초과세수 일부를 ..",
+        "pullQuote": "실정도 문제지만 그로 인한 지지율 하락을 나랏돈으로 수습하려 한다면 실정을 실정으로 덮는 꼴이다.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12234879",
+        "gated": false,
+        "summary": [
+          "여권이 국민배당·국가수저 등 선심성 정책으로 민심 달래기에 나섰다.",
+          "대법원장 탄핵 등 실정으로 떨어진 지지율을 돈풀기로 수습하려 한다는 비판이다.",
+          "실책을 국고로 덮으려는 것 아니냐는 지적이 제기되고 있다."
+        ],
+        "tags": [
+          "#국민배당",
+          "#포퓰리즘",
+          "#지지율",
+          "#재정정책"
+        ],
+        "stance": "정부의 선심성 재정정책은 근본적인 실정 해결 대신 국고 낭비로 이어질 우려가 있다.",
+        "topic": null,
+        "titleTr": "From 'Universal Basic Income' to 'State Spoon'... Government Seeks to Win Hearts with Cash Handouts",
+        "summaryTr": [
+          "The government has embarked on appeasing public sentiment through populist policies such as citizen dividends and state-sponsored benefits.",
+          "Critics argue it is attempting to shore up sagging approval ratings damaged by missteps, including the impeachment of the Chief Justice, through monetary stimulus.",
+          "Questions are being raised as to whether the administration is trying to cover up its mistakes with government coffers."
+        ],
+        "bodyTr": "The ruling party has been rolling out populist policy cards that require massive tax expenditures day after day. Critics argue it is attempting to placate public sentiment roiled by the passage of impeachment charges against Chief Justice Cho Hee-dae by throwing money at the problem. While the government's mismanagement is problematic in itself, if it seeks to address the resulting drop in approval ratings with public funds, it amounts to covering one failure with another. Democratic Party leader Kim Min-seok said at a supreme council meeting on the 14th that some of the excess tax revenues collected due to semiconductor industry boom should be...",
+        "perspective": "돈으로 때우는 정치",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "정부의 재정 지출 정책을 '선심성', '돈풀기', '돈으로 무마'하려는 행위로 비판하고 있으며, 나랏돈 사용을 비효율적이라고 프레이밍하는 보수적 재정 규율 입장을 보임."
+        }
+      },
+      {
+        "title": "말뿐인 반도체 연장근로 특례, 주52시간 족쇄 푸는게 답",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "반도체 연구개발(R&D) 인력의 근로시간을 유연하게 운용하도록 도입한 '특별연장근로 6개월 특례'가 사실상 유명무실한 것으로 드러났다. 지난해 제도 시행 이후 기업들의 신청은 단 4건에 그쳤다. 유연근로 수요가 없어서가 아니라, 까다로운 신청 절차와 현실과 동떨어진 규정 탓이다. 속도가 생명인 기술 경쟁에서 '무늬만 특례'로는 반도체 초격차는커녕 기존 경쟁..",
+        "pullQuote": "속도가 생명인 기술 경쟁에서 '무늬만 특례'로는 반도체 초격차는커녕 기존 경쟁",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12234880",
+        "gated": false,
+        "summary": [
+          "반도체 R&D 인력 연장근로 특례가 시행 1년간 신청 4건에 불과해 유명무실.",
+          "까다로운 절차와 현실과의 괴리가 기업들의 신청을 막고 있음.",
+          "주52시간 규제 완화가 반도체 경쟁력 확보의 실질적 해결책."
+        ],
+        "tags": [
+          "#반도체",
+          "#근로시간",
+          "#규제완화",
+          "#R&D"
+        ],
+        "stance": "형식적 특례보다 주52시간 규제를 근본적으로 개선해야 반도체 산업 경쟁력을 확보할 수 있다.",
+        "topic": null,
+        "titleTr": "Semiconductor Overtime Exemption Remains Empty Promise; Lifting 52-Hour Workweek Cap Is Key",
+        "summaryTr": [
+          "A semiconductor R&D workforce overtime exception has proven toothless, drawing only four applications in its first year of implementation.",
+          "Cumbersome procedures and disconnect with reality are deterring companies from applying.",
+          "Relaxing the 52-hour workweek regulation is a practical solution to securing semiconductor competitiveness."
+        ],
+        "bodyTr": "The \"special extended work hours exception for six months\" introduced to flexibly manage work hours for semiconductor research and development personnel has proven to be little more than a paper policy. Since the system's implementation last year, companies have submitted only four applications. The lack of uptake stems not from an absence of demand for flexible work arrangements, but rather from cumbersome application procedures and regulations disconnected from reality. In a technology competition where speed is paramount, a policy that is special in name only cannot preserve, let alone strengthen, South Korea's semiconductor dominance over existing competitors.",
+        "perspective": "규제 풀어야 산다",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "규제 완화(주52시간 족쇄 풀기)를 통한 기업 경쟁력 강화를 옹호하고, 기업의 유연근로 수요를 막는 현실과 동떨어진 규정을 비판하는 시장경제 친화적 프레이밍"
+        }
+      },
+      {
+        "title": "외신 상대로 탄핵 정당성 강변한 與, 부끄러움은 국민 몫",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당이 15일 조희대 대법원장 탄핵소추의 불가피성을 설명하는 외신간담회를 열었다. 유엔 특별보고관과 국제 법조계의 우려가 이어지자 여론전에 나선 것으로 보인다. 그러나 돌아온 것은 외국 기자들의 날 선 질문이었다. 요미우리신문 기자는 \"들으면 들을수록 국민의힘 등에 대한 정치적 보복을 정당화하려는 의도를 느끼게 됐다\"고 말했다. 대만 공영방송 기자는..",
+        "pullQuote": "들으면 들을수록 국민의힘 등에 대한 정치적 보복을 정당화하려는 의도를 느끼게 됐다",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12234881",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵 정당성을 외신에 설명했다.",
+          "외국 기자들은 국민의힘에 대한 정치적 보복 의도를 지적했다.",
+          "국제사회의 우려 속 여론전 추진이 역효과를 낳았다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#정치갈등",
+          "#국제관계",
+          "#민주당"
+        ],
+        "stance": "탄핵 정당화 시도가 국제사회에서조차 정치적 보복으로 비춰지는 것은 부끄러운 일",
+        "topic": null,
+        "titleTr": "Ruling Party Pushes Impeachment Justification to Foreign Press While Shame Falls to People",
+        "summaryTr": [
+          "The Democratic Party explained the justification for impeaching Chief Justice Cho Hee-dae to foreign media.",
+          "Foreign journalists pointed out the political retaliation intent against the People Power Party.",
+          "The public relations campaign amid international concerns backfired."
+        ],
+        "bodyTr": "The Democratic Party held a press briefing with foreign correspondents on the 15th to explain the inevitability of impeaching Chief Justice Cho Hee-dae. The move appeared to be an attempt to sway public opinion as concerns continued from UN special rapporteurs and the international legal community. However, what came back were pointed questions from foreign journalists. A Yomiuri Shimbun reporter said, \"The more I listen, the more I sense an intention to justify political retaliation against the People Power Party and others.\" A reporter from Taiwan's public broadcasting company...",
+        "perspective": "역효과의 자충수",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 탄핵 소추를 '정치적 보복'으로 비판하고 외신의 부정적 반응을 부각하며 여당의 행동을 비난하는 프레이밍으로, 보수 진영의 법치주의와 정치적 중립성 논리를 옹호하는 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] \"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] \"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼, 오피니언",
+      "pullQuote": "\"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.hankyung.com/article/2026121518921",
+      "gated": false,
+      "summary": [
+        "퇴직연금을 깨서 집을 사는 사례가 사상 최대치를 기록했다.",
+        "대출규제의 부작용으로 국민들이 노후자금을 잠식하고 있다.",
+        "정부는 규제 완화를 통해 이 같은 부작용을 해결해야 한다."
+      ],
+      "tags": [
+        "#퇴직연금",
+        "#주택시장",
+        "#대출규제",
+        "#정책부작용"
+      ],
+      "stance": "과도한 대출규제가 국민의 노후자금 잠식을 초래하고 있으니 정책 재검토가 필요하다",
+      "topic": null,
+      "titleTr": "[Opinion] Record Number Tapping Retirement Funds to Buy Homes...Can't Ignore Collateral Damage from Loan Curbs",
+      "summaryTr": [
+        "Early withdrawals of retirement pensions to purchase homes have reached record highs.",
+        "As a side effect of lending regulations, citizens are depleting their retirement savings.",
+        "The government must address these unintended consequences through regulatory relief."
+      ],
+      "bodyTr": "",
+      "perspective": "규제 역풍 경고",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대출규제를 '과도한' 것으로 비판하고 '규제 완화'를 주장하는 것은 시장경제 선호 및 규제 반대의 보수적 프레이밍이다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] \"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] \"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼, 오피니언",
+        "pullQuote": "\"퇴직연금 깨서 집 샀다\" 사상최대…대출규제 부작용 방치 안돼",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hankyung.com/article/2026121518921",
+        "gated": false,
+        "summary": [
+          "퇴직연금을 깨서 집을 사는 사례가 사상 최대치를 기록했다.",
+          "대출규제의 부작용으로 국민들이 노후자금을 잠식하고 있다.",
+          "정부는 규제 완화를 통해 이 같은 부작용을 해결해야 한다."
+        ],
+        "tags": [
+          "#퇴직연금",
+          "#주택시장",
+          "#대출규제",
+          "#정책부작용"
+        ],
+        "stance": "과도한 대출규제가 국민의 노후자금 잠식을 초래하고 있으니 정책 재검토가 필요하다",
+        "topic": null,
+        "titleTr": "[Opinion] Record Number Tapping Retirement Funds to Buy Homes...Can't Ignore Collateral Damage from Loan Curbs",
+        "summaryTr": [
+          "Early withdrawals of retirement pensions to purchase homes have reached record highs.",
+          "As a side effect of lending regulations, citizens are depleting their retirement savings.",
+          "The government must address these unintended consequences through regulatory relief."
+        ],
+        "bodyTr": "",
+        "perspective": "규제 역풍 경고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대출규제를 '과도한' 것으로 비판하고 '규제 완화'를 주장하는 것은 시장경제 선호 및 규제 반대의 보수적 프레이밍이다."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
