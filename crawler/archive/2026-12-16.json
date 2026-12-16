@@ -1,0 +1,974 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "President's miscalculation",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "The controversial new interior minister, Han Jun-ho, began official duties Tuesday after President Lee Jae Myung appointed him abroad for attending...",
+      "pullQuote": "The controversial new interior minister, Han Jun-ho, began official duties Tuesday",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261216/ed-presidents-miscalculation",
+      "gated": false,
+      "summary": [
+        "President Lee appointed controversial interior minister Han Jun-ho to official duties Tuesday.",
+        "Han's appointment abroad raises questions about the president's strategic decision-making.",
+        "The move signals potential miscalculation in Lee's political leadership."
+      ],
+      "tags": [
+        "#interior-minister",
+        "#politics",
+        "#presidential-appointment",
+        "#south-korea"
+      ],
+      "stance": "Editorial questions President Lee's judgment in appointing a controversial figure to interior ministry.",
+      "topic": null,
+      "titleTr": "대통령의 오판",
+      "summaryTr": [
+        "이 대통령이 화제의 인물인 한준호 내무장관을 화요일 공식 업무에 임명했다.",
+        "한 장관의 임명은 대통령의 전략적 의사결정에 대한 의문을 제기하고 있다.",
+        "이번 조치는 이 대통령의 정치 지도력에서 잠재적 오판 신호를 보내고 있다."
+      ],
+      "bodyTr": "논란이 많은 신임 내무부장관 한준호는 지난 화요일 이재명 대통령의 임명을 받은 후 공식 직무를 시작했다. 그는 해외 출장에 참석한 것으로...",
+      "perspective": "Presidential judgment questioned",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes President Lee's political judgment and decision-making regarding a controversial appointee, framing it as a strategic miscalculation—a common progressive critique of executive leadership choices."
+      }
+    },
+    "editorials": [
+      {
+        "title": "President's miscalculation",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The controversial new interior minister, Han Jun-ho, began official duties Tuesday after President Lee Jae Myung appointed him abroad for attending...",
+        "pullQuote": "The controversial new interior minister, Han Jun-ho, began official duties Tuesday",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261216/ed-presidents-miscalculation",
+        "gated": false,
+        "summary": [
+          "President Lee appointed controversial interior minister Han Jun-ho to official duties Tuesday.",
+          "Han's appointment abroad raises questions about the president's strategic decision-making.",
+          "The move signals potential miscalculation in Lee's political leadership."
+        ],
+        "tags": [
+          "#interior-minister",
+          "#politics",
+          "#presidential-appointment",
+          "#south-korea"
+        ],
+        "stance": "Editorial questions President Lee's judgment in appointing a controversial figure to interior ministry.",
+        "topic": null,
+        "titleTr": "대통령의 오판",
+        "summaryTr": [
+          "이 대통령이 화제의 인물인 한준호 내무장관을 화요일 공식 업무에 임명했다.",
+          "한 장관의 임명은 대통령의 전략적 의사결정에 대한 의문을 제기하고 있다.",
+          "이번 조치는 이 대통령의 정치 지도력에서 잠재적 오판 신호를 보내고 있다."
+        ],
+        "bodyTr": "논란이 많은 신임 내무부장관 한준호는 지난 화요일 이재명 대통령의 임명을 받은 후 공식 직무를 시작했다. 그는 해외 출장에 참석한 것으로...",
+        "perspective": "Presidential judgment questioned",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes President Lee's political judgment and decision-making regarding a controversial appointee, framing it as a strategic miscalculation—a common progressive critique of executive leadership choices."
+        }
+      },
+      {
+        "title": "Vance's misplaced view on globalism",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners. But...",
+        "pullQuote": "The aggressive, transactional trade policies of U.S. President Donald Trump's second administration are by now familiar to its global partners.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261215/ed-vances-misplaced-view-on-globalism",
+        "gated": false,
+        "summary": [
+          "Trump's second administration pursues aggressive, transactional trade policies.",
+          "VP Vance's globalism critique misses nuance in international economic strategy.",
+          "Editorial challenges administration's oversimplified trade and diplomacy approach."
+        ],
+        "tags": [
+          "#trade-policy",
+          "#globalism",
+          "#trump-vance",
+          "#us-foreign-policy"
+        ],
+        "stance": "Vance's anti-globalism stance oversimplifies complex trade realities and global partnerships.",
+        "topic": null,
+        "titleTr": "밴스의 왜곡된 세계화관",
+        "summaryTr": [
+          "트럼프 2기 행정부, 공격적이고 거래 중심의 무역 정책 추진",
+          "펜스 부통령의 세계주의 비판, 국제 경제 전략의 미묘함 간과",
+          "사설, 행정부의 단순화된 무역·외교 접근 방식에 의문 제기"
+        ],
+        "bodyTr": "미국의 도널드 트럼프 대통령 2기 행정부의 공격적이고 거래 중심적인 무역 정책은 이제 국제 파트너들에게 익숙한 상황이다. 하지만...",
+        "perspective": "Nuance police on duty",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes Trump administration's aggressive trade policies and anti-globalism as oversimplified, implicitly defending multilateral economic cooperation and nuanced international partnership over transactional nationalism."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "늘어나는 아파트 '생존 매수', 가볍게 볼 일 아니다",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 서울 아파트값이 일부 안정되는 듯하지만 임대 물건 부족으로 젊은 층의 생존 매수가 늘고 있습니다. ② 신혼부부의 주택 구입 비중이 늘었고 퇴직연금 중도인출도 급증해 무리한 자금 조달이 커졌습니다. ③ 토지거래허가구역 연장이 임대 감소를 키울 수 있어 규제 조정과 임차인 금융 지원이 필요합니다.",
+      "summary": [
+        "서울 아파트값 안정 속 임대 부족으로 젊은층 생존 매수 급증",
+        "신혼부부 구입 비중↑, 퇴직연금 중도인출↑로 무리한 자금조달 심화",
+        "임대 감소 막으려면 규제 조정과 임차인 금융지원 시급"
+      ],
+      "pullQuote": "임대 물건 부족으로 젊은 층의 생존 매수가 늘고 있습니다.",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121513400003180",
+      "gated": false,
+      "tags": [
+        "#아파트시장",
+        "#생존매수",
+        "#임대부족",
+        "#주택정책"
+      ],
+      "stance": "무리한 주택 구입 증가는 사회적 위험이므로 임대 공급 확대와 금융 지원 정책 개선이 필요하다",
+      "topic": null,
+      "titleTr": "Rising 'Survival Purchases' of Apartments: A Serious Concern",
+      "summaryTr": [
+        "Young buyers surge in survival purchases amid Seoul apartment price stabilization and rental shortage",
+        "Rising share of newlywed purchases and early pension withdrawals intensify strained fund procurement",
+        "Regulatory adjustments and financial support for tenants urgently needed to prevent rental decline"
+      ],
+      "bodyTr": "Seoul apartment prices show signs of stabilizing in some areas, but a shortage of rental properties is driving young people to make desperate purchases. The proportion of newlywed couples buying homes has increased, and early withdrawals from retirement accounts have surged, indicating a rise in strained financing. The extension of land transaction permit zones could further reduce rental supply, making regulatory adjustments and financial support for tenants necessary.",
+      "perspective": "위기 신호 감지",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "주택을 투기적 자산이 아닌 '생존' 문제로 프레이밍하고, 규제 조정과 임차인 금융 지원 같은 정부 개입 정책을 옹호하며 시장 실패(임대 부족)를 비판하는 진보적 관점."
+      }
+    },
+    "editorials": [
+      {
+        "title": "늘어나는 아파트 '생존 매수', 가볍게 볼 일 아니다",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 서울 아파트값이 일부 안정되는 듯하지만 임대 물건 부족으로 젊은 층의 생존 매수가 늘고 있습니다. ② 신혼부부의 주택 구입 비중이 늘었고 퇴직연금 중도인출도 급증해 무리한 자금 조달이 커졌습니다. ③ 토지거래허가구역 연장이 임대 감소를 키울 수 있어 규제 조정과 임차인 금융 지원이 필요합니다.",
+        "summary": [
+          "서울 아파트값 안정 속 임대 부족으로 젊은층 생존 매수 급증",
+          "신혼부부 구입 비중↑, 퇴직연금 중도인출↑로 무리한 자금조달 심화",
+          "임대 감소 막으려면 규제 조정과 임차인 금융지원 시급"
+        ],
+        "pullQuote": "임대 물건 부족으로 젊은 층의 생존 매수가 늘고 있습니다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121513400003180",
+        "gated": false,
+        "tags": [
+          "#아파트시장",
+          "#생존매수",
+          "#임대부족",
+          "#주택정책"
+        ],
+        "stance": "무리한 주택 구입 증가는 사회적 위험이므로 임대 공급 확대와 금융 지원 정책 개선이 필요하다",
+        "topic": null,
+        "titleTr": "Rising 'Survival Purchases' of Apartments: A Serious Concern",
+        "summaryTr": [
+          "Young buyers surge in survival purchases amid Seoul apartment price stabilization and rental shortage",
+          "Rising share of newlywed purchases and early pension withdrawals intensify strained fund procurement",
+          "Regulatory adjustments and financial support for tenants urgently needed to prevent rental decline"
+        ],
+        "bodyTr": "Seoul apartment prices show signs of stabilizing in some areas, but a shortage of rental properties is driving young people to make desperate purchases. The proportion of newlywed couples buying homes has increased, and early withdrawals from retirement accounts have surged, indicating a rise in strained financing. The extension of land transaction permit zones could further reduce rental supply, making regulatory adjustments and financial support for tenants necessary.",
+        "perspective": "위기 신호 감지",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "주택을 투기적 자산이 아닌 '생존' 문제로 프레이밍하고, 규제 조정과 임차인 금융 지원 같은 정부 개입 정책을 옹호하며 시장 실패(임대 부족)를 비판하는 진보적 관점."
+        }
+      },
+      {
+        "title": "정치 중립성 확고히 해야 할 헌재의 대법원장 탄핵심판",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 헌법재판소는 조희대 대법원장 탄핵사건의 첫 변론기일을 정하고 수명재판관 2명을 임명했습니다. ② 사설은 신속한 결정보다 정치적 중립성과 절차 공정성이 흔들리지 않는 심리를 더 중시해야 한다고 주장했습니다. ③ 사설은 이해 충돌 논란이 있는 재판관의 회피 여부와 판단 근거를 헌재가 투명하게 설명해야 한다고 요구했습니다.",
+        "summary": [
+          "헌재가 조희대 대법원장 탄핵심판 첫 변론기일을 정하고 재판관 2명을 임명했다.",
+          "사설은 신속한 결정보다 정치적 중립성과 절차 공정성 유지를 우선해야 한다고 강조했다.",
+          "이해 충돌 논란 재판관의 회피 여부와 판단 근거를 투명하게 공개할 것을 요구했다."
+        ],
+        "pullQuote": "정치적 중립성과 절차 공정성이 흔들리지 않는 심리를 더 중시해야 한다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121515350002834",
+        "gated": false,
+        "tags": [
+          "#헌법재판소",
+          "#탄핵심판",
+          "#정치중립성",
+          "#절차공정성"
+        ],
+        "stance": "헌재는 신속성보다 정치적 중립성 확보와 투명한 절차 운영으로 국민 신뢰를 회복해야 한다.",
+        "topic": null,
+        "titleTr": "Constitutional Court Must Uphold Political Neutrality in Chief Justice Impeachment Trial",
+        "summaryTr": [
+          "The Constitutional Court set the first oral argument date for the impeachment trial of Chief Justice Jo Hee-dae and appointed two justices.",
+          "An editorial emphasized that maintaining political neutrality and procedural fairness should take priority over swift decisions.",
+          "It demanded transparent disclosure of whether a justice with conflict-of-interest concerns would recuse themselves and the reasoning behind the decision."
+        ],
+        "bodyTr": "The Constitutional Court set the first oral arguments date in the impeachment case against Chief Justice Cho Hee-dae and appointed two new justices. The editorial argued that maintaining political neutrality and procedural fairness should take priority over making a swift decision. The editorial demanded that the Constitutional Court transparently explain whether justices with conflicts of interest should recuse themselves and the rationale behind such determinations.",
+        "perspective": "절차 지킴이의 한숨",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "헌재의 정치적 중립성과 절차적 공정성을 강조하며 특정 진영을 비판하지 않고, 투명성과 국민 신뢰를 균형있게 주문하는 제도적 중립 입장"
+        }
+      },
+      {
+        "title": "이 대통령 “농축·재처리 곧 결론”, 원자력 주권 확실한 확보를",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 이재명 대통령은 우라늄 농축과 사용 후 핵연료 재처리 권한을 위한 한미 협상을 곧 매듭지을 것이라고 말했습니다. ② 한국은 2015년 원자력협정 개정 뒤에도 미국 동의가 필요해 농축과 재처리가 사실상 막혔으며 원전 연료와 폐연료 문제 부담이 커졌습니다. ③ 일본이 1988년 포괄적 사전동의를 확보한 만큼 정부는 비확산 원칙을 지키면서 원자력 자율성을 이번 협상에서 확실히 확보해야 합니다.",
+        "summary": [
+          "이재명 대통령, 우라늄 농축·재처리 권한 한미협상 곧 체결 예고",
+          "한국은 미국 동의 필수로 원전 연료·폐연료 문제 악화 중",
+          "일본 사례 참고해 비확산 원칙 지키며 원자력 자율성 확보해야"
+        ],
+        "pullQuote": "한국은 2015년 원자력협정 개정 뒤에도 미국 동의가 필요해 농축과 재처리가 사실상 막혔습니다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121515050003710",
+        "gated": false,
+        "tags": [
+          "#원자력주권",
+          "#한미협상",
+          "#우라늄농축",
+          "#에너지정책"
+        ],
+        "stance": "원자력 선진국 수준의 자율성 확보를 통해 에너지 주권 강화가 필요하다",
+        "topic": null,
+        "titleTr": "President Says Uranium Enrichment and Reprocessing \"To Be Decided Soon,\" Vows to Secure Nuclear Sovereignty",
+        "summaryTr": [
+          "President Lee Jae-myung signals imminent conclusion of Korea-US talks on uranium enrichment and reprocessing rights",
+          "South Korea faces worsening nuclear fuel and spent fuel issues as US approval becomes mandatory",
+          "Korea must secure nuclear autonomy while adhering to non-proliferation principles, taking Japan's case as reference"
+        ],
+        "bodyTr": "President Lee Jae-myung said he will soon conclude negotiations with the United States over rights to uranium enrichment and spent nuclear fuel reprocessing. South Korea has faced de facto restrictions on enrichment and reprocessing since the 2015 revision of its nuclear agreement with the United States, as American consent remains necessary, and the burden of managing reactor fuel and spent fuel has grown. Since Japan secured comprehensive prior consent in 1988, the government must ensure it firmly obtains nuclear autonomy in this round of negotiations while upholding non-proliferation principles.",
+        "perspective": "주권 욕심 현실 타협",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "원자력 자율성과 국가 주권 강화를 강조하면서 미국 의존도 탈피를 주장하는 보수적 국익 중심의 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘反탄핵 연대’ 못 하나 안 하나, 무기력한 장동혁 리더십",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "대법원장 탄핵소추를 맞아 야권의 연대가 절실한 상황에서 국민의힘 장동혁 대표의 리더십 부재와 당내 사분오열 행태를 지적하며, 당의 근본적인 반성과 큰 정치를 향한 체질 개선을 촉구하는 사설임.",
+      "pullQuote": "대법원장 탄핵소추를 맞아 야권의 연대가 절실한 상황에서 국민의힘 장동혁 대표의 리더십 부재와 당내 사분오열 행태를 지적",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/16/LCMGHXCQX5APNGV6WITQUYDW3U/",
+      "gated": false,
+      "summary": [
+        "대법원장 탄핵 사태에서 야권 연대가 절실한 상황",
+        "장동혁 국민의힘 대표의 리더십 부재와 당의 사분오열 지적",
+        "당의 근본적 반성과 체질 개선을 촉구"
+      ],
+      "tags": [
+        "#탄핵",
+        "#야권연대",
+        "#리더십",
+        "#국민의힘"
+      ],
+      "stance": "정치적 위기 상황에서 여당 지도부의 무기력함을 비판하며 당의 근본적 개혁을 촉구",
+      "topic": null,
+      "titleTr": "Editorial: Park Shin-hye's Powerless Leadership—Can't or Won't Build 'Anti-Impeachment Coalition'?",
+      "summaryTr": [
+        "Opposition unity is imperative amid the impeachment crisis of the Chief Justice",
+        "Criticism of lacking leadership from People Power Party Chairman Jang Dong-hyuk and the party's internal fragmentation",
+        "Calls for fundamental party reflection and structural reform"
+      ],
+      "bodyTr": "With the impeachment motion against the Chief Justice looming, this editorial points to the absence of leadership from People Power Party Chairman Jang Dong-hyuk and the party's fragmentation, calling for fundamental self-reflection within the party and institutional reform toward greater statesmanship.",
+      "perspective": "보수 진영 한숨",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대법원장 탄핵을 정당한 것으로 전제하고 야권 연대를 촉구하며 여당(국민의힘) 지도부의 무기력을 비판하는 프레이밍으로 진보 성향을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘反탄핵 연대’ 못 하나 안 하나, 무기력한 장동혁 리더십",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "대법원장 탄핵소추를 맞아 야권의 연대가 절실한 상황에서 국민의힘 장동혁 대표의 리더십 부재와 당내 사분오열 행태를 지적하며, 당의 근본적인 반성과 큰 정치를 향한 체질 개선을 촉구하는 사설임.",
+        "pullQuote": "대법원장 탄핵소추를 맞아 야권의 연대가 절실한 상황에서 국민의힘 장동혁 대표의 리더십 부재와 당내 사분오열 행태를 지적",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/16/LCMGHXCQX5APNGV6WITQUYDW3U/",
+        "gated": false,
+        "summary": [
+          "대법원장 탄핵 사태에서 야권 연대가 절실한 상황",
+          "장동혁 국민의힘 대표의 리더십 부재와 당의 사분오열 지적",
+          "당의 근본적 반성과 체질 개선을 촉구"
+        ],
+        "tags": [
+          "#탄핵",
+          "#야권연대",
+          "#리더십",
+          "#국민의힘"
+        ],
+        "stance": "정치적 위기 상황에서 여당 지도부의 무기력함을 비판하며 당의 근본적 개혁을 촉구",
+        "topic": null,
+        "titleTr": "Editorial: Park Shin-hye's Powerless Leadership—Can't or Won't Build 'Anti-Impeachment Coalition'?",
+        "summaryTr": [
+          "Opposition unity is imperative amid the impeachment crisis of the Chief Justice",
+          "Criticism of lacking leadership from People Power Party Chairman Jang Dong-hyuk and the party's internal fragmentation",
+          "Calls for fundamental party reflection and structural reform"
+        ],
+        "bodyTr": "With the impeachment motion against the Chief Justice looming, this editorial points to the absence of leadership from People Power Party Chairman Jang Dong-hyuk and the party's fragmentation, calling for fundamental self-reflection within the party and institutional reform toward greater statesmanship.",
+        "perspective": "보수 진영 한숨",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵을 정당한 것으로 전제하고 야권 연대를 촉구하며 여당(국민의힘) 지도부의 무기력을 비판하는 프레이밍으로 진보 성향을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 헌법재판소 중립성에 흠집 낸 문형배 발언",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 문형배 전 헌법재판소장 권한대행이 문재인 전 대통령과 함께 출연한 영상에서 윤석열 전 대통령의 탄핵심판 뒷얘기를 언급한 것이 뒤늦게 논란이 되고 있다. 지난 8월 공개된 평산책방 유튜브 영상에서 문 전 대행은 신념윤리와 책임윤리 사이에서 균형을 잡으려 노력한 자신이 다른 재판관들을 설득해 8대0 만장일치 파면 결정에 기여했다고 말했다. 그는 또 문 전 대통령이 탄핵심판 도중 신속한 결론을 촉구했을 때 속으로 “아니 대통령께서 임명해 놓고 저렇게 저를 못 믿나”라고 생각했다고 언급했다. 중요한 재판을 이끌었던 만큼 퇴임 후 소회를 어느 정도 밝힐 수는 있다. 그러나 자신을 임명한 전직 대통령을 찾아가 탄핵심판의 뒷얘기를 말하고 “나를 못 믿나” 같은 발언을 한 것은 헌재의 중립성을 크게 훼손하는 부적절한 행동이다. 문 전 대행은 어제(15일) “헌법재판관을 믿고 판단을 기다려야 한다는 뜻이었다. 제 진의와 다르게 왜곡하지 않았으면 한다”고 해명했다. 지난해 12월 11일 서울 서초구 서울법원종합청사에서 문형배 전 헌법재판소 헌법재판관이 참석한 가운데 국민을 위한 사법제도 개편 공청회가 열리고 있다. 연합뉴스 그러나 문 전 대행의 발언에 대한 비판은 왜곡이 아니다. 자신의 언행이 헌재의 권위와 국민적 신뢰에 어떤 영향을 미칠지 헤아리는 것이야말로 책임윤리일 것이다. 이번 발언은 스스로 강조한 신념윤리와 책임윤리 사이의 균형이 무너졌음을 고백한 것이나 다름없다. 8대0 파면 결정은 8명의 재판관이 각자의 양심과 책임에 따라 내린 것이다. 그런데 문 전 대행의 발언은 자신이 재판장을 맡았기에 만장일치 결정이 가능했다는 자화자찬처럼 들리기도 한다. 동료 재판관들의 입장을 고려했는지도 의문이고, 평의를 비공개로 하도록 규정한 헌법재판소법의 취지에도 맞지 않는다. 자칫 다른 헌법재판관들의 정치적 중립성까지 의심받게 하고 국론 분열을 부채질할 수 있다. 조희대 대법원장 탄핵심판을 맡고 있는 김상환 헌재소장을 비롯한 현직 재판관들도 이번 일을 반면교사로 삼기 바란다. 평소 언행에도 신중을 기해 정치적 중립성을 의심받지 않아야 헌재 결정에 대한 신뢰를 담보할 수 있다.",
+      "pullQuote": "자신의 언행이 헌재의 권위와 국민적 신뢰에 어떤 영향을 미칠지 헤아리는 것이야말로 책임윤리일 것이다.",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.joongang.co.kr/article/25487886",
+      "gated": false,
+      "summary": [
+        "문형배 전 헌재소장 권한대행이 윤석열 전 대통령 탄핵심판 뒷얘기를 공개해 논란.",
+        "자신이 재판관들을 설득해 만장일치 결정을 이끌었다고 주장해 중립성 훼손.",
+        "헌재는 평의 비공개 원칙을 지키고 정치적 중립성 의심을 피해야 한다."
+      ],
+      "tags": [
+        "#헌법재판소",
+        "#중립성논란",
+        "#탄핵심판",
+        "#윤석열"
+      ],
+      "stance": "헌법재판소는 정치적 중립성을 엄격히 지켜 국민 신뢰를 지켜야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Moon Hyung-bae's Remarks Tarnish Constitutional Court's Neutrality",
+      "summaryTr": [
+        "Former Constitutional Court Chief Moon Hyung-bae, acting as chief justice, stirred controversy by disclosing behind-the-scenes details of the impeachment trial of ex-President Yoon Suk-yeol.",
+        "He claimed he persuaded the justices to reach a unanimous decision, compromising the court's neutrality.",
+        "The Constitutional Court must uphold the principle of confidential deliberations and avoid suspicions of political bias."
+      ],
+      "bodyTr": "Former Constitutional Court Chief Moon Hyung-bae, who served as acting chief while former President Moon Jae-in was in office, has drawn belated controversy for discussing behind-the-scenes details of former President Yoon Suk-yeol's impeachment trial in a video appearance with the former president. In a YouTube video posted by Pyeongsan Bookstore last August, Moon said he had worked to strike a balance between conviction ethics and responsibility ethics, and that he had persuaded fellow judges to contribute to the unanimous 8-0 dismissal decision. He also mentioned that when former President Moon urged swift conclusions during the impeachment trial, he thought to himself, \"How can the president who appointed me not trust me like this?\" To some extent, the former chief can share his reflections after stepping down, given the significance of the trial he led. However, visiting the former president who appointed him to discuss behind-the-scenes details of the impeachment trial and making remarks like \"doesn't he trust me\" is an inappropriate action that significantly undermines the Constitutional Court's neutrality. Moon issued a clarification yesterday stating, \"It meant that constitutional court judges should be trusted and given time to make their judgment. I hope people will not distort my true intentions.\" However, criticism of Moon's remarks is not a distortion. Truly upholding responsibility ethics means considering what impact one's words and actions have on the Constitutional Court's authority and public trust. These remarks essentially amount to an admission that the balance between the conviction ethics he emphasized and responsibility ethics has collapsed. The 8-0 dismissal decision was made by eight judges according to their individual conscience and responsibility. Yet Moon's remarks sound like self-praise, suggesting that the unanimous decision was possible because he presided as chief judge. It raises questions about whether he considered his fellow judges' positions, and it conflicts with the intent of the Constitutional Court Act, which stipulates that deliberations be kept confidential. Such remarks risk causing the political neutrality of other constitutional court judges to be questioned and could fuel national division. Current justices, including Constitutional Court Chief Kim Sang-hwan, who is presiding over Chief Justice Jo Hee-dae's impeachment trial, should take this incident as a cautionary tale. Only by exercising caution in their usual words and conduct and avoiding suspicion of political bias can they ensure public trust in Constitutional Court decisions.",
+      "perspective": "제도의 경수를 흔드는 자",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "헌법재판소의 정치적 중립성 훼손을 비판하되, 윤석열 전 대통령 탄핵 결정 자체에 대해선 중립적이며 현직 재판관들에게도 동일한 기준을 적용하며 제도의 독립성 원칙을 강조하는 균형잡힌 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 헌법재판소 중립성에 흠집 낸 문형배 발언",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 문형배 전 헌법재판소장 권한대행이 문재인 전 대통령과 함께 출연한 영상에서 윤석열 전 대통령의 탄핵심판 뒷얘기를 언급한 것이 뒤늦게 논란이 되고 있다. 지난 8월 공개된 평산책방 유튜브 영상에서 문 전 대행은 신념윤리와 책임윤리 사이에서 균형을 잡으려 노력한 자신이 다른 재판관들을 설득해 8대0 만장일치 파면 결정에 기여했다고 말했다. 그는 또 문 전 대통령이 탄핵심판 도중 신속한 결론을 촉구했을 때 속으로 “아니 대통령께서 임명해 놓고 저렇게 저를 못 믿나”라고 생각했다고 언급했다. 중요한 재판을 이끌었던 만큼 퇴임 후 소회를 어느 정도 밝힐 수는 있다. 그러나 자신을 임명한 전직 대통령을 찾아가 탄핵심판의 뒷얘기를 말하고 “나를 못 믿나” 같은 발언을 한 것은 헌재의 중립성을 크게 훼손하는 부적절한 행동이다. 문 전 대행은 어제(15일) “헌법재판관을 믿고 판단을 기다려야 한다는 뜻이었다. 제 진의와 다르게 왜곡하지 않았으면 한다”고 해명했다. 지난해 12월 11일 서울 서초구 서울법원종합청사에서 문형배 전 헌법재판소 헌법재판관이 참석한 가운데 국민을 위한 사법제도 개편 공청회가 열리고 있다. 연합뉴스 그러나 문 전 대행의 발언에 대한 비판은 왜곡이 아니다. 자신의 언행이 헌재의 권위와 국민적 신뢰에 어떤 영향을 미칠지 헤아리는 것이야말로 책임윤리일 것이다. 이번 발언은 스스로 강조한 신념윤리와 책임윤리 사이의 균형이 무너졌음을 고백한 것이나 다름없다. 8대0 파면 결정은 8명의 재판관이 각자의 양심과 책임에 따라 내린 것이다. 그런데 문 전 대행의 발언은 자신이 재판장을 맡았기에 만장일치 결정이 가능했다는 자화자찬처럼 들리기도 한다. 동료 재판관들의 입장을 고려했는지도 의문이고, 평의를 비공개로 하도록 규정한 헌법재판소법의 취지에도 맞지 않는다. 자칫 다른 헌법재판관들의 정치적 중립성까지 의심받게 하고 국론 분열을 부채질할 수 있다. 조희대 대법원장 탄핵심판을 맡고 있는 김상환 헌재소장을 비롯한 현직 재판관들도 이번 일을 반면교사로 삼기 바란다. 평소 언행에도 신중을 기해 정치적 중립성을 의심받지 않아야 헌재 결정에 대한 신뢰를 담보할 수 있다.",
+        "pullQuote": "자신의 언행이 헌재의 권위와 국민적 신뢰에 어떤 영향을 미칠지 헤아리는 것이야말로 책임윤리일 것이다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.joongang.co.kr/article/25487886",
+        "gated": false,
+        "summary": [
+          "문형배 전 헌재소장 권한대행이 윤석열 전 대통령 탄핵심판 뒷얘기를 공개해 논란.",
+          "자신이 재판관들을 설득해 만장일치 결정을 이끌었다고 주장해 중립성 훼손.",
+          "헌재는 평의 비공개 원칙을 지키고 정치적 중립성 의심을 피해야 한다."
+        ],
+        "tags": [
+          "#헌법재판소",
+          "#중립성논란",
+          "#탄핵심판",
+          "#윤석열"
+        ],
+        "stance": "헌법재판소는 정치적 중립성을 엄격히 지켜 국민 신뢰를 지켜야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Moon Hyung-bae's Remarks Tarnish Constitutional Court's Neutrality",
+        "summaryTr": [
+          "Former Constitutional Court Chief Moon Hyung-bae, acting as chief justice, stirred controversy by disclosing behind-the-scenes details of the impeachment trial of ex-President Yoon Suk-yeol.",
+          "He claimed he persuaded the justices to reach a unanimous decision, compromising the court's neutrality.",
+          "The Constitutional Court must uphold the principle of confidential deliberations and avoid suspicions of political bias."
+        ],
+        "bodyTr": "Former Constitutional Court Chief Moon Hyung-bae, who served as acting chief while former President Moon Jae-in was in office, has drawn belated controversy for discussing behind-the-scenes details of former President Yoon Suk-yeol's impeachment trial in a video appearance with the former president. In a YouTube video posted by Pyeongsan Bookstore last August, Moon said he had worked to strike a balance between conviction ethics and responsibility ethics, and that he had persuaded fellow judges to contribute to the unanimous 8-0 dismissal decision. He also mentioned that when former President Moon urged swift conclusions during the impeachment trial, he thought to himself, \"How can the president who appointed me not trust me like this?\" To some extent, the former chief can share his reflections after stepping down, given the significance of the trial he led. However, visiting the former president who appointed him to discuss behind-the-scenes details of the impeachment trial and making remarks like \"doesn't he trust me\" is an inappropriate action that significantly undermines the Constitutional Court's neutrality. Moon issued a clarification yesterday stating, \"It meant that constitutional court judges should be trusted and given time to make their judgment. I hope people will not distort my true intentions.\" However, criticism of Moon's remarks is not a distortion. Truly upholding responsibility ethics means considering what impact one's words and actions have on the Constitutional Court's authority and public trust. These remarks essentially amount to an admission that the balance between the conviction ethics he emphasized and responsibility ethics has collapsed. The 8-0 dismissal decision was made by eight judges according to their individual conscience and responsibility. Yet Moon's remarks sound like self-praise, suggesting that the unanimous decision was possible because he presided as chief judge. It raises questions about whether he considered his fellow judges' positions, and it conflicts with the intent of the Constitutional Court Act, which stipulates that deliberations be kept confidential. Such remarks risk causing the political neutrality of other constitutional court judges to be questioned and could fuel national division. Current justices, including Constitutional Court Chief Kim Sang-hwan, who is presiding over Chief Justice Jo Hee-dae's impeachment trial, should take this incident as a cautionary tale. Only by exercising caution in their usual words and conduct and avoiding suspicion of political bias can they ensure public trust in Constitutional Court decisions.",
+        "perspective": "제도의 경수를 흔드는 자",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "헌법재판소의 정치적 중립성 훼손을 비판하되, 윤석열 전 대통령 탄핵 결정 자체에 대해선 중립적이며 현직 재판관들에게도 동일한 기준을 적용하며 제도의 독립성 원칙을 강조하는 균형잡힌 입장"
+        }
+      },
+      {
+        "title": "[사설] 탄핵 성토 확산이 언론·음모론 탓이라는 민주당",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 조희대 대법원장 탄핵소추의 당위성을 알리는 홍보전에 열을 올리고 있다. 어제 외신기자 간담회를 했고, 의원총회에선 ‘조희대 탄핵 국민소통위원회’를 꾸리기로 했다. 탄핵소추를 의결한 범여권의 취지가 제대로 전파되지 않아 반대 목소리가 높다고 여기는 듯하다. 더 나아가 탄핵에 대한 역풍이 확산되는 걸 악의적으로 보도한 언론 탓이라고 몰아붙이는 궤변도 나온다. 삼권분립이라는 민주주의 질서 훼손에 위기감을 느끼는 국민의 법 감정과는 한참 괴리된 인식이다. 어제 외신기자들의 질문만 봐도 민주당이 홍보 부족을 걱정할 계제가 아닌 게 분명하다. 기자들은 “정치적 보복으로 보인다”거나 “진보 단체도 탄핵에 반대한다” 또는 “기각 가능성이 크지 않나”는 등의 질문을 쏟아냈는데 이들에게 납득할 만한 답변은 내놓지 못한 것으로 보인다. 탄핵소추안 의결 이후 외신은 “계엄 회복 중에 정치적 위기가 재점화될 수 있다”(프랑스 르 몽드), “이재명 정부의 사법부 개편 시도가 정점에 이르렀다”(미국 뉴욕타임스) 등의 분석을 내놨다. 불법계엄 뒤의 민주적 회복력에 자부심을 느꼈던 국민은 난데없는 대법원장 탄핵소추가 나라 망신처럼 느껴진다. 민주당은 내부적으로는 위기를 감지하고도 “보복 차원이 아닌 다른 사유를 탄핵소추 의결서에 담아 놨다”는 안이한 대응만 하고 있다. 양부남 더불어민주당 조희대 대법원장 탄핵소추 추진단장(왼쪽)과 김형연 조국혁신당 최고위원이 13일 서울 여의도 국회에서 열린 조희대 대법원장 탄핵소추 5당 공동 기자간담회에서 물을 마시고 있다. 뉴스1 대학생들의 시국선언 확산을 대하는 민주당 일각의 태도 또한 무책임하기만 하다. 민주당 청년위원장이라는 의원은 “‘복붙(복사해서 붙여넣기)’ 형식으로 막 퍼지고 있는데 제대로 된 논의를 하고 나온 것인지 의문”이라거나 “언론이 탄핵 추진 이유를 제대로 보도하지 않아서”라는 분석을 했다. 그뿐 아니라 민주당 탄핵소추추진단 의원들은 탄핵 발의에 비판적인 논조의 언론 보도를 “심각한 재판 개입으로 규정하고 엄중한 대응에 나설 것을 천명한다”며 법적 절차를 언급하기도 했다. 대학생들이 거리로 뛰쳐나올 만큼 초유의 헌법 훼손을 저질러 놓고 정당한 반대를 음모론과 언론 탓으로 폄훼하고 있으니 이런 적반하장이 없다. 지금 민주당이 할 일은 탄핵소추 사유를 적은 카드뉴스를 뿌리는 게 아니다. “우리가 수호해야 할 것은 특정한 권력이나 정치적 이해관계가 아닌 민주주의와 헌법의 가치”라는 청년들의 준엄한 선언을 곱씹어보지 않으면 민주당의 미래는 장담할 수 없다.",
+        "pullQuote": "정당한 반대를 음모론과 언론 탓으로 폄훼하고 있으니 이런 적반하장이 없다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.joongang.co.kr/article/25487888",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵소추 홍보에 나섰으나 국민 반발이 거세다.",
+          "언론과 음모론 탓으로 돌리며 비판적 보도에 법적 대응까지 예고했다.",
+          "헌법 훼손의 책임을 외부로 돌리는 적반하장이라는 지적이다."
+        ],
+        "tags": [
+          "#탄핵소추",
+          "#민주당",
+          "#삼권분립",
+          "#헌법훼손"
+        ],
+        "stance": "민주당의 탄핵소추는 삼권분립을 훼손하는 헌법 위반이며, 비판을 언론 탓으로 돌리는 것은 무책임하다.",
+        "topic": null,
+        "titleTr": "Democratic Party Blames Media and Conspiracy Theories for Spread of Impeachment Criticism",
+        "summaryTr": [
+          "The Democratic Party launched a public relations campaign for the impeachment of Chief Justice Jo Hee-dae, but faced fierce public backlash.",
+          "It blamed the media and conspiracy theories while foreshadowing legal action against critical coverage.",
+          "Critics point out this is a case of blaming the victim, shifting responsibility for constitutional damage to external factors."
+        ],
+        "bodyTr": "The Democratic Party is intensifying its public relations campaign to justify the impeachment motion against Chief Justice Cho Hee-dae. Yesterday, it held a briefing with foreign correspondents, and at a party general meeting decided to establish a \"Chief Justice Cho Hee-dae Impeachment Public Communication Committee.\" The party appears to believe that the intentions of the ruling coalition, which voted on the impeachment, are not being properly conveyed, as opposition voices are rising. Some have even resorted to sophistry, blaming the media for maliciously reporting the backlash against the impeachment. This is a far cry from the public's sense of law, which feels a sense of crisis over the damage to the democratic order of separation of powers. Looking at the questions from foreign correspondents yesterday alone, it is clear the Democratic Party has nothing to worry about regarding insufficient publicity. The reporters fired off questions such as \"This appears to be political retaliation,\" \"Even progressive organizations oppose the impeachment,\" or \"Isn't the possibility of dismissal quite high?\" but the party failed to provide satisfactory answers. Following the impeachment motion vote, foreign media outlets offered analyses such as \"Political crisis could reignite during martial law recovery\" (France's Le Monde) and \"Lee Jae-myung administration's attempt to reorganize the judiciary has reached its peak\" (U.S. New York Times). Citizens who felt pride in democratic resilience following the illegal martial law view the sudden impeachment motion against the chief justice as an embarrassment to the nation. The Democratic Party, while internally sensing crisis, is responding with only complacency, saying \"We included reasons other than retaliation in the impeachment motion resolution.\" The Democratic Party's handling of the spread of civic declarations by university students is equally irresponsible. A party member serving as chairman of the Youth Committee offered analysis questioning whether \"it's just spreading through 'copy-paste' format and whether proper deliberation actually occurred\" and blamed \"the media for failing to properly report the reasons for pursuing impeachment.\" Moreover, members of the Democratic Party's impeachment promotion task force characterized critical media coverage of the impeachment proposal as \"serious court interference\" and declared they would pursue stern countermeasures, even invoking legal procedures. After committing an unprecedented constitutional violation serious enough to drive students into the streets, the party is now dismissing legitimate opposition as conspiracy theory and media fault. This is nothing short of preposterous. What the Democratic Party needs to do now is not distribute cards with reasons for the impeachment. Unless the party carefully reflects on the students' stern declaration that \"what we must protect is not particular power or political interests but the values of democracy and the constitution,\" the Democratic Party's future cannot be assured.",
+        "perspective": "적반하장 비판 쏘아붙이기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 대법원장 탄핵소추를 삼권분립 훼손으로 비판하고, 정당한 비판을 '음모론'으로 폄훼하는 민주당의 태도를 적반하장이라 규정하며 검찰·사법부에 대한 정치적 개입을 견제하는 보수적 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Authority without trust",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "With Han, Lee defies public opinion amid falling approval ratings Presidential appointments are often treated as tests of command. They also test judgment. When objections are brushed aside, the power to appoint can weaken the authority it is meant to confer. President Lee Jae Myung has chosen that course. On Monday, while in the United States for the Group of 20 summit, Lee approved Han Jun-ho as interior and safety minister. Four hours earlier, the National Assembly’s Public Administration and Security Committee, led by the ruling Democratic Party of Korea, had adopted Han's confirmation hearing report after lawmakers from the main opposition People Power Party walked out. The report contained both favorable and adverse assessments of Han’s suitability. Its adoption, however, did little to allay public skepticism about his appointment. The controversial appointment came as Lee’s weekly approval rating fell for a third straight week to a post-inauguration low of 33.2 percent, according to Realmeter. His daily approval dipped to 29.6 percent Friday, a day after Han’s confirmation hearing. A Gallup Korea poll found that 54 percent of those surveyed considered Han unfit and 17 percent found him qualified. Even the minor opposition Rebuilding Korea Party and the civic group People’s Solidarity for Participatory Democracy urged Han to withdraw. Han’s credibility is central to a ministry that depends on public trust. His hearing exposed discrepancies between his education and career claims and official records. He had claimed to have personally developed the Kosdaq 50, which was launched in October 2000, eight months before he joined Kosdaq Securities Market in June 2001. During his hearing, he acknowledged he was not involved in the index's original design. Han’s public conduct has also drawn criticism. In 2011, as an MBC announcer, Han described Singapore's Chinese, Malay and Indian communities in grossly derogatory terms. At his hearing, Han said he had sent an apology to Singapore’s ambassador. He also apologized for studying in Singapore while on parental leave and receiving 500,000 won ($378) a month in state benefits, leaving his wife and children in Korea. He said he was willing to repay the money. The Interior Ministry oversees disaster response, local administration, the National Police Agency and the new Serious Crimes Investigation Agency, which handles major criminal probes. The SCIA’s placement under Han's ministry could call its independence into question if it investigates allegations involving him. The timing amplifies the general sense of unease. Days earlier, the National Assembly, under Democratic Party leadership, had voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that has drawn warnings about judicial independence. That dispute is separate from Han's appointment. Taken together, however, the episodes feed a broader perception that political calculations are taking precedence over institutional independence. Han’s defenders may have feared that withdrawing his nomination after earlier personnel setbacks would make Lee appear weak. But this inward-looking rationale treats political capital as an asset within the governing bloc rather than a reflection of public consent. By brushing aside criticism beyond the opposition and treating scrutiny as partisan distortion, President Lee has weakened his own vetting process. Lee himself set a different standard in September, after local election losses, declaring that “the people are always right.” That principle is being tested now, when criticism of his own decisions is hardest to accept. The administration should revisit its vetting procedures and shield investigations involving Han from ministerial influence. Han must demonstrate his competence in office. His threats of legal action against critics cannot do that for him. A signature completes an appointment, but it cannot confer the trust that makes authority effective. Lee has secured Han's place in the Cabinet, but the decision could compound the political strain on his presidency. A government that treats public criticism as an obstacle may retain its formal powers while its authority to govern and political room to maneuver shrink. 'We are not ATMs': Foreign students protest steeper tuition fee hikes in Korea Universities seek growth through global recruitment, but students say higher fees bring little added value Whatever happened to Korea's political gangsters? Apple Watch AI can listen to conversations all day. Is that legal in Korea? [Exclusive] Netflix assures safeguards were in place for ‘Tantara’ child actors TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance The do's and don'ts of walking in Korea Survive & Thrive Need a restroom in Korea? Here's how to find one Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country [Robert J. Fouser] Three questions for 2027 [Editorial] It takes a village [Man-Ki Kim] Can Korea make own Anduril? [Lee Kyong-hee] Preserving human cost of Korea’s unfinished war [Grace Kao] BTS’ ‘Last Christmas’ as a K-pop trainee’s lament Korea's crackdown on unlicensed schools hits education giant YBM After Unis, Filipina K-pop idol Gehlee finds new fame back home When AI calls, humans want to hang up [Exclusive] G-Dragon's Galaxy deal far from over The do's and don'ts of walking in Korea",
+      "pullQuote": "A signature completes an appointment, but it cannot confer the trust that makes authority effective.",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.koreaherald.com/article/10970357",
+      "gated": false,
+      "summary": [
+        "President Lee appointed Han Jun-ho as interior minister despite 54% public disapproval and credibility issues.",
+        "Han's hearing exposed false education claims and past offensive remarks about Singapore's minorities.",
+        "Lee's decision prioritizes political capital over public trust, weakening institutional independence."
+      ],
+      "tags": [
+        "#south-korea",
+        "#presidential-politics",
+        "#ministerial-appointment",
+        "#public-trust"
+      ],
+      "stance": "Editorial opposes Han's appointment as prioritizing political expediency over public judgment and institutional integrity.",
+      "topic": null,
+      "titleTr": "신뢰 없는 권력",
+      "summaryTr": [
+        "이 대통령은 국민 54%의 반대와 신뢰 문제에도 불구하고 한준호를 행정안전부 장관으로 임명했다.",
+        "한 장관 인준청문회에서 허위 학력 주장과 싱가포르 소수민족에 대한 과거 불경기한 발언이 드러났다.",
+        "이 대통령의 결정은 국민 신뢰보다 정치적 자본을 우선시하며 제도적 독립성을 약화시키고 있다."
+      ],
+      "bodyTr": "한동훈 임명으로 여론 외면하는 이준석 대통령…지지율 연속 하락\n\n대통령의 인사 결정은 종종 지휘력의 시험으로 여겨진다. 동시에 판단력도 시험한다. 반발을 무시하고 진행하면, 인사권이 주려던 권위를 오히려 약화시킬 수 있다. 이준석 대통령은 그 길을 택했다. 월요일 미국에서 열린 20개국(G20) 정상회담 참석 중 이 대통령은 한동훈을 행정안전부 장관으로 임명했다. 이 4시간 전 국민의힘이 주도하는 국회 행정안전위원회는 여당인 민주당이 주도한 가운데 한 장관의 인사청문보고서를 채택했고, 야당 의원들은 퇴장했다. 보고서는 한 장관의 적격성에 대해 긍정과 부정 평가를 모두 담고 있었다. 그러나 보고서 채택이 그의 임명에 대한 국민의 의구심을 완화하는 데는 거의 도움이 되지 않았다.\n\n논란이 된 이 인사는 이 대통령의 주간 지지율이 3주 연속 하락해 취임 이후 최저인 33.2%까지 내려간 시점에서 단행됐다. 리얼미터 조사 결과다. 일일 지지율은 한 장관 인사청문회 하루 뒤인 금요일 29.6%로 떨어졌다. 갤럽코리아 여론조사에서는 응답자의 54%가 한 장관을 부적격으로, 17%가 적격으로 평가했다. 소수야당인 국민의힘과 시민단체 참여연대도 한 장관의 사퇴를 촉구했다.\n\n한 장관의 신뢰성은 국민의 신뢰를 바탕으로 하는 행정안전부에 매우 중요하다. 인사청문회는 그의 학력과 경력 주장과 공식 기록 간의 불일치를 드러냈다. 그는 2000년 10월 출범한 코스닥 50을 직접 개발했다고 주장했지만, 그가 2001년 6월 코스닥 증권시장에 입사한 것은 그 8개월 뒤였다. 인사청문회에서 그는 지수의 원래 설계에 관여하지 않았음을 인정했다.\n\n한 장관의 공적 행동도 비판을 받았다. 2011년 MBC 앵커로 활동할 당시 싱가포르의 중국계, 말레이계, 인도계 주민들을 극도로 경멸적인 표현으로 묘사했다. 인사청문회에서 그는 싱가포르 대사에게 사과 편지를 보냈다고 말했다. 또한 육아휴직 중 싱가포르에서 공부하면서 월 50만원의 국가 지원금을 받은 것에 대해서도 사과했으며, 한국에 남겨진 아내와 자녀들이 있었다고 덧붙였다. 그는 이 돈을 반납할 의향이 있다고 말했다.\n\n행정안전부는 재난 대응, 지방 행정, 국가경찰청, 그리고 주요 범죄 수사를 담당하는 새로운 중대범죄수사청을 감시한다. 중대범죄수사청이 한 장관의 부처 산하에 놓이면, 그를 연루시킨 혐의를 수사할 경우 그 독립성에 의문이 제기될 수 있다. 시기적 측면이 이러한 불안감을 증폭시킨다. 며칠 전 민주당 주도의 국회는 조희대 대법원장 탄핵을 가결했으며, 이는 사법부 독립에 대한 우려를 낳았다. 이 갈등은 한 장관 임명과는 별개의 사안이다. 그러나 이 두 사안이 맞물리면서 정치적 계산이 제도적 독립성을 압도한다는 광범위한 인식이 증대되고 있다.\n\n한 장관 옹호론자들은 앞선 인사 실패 후 사직 철회가 이 대통령을 약하게 보일까 우려했을 수 있다. 그러나 이런 내향적 논리는 정치적 자본을 여당 내 자산으로 취급하는 것이지, 국민의 동의를 반영하는 것이 아니다. 비판을 무시하고 야당의 지적을 당파적 왜곡으로 치부함으로써, 이 대통령은 자신의 검증 절차를 약화시켰다.\n\n이 대통령은 9월 지방선거 패배 이후 \"국민이 항상 옳다\"고 선언했다. 이제 자신의 결정에 대한 비판이 가장 받아들이기 어려울 때 그 원칙이 시험받고 있다. 행정부는 검증 절차를 재점검하고 한 장관과 관련된 수사를 부처의 영향력으로부터 보호해야 한다. 한 장관은 직무에서 자신의 역량을 입증해야 한다. 비판자들을 상대로 한 법적 위협으로는 이를 이룰 수 없다. 서명은 임명을 완성하지만, 권위를 유효하게 하는 신뢰를 주지는 못한다. 이 대통령은 한 장관을 내각에 확보했으나, 이 결정은 그의 대통령직에 대한 정치적 압박을 증대시킬 수 있다. 국민의 비판을 장애물로 취급하는 정부는 형식적 권력은 유지할 수 있지만, 통치 권위와 정치적 운신의 폭은 축소될 것이다.",
+      "perspective": "institutional damage control",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Criticizes executive overreach and institutional independence concerns (Han's ministry overseeing new investigation agency, judicial independence threats), frames Lee's decision as defying public opinion and prioritizing political calculations over institutional norms—classic progressive skepticism of power consolidation."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Authority without trust",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "With Han, Lee defies public opinion amid falling approval ratings Presidential appointments are often treated as tests of command. They also test judgment. When objections are brushed aside, the power to appoint can weaken the authority it is meant to confer. President Lee Jae Myung has chosen that course. On Monday, while in the United States for the Group of 20 summit, Lee approved Han Jun-ho as interior and safety minister. Four hours earlier, the National Assembly’s Public Administration and Security Committee, led by the ruling Democratic Party of Korea, had adopted Han's confirmation hearing report after lawmakers from the main opposition People Power Party walked out. The report contained both favorable and adverse assessments of Han’s suitability. Its adoption, however, did little to allay public skepticism about his appointment. The controversial appointment came as Lee’s weekly approval rating fell for a third straight week to a post-inauguration low of 33.2 percent, according to Realmeter. His daily approval dipped to 29.6 percent Friday, a day after Han’s confirmation hearing. A Gallup Korea poll found that 54 percent of those surveyed considered Han unfit and 17 percent found him qualified. Even the minor opposition Rebuilding Korea Party and the civic group People’s Solidarity for Participatory Democracy urged Han to withdraw. Han’s credibility is central to a ministry that depends on public trust. His hearing exposed discrepancies between his education and career claims and official records. He had claimed to have personally developed the Kosdaq 50, which was launched in October 2000, eight months before he joined Kosdaq Securities Market in June 2001. During his hearing, he acknowledged he was not involved in the index's original design. Han’s public conduct has also drawn criticism. In 2011, as an MBC announcer, Han described Singapore's Chinese, Malay and Indian communities in grossly derogatory terms. At his hearing, Han said he had sent an apology to Singapore’s ambassador. He also apologized for studying in Singapore while on parental leave and receiving 500,000 won ($378) a month in state benefits, leaving his wife and children in Korea. He said he was willing to repay the money. The Interior Ministry oversees disaster response, local administration, the National Police Agency and the new Serious Crimes Investigation Agency, which handles major criminal probes. The SCIA’s placement under Han's ministry could call its independence into question if it investigates allegations involving him. The timing amplifies the general sense of unease. Days earlier, the National Assembly, under Democratic Party leadership, had voted to impeach Supreme Court Chief Justice Jo Hee-de, a move that has drawn warnings about judicial independence. That dispute is separate from Han's appointment. Taken together, however, the episodes feed a broader perception that political calculations are taking precedence over institutional independence. Han’s defenders may have feared that withdrawing his nomination after earlier personnel setbacks would make Lee appear weak. But this inward-looking rationale treats political capital as an asset within the governing bloc rather than a reflection of public consent. By brushing aside criticism beyond the opposition and treating scrutiny as partisan distortion, President Lee has weakened his own vetting process. Lee himself set a different standard in September, after local election losses, declaring that “the people are always right.” That principle is being tested now, when criticism of his own decisions is hardest to accept. The administration should revisit its vetting procedures and shield investigations involving Han from ministerial influence. Han must demonstrate his competence in office. His threats of legal action against critics cannot do that for him. A signature completes an appointment, but it cannot confer the trust that makes authority effective. Lee has secured Han's place in the Cabinet, but the decision could compound the political strain on his presidency. A government that treats public criticism as an obstacle may retain its formal powers while its authority to govern and political room to maneuver shrink. 'We are not ATMs': Foreign students protest steeper tuition fee hikes in Korea Universities seek growth through global recruitment, but students say higher fees bring little added value Whatever happened to Korea's political gangsters? Apple Watch AI can listen to conversations all day. Is that legal in Korea? [Exclusive] Netflix assures safeguards were in place for ‘Tantara’ child actors TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance The do's and don'ts of walking in Korea Survive & Thrive Need a restroom in Korea? Here's how to find one Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country [Robert J. Fouser] Three questions for 2027 [Editorial] It takes a village [Man-Ki Kim] Can Korea make own Anduril? [Lee Kyong-hee] Preserving human cost of Korea’s unfinished war [Grace Kao] BTS’ ‘Last Christmas’ as a K-pop trainee’s lament Korea's crackdown on unlicensed schools hits education giant YBM After Unis, Filipina K-pop idol Gehlee finds new fame back home When AI calls, humans want to hang up [Exclusive] G-Dragon's Galaxy deal far from over The do's and don'ts of walking in Korea",
+        "pullQuote": "A signature completes an appointment, but it cannot confer the trust that makes authority effective.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.koreaherald.com/article/10970357",
+        "gated": false,
+        "summary": [
+          "President Lee appointed Han Jun-ho as interior minister despite 54% public disapproval and credibility issues.",
+          "Han's hearing exposed false education claims and past offensive remarks about Singapore's minorities.",
+          "Lee's decision prioritizes political capital over public trust, weakening institutional independence."
+        ],
+        "tags": [
+          "#south-korea",
+          "#presidential-politics",
+          "#ministerial-appointment",
+          "#public-trust"
+        ],
+        "stance": "Editorial opposes Han's appointment as prioritizing political expediency over public judgment and institutional integrity.",
+        "topic": null,
+        "titleTr": "신뢰 없는 권력",
+        "summaryTr": [
+          "이 대통령은 국민 54%의 반대와 신뢰 문제에도 불구하고 한준호를 행정안전부 장관으로 임명했다.",
+          "한 장관 인준청문회에서 허위 학력 주장과 싱가포르 소수민족에 대한 과거 불경기한 발언이 드러났다.",
+          "이 대통령의 결정은 국민 신뢰보다 정치적 자본을 우선시하며 제도적 독립성을 약화시키고 있다."
+        ],
+        "bodyTr": "한동훈 임명으로 여론 외면하는 이준석 대통령…지지율 연속 하락\n\n대통령의 인사 결정은 종종 지휘력의 시험으로 여겨진다. 동시에 판단력도 시험한다. 반발을 무시하고 진행하면, 인사권이 주려던 권위를 오히려 약화시킬 수 있다. 이준석 대통령은 그 길을 택했다. 월요일 미국에서 열린 20개국(G20) 정상회담 참석 중 이 대통령은 한동훈을 행정안전부 장관으로 임명했다. 이 4시간 전 국민의힘이 주도하는 국회 행정안전위원회는 여당인 민주당이 주도한 가운데 한 장관의 인사청문보고서를 채택했고, 야당 의원들은 퇴장했다. 보고서는 한 장관의 적격성에 대해 긍정과 부정 평가를 모두 담고 있었다. 그러나 보고서 채택이 그의 임명에 대한 국민의 의구심을 완화하는 데는 거의 도움이 되지 않았다.\n\n논란이 된 이 인사는 이 대통령의 주간 지지율이 3주 연속 하락해 취임 이후 최저인 33.2%까지 내려간 시점에서 단행됐다. 리얼미터 조사 결과다. 일일 지지율은 한 장관 인사청문회 하루 뒤인 금요일 29.6%로 떨어졌다. 갤럽코리아 여론조사에서는 응답자의 54%가 한 장관을 부적격으로, 17%가 적격으로 평가했다. 소수야당인 국민의힘과 시민단체 참여연대도 한 장관의 사퇴를 촉구했다.\n\n한 장관의 신뢰성은 국민의 신뢰를 바탕으로 하는 행정안전부에 매우 중요하다. 인사청문회는 그의 학력과 경력 주장과 공식 기록 간의 불일치를 드러냈다. 그는 2000년 10월 출범한 코스닥 50을 직접 개발했다고 주장했지만, 그가 2001년 6월 코스닥 증권시장에 입사한 것은 그 8개월 뒤였다. 인사청문회에서 그는 지수의 원래 설계에 관여하지 않았음을 인정했다.\n\n한 장관의 공적 행동도 비판을 받았다. 2011년 MBC 앵커로 활동할 당시 싱가포르의 중국계, 말레이계, 인도계 주민들을 극도로 경멸적인 표현으로 묘사했다. 인사청문회에서 그는 싱가포르 대사에게 사과 편지를 보냈다고 말했다. 또한 육아휴직 중 싱가포르에서 공부하면서 월 50만원의 국가 지원금을 받은 것에 대해서도 사과했으며, 한국에 남겨진 아내와 자녀들이 있었다고 덧붙였다. 그는 이 돈을 반납할 의향이 있다고 말했다.\n\n행정안전부는 재난 대응, 지방 행정, 국가경찰청, 그리고 주요 범죄 수사를 담당하는 새로운 중대범죄수사청을 감시한다. 중대범죄수사청이 한 장관의 부처 산하에 놓이면, 그를 연루시킨 혐의를 수사할 경우 그 독립성에 의문이 제기될 수 있다. 시기적 측면이 이러한 불안감을 증폭시킨다. 며칠 전 민주당 주도의 국회는 조희대 대법원장 탄핵을 가결했으며, 이는 사법부 독립에 대한 우려를 낳았다. 이 갈등은 한 장관 임명과는 별개의 사안이다. 그러나 이 두 사안이 맞물리면서 정치적 계산이 제도적 독립성을 압도한다는 광범위한 인식이 증대되고 있다.\n\n한 장관 옹호론자들은 앞선 인사 실패 후 사직 철회가 이 대통령을 약하게 보일까 우려했을 수 있다. 그러나 이런 내향적 논리는 정치적 자본을 여당 내 자산으로 취급하는 것이지, 국민의 동의를 반영하는 것이 아니다. 비판을 무시하고 야당의 지적을 당파적 왜곡으로 치부함으로써, 이 대통령은 자신의 검증 절차를 약화시켰다.\n\n이 대통령은 9월 지방선거 패배 이후 \"국민이 항상 옳다\"고 선언했다. 이제 자신의 결정에 대한 비판이 가장 받아들이기 어려울 때 그 원칙이 시험받고 있다. 행정부는 검증 절차를 재점검하고 한 장관과 관련된 수사를 부처의 영향력으로부터 보호해야 한다. 한 장관은 직무에서 자신의 역량을 입증해야 한다. 비판자들을 상대로 한 법적 위협으로는 이를 이룰 수 없다. 서명은 임명을 완성하지만, 권위를 유효하게 하는 신뢰를 주지는 못한다. 이 대통령은 한 장관을 내각에 확보했으나, 이 결정은 그의 대통령직에 대한 정치적 압박을 증대시킬 수 있다. 국민의 비판을 장애물로 취급하는 정부는 형식적 권력은 유지할 수 있지만, 통치 권위와 정치적 운신의 폭은 축소될 것이다.",
+        "perspective": "institutional damage control",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Criticizes executive overreach and institutional independence concerns (Han's ministry overseeing new investigation agency, judicial independence threats), frames Lee's decision as defying public opinion and prioritizing political calculations over institutional norms—classic progressive skepticism of power consolidation."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "14일 개막한 주요 20개국(G20) 정상회의에서 각국 정상들이 인공지능(AI)의 위험성을 경고했다. 영국을 필두로 한 주요국들은 인공지능 안전을 위한 국제협약 마련에도 나섰다. 인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황에서 환영",
+      "pullQuote": "인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황",
+      "date": "2026-12-15",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+      "gated": false,
+      "summary": [
+        "G20 정상들이 AI 위험성에 한목소리로 경고했다.",
+        "영국 주도로 AI 안전 국제협약 마련에 나섰다.",
+        "사이버 공격·자율무기·인류 멸망까지 우려되는 상황이다."
+      ],
+      "tags": [
+        "#AI안전",
+        "#G20정상회의",
+        "#국제협약",
+        "#인공지능규제"
+      ],
+      "stance": "AI의 글로벌 위험에 대응하기 위해 주요국 간 국제협력과 규제체계 구축이 시급하다",
+      "topic": null,
+      "titleTr": "Opinion: G20 Leaders Unite on AI Catastrophe Prevention, U.S. and China Must Join In",
+      "summaryTr": [
+        "G20 leaders issued a unified warning about the dangers of AI.",
+        "Britain is leading efforts to establish an international agreement on AI safety.",
+        "Concerns range from cyberattacks and autonomous weapons to existential risks to humanity."
+      ],
+      "bodyTr": "At the G20 summit that opened on the 14th, leaders from the world's major economies sounded alarms about the dangers of artificial intelligence. Led by Britain, major nations have begun working to establish an international agreement on AI safety. This is welcome news given concerns that extend beyond cyberattacks powered by artificial intelligence and the proliferation of autonomous weapons to fears about the very extinction of humanity itself.",
+      "perspective": "국제협력의 희망찬 신호",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "AI 위험에 대한 국제협력과 규제 필요성을 강조하는 중립적 입장으로, 특정 정치진영의 경제·안보 이념을 반영하지 않음"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] G20 정상들 ‘AI 재앙 대비’ 한목소리, 미·중도 동참해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "14일 개막한 주요 20개국(G20) 정상회의에서 각국 정상들이 인공지능(AI)의 위험성을 경고했다. 영국을 필두로 한 주요국들은 인공지능 안전을 위한 국제협약 마련에도 나섰다. 인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황에서 환영",
+        "pullQuote": "인공지능을 활용한 사이버 공격과 자율무기 확산을 넘어 인류 멸망까지 우려되는 상황",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292152.html",
+        "gated": false,
+        "summary": [
+          "G20 정상들이 AI 위험성에 한목소리로 경고했다.",
+          "영국 주도로 AI 안전 국제협약 마련에 나섰다.",
+          "사이버 공격·자율무기·인류 멸망까지 우려되는 상황이다."
+        ],
+        "tags": [
+          "#AI안전",
+          "#G20정상회의",
+          "#국제협약",
+          "#인공지능규제"
+        ],
+        "stance": "AI의 글로벌 위험에 대응하기 위해 주요국 간 국제협력과 규제체계 구축이 시급하다",
+        "topic": null,
+        "titleTr": "Opinion: G20 Leaders Unite on AI Catastrophe Prevention, U.S. and China Must Join In",
+        "summaryTr": [
+          "G20 leaders issued a unified warning about the dangers of AI.",
+          "Britain is leading efforts to establish an international agreement on AI safety.",
+          "Concerns range from cyberattacks and autonomous weapons to existential risks to humanity."
+        ],
+        "bodyTr": "At the G20 summit that opened on the 14th, leaders from the world's major economies sounded alarms about the dangers of artificial intelligence. Led by Britain, major nations have begun working to establish an international agreement on AI safety. This is welcome news given concerns that extend beyond cyberattacks powered by artificial intelligence and the proliferation of autonomous weapons to fears about the very extinction of humanity itself.",
+        "perspective": "국제협력의 희망찬 신호",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "AI 위험에 대한 국제협력과 규제 필요성을 강조하는 중립적 입장으로, 특정 정치진영의 경제·안보 이념을 반영하지 않음"
+        }
+      },
+      {
+        "title": "[사설] ‘한준호 직언’ 못 하다 이제 와 청문제도 탓하는 민주당",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한병도 더불어민주당 원내대표가 15일 원내대책회의에서 “무분별한 인신공격으로 청문회 본연의 취지가 훼손되는 현실을 바로잡기 위해 인사청문 제도 전반을 점검하고 개선 방안을 마련하겠다”고 밝혔다. 하지만 한 원내대표는 청문 제도 문제를 거론하기 전에, 민주당이 한준호 행",
+        "pullQuote": "무분별한 인신공격으로 청문회 본연의 취지가 훼손되는 현실을 바로잡겠다",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292141.html",
+        "gated": false,
+        "summary": [
+          "민주당이 청문제도 개선을 주장하며 책임 회피하고 있다.",
+          "한준호 직언 논란에서 비판받자 제도 탓을 하는 형국이다.",
+          "청문회 본연의 취지 훼손 문제를 먼저 돌아봐야 한다."
+        ],
+        "tags": [
+          "#청문회",
+          "#민주당",
+          "#인사청문",
+          "#정치논란"
+        ],
+        "stance": "자신의 과오는 외면하고 제도 개선으로 책임을 회피하려는 민주당의 태도를 비판",
+        "topic": null,
+        "titleTr": "Democratic Party Blames Confirmation Hearing System After Failing to Stop Han Jun-ho's Candid Remarks",
+        "summaryTr": [
+          "The Democratic Party is dodging responsibility by pushing for improvements to the confirmation hearing system.",
+          "In the wake of criticism over Han Jun-ho's candid remarks controversy, the party is blaming the system instead.",
+          "The issue of compromising the original purpose of confirmation hearings should be examined first."
+        ],
+        "bodyTr": "Han Byung-do, floor leader of the Democratic Party, said during a floor strategy meeting on the 15th that \"to correct the reality where confirmation hearings are losing their original purpose due to indiscriminate personal attacks, we will comprehensively review the personnel confirmation system and prepare improvement measures.\" However, before bringing up the issue with the confirmation system, the Democratic Party should first Han Joon-ho",
+        "perspective": "책임회피의 제도탓하기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 '책임 회피'와 '과오'를 강조하며 정당의 도덕적 책임을 추궁하는 보수적 프레이밍으로, 진보진영의 정책 주장보다 행태 비판에 초점을 맞춤"
+        }
+      },
+      {
+        "title": "[사설] 정년 연장 입법, 숙의 필요하지만 계속 미룰 순 없어",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당이 지난 3일 법정 정년을 현행 60살에서 65살로 단계적으로 늘리는 법안을 발의했으나, 경영계 반발로 애초 예상했던 연내 법안 처리가 어려워질 것으로 보인다. 정년 연장은 충분한 숙의가 필요한 사회적 과제다. 하지만 법정 정년과 국민연금 수급 개시 연령 사",
+        "pullQuote": "정년 연장은 충분한 숙의가 필요한 사회적 과제다. 하지만 계속 미룰 수 없다.",
+        "date": "2026-12-15",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292139.html",
+        "gated": false,
+        "summary": [
+          "더불어민주당이 정년을 60살에서 65살로 연장하는 법안을 발의했다.",
+          "경영계 반발로 연내 법안 처리가 어려워질 전망이다.",
+          "정년 연장은 충분한 숙의가 필요하지만 계속 미룰 수 없다."
+        ],
+        "tags": [
+          "#정년연장",
+          "#노동정책",
+          "#민주당",
+          "#경영계"
+        ],
+        "stance": "숙의를 거치되 미루지 말고 단계적 정년 연장 추진이 필요하다.",
+        "topic": null,
+        "titleTr": "[Editorial] Raising the Retirement Age Requires Deliberation, but Delay Is No Longer an Option",
+        "summaryTr": [
+          "The Democratic Party of Korea has introduced a bill to extend the mandatory retirement age from 60 to 65.",
+          "The bill is expected to face difficulty in being processed this year due to business community opposition.",
+          "While extending the retirement age requires sufficient deliberation, it cannot be postponed indefinitely."
+        ],
+        "bodyTr": "The Democratic Party of Korea introduced a bill on the 3rd to gradually raise the mandatory retirement age from the current 60 to 65, but business circles' opposition suggests that processing the bill within this year as initially expected will be difficult. Raising the mandatory retirement age is a social issue requiring sufficient deliberation. However, the mandatory retirement age and the age of eligibility to begin receiving national pension benefits",
+        "perspective": "필요악 인정하기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "노동자 복지(정년 연장)를 지지하면서 경영계 반발을 문제로 프레이밍하고, 지연이 아닌 단계적 추진을 촉구하는 점이 진보 성향을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "현직 법원장도 사의 표명, 걷잡을 수 없는 曺탄핵 후폭풍",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "조희대 대법원장 탄핵소추의 후폭풍이 사법부 전체로 번지고 있다. 윤상도 서울북부지방법원장이 지난 14일 대법원에 사의를 전달한 것으로 확인됐다. 탄핵소추안 가결 이후 현직 법원장이 사의를 밝힌 것은 처음이다. 일선 법원의 위기감이 고위법관의 사직이란 형태로 나타나기 시작했다는 의미다. 앞서 2월에는 박영재 법원행정처장이 사법 3법 강행 처리에 반발해 사의를..",
+      "pullQuote": "탄핵소추안 가결 이후 현직 법원장이 사의를 밝힌 것은 처음이다.",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12235834",
+      "gated": false,
+      "summary": [
+        "조희대 대법원장 탄핵 후폭풍이 사법부 전체로 확산되고 있다.",
+        "윤상도 서울북부지방법원장이 현직 법원장으로는 처음 사의를 표명했다.",
+        "일선 법원의 위기감이 고위법관 사직으로 드러나기 시작했다."
+      ],
+      "tags": [
+        "#조희대탄핵",
+        "#사법부위기",
+        "#법원장사직",
+        "#사법3법"
+      ],
+      "stance": "사법부 독립성 훼손과 고위법관 이탈로 인한 사법 체계 붕괴 우려를 제기하는 입장",
+      "topic": null,
+      "titleTr": "Current Chief Judge Steps Down as Cho Impeachment Fallout Spirals",
+      "summaryTr": [
+        "The fallout from the impeachment of Chief Justice Jo Hee-dae is spreading across the entire judiciary.",
+        "Yoon Sang-do, the presiding judge of the Seoul Northern District Court, became the first sitting court chief to announce his resignation.",
+        "The crisis felt at front-line courts is beginning to manifest through resignations of high-ranking judges."
+      ],
+      "bodyTr": "The shockwave from the impeachment motion against Chief Justice Cho Hee-dae is rippling throughout the entire judiciary. It was confirmed that Yoon Sang-do, president of the Seoul Northern District Court, submitted his resignation to the Supreme Court on the 14th. This is the first time a sitting court president has announced his resignation following the passage of an impeachment motion. It signals that the sense of crisis at front-line courts is beginning to manifest itself in the form of resignations by high-ranking judges. Earlier in February, Court Administration Office Chief Park Young-jae had submitted his resignation in opposition to the forceful passage of three judicial reform bills.",
+      "perspective": "체제 붕괴 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "조 대법원장 탄핵을 기정사실화하고 사법부 저항을 '후폭풍'으로 프레이밍하며 검찰 견제 기조를 반영한 사시개혁 추진의 정당성을 암묵적으로 옹호하는 톤."
+      }
+    },
+    "editorials": [
+      {
+        "title": "현직 법원장도 사의 표명, 걷잡을 수 없는 曺탄핵 후폭풍",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "조희대 대법원장 탄핵소추의 후폭풍이 사법부 전체로 번지고 있다. 윤상도 서울북부지방법원장이 지난 14일 대법원에 사의를 전달한 것으로 확인됐다. 탄핵소추안 가결 이후 현직 법원장이 사의를 밝힌 것은 처음이다. 일선 법원의 위기감이 고위법관의 사직이란 형태로 나타나기 시작했다는 의미다. 앞서 2월에는 박영재 법원행정처장이 사법 3법 강행 처리에 반발해 사의를..",
+        "pullQuote": "탄핵소추안 가결 이후 현직 법원장이 사의를 밝힌 것은 처음이다.",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12235834",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵 후폭풍이 사법부 전체로 확산되고 있다.",
+          "윤상도 서울북부지방법원장이 현직 법원장으로는 처음 사의를 표명했다.",
+          "일선 법원의 위기감이 고위법관 사직으로 드러나기 시작했다."
+        ],
+        "tags": [
+          "#조희대탄핵",
+          "#사법부위기",
+          "#법원장사직",
+          "#사법3법"
+        ],
+        "stance": "사법부 독립성 훼손과 고위법관 이탈로 인한 사법 체계 붕괴 우려를 제기하는 입장",
+        "topic": null,
+        "titleTr": "Current Chief Judge Steps Down as Cho Impeachment Fallout Spirals",
+        "summaryTr": [
+          "The fallout from the impeachment of Chief Justice Jo Hee-dae is spreading across the entire judiciary.",
+          "Yoon Sang-do, the presiding judge of the Seoul Northern District Court, became the first sitting court chief to announce his resignation.",
+          "The crisis felt at front-line courts is beginning to manifest through resignations of high-ranking judges."
+        ],
+        "bodyTr": "The shockwave from the impeachment motion against Chief Justice Cho Hee-dae is rippling throughout the entire judiciary. It was confirmed that Yoon Sang-do, president of the Seoul Northern District Court, submitted his resignation to the Supreme Court on the 14th. This is the first time a sitting court president has announced his resignation following the passage of an impeachment motion. It signals that the sense of crisis at front-line courts is beginning to manifest itself in the form of resignations by high-ranking judges. Earlier in February, Court Administration Office Chief Park Young-jae had submitted his resignation in opposition to the forceful passage of three judicial reform bills.",
+        "perspective": "체제 붕괴 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조 대법원장 탄핵을 기정사실화하고 사법부 저항을 '후폭풍'으로 프레이밍하며 검찰 견제 기조를 반영한 사시개혁 추진의 정당성을 암묵적으로 옹호하는 톤."
+        }
+      },
+      {
+        "title": "산업이 무너지면 가정도 흔들린다 …'한국판 러스트벨트'의 교훈",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "조선업이 2년 전부터 수주 호황을 누리고 있지만, 과거 불황의 직격탄을 맞았던 지방 산업도시들의 상처는 여전히 아물지 않고 있다. 매일경제와 산업연구원이 2018년 산업위기대응특별지역으로 지정됐던 군산·거제·통영 등 9개 지방자치단체를 분석한 결과, 이들 지역의 최근 3년간 이혼율은 전국 평균보다 29.1% 높았다. 고위험 음주율과 범죄율도 각각 전국 평균..",
+        "pullQuote": "산업이 무너지면 가정도 흔들린다",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12235835",
+        "gated": false,
+        "summary": [
+          "조선업 호황에도 지방산업도시의 경제 위기 후유증은 여전하다.",
+          "군산·거제 등 9개 지역의 이혼율이 전국 평균보다 29% 높았다.",
+          "산업 붕괴가 가정과 사회 안정까지 위협하는 심각한 상황이다."
+        ],
+        "tags": [
+          "#산업위기",
+          "#지방경제",
+          "#사회문제",
+          "#러스트벨트"
+        ],
+        "stance": "지역 산업 재건과 함께 주민 심리·사회 치유를 위한 종합대책이 시급하다",
+        "topic": null,
+        "titleTr": "When Industries Collapse, Families Fall Apart...Lessons from Korea's Rust Belt",
+        "summaryTr": [
+          "Despite the shipbuilding boom, the economic crisis aftermath continues to grip local industrial cities.",
+          "The divorce rate in nine regions including Gunsan and Geoje was 29% higher than the national average.",
+          "The industrial collapse is a grave situation that threatens household and social stability."
+        ],
+        "bodyTr": "The shipbuilding industry has enjoyed brisk orders for the past two years, but the wounds still remain unhealed in provincial industrial cities that were hit hardest by the previous downturn. According to an analysis by Maeil Business Newspaper and the Industrial Research Institute of nine local governments, including Gunsan, Geoje, and Tongyeong, which were designated as special industrial crisis response areas in 2018, the divorce rate in these regions over the past three years was 29.1 percent higher than the national average. High-risk drinking rates and crime rates were also significantly above the national average.",
+        "perspective": "산업붕괴, 가정까지 무너진다",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "산업 붕괴가 가정 해체·음주·범죄로 이어지는 구조적 문제로 프레이밍하며, 지역산업 위기를 사회적 피해로 보는 진보적 관점을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 청년보다 활발한 60대 경제활동…정년연장이 급한가",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 청년보다 활발한 60대 경제활동…정년연장이 급한가, 오피니언",
+      "pullQuote": "청년보다 활발한 60대 경제활동…정년연장이 급한가",
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.hankyung.com/article/2026121645971",
+      "gated": false,
+      "summary": [
+        "60대의 경제활동이 청년층보다 더 활발한 현상이 나타나고 있다.",
+        "정년연장 논의가 시급한지 재검토가 필요한 시점이다.",
+        "세대 간 일자리 불균형을 해결하기 위한 근본적 대책이 요구된다."
+      ],
+      "tags": [
+        "#정년연장",
+        "#청년일자리",
+        "#세대갈등",
+        "#경제활동"
+      ],
+      "stance": "고령층 경제활동 증가 추세를 긍정하되, 청년 일자리 기반 마련을 우선적으로 고려해야 한다는 주장",
+      "topic": null,
+      "titleTr": "Opinion: Why Extend Retirement Age When Workers in Their 60s Are Already More Economically Active Than Young People?",
+      "summaryTr": [
+        "Economic activity among people in their 60s is becoming more vigorous than among young adults.",
+        "It is time to reconsider whether discussions on extending retirement age are truly urgent.",
+        "Fundamental measures are needed to address job imbalances between generations."
+      ],
+      "bodyTr": "",
+      "perspective": "세대갈등 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "청년 일자리 기반을 우선적으로 고려해야 한다고 주장하며 세대 간 불균형을 구조적 문제로 프레이밍하는 것은 진보적 정책 방향성을 보임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 청년보다 활발한 60대 경제활동…정년연장이 급한가",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 청년보다 활발한 60대 경제활동…정년연장이 급한가, 오피니언",
+        "pullQuote": "청년보다 활발한 60대 경제활동…정년연장이 급한가",
+        "date": "2026-12-16",
+        "sourceUrl": "https://www.hankyung.com/article/2026121645971",
+        "gated": false,
+        "summary": [
+          "60대의 경제활동이 청년층보다 더 활발한 현상이 나타나고 있다.",
+          "정년연장 논의가 시급한지 재검토가 필요한 시점이다.",
+          "세대 간 일자리 불균형을 해결하기 위한 근본적 대책이 요구된다."
+        ],
+        "tags": [
+          "#정년연장",
+          "#청년일자리",
+          "#세대갈등",
+          "#경제활동"
+        ],
+        "stance": "고령층 경제활동 증가 추세를 긍정하되, 청년 일자리 기반 마련을 우선적으로 고려해야 한다는 주장",
+        "topic": null,
+        "titleTr": "Opinion: Why Extend Retirement Age When Workers in Their 60s Are Already More Economically Active Than Young People?",
+        "summaryTr": [
+          "Economic activity among people in their 60s is becoming more vigorous than among young adults.",
+          "It is time to reconsider whether discussions on extending retirement age are truly urgent.",
+          "Fundamental measures are needed to address job imbalances between generations."
+        ],
+        "bodyTr": "",
+        "perspective": "세대갈등 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "청년 일자리 기반을 우선적으로 고려해야 한다고 주장하며 세대 간 불균형을 구조적 문제로 프레이밍하는 것은 진보적 정책 방향성을 보임."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
