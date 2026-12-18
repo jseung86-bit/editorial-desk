@@ -1,0 +1,938 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "BOK relocation: Right to be angry, wrong to strike",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Bank of Korea (BOK) staff have launched protests against the government’s alleged plan to relocate the central bank to Sejong. The union is threate...",
+      "pullQuote": "Staff anger is justified, but striking risks broader economic damage.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261218/ed-bok-relocation-right-to-be-angry-wrong-to-strike",
+      "gated": false,
+      "summary": [
+        "BOK staff protest government plan to relocate central bank to Sejong.",
+        "Editorial argues unions have legitimate grievances but striking is wrong tactic.",
+        "Relocation would disrupt operations and harm Korea's financial stability."
+      ],
+      "tags": [
+        "#bank-of-korea",
+        "#labor-dispute",
+        "#sejong-relocation",
+        "#central-banking"
+      ],
+      "stance": "Sympathize with workers' concerns while opposing disruptive strike action.",
+      "topic": null,
+      "titleTr": "한은 이전: 분노는 당연, 파업은 곤란",
+      "summaryTr": [
+        "한국은행 직원들이 정부의 중앙은행 세종시 이전 계획에 반발하고 있다.",
+        "사설은 노조의 정당한 불만을 인정하면서도 파업은 잘못된 전술이라고 주장했다.",
+        "이전은 업무 운영을 방해하고 한국의 금융 안정성을 훼손할 것이다."
+      ],
+      "bodyTr": "한국은행 직원들이 정부의 한은 세종 이전 계획에 맞서 집단행동에 나섰다. 노조는...",
+      "perspective": "Sympathetic but paternalistic",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial acknowledges workers' grievances as legitimate but frames strike action as inherently wrong and harmful to financial stability, prioritizing institutional/economic continuity over labor's right to protest."
+      }
+    },
+    "editorials": [
+      {
+        "title": "BOK relocation: Right to be angry, wrong to strike",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Bank of Korea (BOK) staff have launched protests against the government’s alleged plan to relocate the central bank to Sejong. The union is threate...",
+        "pullQuote": "Staff anger is justified, but striking risks broader economic damage.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261218/ed-bok-relocation-right-to-be-angry-wrong-to-strike",
+        "gated": false,
+        "summary": [
+          "BOK staff protest government plan to relocate central bank to Sejong.",
+          "Editorial argues unions have legitimate grievances but striking is wrong tactic.",
+          "Relocation would disrupt operations and harm Korea's financial stability."
+        ],
+        "tags": [
+          "#bank-of-korea",
+          "#labor-dispute",
+          "#sejong-relocation",
+          "#central-banking"
+        ],
+        "stance": "Sympathize with workers' concerns while opposing disruptive strike action.",
+        "topic": null,
+        "titleTr": "한은 이전: 분노는 당연, 파업은 곤란",
+        "summaryTr": [
+          "한국은행 직원들이 정부의 중앙은행 세종시 이전 계획에 반발하고 있다.",
+          "사설은 노조의 정당한 불만을 인정하면서도 파업은 잘못된 전술이라고 주장했다.",
+          "이전은 업무 운영을 방해하고 한국의 금융 안정성을 훼손할 것이다."
+        ],
+        "bodyTr": "한국은행 직원들이 정부의 한은 세종 이전 계획에 맞서 집단행동에 나섰다. 노조는...",
+        "perspective": "Sympathetic but paternalistic",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial acknowledges workers' grievances as legitimate but frames strike action as inherently wrong and harmful to financial stability, prioritizing institutional/economic continuity over labor's right to protest."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "새벽 3시 '曺 탄핵 규탄' 고대생들, 與 엄중함 직시해야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 고려대 학생 2201명은 새벽 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안을 가결했습니다. ② 학생총회는 정족수 미달로 지연됐으나 추운 날씨와 시험 기간에도 학생들이 9시간 가까이 현장을 지켰습니다. ③ 여론조사에서 민주당 지지도와 대통령 지지율이 하락했으나 민주당 지도부는 이를 수습하려는 태도가 부족하다는 비판이 나왔습니다.",
+      "summary": [
+        "고려대 학생 2201명이 새벽 총회에서 조희대 대법원장 탄핵 규탄 결의안을 가결했다.",
+        "학생들은 추운 날씨와 시험 기간에도 9시간 가까이 현장을 지켜 의지를 보였다.",
+        "민주당 지지도 하락에도 지도부의 수습 태도가 부족하다는 비판이 제기됐다."
+      ],
+      "pullQuote": "추운 날씨와 시험 기간에도 학생들이 9시간 가까이 현장을 지켰습니다.",
+      "date": "2026-12-19",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121814450000155",
+      "gated": false,
+      "tags": [
+        "#탄핵",
+        "#대학생시위",
+        "#민주당",
+        "#정치"
+      ],
+      "stance": "여론의 변화에 민주당 지도부가 더욱 진지하고 책임감 있는 태도로 대응해야 한다.",
+      "topic": null,
+      "titleTr": "Yonsei Students Denounce Cho Impeachment at 3 a.m., Ruling Party Must Face Gravity of Situation",
+      "summaryTr": [
+        "2,201 Korea University students passed a resolution condemning the impeachment of Chief Justice Cho Hee-dae at an early morning general assembly.",
+        "Students demonstrated their resolve by holding the line for nearly nine hours despite cold weather and exam period.",
+        "Despite the Democratic Party's declining approval ratings, criticism has been raised that the leadership's damage control efforts are insufficient."
+      ],
+      "bodyTr": "Korea University students, numbering 2,201, passed a resolution condemning the impeachment motion against Chief Justice Cho Hee-dae at an early morning general assembly. The student assembly was delayed due to lack of quorum, but students maintained their presence at the site for nearly nine hours despite cold weather and exam period. While opinion polls showed declining approval ratings for the Democratic Party and the president, critics argued that Democratic Party leadership has shown insufficient effort to address the situation.",
+      "perspective": "與 자충수 경고",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "조희대 탄핵을 '규탄'하는 학생들을 긍정적으로 묘사하고 여당(與)의 대응 부족을 비판하는 프레이밍으로, 진보적 입장을 명확히 취함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "새벽 3시 '曺 탄핵 규탄' 고대생들, 與 엄중함 직시해야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 고려대 학생 2201명은 새벽 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안을 가결했습니다. ② 학생총회는 정족수 미달로 지연됐으나 추운 날씨와 시험 기간에도 학생들이 9시간 가까이 현장을 지켰습니다. ③ 여론조사에서 민주당 지지도와 대통령 지지율이 하락했으나 민주당 지도부는 이를 수습하려는 태도가 부족하다는 비판이 나왔습니다.",
+        "summary": [
+          "고려대 학생 2201명이 새벽 총회에서 조희대 대법원장 탄핵 규탄 결의안을 가결했다.",
+          "학생들은 추운 날씨와 시험 기간에도 9시간 가까이 현장을 지켜 의지를 보였다.",
+          "민주당 지지도 하락에도 지도부의 수습 태도가 부족하다는 비판이 제기됐다."
+        ],
+        "pullQuote": "추운 날씨와 시험 기간에도 학생들이 9시간 가까이 현장을 지켰습니다.",
+        "date": "2026-12-19",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121814450000155",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#대학생시위",
+          "#민주당",
+          "#정치"
+        ],
+        "stance": "여론의 변화에 민주당 지도부가 더욱 진지하고 책임감 있는 태도로 대응해야 한다.",
+        "topic": null,
+        "titleTr": "Yonsei Students Denounce Cho Impeachment at 3 a.m., Ruling Party Must Face Gravity of Situation",
+        "summaryTr": [
+          "2,201 Korea University students passed a resolution condemning the impeachment of Chief Justice Cho Hee-dae at an early morning general assembly.",
+          "Students demonstrated their resolve by holding the line for nearly nine hours despite cold weather and exam period.",
+          "Despite the Democratic Party's declining approval ratings, criticism has been raised that the leadership's damage control efforts are insufficient."
+        ],
+        "bodyTr": "Korea University students, numbering 2,201, passed a resolution condemning the impeachment motion against Chief Justice Cho Hee-dae at an early morning general assembly. The student assembly was delayed due to lack of quorum, but students maintained their presence at the site for nearly nine hours despite cold weather and exam period. While opinion polls showed declining approval ratings for the Democratic Party and the president, critics argued that Democratic Party leadership has shown insufficient effort to address the situation.",
+        "perspective": "與 자충수 경고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조희대 탄핵을 '규탄'하는 학생들을 긍정적으로 묘사하고 여당(與)의 대응 부족을 비판하는 프레이밍으로, 진보적 입장을 명확히 취함"
+        }
+      },
+      {
+        "title": "정부의 공론화 이런 식으로 운영할 건가",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 원전공론화위원회가 2040년 이후 조건부 원전 비중 확대를 권고했으나 양쪽 모두가 절차와 결론을 비판했습니다. ② 권고안은 전력수요가 750TWh 이상이면 원전 비중을 30%에서 50%로 정하라고 했으나 범위가 넓어 실효성이 약하다는 지적이 나왔습니다. ③ 정부가 공론화를 갈등 책임 회피에 쓰고 결론을 자의적으로 정한다는 비판이 커지면서 공정한 운영 개선이 필요하다는 주장도 나왔습니다.",
+        "summary": [
+          "원전공론화위원회가 조건부 원전 비중 확대를 권고했으나 양측 모두 반발했다.",
+          "권고안의 범위가 넓어 실효성이 약하다는 지적이 제기됐다.",
+          "정부가 공론화를 책임 회피에 악용한다는 비판이 커지고 있다."
+        ],
+        "pullQuote": "정부가 공론화를 갈등 책임 회피에 쓰고 결론을 자의적으로 정한다는 비판이 커지고 있다.",
+        "date": "2026-12-19",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121815160004860",
+        "gated": false,
+        "tags": [
+          "#원전",
+          "#공론화",
+          "#정책투명성",
+          "#에너지정책"
+        ],
+        "stance": "공론화 절차의 공정성 강화와 명확한 기준 수립이 시급하다.",
+        "topic": null,
+        "titleTr": "Is This How the Government Plans to Run Public Deliberation?",
+        "summaryTr": [
+          "The Nuclear Energy Public Deliberation Committee recommended expanding nuclear power's share conditionally, but both sides opposed it.",
+          "Critics pointed out that the recommendation's broad scope weakens its effectiveness.",
+          "Criticism is growing that the government exploited the public deliberation process to shirk responsibility."
+        ],
+        "bodyTr": "The Nuclear Energy Public Deliberation Committee recommended a conditional expansion of nuclear power's share after 2040, but both sides have criticized the process and conclusion. The recommendation stated that if electricity demand exceeds 750TWh, nuclear power's share should be set between 30 and 50 percent, but experts point out that the wide range weakens its effectiveness. As criticism grows that the government is using the deliberation process to evade responsibility for conflict and arbitrarily determining conclusions, there are also calls for improvements to ensure fairer operations.",
+        "perspective": "책임 떠넘기기 적발",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 공론화를 '갈등 책임 회피' 수단으로 비판하고 절차의 정당성 부족을 강조하는 프레이밍은 행정부의 투명성과 민주적 절차를 추구하는 진보적 입장을 반영합니다."
+        }
+      },
+      {
+        "title": "10년 만에 문 열고, 두 달째 휴업 중인 특별감찰관",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 청와대 특별감찰관실은 정원 8명 가운데 특별감찰관 1명만 남아 사실상 두 달째 제대로 운영되지 못하고 있습니다. ② 감찰과장 채용 일정이 내년 1월로 미뤄지면서 감찰담당관 충원도 함께 지연돼 인력과 업무 환경이 모두 멈춘 상태로 지적됐습니다. ③ 정부가 10년 만에 특별감찰관을 임명했지만 실무 준비가 부족하다는 비판이 나오며 대통령 친인척과 측근 비리 감시 기능을 서둘러 정상화해야 한다고 요구했습니다.",
+        "summary": [
+          "청와대 특별감찰관실, 정원 8명 중 1명만 근무 중 사실상 마비",
+          "감찰과장 채용이 내년 1월로 미뤄지며 인력 충원 지연",
+          "10년 만의 감찰관 임명도 실무 준비 부족으로 비판 받아"
+        ],
+        "pullQuote": "정부가 10년 만에 특별감찰관을 임명했지만 실무 준비가 부족하다는 비판이 나옵니다.",
+        "date": "2026-12-19",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026121812160003425",
+        "gated": false,
+        "tags": [
+          "#청와대",
+          "#특별감찰관",
+          "#감시기능",
+          "#인력공백"
+        ],
+        "stance": "대통령 친인척 비리 감시 기능을 정상화하기 위해 감찰관실의 즉각적인 인력 충원과 조직 운영이 시급하다",
+        "topic": null,
+        "titleTr": "Special Counsel's Office Opens After 10 Years, Already Shuttered for Two Months",
+        "summaryTr": [
+          "Presidential Office's Special Inspection Office paralyzed with only 1 of 8 authorized positions filled",
+          "Recruitment of inspection division chief delayed to January next year, prolonging staffing shortage",
+          "First inspector general appointment in 10 years faces criticism over insufficient operational preparation"
+        ],
+        "bodyTr": "The Presidential Office's Special Inspector General's office is operating improperly for nearly two months with only one special inspector out of a budgeted eight positions. The recruitment schedule for the inspector general position has been pushed back to January next year, causing delays in filling inspector positions as well, leaving both personnel levels and work operations at a standstill. Though the government appointed a special inspector for the first time in a decade, criticism has emerged over insufficient operational preparation, with calls for the government to quickly normalize the oversight function that monitors misconduct by the president's relatives and associates.",
+        "perspective": "관 열었다가 빗장 채운 셈",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령 친인척과 측근 비리 감시 기능 강화를 요구하며 검찰·감시 기구의 독립성과 실효성을 옹호하는 진보적 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "고려대 학생들이 학생총회를 열고 조희대 대법원장 탄핵 규탄 결의안을 가결했습니다. 학생들은 한파를 뚫고 2천 명이 넘는 정족수를 채워 절차적 민주주의를 실천했습니다. 정치권의 진영 논리를 비판하며 헌정 질서 위기에 대한 우려를 표한 이번 사건은 기성세대에 대한 서늘한 경고로 평가받습니다.",
+      "pullQuote": "학생들은 한파를 뚫고 2천 명이 넘는 정족수를 채워 절차적 민주주의를 실천했습니다.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/19/LGC6OUTLCRFN7JD3BOCVH6UNPA/",
+      "gated": false,
+      "summary": [
+        "고려대 학생들이 2천 명 이상 모여 조희대 대법원장 탄핵 규탄 결의안을 가결했다.",
+        "한파를 뚫고 정족수를 채워 절차적 민주주의를 실천한 학생들의 행동이다.",
+        "정치 진영 논리를 비판하며 헌정 질서 위기를 우려하는 기성세대에 대한 경고다."
+      ],
+      "tags": [
+        "#고려대학생총회",
+        "#탄핵규탄",
+        "#민주주의",
+        "#헌정위기"
+      ],
+      "stance": "기성세대의 정치적 무책임함을 꾸짖는 청년세대의 목소리에 귀 기울여야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: Korea University Students Put Adults to Shame at General Assembly",
+      "summaryTr": [
+        "More than 2,000 Korea University students gathered and passed a resolution condemning the impeachment of Chief Justice Jo Hee-dae.",
+        "It is an action by students who braved the harsh cold to meet the quorum and practice procedural democracy.",
+        "It is a warning to the older generation that criticizes political faction logic and expresses concern over a crisis in constitutional order."
+      ],
+      "bodyTr": "Students at Korea University held a general assembly and passed a resolution condemning the impeachment of Chief Justice Cho Hee-dae. The students overcame harsh winter conditions to meet the quorum of over 2,000 members, demonstrating procedural democracy in practice. This incident, which criticized partisan logic in the political sphere and expressed concern over a crisis in constitutional order, is being assessed as a stark warning to the older generation.",
+      "perspective": "기성세대를 흠칫하게 하다",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "조희대 대법원장 탄핵을 '규탄'하고 기성세대의 '정치적 무책임함'을 비판하며 청년의 목소리를 옹호하는 프레이밍으로, 진보적 헌정 질서 위기 담론을 지지하고 있음"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "고려대 학생들이 학생총회를 열고 조희대 대법원장 탄핵 규탄 결의안을 가결했습니다. 학생들은 한파를 뚫고 2천 명이 넘는 정족수를 채워 절차적 민주주의를 실천했습니다. 정치권의 진영 논리를 비판하며 헌정 질서 위기에 대한 우려를 표한 이번 사건은 기성세대에 대한 서늘한 경고로 평가받습니다.",
+        "pullQuote": "학생들은 한파를 뚫고 2천 명이 넘는 정족수를 채워 절차적 민주주의를 실천했습니다.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/19/LGC6OUTLCRFN7JD3BOCVH6UNPA/",
+        "gated": false,
+        "summary": [
+          "고려대 학생들이 2천 명 이상 모여 조희대 대법원장 탄핵 규탄 결의안을 가결했다.",
+          "한파를 뚫고 정족수를 채워 절차적 민주주의를 실천한 학생들의 행동이다.",
+          "정치 진영 논리를 비판하며 헌정 질서 위기를 우려하는 기성세대에 대한 경고다."
+        ],
+        "tags": [
+          "#고려대학생총회",
+          "#탄핵규탄",
+          "#민주주의",
+          "#헌정위기"
+        ],
+        "stance": "기성세대의 정치적 무책임함을 꾸짖는 청년세대의 목소리에 귀 기울여야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Korea University Students Put Adults to Shame at General Assembly",
+        "summaryTr": [
+          "More than 2,000 Korea University students gathered and passed a resolution condemning the impeachment of Chief Justice Jo Hee-dae.",
+          "It is an action by students who braved the harsh cold to meet the quorum and practice procedural democracy.",
+          "It is a warning to the older generation that criticizes political faction logic and expresses concern over a crisis in constitutional order."
+        ],
+        "bodyTr": "Students at Korea University held a general assembly and passed a resolution condemning the impeachment of Chief Justice Cho Hee-dae. The students overcame harsh winter conditions to meet the quorum of over 2,000 members, demonstrating procedural democracy in practice. This incident, which criticized partisan logic in the political sphere and expressed concern over a crisis in constitutional order, is being assessed as a stark warning to the older generation.",
+        "perspective": "기성세대를 흠칫하게 하다",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조희대 대법원장 탄핵을 '규탄'하고 기성세대의 '정치적 무책임함'을 비판하며 청년의 목소리를 옹호하는 프레이밍으로, 진보적 헌정 질서 위기 담론을 지지하고 있음"
+        }
+      },
+      {
+        "title": "[사설] 文 탈원전 이어 李 지방 감면, 좌파 정책에 거덜나는 한전",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "한국전력이 지역별 차등 전기 요금제 도입을 시도했으나 노조 점거로 파행되었습니다. 209조 원의 부채를 가진 한전은 이번 제도로 연간 2조 8천억 원의 매출 손실을 볼 처지이며, 주주 가치 훼손과 배임 문제까지 겹쳐 경영진의 부담이 가중되고 있습니다. 정부의 일방적인 정책 추진에 대한 비판이 제기됩니다.",
+        "pullQuote": "209조 원의 부채를 가진 한전은 이번 제도로 연간 2조 8천억 원의 매출 손실을 볼 처지",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/19/NUEIEBJVSNAHTGX5KL5AWQ7CE4/",
+        "gated": false,
+        "summary": [
+          "한전이 지역별 차등 요금제 도입 시도했으나 노조 점거로 무산됐다.",
+          "209조 원 부채 한전이 연 2조 8천억 원 매출 손실 직면한다.",
+          "정부 일방적 정책이 한전 경영진을 배임·주주가치 훼손으로 몰아간다."
+        ],
+        "tags": [
+          "#한전",
+          "#에너지정책",
+          "#노조분쟁",
+          "#정부정책"
+        ],
+        "stance": "좌파 정책의 무분별한 추진이 공기업 경영을 위기로 몰아가고 있다는 비판",
+        "topic": null,
+        "titleTr": "[Editorial] After Moon's Nuclear Phase-Out, Lee's Regional Tax Cut Deals Another Blow to Korea Electric Power",
+        "summaryTr": [
+          "Korea Electric Power Corporation attempted to introduce regional differential rate plans but abandoned the effort due to union occupation.",
+          "Korea Electric Power Corporation, burdened with 209 trillion won in debt, faces annual sales losses of 2.8 trillion won.",
+          "Unilateral government policy is driving Korea Electric Power Corporation's management toward breach of duty and shareholder value destruction."
+        ],
+        "bodyTr": "Korea Electric Power Corporation attempted to introduce regional tiered electricity rates, but the initiative fell through due to union occupation of facilities. With 209 trillion won in debt, KEPCO faced annual revenue losses of 2.8 trillion won under this system, compounded by shareholder value impairment and fiduciary breach concerns, intensifying pressure on management. Critics have raised questions about the government's unilateral policy implementation.",
+        "perspective": "보수진영 경제적 한탄",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "정부 정책을 '좌파'로 명명하고, 노조 점거를 부정적으로 프레이밍하며, 한전의 경영난과 주주가치 훼손을 강조하여 시장경제 논리와 기업 경영환경 보호를 옹호하는 전형적인 보수 프레임."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+      "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용에 해당한다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵안을 국회에서 통과시켰다.",
+        "헌정 사상 처음 가결된 대법원장 탄핵이지만 법적 근거가 부족하다.",
+        "사법부 독립과 삼권분립 훼손 우려가 커지고 있다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#헌법",
+        "#민주주의"
+      ],
+      "stance": "정치적 보복성 탄핵으로 사법 독립이 훼손되고 삼권분립 기초가 무너지고 있다는 우려의 목소리",
+      "topic": null,
+      "titleTr": "[Editorial] December 10, 2026: Democracy Itself Faced Impeachment",
+      "summaryTr": [
+        "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae through the National Assembly.",
+        "While this marks the first impeachment of a Chief Justice in constitutional history, it lacks sufficient legal grounds.",
+        "Concerns are growing over potential damage to judicial independence and the separation of powers."
+      ],
+      "bodyTr": "The Democratic Party passed an impeachment motion against Chief Justice Jo Hee-dae through the National Assembly plenary session yesterday by virtue of its majority seats. While an impeachment motion against a chief justice was previously initiated by the New Democratic Republican Party in 1985 and rejected in a plenary vote, this is the first time such a motion has been approved in constitutional history. In accordance with constitutional provisions, Chief Justice Jo's duties are suspended. The Democratic Party contends that this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the constitution. However, what the Democratic Party has undermined is not Chief Justice Jo as an individual but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted by our constitution to the legislative branch. Since the chief justice is also a public official, there is no special reason to exclude him from this authority. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violations must be serious enough to warrant removal from office. Yet the grounds for impeachment cited by the Democratic Party do not meet these standards. The party pointed to the exceptional early remand of President Lee Jae-myung's election law violation case before the presidential election as the reason. Fundamentally, the conduct of trials is within the discretion of the court, but the law stipulates that cases involving election law violations must be tried expeditiously. At the time, the president's trial had been delayed for over two years in violation of such provisions, so conducting the appellate proceedings quickly cannot be deemed illegal. The claim that the chief justice failed to declare the emergency martial law unconstitutional is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can the failure to do so constitute a constitutional violation. The issue of delays in proposing justices and refusal to repropose them involves conflicting constitutional interpretations, and one cannot simply declare unconstitutionality based on the opposing interpretation. The remaining grounds—refusal to appear as a witness before the National Assembly and execution of operational expenses—are matters that hardly merit discussion at all. Many within the Democratic Party itself have expressed skepticism about the likelihood of the impeachment being upheld for these reasons. Ultimately, the Democratic Party's forced expedited processing of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election to remand the Lee case. To impeach the head of the judiciary because a ruling is unsatisfactory or because the judiciary did not follow the president's wishes regarding personnel appointments is itself an abuse of authority. Furthermore, it undermines the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes routine, can judicial independence truly be preserved? This is precisely why international organizations such as the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that this threatens judicial independence and rule of law.\n\nThe suspension of Chief Justice Jo's duties is likely to result in a vacuum in judicial administration and trials. For plenary sessions of the Supreme Court to proceed, a minimum of ten or more justices must participate. Currently one seat is vacant, and the justice serving concurrently as chief of the Court Administration Office does not participate in trials. If disqualification or recusal of specific justices occurs on top of Chief Justice Jo's suspension, there is a risk that final determinations on major national cases could be halted due to lack of quorum. The longer the chief justice vacancy persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their livelihoods fairly and expeditiously. Particularly since Chief Justice Jo's remaining term ends in June, if the Constitutional Court delays proceedings, the constitutional review itself of the parliamentary majority's undemocratic overreach could disappear. Therefore, the Constitutional Court must proceed with its deliberation as swiftly as possible without wavering from political pressure, guided solely by the constitution, laws, and reason, and reach a conclusion.",
+      "perspective": "삼권분립 경고음",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵을 '권한 남용', '삼권분립 훼손', '민주주의 탄핵'으로 프레이밍하며 사법부 독립과 법치주의 수호를 절대적 가치로 옹호하고, 대법원장 개인의 판단(이재명 사건 파기환송 등)을 정당화하며 여당의 정치적 의도를 비판하는 보수적 입장을 일관되게 주장함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용에 해당한다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵안을 국회에서 통과시켰다.",
+          "헌정 사상 처음 가결된 대법원장 탄핵이지만 법적 근거가 부족하다.",
+          "사법부 독립과 삼권분립 훼손 우려가 커지고 있다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#헌법",
+          "#민주주의"
+        ],
+        "stance": "정치적 보복성 탄핵으로 사법 독립이 훼손되고 삼권분립 기초가 무너지고 있다는 우려의 목소리",
+        "topic": null,
+        "titleTr": "[Editorial] December 10, 2026: Democracy Itself Faced Impeachment",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment bill against Chief Justice Cho Hee-dae through the National Assembly.",
+          "While this marks the first impeachment of a Chief Justice in constitutional history, it lacks sufficient legal grounds.",
+          "Concerns are growing over potential damage to judicial independence and the separation of powers."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment motion against Chief Justice Jo Hee-dae through the National Assembly plenary session yesterday by virtue of its majority seats. While an impeachment motion against a chief justice was previously initiated by the New Democratic Republican Party in 1985 and rejected in a plenary vote, this is the first time such a motion has been approved in constitutional history. In accordance with constitutional provisions, Chief Justice Jo's duties are suspended. The Democratic Party contends that this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the constitution. However, what the Democratic Party has undermined is not Chief Justice Jo as an individual but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted by our constitution to the legislative branch. Since the chief justice is also a public official, there is no special reason to exclude him from this authority. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violations must be serious enough to warrant removal from office. Yet the grounds for impeachment cited by the Democratic Party do not meet these standards. The party pointed to the exceptional early remand of President Lee Jae-myung's election law violation case before the presidential election as the reason. Fundamentally, the conduct of trials is within the discretion of the court, but the law stipulates that cases involving election law violations must be tried expeditiously. At the time, the president's trial had been delayed for over two years in violation of such provisions, so conducting the appellate proceedings quickly cannot be deemed illegal. The claim that the chief justice failed to declare the emergency martial law unconstitutional is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can the failure to do so constitute a constitutional violation. The issue of delays in proposing justices and refusal to repropose them involves conflicting constitutional interpretations, and one cannot simply declare unconstitutionality based on the opposing interpretation. The remaining grounds—refusal to appear as a witness before the National Assembly and execution of operational expenses—are matters that hardly merit discussion at all. Many within the Democratic Party itself have expressed skepticism about the likelihood of the impeachment being upheld for these reasons. Ultimately, the Democratic Party's forced expedited processing of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election to remand the Lee case. To impeach the head of the judiciary because a ruling is unsatisfactory or because the judiciary did not follow the president's wishes regarding personnel appointments is itself an abuse of authority. Furthermore, it undermines the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes routine, can judicial independence truly be preserved? This is precisely why international organizations such as the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that this threatens judicial independence and rule of law.\n\nThe suspension of Chief Justice Jo's duties is likely to result in a vacuum in judicial administration and trials. For plenary sessions of the Supreme Court to proceed, a minimum of ten or more justices must participate. Currently one seat is vacant, and the justice serving concurrently as chief of the Court Administration Office does not participate in trials. If disqualification or recusal of specific justices occurs on top of Chief Justice Jo's suspension, there is a risk that final determinations on major national cases could be halted due to lack of quorum. The longer the chief justice vacancy persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their livelihoods fairly and expeditiously. Particularly since Chief Justice Jo's remaining term ends in June, if the Constitutional Court delays proceedings, the constitutional review itself of the parliamentary majority's undemocratic overreach could disappear. Therefore, the Constitutional Court must proceed with its deliberation as swiftly as possible without wavering from political pressure, guided solely by the constitution, laws, and reason, and reach a conclusion.",
+        "perspective": "삼권분립 경고음",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '권한 남용', '삼권분립 훼손', '민주주의 탄핵'으로 프레이밍하며 사법부 독립과 법치주의 수호를 절대적 가치로 옹호하고, 대법원장 개인의 판단(이재명 사건 파기환송 등)을 정당화하며 여당의 정치적 의도를 비판하는 보수적 입장을 일관되게 주장함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Free isn’t enough",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacy A free service can still carry a hefty price. In artificial intelligence, the bill may arrive through public subsidies or lost confidence in a tool that has yet to earn users’ trust. That is the test facing South Korea’s “AI for all” initiative. The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search problems. Most glitches eased later in the day, and Science and ICT Minister Bae Kyung-hoon apologized Wednesday. But doubts about the usefulness of public AI will take longer to dispel. President Lee Jae Myung has urged the country to assess the initiative in the national interest rather than through partisan opposition. Technological sovereignty has merit. Dependence on foreign platforms could leave the country exposed to service withdrawals, higher prices or geopolitical pressure. But national ambition cannot exempt a public project from scrutiny. The more taxpayers commit, the stronger the case for evidence. Commercial rivals have set a demanding standard. Meta’s Muse and startup Pickle have already attracted local users. Before launch, the companies said internal tests placed their services at about 90 percent of the performance of free AI services worldwide. Yet consumers judge products by whether they solve real problems, not by corporate benchmarks. A launch-day exchange about a car wash illustrated the gap. Asked whether to walk or drive to a car wash 50 meters away, A.ll and eeumcube recommended walking, overlooking the purpose of the trip. One poor answer cannot settle overall quality. Yet basic reasoning failures can undermine confidence, especially among users unable to verify an assistant’s advice. An agent acting on a person’s behalf must be more dependable than a search box. The stakes rise as the agents begin to take action. Train bookings and benefit checks can save time, but an unwanted reservation or order can cause harm. Rules assigning responsibility remain unclear. So do the boundaries around personal data. Some services may retain information for AI training for up to five years. Users need clear limits on data collection and use, along with rules over liability when an agent makes a mistake. Trust also hinges on what an AI is allowed to say. Questions over bias and censorship, including A.ll’s handling of information about a business leader, have raised concerns about self-censorship. Also at issue is political neutrality, which cannot rest on developers’ assurances. The government’s AI safety monitors should disclose review standards and publish findings and corrections. Without visible rules, users cannot distinguish a technical error from a decision to withhold information. The financial commitment also matters. Seoul plans to spend 250 billion won ($185 million) next year: 170 billion won for infrastructure for graphics processing units, 30 billion won for consortium operations and 50 billion won for specialized private agents. Support runs through 2030, with future infrastructure allocations weighed against user adoption, satisfaction and public-service links, while outages and privacy or security lapses will lower evaluation scores. These criteria should form a public scorecard. The public trial through Dec. 30 and planned upgrades from the third round of the domestic foundation model project could improve reasoning. Continued funding should depend on verified results: sustained use, accuracy, reliability and data protection. User numbers alone may reflect launch-day curiosity rather than lasting value. Free access is only a starting point. Without everyday usefulness and firm safeguards, taxpayers may end up funding services few people use. The new AI initiative will earn its name only when it builds what subsidies cannot buy: public confidence. ‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit President Donald Trump on Friday linked the continued presence of American troops in South Korea to Washington’s trade deficit with Seoul, while South Korean President Lee Jae Myung stressed his count Is Japan next in Northeast Asia’s nuclear submarine race? Korea University students brave cold to protest chief justice's impeachment Korean customers refuse to let favorite bubble tea chain disappear Korean regulators step up response to bank data breaches TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance The do's and don'ts of walking in Korea Survive & Thrive Need a restroom in Korea? Here's how to find one Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country [Man-Ki Kim] Can Korea make own Anduril? [Editorial] Authority without trust [Grace Kao] BTS’ ‘Last Christmas’ as a K-pop trainee’s lament [Editorial] Free isn’t enough [Lee Kyong-hee] Preserving human cost of Korea’s unfinished war 178cm, W81m salary: Meet Korea's ideal husband &Team's Harua loves Kim Soo-hyun. Why are fans upset? “Admit you worked for a failed airline”: Korean Air employees mock former Asiana staff Neither cold nor exams stop Korea University students from condemning chief justice’s impeachment Uncomfortable to watch, but true: 4 realities of Korea’s past in 'Tantara'",
+      "pullQuote": "An agent acting on a person's behalf must be more dependable than a search box.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.koreaherald.com/article/10973118",
+      "gated": false,
+      "summary": [
+        "South Korea launched free AI agents but faces technical failures and user trust issues.",
+        "Public investment demands rigorous standards for reliability, neutrality, privacy, and accountability.",
+        "Long-term funding should depend on verified results, not curiosity-driven launch metrics."
+      ],
+      "tags": [
+        "#ai-policy",
+        "#south-korea",
+        "#public-trust",
+        "#tech-regulation"
+      ],
+      "stance": "Free AI initiatives require robust safeguards, transparent governance, and proven utility to justify public spending.",
+      "topic": null,
+      "titleTr": "무료만으로는 부족하다",
+      "summaryTr": [
+        "남한이 무료 AI 에이전트를 출시했지만 기술적 오류와 사용자 신뢰 문제에 직면해 있다.",
+        "공공 투자는 신뢰성, 중립성, 개인정보보호 및 책임성에 대한 엄격한 기준을 요구한다.",
+        "장기 자금 조달은 호기심 중심의 출시 지표가 아닌 검증된 결과에 달려 있어야 한다."
+      ],
+      "bodyTr": "무료 서비스도 큰 대가를 치를 수 있다. 인공지능의 경우 그 대가는 국민의 세금이나 아직 사용자들의 신뢰를 얻지 못한 도구에 대한 신뢰 상실로 나타날 수 있다. 이것이 한국의 \"모두를 위한 AI\" 사업이 맞닥뜨린 과제다. SK텔레콤, KT, 카카오의 정부 지원 에이전트들이 화요일 공개됐다. 각각 A.ll, 음음큐브, 닥터톡톡은 통화, 문자, 카카오톡, 지니TV를 통해 국내 개발 AI를 사용자들에게 제공한다. 그러나 출시 당일 접속 장애, 느린 응답, 검색 오류가 발생했다. 대부분의 오류는 당일 오후에 해결됐고, 배경훈 과학기술통신부 장관이 수요일 사과했다. 하지만 공공 AI의 유용성에 대한 의심을 걷어내는 데는 더 오랜 시간이 걸릴 것이다.\n\n이준석 대통령은 한국이 이 사업을 당파적 반대가 아닌 국익 차원에서 평가해달라고 촉구했다. 기술 주권에는 명분이 있다. 해외 플랫폼에 대한 의존은 서비스 중단, 가격 인상, 지정학적 압력에 노출될 위험이 있다. 하지만 국가적 야심이 공공 사업을 검증에서 면제할 수는 없다. 납세자의 투자가 클수록 증거의 필요성도 커진다. 상업적 경쟁 업체들이 높은 기준을 제시했다. 메타의 뮤즈와 스타트업 피클은 이미 국내 사용자들을 확보했다. 출시 전 두 회사는 내부 테스트 결과 자사 서비스의 성능이 세계 무료 AI 서비스의 약 90% 수준이라고 밝혔다. 그러나 소비자는 기업의 벤치마크가 아닌 실제 문제를 해결하는지 여부로 제품을 판단한다. 출시 당일 세차장에 관한 대화 사례가 그 차이를 보여줬다. 50미터 떨어진 세차장에 걸어갈지 차로 갈지 묻는 질문에 A.ll과 음음큐브는 세차장 방문의 목적을 간과한 채 걷기를 권했다. 한 번의 부실한 답변이 전체 품질을 결정할 수는 없다. 하지만 기본적인 추론 실패는 특히 AI의 조언을 검증할 수 없는 사용자들 사이에서 신뢰를 훼손할 수 있다. 개인을 대신해 행동하는 에이전트는 검색창보다 더 신뢰할 수 있어야 한다. 에이전트들이 행동을 시작함에 따라 위험은 커진다. 열차 예약과 혜택 확인은 시간을 절약할 수 있지만, 원치 않은 예약이나 주문은 피해를 초래할 수 있다. 책임 배분 규칙이 명확하지 않다. 개인정보 범위도 마찬가지다. 일부 서비스는 AI 학습을 위해 최대 5년까지 정보를 보관할 수 있다. 사용자들은 데이터 수집과 사용에 대한 명확한 한계와 에이전트의 오류 발생 시 책임에 관한 규칙이 필요하다.\n\n신뢰는 또한 AI가 말할 수 있는 것의 범위에 달려 있다. 편향성과 검열에 관한 의문, 특히 A.ll의 한 기업 지도자에 대한 정보 처리 방식은 자기검열에 대한 우려를 제기했다. 정치적 중립성도 쟁점인데, 이는 개발자들의 보증에 의존할 수 없다. 정부의 AI 안전 감시 부서는 검토 기준을 공개하고 조사 결과와 수정 사항을 발표해야 한다. 명확한 규칙 없이는 사용자들이 기술적 오류와 정보 은폐 결정을 구별할 수 없다.\n\n재정적 투자도 중요하다. 서울은 내년에 2,500억원(1억8,500만달러)을 지출할 계획이다. 그래픽처리장치 인프라에 1,700억원, 컨소시엄 운영에 300억원, 특화 민간 에이전트에 500억원이다. 지원은 2030년까지 계속되며, 향후 인프라 할당은 사용자 채택, 만족도, 공공 서비스 연계에 따라 결정되는 한편 장애와 개인정보 보호 또는 보안 침해는 평가 점수를 낮춘다. 이러한 기준이 공개 성적표를 이루어야 한다. 12월 30일까지의 공개 시험과 국내 기초 모델 사업 3차 계획 중인 업그레이드는 추론 능력을 개선할 수 있다. 지속적인 자금 지원은 검증된 결과에 달려 있어야 한다. 지속적인 사용, 정확도, 신뢰성, 데이터 보호다. 사용자 수 단독으로는 출시 당일의 호기심이 아닌 지속적 가치를 반영할 수 없다. 무료 접근은 시작점일 뿐이다. 일상적 유용성과 견고한 보안장치 없이는 납세자들이 거의 아무도 사용하지 않는 서비스에 자금을 지원하게 될 수 있다. 새로운 AI 사업은 정부 지원이 살 수 없는 것 하나를 만들 때 비로소 그 이름값을 할 것이다. 바로 국민의 신뢰다.",
+      "perspective": "Show me the receipts",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial critically scrutinizes a government-backed initiative on technocratic grounds (reliability, transparency, accountability) rather than ideological grounds, balanced between supporting technological sovereignty and demanding rigorous public oversight without partisan framing."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Free isn’t enough",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Korea’s state-backed AI agents must earn trust through reliability, neutrality, privacy A free service can still carry a hefty price. In artificial intelligence, the bill may arrive through public subsidies or lost confidence in a tool that has yet to earn users’ trust. That is the test facing South Korea’s “AI for all” initiative. The government-backed agents from SK Telecom, KT and Kakao went public on Tuesday. A.ll, eeumcube and Dr.TalkTalk, respectively, bring homegrown AI to users through calls, texts, KakaoTalk and Genie TV. Yet the launch brought access failures, slow answers and search problems. Most glitches eased later in the day, and Science and ICT Minister Bae Kyung-hoon apologized Wednesday. But doubts about the usefulness of public AI will take longer to dispel. President Lee Jae Myung has urged the country to assess the initiative in the national interest rather than through partisan opposition. Technological sovereignty has merit. Dependence on foreign platforms could leave the country exposed to service withdrawals, higher prices or geopolitical pressure. But national ambition cannot exempt a public project from scrutiny. The more taxpayers commit, the stronger the case for evidence. Commercial rivals have set a demanding standard. Meta’s Muse and startup Pickle have already attracted local users. Before launch, the companies said internal tests placed their services at about 90 percent of the performance of free AI services worldwide. Yet consumers judge products by whether they solve real problems, not by corporate benchmarks. A launch-day exchange about a car wash illustrated the gap. Asked whether to walk or drive to a car wash 50 meters away, A.ll and eeumcube recommended walking, overlooking the purpose of the trip. One poor answer cannot settle overall quality. Yet basic reasoning failures can undermine confidence, especially among users unable to verify an assistant’s advice. An agent acting on a person’s behalf must be more dependable than a search box. The stakes rise as the agents begin to take action. Train bookings and benefit checks can save time, but an unwanted reservation or order can cause harm. Rules assigning responsibility remain unclear. So do the boundaries around personal data. Some services may retain information for AI training for up to five years. Users need clear limits on data collection and use, along with rules over liability when an agent makes a mistake. Trust also hinges on what an AI is allowed to say. Questions over bias and censorship, including A.ll’s handling of information about a business leader, have raised concerns about self-censorship. Also at issue is political neutrality, which cannot rest on developers’ assurances. The government’s AI safety monitors should disclose review standards and publish findings and corrections. Without visible rules, users cannot distinguish a technical error from a decision to withhold information. The financial commitment also matters. Seoul plans to spend 250 billion won ($185 million) next year: 170 billion won for infrastructure for graphics processing units, 30 billion won for consortium operations and 50 billion won for specialized private agents. Support runs through 2030, with future infrastructure allocations weighed against user adoption, satisfaction and public-service links, while outages and privacy or security lapses will lower evaluation scores. These criteria should form a public scorecard. The public trial through Dec. 30 and planned upgrades from the third round of the domestic foundation model project could improve reasoning. Continued funding should depend on verified results: sustained use, accuracy, reliability and data protection. User numbers alone may reflect launch-day curiosity rather than lasting value. Free access is only a starting point. Without everyday usefulness and firm safeguards, taxpayers may end up funding services few people use. The new AI initiative will earn its name only when it builds what subsidies cannot buy: public confidence. ‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit President Donald Trump on Friday linked the continued presence of American troops in South Korea to Washington’s trade deficit with Seoul, while South Korean President Lee Jae Myung stressed his count Is Japan next in Northeast Asia’s nuclear submarine race? Korea University students brave cold to protest chief justice's impeachment Korean customers refuse to let favorite bubble tea chain disappear Korean regulators step up response to bank data breaches TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance The do's and don'ts of walking in Korea Survive & Thrive Need a restroom in Korea? Here's how to find one Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs Herald Interview A series of in-depth interviews. Survive & Thrive A guide to living in South Korea for those new to the country [Man-Ki Kim] Can Korea make own Anduril? [Editorial] Authority without trust [Grace Kao] BTS’ ‘Last Christmas’ as a K-pop trainee’s lament [Editorial] Free isn’t enough [Lee Kyong-hee] Preserving human cost of Korea’s unfinished war 178cm, W81m salary: Meet Korea's ideal husband &Team's Harua loves Kim Soo-hyun. Why are fans upset? “Admit you worked for a failed airline”: Korean Air employees mock former Asiana staff Neither cold nor exams stop Korea University students from condemning chief justice’s impeachment Uncomfortable to watch, but true: 4 realities of Korea’s past in 'Tantara'",
+        "pullQuote": "An agent acting on a person's behalf must be more dependable than a search box.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.koreaherald.com/article/10973118",
+        "gated": false,
+        "summary": [
+          "South Korea launched free AI agents but faces technical failures and user trust issues.",
+          "Public investment demands rigorous standards for reliability, neutrality, privacy, and accountability.",
+          "Long-term funding should depend on verified results, not curiosity-driven launch metrics."
+        ],
+        "tags": [
+          "#ai-policy",
+          "#south-korea",
+          "#public-trust",
+          "#tech-regulation"
+        ],
+        "stance": "Free AI initiatives require robust safeguards, transparent governance, and proven utility to justify public spending.",
+        "topic": null,
+        "titleTr": "무료만으로는 부족하다",
+        "summaryTr": [
+          "남한이 무료 AI 에이전트를 출시했지만 기술적 오류와 사용자 신뢰 문제에 직면해 있다.",
+          "공공 투자는 신뢰성, 중립성, 개인정보보호 및 책임성에 대한 엄격한 기준을 요구한다.",
+          "장기 자금 조달은 호기심 중심의 출시 지표가 아닌 검증된 결과에 달려 있어야 한다."
+        ],
+        "bodyTr": "무료 서비스도 큰 대가를 치를 수 있다. 인공지능의 경우 그 대가는 국민의 세금이나 아직 사용자들의 신뢰를 얻지 못한 도구에 대한 신뢰 상실로 나타날 수 있다. 이것이 한국의 \"모두를 위한 AI\" 사업이 맞닥뜨린 과제다. SK텔레콤, KT, 카카오의 정부 지원 에이전트들이 화요일 공개됐다. 각각 A.ll, 음음큐브, 닥터톡톡은 통화, 문자, 카카오톡, 지니TV를 통해 국내 개발 AI를 사용자들에게 제공한다. 그러나 출시 당일 접속 장애, 느린 응답, 검색 오류가 발생했다. 대부분의 오류는 당일 오후에 해결됐고, 배경훈 과학기술통신부 장관이 수요일 사과했다. 하지만 공공 AI의 유용성에 대한 의심을 걷어내는 데는 더 오랜 시간이 걸릴 것이다.\n\n이준석 대통령은 한국이 이 사업을 당파적 반대가 아닌 국익 차원에서 평가해달라고 촉구했다. 기술 주권에는 명분이 있다. 해외 플랫폼에 대한 의존은 서비스 중단, 가격 인상, 지정학적 압력에 노출될 위험이 있다. 하지만 국가적 야심이 공공 사업을 검증에서 면제할 수는 없다. 납세자의 투자가 클수록 증거의 필요성도 커진다. 상업적 경쟁 업체들이 높은 기준을 제시했다. 메타의 뮤즈와 스타트업 피클은 이미 국내 사용자들을 확보했다. 출시 전 두 회사는 내부 테스트 결과 자사 서비스의 성능이 세계 무료 AI 서비스의 약 90% 수준이라고 밝혔다. 그러나 소비자는 기업의 벤치마크가 아닌 실제 문제를 해결하는지 여부로 제품을 판단한다. 출시 당일 세차장에 관한 대화 사례가 그 차이를 보여줬다. 50미터 떨어진 세차장에 걸어갈지 차로 갈지 묻는 질문에 A.ll과 음음큐브는 세차장 방문의 목적을 간과한 채 걷기를 권했다. 한 번의 부실한 답변이 전체 품질을 결정할 수는 없다. 하지만 기본적인 추론 실패는 특히 AI의 조언을 검증할 수 없는 사용자들 사이에서 신뢰를 훼손할 수 있다. 개인을 대신해 행동하는 에이전트는 검색창보다 더 신뢰할 수 있어야 한다. 에이전트들이 행동을 시작함에 따라 위험은 커진다. 열차 예약과 혜택 확인은 시간을 절약할 수 있지만, 원치 않은 예약이나 주문은 피해를 초래할 수 있다. 책임 배분 규칙이 명확하지 않다. 개인정보 범위도 마찬가지다. 일부 서비스는 AI 학습을 위해 최대 5년까지 정보를 보관할 수 있다. 사용자들은 데이터 수집과 사용에 대한 명확한 한계와 에이전트의 오류 발생 시 책임에 관한 규칙이 필요하다.\n\n신뢰는 또한 AI가 말할 수 있는 것의 범위에 달려 있다. 편향성과 검열에 관한 의문, 특히 A.ll의 한 기업 지도자에 대한 정보 처리 방식은 자기검열에 대한 우려를 제기했다. 정치적 중립성도 쟁점인데, 이는 개발자들의 보증에 의존할 수 없다. 정부의 AI 안전 감시 부서는 검토 기준을 공개하고 조사 결과와 수정 사항을 발표해야 한다. 명확한 규칙 없이는 사용자들이 기술적 오류와 정보 은폐 결정을 구별할 수 없다.\n\n재정적 투자도 중요하다. 서울은 내년에 2,500억원(1억8,500만달러)을 지출할 계획이다. 그래픽처리장치 인프라에 1,700억원, 컨소시엄 운영에 300억원, 특화 민간 에이전트에 500억원이다. 지원은 2030년까지 계속되며, 향후 인프라 할당은 사용자 채택, 만족도, 공공 서비스 연계에 따라 결정되는 한편 장애와 개인정보 보호 또는 보안 침해는 평가 점수를 낮춘다. 이러한 기준이 공개 성적표를 이루어야 한다. 12월 30일까지의 공개 시험과 국내 기초 모델 사업 3차 계획 중인 업그레이드는 추론 능력을 개선할 수 있다. 지속적인 자금 지원은 검증된 결과에 달려 있어야 한다. 지속적인 사용, 정확도, 신뢰성, 데이터 보호다. 사용자 수 단독으로는 출시 당일의 호기심이 아닌 지속적 가치를 반영할 수 없다. 무료 접근은 시작점일 뿐이다. 일상적 유용성과 견고한 보안장치 없이는 납세자들이 거의 아무도 사용하지 않는 서비스에 자금을 지원하게 될 수 있다. 새로운 AI 사업은 정부 지원이 살 수 없는 것 하나를 만들 때 비로소 그 이름값을 할 것이다. 바로 국민의 신뢰다.",
+        "perspective": "Show me the receipts",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial critically scrutinizes a government-backed initiative on technocratic grounds (reliability, transparency, accountability) rather than ideological grounds, balanced between supporting technological sovereignty and demanding rigorous public oversight without partisan framing."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 20%대 코앞 지지율, 대통령·여당 이대로는 무너진다",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "이재명 대통령의 국정 수행 지지율이 끝없이 추락하고 있다. 18일 한국갤럽이 발표한 여론조사 결과에서 이 대통령의 직무수행에 대한 긍정 평가는 31%를 기록해 취임 뒤 최저치를 다시 경신했다. 3주 연속 하락한 수치로, 이 흐름대로라면 20%대로 내려가는 것도 시간문제",
+      "pullQuote": "이 흐름대로라면 20%대로 내려가는 것도 시간문제",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292693.html",
+      "gated": false,
+      "summary": [
+        "이재명 대통령 지지율이 31%로 취임 후 최저치를 기록했다.",
+        "3주 연속 하락세로 20%대 진입이 임박한 상황이다.",
+        "현 추세대로면 대통령·여당의 정치 기반이 붕괴될 위험이 있다."
+      ],
+      "tags": [
+        "#지지율하락",
+        "#이재명",
+        "#국정수행",
+        "#정치위기"
+      ],
+      "stance": "정부의 위기 상황을 엄중하게 경고하며 즉각적인 대책을 촉구하는 입장",
+      "topic": null,
+      "titleTr": "Opinion: With Approval Ratings Nearing 20%, President and Ruling Party Face Collapse Unless Course Corrects",
+      "summaryTr": [
+        "Lee Jae-myung's presidential approval rating has hit a record low of 31% since taking office.",
+        "With three consecutive weeks of decline, the rating is on the verge of entering the 20 percent range.",
+        "If current trends persist, there is a risk of the president and ruling party's political foundation collapsing."
+      ],
+      "bodyTr": "President Lee Jae-myung's approval rating for state affairs continues to plummet. In a poll released by Gallup Korea on the 18th, positive evaluations of the president's job performance recorded 31 percent, marking a new low since taking office. With the figure falling for three consecutive weeks, it appears only a matter of time before it drops into the 20 percent range at this rate.",
+      "perspective": "경고음 울리는 여당",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "이재명 대통령(진보 진영)의 지지율 하락을 '위기'로 경고하며 여당 정치 기반 붕괴를 우려하는 톤으로, 보수 진영 지지자라면 현 정부 약세를 긍정적으로 평가할 상황을 부정적으로 프레이밍했다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 20%대 코앞 지지율, 대통령·여당 이대로는 무너진다",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "이재명 대통령의 국정 수행 지지율이 끝없이 추락하고 있다. 18일 한국갤럽이 발표한 여론조사 결과에서 이 대통령의 직무수행에 대한 긍정 평가는 31%를 기록해 취임 뒤 최저치를 다시 경신했다. 3주 연속 하락한 수치로, 이 흐름대로라면 20%대로 내려가는 것도 시간문제",
+        "pullQuote": "이 흐름대로라면 20%대로 내려가는 것도 시간문제",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292693.html",
+        "gated": false,
+        "summary": [
+          "이재명 대통령 지지율이 31%로 취임 후 최저치를 기록했다.",
+          "3주 연속 하락세로 20%대 진입이 임박한 상황이다.",
+          "현 추세대로면 대통령·여당의 정치 기반이 붕괴될 위험이 있다."
+        ],
+        "tags": [
+          "#지지율하락",
+          "#이재명",
+          "#국정수행",
+          "#정치위기"
+        ],
+        "stance": "정부의 위기 상황을 엄중하게 경고하며 즉각적인 대책을 촉구하는 입장",
+        "topic": null,
+        "titleTr": "Opinion: With Approval Ratings Nearing 20%, President and Ruling Party Face Collapse Unless Course Corrects",
+        "summaryTr": [
+          "Lee Jae-myung's presidential approval rating has hit a record low of 31% since taking office.",
+          "With three consecutive weeks of decline, the rating is on the verge of entering the 20 percent range.",
+          "If current trends persist, there is a risk of the president and ruling party's political foundation collapsing."
+        ],
+        "bodyTr": "President Lee Jae-myung's approval rating for state affairs continues to plummet. In a poll released by Gallup Korea on the 18th, positive evaluations of the president's job performance recorded 31 percent, marking a new low since taking office. With the figure falling for three consecutive weeks, it appears only a matter of time before it drops into the 20 percent range at this rate.",
+        "perspective": "경고음 울리는 여당",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "이재명 대통령(진보 진영)의 지지율 하락을 '위기'로 경고하며 여당 정치 기반 붕괴를 우려하는 톤으로, 보수 진영 지지자라면 현 정부 약세를 긍정적으로 평가할 상황을 부정적으로 프레이밍했다."
+        }
+      },
+      {
+        "title": "[사설] 판사회의, ‘조희대 탄핵’ 헌재에 맡기고 차분히 지켜봐야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "조희대 대법원장 탄핵에 반대하는 일선 판사들의 집단행동이 확산되고 있다. 지난 11월30일 전국법관대표회의를 시작으로 각급 법원에서 판사회의를 열고 집권 여당이 통과시킨 대법원장 탄핵을 규탄하는 내용의 성명을 잇따라 발표하고 있다. 18일에도 서울북부·서부·남부지법에서",
+        "pullQuote": "집권 여당이 통과시킨 대법원장 탄핵을 규탄하는 내용의 성명을 잇따라 발표",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1292687.html",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵에 반대하는 판사들의 집단행동이 확산 중이다.",
+          "전국법관대표회의 이후 각급 법원에서 탄핵 규탄 성명을 잇따라 발표했다.",
+          "18일 서울 지방법원들도 집권 여당의 탄핵 결정을 비판했다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#판사집단행동",
+          "#사법부"
+        ],
+        "stance": "사법부 독립성 침해 우려 속 판사들의 집단 반발을 주시하는 신중한 입장",
+        "topic": null,
+        "titleTr": "Editorial: Judges' Association Should Leave 'Cho Hee-dae Impeachment' to Constitutional Court and Watch Calmly",
+        "summaryTr": [
+          "Collective action by judges opposing the impeachment of Chief Justice Cho Hee-dae is spreading.",
+          "Following the National Judges' Conference, courts at all levels have been issuing statements condemning the impeachment.",
+          "On the 18th, Seoul District Courts also criticized the ruling party's impeachment decision."
+        ],
+        "bodyTr": "Grassroots judges are escalating collective action against the impeachment of Chief Justice Jo Hee-dae. Beginning with the National Judges Conference on November 30th, courts at all levels have been convening judges' meetings and consecutively issuing statements condemning the impeachment of the Chief Justice, which was passed by the ruling party. On the 18th alone, the Seoul Northern, Western, and Southern District Courts",
+        "perspective": "사법부 자제론",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "사법부 독립성 침해를 우려하며 집권 여당의 탄핵 결정을 비판적으로 보도하고, 판사들의 집단행동을 정당성 있는 저항으로 프레이밍함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "추위에 밤새우며 '탄핵 규탄' 고대생 2천명…與 부끄럽지 않나",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "18일 오전 3시 고려대 학생 2000여 명이 학교 중앙광장에서 학생총회를 열고 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 가결했다. 2201명 중 2166명이 찬성표를 던졌다. 2년 전 12·3 계엄 규탄 총회를 열었던 고대생들이 이날은 '압제를 불살라라'라는 팻말을 들고나왔다. 대법원장 탄핵을 삼권분립 파괴와 민주주의에 대한 압제로 규정한 것이다. ..",
+      "pullQuote": "압제를 불살라라는 팻말을 들고나온 고대생들이 대법원장 탄핵을 삼권분립 파괴로 규정했다.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12237920",
+      "gated": false,
+      "summary": [
+        "고려대 학생 2천 명이 새벽 3시 총회에서 대법원장 탄핵 규탄 결의안을 가결했다.",
+        "2166명이 찬성하며 삼권분립 파괴와 민주주의 압제라고 규정했다.",
+        "2년 전 계엄 규탄했던 학생들이 다시 목소리를 높였다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#고려대",
+        "#민주주의",
+        "#삼권분립"
+      ],
+      "stance": "야당의 탄핵 추진이 헌법적 절차를 위반하고 민주주의를 훼손한다는 비판",
+      "topic": null,
+      "titleTr": "2,000 Korea University Students Brave Cold Night to Denounce Impeachment; Ruling Party Should Be Ashamed",
+      "summaryTr": [
+        "About 2,000 Korea University students passed a resolution denouncing the impeachment of the Chief Justice of the Supreme Court at a general assembly at 3 a.m.",
+        "2,166 students voted in favor, characterizing it as a destruction of the separation of powers and an oppression of democracy.",
+        "Students who had condemned martial law two years ago raised their voices once again."
+      ],
+      "bodyTr": "On the morning of the 18th, approximately 2,000 Korea University students held a general assembly at the school's central plaza and passed a resolution condemning the impeachment motion against Chief Justice Cho Hee-dae. Of 2,201 voters, 2,166 cast votes in favor. Korea University students who held a rally condemning martial law two years ago on December 3rd came out this time carrying signs that read \"Do not tolerate oppression.\" They characterized the impeachment of the Chief Justice as a destruction of the separation of powers and an act of oppression against democracy.",
+      "perspective": "여당의 도덕적 패배",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대법원장 탄핵을 '삼권분립 파괴'가 아닌 '압제'로 프레임하고 여당을 직접 비판('與 부끄럽지 않나')하며 검찰 견제 입장을 옹호하는 프레임"
+      }
+    },
+    "editorials": [
+      {
+        "title": "추위에 밤새우며 '탄핵 규탄' 고대생 2천명…與 부끄럽지 않나",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "18일 오전 3시 고려대 학생 2000여 명이 학교 중앙광장에서 학생총회를 열고 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 가결했다. 2201명 중 2166명이 찬성표를 던졌다. 2년 전 12·3 계엄 규탄 총회를 열었던 고대생들이 이날은 '압제를 불살라라'라는 팻말을 들고나왔다. 대법원장 탄핵을 삼권분립 파괴와 민주주의에 대한 압제로 규정한 것이다. ..",
+        "pullQuote": "압제를 불살라라는 팻말을 들고나온 고대생들이 대법원장 탄핵을 삼권분립 파괴로 규정했다.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12237920",
+        "gated": false,
+        "summary": [
+          "고려대 학생 2천 명이 새벽 3시 총회에서 대법원장 탄핵 규탄 결의안을 가결했다.",
+          "2166명이 찬성하며 삼권분립 파괴와 민주주의 압제라고 규정했다.",
+          "2년 전 계엄 규탄했던 학생들이 다시 목소리를 높였다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#고려대",
+          "#민주주의",
+          "#삼권분립"
+        ],
+        "stance": "야당의 탄핵 추진이 헌법적 절차를 위반하고 민주주의를 훼손한다는 비판",
+        "topic": null,
+        "titleTr": "2,000 Korea University Students Brave Cold Night to Denounce Impeachment; Ruling Party Should Be Ashamed",
+        "summaryTr": [
+          "About 2,000 Korea University students passed a resolution denouncing the impeachment of the Chief Justice of the Supreme Court at a general assembly at 3 a.m.",
+          "2,166 students voted in favor, characterizing it as a destruction of the separation of powers and an oppression of democracy.",
+          "Students who had condemned martial law two years ago raised their voices once again."
+        ],
+        "bodyTr": "On the morning of the 18th, approximately 2,000 Korea University students held a general assembly at the school's central plaza and passed a resolution condemning the impeachment motion against Chief Justice Cho Hee-dae. Of 2,201 voters, 2,166 cast votes in favor. Korea University students who held a rally condemning martial law two years ago on December 3rd came out this time carrying signs that read \"Do not tolerate oppression.\" They characterized the impeachment of the Chief Justice as a destruction of the separation of powers and an act of oppression against democracy.",
+        "perspective": "여당의 도덕적 패배",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵을 '삼권분립 파괴'가 아닌 '압제'로 프레임하고 여당을 직접 비판('與 부끄럽지 않나')하며 검찰 견제 입장을 옹호하는 프레임"
+        }
+      },
+      {
+        "title": "'미래기금 20조'로 주식 투자 하겠다는 위험한 발상",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "201조원 규모의 미래대응기금이 출범했다. 반도체발 추가 세수를 재원으로 청년과 성장동력, 지방, 교육·인재 등 미래 분야에 대응하게 된다. 정부 운용계획을 보면 4대 지원 사업을 제외하고 쌓아두는 여유자금을 채권(61.9%)과 주식(15.2%)에 투자한다. 내년 여유자금(129조원)을 기준으로 20조원 가까이 국내외 증시에 들어간다. 기금은 설계부터 모순..",
+        "pullQuote": "여유자금을 채권(61.9%)과 주식(15.2%)에 투자한다. 내년 기준 20조원 가까이 국내외 증시에 들어간다.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12237919",
+        "gated": false,
+        "summary": [
+          "201조원 미래대응기금이 출범했다.",
+          "여유자금 129조 중 20조를 주식에 투자하기로 했다.",
+          "기금 설계 단계부터 모순을 안고 있다는 지적이다."
+        ],
+        "tags": [
+          "#미래기금",
+          "#주식투자",
+          "#재정정책",
+          "#위험성"
+        ],
+        "stance": "미래기금의 주식 투자는 기금의 본래 목적과 배치되는 위험한 정책이라는 비판적 입장",
+        "topic": null,
+        "titleTr": "Future Fund's Risky Bet: 20 Trillion Won Stock Gamble",
+        "summaryTr": [
+          "A 20.1 trillion won future response fund has launched.",
+          "Of 12.9 trillion won in surplus funds, 2 trillion won will be invested in stocks.",
+          "Critics point out that the fund carries contradictions from its design stage."
+        ],
+        "bodyTr": "A 201 trillion won future response fund has been launched. It will be funded by additional tax revenues from the semiconductor sector and directed toward future areas including youth support, growth engines, regional development, and education and talent. According to the government's operational plan, aside from four major support projects, idle funds will be invested in bonds at 61.9 percent and stocks at 15.2 percent. Based on next year's idle funds of 129 trillion won, nearly 20 trillion won will flow into domestic and overseas stock markets. The fund is contradictory from its very design.",
+        "perspective": "국고 도박 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 기금 운용 방식을 '위험한 발상'으로 비판하고 재정정책의 투명성과 안정성을 우선시하는 진보적 감시 태도를 보임."
+        }
+      },
+      {
+        "title": "중독 부르는 SNS 무한 스크롤·자동 재생에 철퇴 내린 EU",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "유럽연합(EU)이 소셜미디어 틱톡에 '중독적 설계'로 이용자의 신체·정신 건강을 해친다는 이유로 19억1000만유로(약 2조7500억원)의 과징금을 부과했다. EU 디지털서비스법(DSA) 시행 이후 최대 규모의 과징금이다. EU는 화면을 내릴 때마다 새 콘텐츠가 나타나는 무한 스크롤과 자동 재생, 고도로 개인화된 추천 알고리즘 등이 과도하고 강박적인 이용을..",
+        "pullQuote": "무한 스크롤과 자동 재생, 고도로 개인화된 추천 알고리즘이 과도하고 강박적인 이용을 유발",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12237918",
+        "gated": false,
+        "summary": [
+          "EU가 틱톡에 중독적 설계 이유로 2조7500억원 과징금 부과",
+          "무한 스크롤·자동 재생·개인화 알고리즘이 사용자 건강 해침",
+          "DSA 시행 후 최대 규모 제재로 SNS 중독 설계에 철퇴"
+        ],
+        "tags": [
+          "#틱톡",
+          "#EU규제",
+          "#SNS중독",
+          "#디지털규제"
+        ],
+        "stance": "SNS의 중독적 설계에 대한 규제는 필요하며 EU의 단호한 조치를 긍정 평가",
+        "topic": null,
+        "titleTr": "EU Cracks Down on Addictive Social Media Features Like Infinite Scroll and Autoplay",
+        "summaryTr": [
+          "EU fines TikTok 2.75 trillion won for addictive design",
+          "Infinite scroll, autoplay, and personalized algorithms harm user health",
+          "Largest penalty since DSA implementation cracks down on addictive social media design"
+        ],
+        "bodyTr": "The European Union has imposed a fine of 1.91 billion euros (approximately 2.75 trillion won) on the social media platform TikTok for employing \"addictive design\" that harms users' physical and mental health. This is the largest penalty since the EU's Digital Services Act (DSA) came into effect. The EU cited infinite scroll, which displays new content with each swipe, autoplay features, and highly personalized recommendation algorithms as driving excessive and compulsive use.",
+        "perspective": "EU의 강단한 규제 손뼉",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "EU의 대기업(틱톡) 규제와 소비자 보호를 긍정적으로 평가하며, 기업의 중독적 설계를 비판하는 프레이밍으로 소비자 권익 옹호 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란 , 오피니언",
+      "pullQuote": "미래세대로 빚을 떠넘겨선 곤란하다.",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.hankyung.com/article/2026121895191",
+      "gated": false,
+      "summary": [
+        "공공부문 부채가 2000조 원에 육박하며 심각한 수준이다.",
+        "현 정부의 과도한 지출이 미래세대 부담으로 전가되고 있다.",
+        "재정 건전성 회복을 위한 근본적인 개혁이 절실하다."
+      ],
+      "tags": [
+        "#공공부채",
+        "#재정위기",
+        "#미래세대",
+        "#재정건전성"
+      ],
+      "stance": "공공부채 증가에 대한 경각심을 촉구하며 책임 있는 재정운영을 강조",
+      "topic": null,
+      "titleTr": "Public Sector Debt Nears 2,000 Trillion Won...Cannot Burden Future Generations With Debt",
+      "summaryTr": [
+        "Public sector debt is approaching 2 quadrillion won, reaching critical levels.",
+        "The current government's excessive spending is being passed on as a burden to future generations.",
+        "Fundamental fiscal reforms are urgently needed to restore fiscal soundness."
+      ],
+      "bodyTr": "",
+      "perspective": "빚잔치 경고등",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "현 정부의 '과도한 지출' 비판과 '재정 건전성 회복', '책임 있는 재정운영' 강조는 감세·긴축 기조의 보수적 재정정책을 옹호하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 공공부문 부채 2000조 육박…미래세대로 빚 떠넘겨선 곤란 , 오피니언",
+        "pullQuote": "미래세대로 빚을 떠넘겨선 곤란하다.",
+        "date": "2026-12-18",
+        "sourceUrl": "https://www.hankyung.com/article/2026121895191",
+        "gated": false,
+        "summary": [
+          "공공부문 부채가 2000조 원에 육박하며 심각한 수준이다.",
+          "현 정부의 과도한 지출이 미래세대 부담으로 전가되고 있다.",
+          "재정 건전성 회복을 위한 근본적인 개혁이 절실하다."
+        ],
+        "tags": [
+          "#공공부채",
+          "#재정위기",
+          "#미래세대",
+          "#재정건전성"
+        ],
+        "stance": "공공부채 증가에 대한 경각심을 촉구하며 책임 있는 재정운영을 강조",
+        "topic": null,
+        "titleTr": "Public Sector Debt Nears 2,000 Trillion Won...Cannot Burden Future Generations With Debt",
+        "summaryTr": [
+          "Public sector debt is approaching 2 quadrillion won, reaching critical levels.",
+          "The current government's excessive spending is being passed on as a burden to future generations.",
+          "Fundamental fiscal reforms are urgently needed to restore fiscal soundness."
+        ],
+        "bodyTr": "",
+        "perspective": "빚잔치 경고등",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "현 정부의 '과도한 지출' 비판과 '재정 건전성 회복', '책임 있는 재정운영' 강조는 감세·긴축 기조의 보수적 재정정책을 옹호하는 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
