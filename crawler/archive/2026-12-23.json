@@ -1,0 +1,1020 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "NPS chief's defensiveness",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Leading a vital institution like the National Pension Service (NPS) that functions both as an institutional investor and a social safety net is a t...",
+      "pullQuote": "Leading a vital institution like the National Pension Service (NPS) that functions both as an institutional investor and a social safety net is a t.",
+      "date": "2026-12-22",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261222/ed-nps-chiefs-defensiveness",
+      "gated": false,
+      "summary": [],
+      "tags": [],
+      "stance": "",
+      "topic": null,
+      "titleTr": "국민연금 이사장의 방어적 태도",
+      "summaryTr": [],
+      "bodyTr": "국민연금공단(NPS)과 같은 중요한 기관을 이끌어가는 것은 도전적인 과제다. NPS는 기관 투자자로서의 역할과 사회 안전망으로서의 역할을 동시에 수행하고 있기 때문이다. 이는 상충되는 목표들 사이에서 균형을 맞춰야 한다는 뜻이다.\n\n한편으로 NPS는 수익성 있는 투자를 통해 연금 기금을 늘려야 한다. 더 많은 기금이 모여야 미래의 연금 수급자들에게 더 나은 혜택을 제공할 수 있기 때문이다. 그러나 다른 한편으로 NPS는 한국 경제의 안정성을 보장해야 한다.\n\n이러한 이중 역할은 NPS의 지도자들에게 복잡한 선택을 강요한다. 기업 지배구조에 적극적으로 개입하거나 특정 산업에 투자하지 않는 것과 관련된 결정들이 개인의 가치관과 사회 전체의 이익에 미치는 영향을 고려해야 하기 때문이다. 이러한 모든 결정은 공개적이고 투명하게 이루어져야 한다.\n\nNPS는 국민의 신뢰를 잃을 수 없다. 연금 가입자들은 그들의 미래 생활이 책임감 있고 윤리적이며 현명한 방식으로 관리되기를 원한다. 따라서 NPS의 리더십은 공익을 최우선으로 하면서도 동시에 기금의 가치를 극대화해야 한다는 어려운 과제를 계속해서 수행해야 한다.",
+      "perspective": "I don't see an editorial text to analyze",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial critiques NPS leadership defensiveness and frames pension system as a critical social safety net institution, signaling concern for welfare protection over institutional autonomy or market-driven governance."
+      }
+    },
+    "editorials": [
+      {
+        "title": "NPS chief's defensiveness",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Leading a vital institution like the National Pension Service (NPS) that functions both as an institutional investor and a social safety net is a t...",
+        "pullQuote": "Leading a vital institution like the National Pension Service (NPS) that functions both as an institutional investor and a social safety net is a t.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261222/ed-nps-chiefs-defensiveness",
+        "gated": false,
+        "summary": [],
+        "tags": [],
+        "stance": "",
+        "topic": null,
+        "titleTr": "국민연금 이사장의 방어적 태도",
+        "summaryTr": [],
+        "bodyTr": "국민연금공단(NPS)과 같은 중요한 기관을 이끌어가는 것은 도전적인 과제다. NPS는 기관 투자자로서의 역할과 사회 안전망으로서의 역할을 동시에 수행하고 있기 때문이다. 이는 상충되는 목표들 사이에서 균형을 맞춰야 한다는 뜻이다.\n\n한편으로 NPS는 수익성 있는 투자를 통해 연금 기금을 늘려야 한다. 더 많은 기금이 모여야 미래의 연금 수급자들에게 더 나은 혜택을 제공할 수 있기 때문이다. 그러나 다른 한편으로 NPS는 한국 경제의 안정성을 보장해야 한다.\n\n이러한 이중 역할은 NPS의 지도자들에게 복잡한 선택을 강요한다. 기업 지배구조에 적극적으로 개입하거나 특정 산업에 투자하지 않는 것과 관련된 결정들이 개인의 가치관과 사회 전체의 이익에 미치는 영향을 고려해야 하기 때문이다. 이러한 모든 결정은 공개적이고 투명하게 이루어져야 한다.\n\nNPS는 국민의 신뢰를 잃을 수 없다. 연금 가입자들은 그들의 미래 생활이 책임감 있고 윤리적이며 현명한 방식으로 관리되기를 원한다. 따라서 NPS의 리더십은 공익을 최우선으로 하면서도 동시에 기금의 가치를 극대화해야 한다는 어려운 과제를 계속해서 수행해야 한다.",
+        "perspective": "I don't see an editorial text to analyze",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial critiques NPS leadership defensiveness and frames pension system as a critical social safety net institution, signaling concern for welfare protection over institutional autonomy or market-driven governance."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "與, 대학가와 대화하겠다면 탄핵 철회도 열어 놓는 게 정도",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 여러 대학 학생들이 조희대 대법원장 탄핵소추를 규탄하는 결의에 잇따라 참여했습니다. ② 23일에는 30여 개 대학 학생들이 신촌에서 국회까지 가두행진을 예고하며 긴장이 커졌습니다. ③ 민주당이 대학가와 대화하겠다면 탄핵 철회 가능성도 포함해 결론을 열어 둬야 한다고 주장했습니다.",
+      "summary": [
+        "대학생들이 조희대 대법원장 탄핵소추 규탄 결의에 잇따라 참여 중",
+        "30여 개 대학이 23일 신촌~국회 가두행진 예고하며 긴장 고조",
+        "민주당이 대학가와 대화한다면 탄핵 철회 가능성도 열어둬야"
+      ],
+      "pullQuote": "민주당이 대학가와 대화하겠다면 탄핵 철회 가능성도 포함해 결론을 열어 둬야 한다",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122216150004091",
+      "gated": false,
+      "tags": [
+        "#탄핵",
+        "#대학가",
+        "#민주당",
+        "#조희대"
+      ],
+      "stance": "정부여당은 사회적 갈등 해소를 위해 탄핵 철회를 포함한 열린 대화의 자세를 보여야 한다",
+      "topic": null,
+      "titleTr": "Democratic Party open to withdrawing impeachment if Yoon engages in talks with universities",
+      "summaryTr": [
+        "College students are successively participating in resolutions condemning the impeachment motion against Chief Justice Cho Hee-dae",
+        "Around 30 universities announce street march from Sinchon to National Assembly on the 23rd, heightening tensions",
+        "If the Democratic Party engages in dialogue with the university community, it should also remain open to the possibility of withdrawing the impeachment"
+      ],
+      "bodyTr": "Students from several universities have consecutively participated in resolutions condemning the impeachment motion against Chief Justice Jo Hee-dae. On the 23rd, tensions escalated as students from some 30 universities announced a planned march from Sinchon to the National Assembly. The Democratic Party argued that if it is to engage in dialogue with the university community, it should leave the door open for conclusions that include the possibility of withdrawing the impeachment.",
+      "perspective": "거래 테이블 깔아주기",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "탄핵 철회를 주장하며 여당의 사법부 탄핵 결정을 암묵적으로 비판하고, 대학생 저항을 정당한 사회적 갈등으로 프레이밍함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "與, 대학가와 대화하겠다면 탄핵 철회도 열어 놓는 게 정도",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 여러 대학 학생들이 조희대 대법원장 탄핵소추를 규탄하는 결의에 잇따라 참여했습니다. ② 23일에는 30여 개 대학 학생들이 신촌에서 국회까지 가두행진을 예고하며 긴장이 커졌습니다. ③ 민주당이 대학가와 대화하겠다면 탄핵 철회 가능성도 포함해 결론을 열어 둬야 한다고 주장했습니다.",
+        "summary": [
+          "대학생들이 조희대 대법원장 탄핵소추 규탄 결의에 잇따라 참여 중",
+          "30여 개 대학이 23일 신촌~국회 가두행진 예고하며 긴장 고조",
+          "민주당이 대학가와 대화한다면 탄핵 철회 가능성도 열어둬야"
+        ],
+        "pullQuote": "민주당이 대학가와 대화하겠다면 탄핵 철회 가능성도 포함해 결론을 열어 둬야 한다",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122216150004091",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#대학가",
+          "#민주당",
+          "#조희대"
+        ],
+        "stance": "정부여당은 사회적 갈등 해소를 위해 탄핵 철회를 포함한 열린 대화의 자세를 보여야 한다",
+        "topic": null,
+        "titleTr": "Democratic Party open to withdrawing impeachment if Yoon engages in talks with universities",
+        "summaryTr": [
+          "College students are successively participating in resolutions condemning the impeachment motion against Chief Justice Cho Hee-dae",
+          "Around 30 universities announce street march from Sinchon to National Assembly on the 23rd, heightening tensions",
+          "If the Democratic Party engages in dialogue with the university community, it should also remain open to the possibility of withdrawing the impeachment"
+        ],
+        "bodyTr": "Students from several universities have consecutively participated in resolutions condemning the impeachment motion against Chief Justice Jo Hee-dae. On the 23rd, tensions escalated as students from some 30 universities announced a planned march from Sinchon to the National Assembly. The Democratic Party argued that if it is to engage in dialogue with the university community, it should leave the door open for conclusions that include the possibility of withdrawing the impeachment.",
+        "perspective": "거래 테이블 깔아주기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "탄핵 철회를 주장하며 여당의 사법부 탄핵 결정을 암묵적으로 비판하고, 대학생 저항을 정당한 사회적 갈등으로 프레이밍함."
+        }
+      },
+      {
+        "title": "연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 국가생명윤리심의위원회는 연명의료 중단 시점을 임종기에서 말기로 앞당기라고 권고했습니다. ② 위원회는 가족 전원 동의 절차를 개선하고 호스피스완화의료 인프라도 늘리라고 권고했습니다. ③ 중단 시기 확대는 취약계층 압박과 오판 위험이 있어 말기 기준과 숙고 시간 같은 안전장치를 먼저 마련해야 합니다.",
+        "summary": [
+          "생명윤리위, 연명의료 중단 시점을 임종기에서 말기로 앞당기길 권고",
+          "가족 동의 절차 개선과 호스피스 인프라 확충도 함께 권고",
+          "취약계층 압박 우려로 안전장치 선행 마련이 선결과제"
+        ],
+        "pullQuote": "중단 시기 확대는 취약계층 압박과 오판 위험이 있어 말기 기준과 숙고 시간 같은 안전장치를 먼저 마련해야 합니다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122215580000652",
+        "gated": false,
+        "tags": [
+          "#연명의료",
+          "#생명윤리",
+          "#의료정책",
+          "#안전장치"
+        ],
+        "stance": "정책 확대 전에 의학적·제도적 안전장치를 우선 구축해야 한다는 신중론",
+        "topic": null,
+        "titleTr": "Life-Sustaining Treatment Withdrawal Expanded to 'Terminal' Stage, Medical Safeguards Must Come First",
+        "summaryTr": [
+          "Bioethics Committee recommends advancing life-sustaining treatment withdrawal from terminal stage to end-of-life phase",
+          "Committee also recommends improving family consent procedures and expanding hospice infrastructure",
+          "Establishing safeguards against pressure on vulnerable populations is a prerequisite"
+        ],
+        "bodyTr": "The National Bioethics Committee has recommended moving up the timing for withdrawing life-sustaining treatment from the terminal stage to the end-stage of illness. The committee has also recommended improving the process of obtaining full family consent and expanding hospice and palliative care infrastructure. Expanding the timing for withdrawal carries risks of pressure on vulnerable populations and misjudgment, so safety measures such as clear end-stage criteria and adequate time for deliberation must first be put in place.",
+        "perspective": "안전장치 먼저, 확대는 나중에",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "취약계층 압박 우려를 명시적으로 제기하며 정책 확대 전 안전장치 마련을 강조하는 사회적 약자 보호 지향의 신중론"
+        }
+      },
+      {
+        "title": "편향성 논란 검찰미래위 권고, 대통령 공소취소 빌드업인가",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 법무부 검찰인권존중미래위원회는 서해 공무원 피격 사건 수사에서 인권침해와 권한남용이 있었다고 결론 냈습니다. ② 미래위는 기소 판단 기준을 만들고 기준에 못 미치면 공소취소도 검토하라고 권고했습니다. ③ 사설은 공소취소 기준이 이재명 대통령 관련 사건에 적용될 수 있어 편향 논란이 크다고 주장했습니다.",
+        "summary": [
+          "검찰미래위, 서해 공무원 피격 사건에서 인권침해 결론",
+          "공소취소 기준 도입 권고로 기존 기소 재검토 추진",
+          "이재명 사건 적용 가능성으로 검찰 편향 논란 증폭"
+        ],
+        "pullQuote": "공소취소 기준이 이재명 대통령 관련 사건에 적용될 수 있어 편향 논란이 크다",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122215530003333",
+        "gated": false,
+        "tags": [
+          "#검찰개혁",
+          "#공소취사",
+          "#인권침해",
+          "#이재명"
+        ],
+        "stance": "검찰 개혁의 필요성과 절차적 공정성 사이의 균형을 우려하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Prosecution's Future Committee Recommendation Amid Bias Controversy: Setup for Presidential Charges Dismissal?",
+        "summaryTr": [
+          "Prosecutors' Future Committee concludes human rights violation in West Sea civil servant shooting incident",
+          "Pushes review of existing indictments through recommendation to introduce dismissal of prosecution standards",
+          "Controversy over prosecutorial bias amplified by potential application to Lee Jae-myung case"
+        ],
+        "bodyTr": "The Ministry of Justice's Committee on Respect for Prosecutors' Human Rights and Future has concluded that there were human rights violations and abuse of authority in the investigation of the West Sea civil servant shooting incident. The committee recommended that prosecution standards be established, and that dismissal of charges be considered if cases fall short of those standards. An editorial argues that the standards for dismissing charges could potentially be applied to cases involving President Lee Jae-myung, raising significant concerns about bias.",
+        "perspective": "의혹 증폭 감시견",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "검찰 개혁 권고를 '편향'으로 프레이밍하고 특정 정치인(이재명) 사건 적용 가능성을 강조하여 검찰 견제 정책을 의심적으로 보는 보수적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 세상만사에 훈계 하더니 대학생 탄핵 규탄만 침묵하나",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "이재명 대통령이 다양한 국정 현안에 대해 발언하는 것과 달리 전국 대학가에서 이어지는 대법원장 탄핵 규탄 시위에는 침묵을 지키고 있음. 헌법 수호자로서의 책무를 방기한다는 비판이 제기되는 가운데, 대학 총학생회들이 대규모 집회를 예고하며 정권을 압박하고 있어 향후 갈등이 고조될 것으로 보임.",
+      "pullQuote": "헌법 수호자로서의 책무를 방기한다는 비판이 제기되는 가운데, 대학 총학생회들이 대규모 집회를 예고하며 정권을 압박하고 있다.",
+      "date": "2026-12-22",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/23/JWVY44STWBAI5NS6SDHYWH4GQQ/",
+      "gated": false,
+      "summary": [
+        "이재명 대통령이 대학생 탄핵 규탄 시위에 침묵을 지키고 있다.",
+        "헌법 수호자로서의 책무를 방기한다는 비판이 제기되고 있다.",
+        "대학 총학생회들의 대규모 집회 예고로 갈등 고조가 예상된다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#대학가",
+        "#침묵",
+        "#헌법"
+      ],
+      "stance": "대통령의 선별적 침묵이 헌법적 책무 방기이며 사회 갈등을 초래한다는 비판적 입장",
+      "topic": null,
+      "titleTr": "Opinion: Quick to Lecture on Everything Else, Yet Silent on Impeachment Condemnation by College Students",
+      "summaryTr": [
+        "President Lee Jae-myung is maintaining silence on college students' anti-impeachment protest rallies.",
+        "Critics argue he is shirking his duty as guardian of the constitution.",
+        "Large-scale rallies announced by university student councils are expected to escalate tensions."
+      ],
+      "bodyTr": "President Lee Jae-myung remains silent on the rallies condemning the impeachment of the Chief Justice of the Supreme Court that continue across university campuses nationwide, contrasting sharply with his public statements on various state affairs. As criticism mounts that he is shirking his duty as guardian of the constitution, university student councils are announcing large-scale gatherings to pressure the administration, suggesting that tensions will escalate further going forward.",
+      "perspective": "침묵의 위선 지적",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대통령의 헌법적 책무 강조와 대학생 시위 규탄을 정당한 것으로 프레이밍하며, 대통령의 '선별적 침묵'을 비판하는 보수적 입장으로 법치와 국가 질서를 우선시함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 세상만사에 훈계 하더니 대학생 탄핵 규탄만 침묵하나",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이재명 대통령이 다양한 국정 현안에 대해 발언하는 것과 달리 전국 대학가에서 이어지는 대법원장 탄핵 규탄 시위에는 침묵을 지키고 있음. 헌법 수호자로서의 책무를 방기한다는 비판이 제기되는 가운데, 대학 총학생회들이 대규모 집회를 예고하며 정권을 압박하고 있어 향후 갈등이 고조될 것으로 보임.",
+        "pullQuote": "헌법 수호자로서의 책무를 방기한다는 비판이 제기되는 가운데, 대학 총학생회들이 대규모 집회를 예고하며 정권을 압박하고 있다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/23/JWVY44STWBAI5NS6SDHYWH4GQQ/",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 대학생 탄핵 규탄 시위에 침묵을 지키고 있다.",
+          "헌법 수호자로서의 책무를 방기한다는 비판이 제기되고 있다.",
+          "대학 총학생회들의 대규모 집회 예고로 갈등 고조가 예상된다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#대학가",
+          "#침묵",
+          "#헌법"
+        ],
+        "stance": "대통령의 선별적 침묵이 헌법적 책무 방기이며 사회 갈등을 초래한다는 비판적 입장",
+        "topic": null,
+        "titleTr": "Opinion: Quick to Lecture on Everything Else, Yet Silent on Impeachment Condemnation by College Students",
+        "summaryTr": [
+          "President Lee Jae-myung is maintaining silence on college students' anti-impeachment protest rallies.",
+          "Critics argue he is shirking his duty as guardian of the constitution.",
+          "Large-scale rallies announced by university student councils are expected to escalate tensions."
+        ],
+        "bodyTr": "President Lee Jae-myung remains silent on the rallies condemning the impeachment of the Chief Justice of the Supreme Court that continue across university campuses nationwide, contrasting sharply with his public statements on various state affairs. As criticism mounts that he is shirking his duty as guardian of the constitution, university student councils are announcing large-scale gatherings to pressure the administration, suggesting that tensions will escalate further going forward.",
+        "perspective": "침묵의 위선 지적",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대통령의 헌법적 책무 강조와 대학생 시위 규탄을 정당한 것으로 프레이밍하며, 대통령의 '선별적 침묵'을 비판하는 보수적 입장으로 법치와 국가 질서를 우선시함."
+        }
+      },
+      {
+        "title": "[사설] “탄핵 반대 하나로 뭉치라” 張대표 리더십의 마지막 활로",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "국민의힘 장동혁 대표가 야권 원로들의 보수 통합 요구를 거부하고 내부 갈등에만 몰두하고 있다는 비판을 다룹니다. 계엄 사태 대응과 지지율 정체 속에서 당권을 수호하려는 장 대표의 행보가 중도층의 이탈을 부르고 있음을 지적합니다.",
+        "pullQuote": "탄핵 반대 하나로 뭉치라는 주장으로는 더 이상 국민의 신뢰를 되찾을 수 없다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/23/IJZUBJZ7HBGPXCCCASYUP5U3IQ/",
+        "gated": false,
+        "summary": [
+          "장동혁 대표, 야권 보수 통합 요구 거부하고 내부 갈등만 심화",
+          "계엄 사태 와중 당권 수호에만 집중, 지지율 정체 상태 지속",
+          "중도층 이탈 초래하는 리더십, 보수진영 결집의 마지막 기회 상실"
+        ],
+        "tags": [
+          "#탄핵정국",
+          "#보수진영",
+          "#당권갈등",
+          "#중도층이탈"
+        ],
+        "stance": "당의 단기 이익보다 보수 진영의 대의적 통합이 필요한 시점",
+        "topic": null,
+        "titleTr": "Editorial: \"Unite Against Impeachment\" — Chang's Last Stand for Leadership",
+        "summaryTr": [
+          "Rep. Jang Dong-hyuk refuses calls for conservative opposition unity, deepening internal conflict",
+          "Focused solely on maintaining party leadership amid martial law crisis, approval ratings remain stagnant",
+          "Leadership causing moderate voters to defect, missing last chance to rally conservative bloc"
+        ],
+        "bodyTr": "The ruling Democratic Party of Korea's floor leader Jang Dong-hyuk is facing criticism for rejecting calls from opposition elders for conservative unity while remaining preoccupied with internal conflicts. As the party struggles to respond to the martial law crisis and contend with stagnating approval ratings, floor leader Jang's efforts to maintain party control are prompting defections among moderate voters.",
+        "perspective": "답답한 기회상실",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "보수 진영의 단결과 통합을 강조하면서 야권 원로의 요구를 거부하는 보수 정당 지도부를 비판하는 보수 내부 담론으로, 보수진영 결집이라는 보수적 가치를 옹호하는 프레임"
+        }
+      },
+      {
+        "title": "[사설] 주가 폭락에 온 국민이 빈털터리, 연말 식당이 썰렁하다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "반도체 호황과 대조적인 민생 경제의 침체 원인을 주가 폭락과 정책 실패에서 찾고 있음. 1442만 개인 투자자의 손실과 외식업계의 불황을 조명하며 정부의 책임 있는 자세를 촉구하는 내용을 담고 있음.",
+        "pullQuote": "반도체 호황과 대조적인 민생 경제의 침체 원인을 주가 폭락과 정책 실패에서 찾고 있음",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/23/QM6TZHI4KJB3VFNLGYONM2XJHY/",
+        "gated": false,
+        "summary": [
+          "반도체 호황 속 개인투자자 1442만 명이 주가 폭락으로 손실을 입었다.",
+          "민생 경제 침체로 연말 외식업계까지 불황에 빠졌다.",
+          "정부는 정책 실패에 책임 있는 태도를 보여야 한다."
+        ],
+        "tags": [
+          "#주가폭락",
+          "#민생경제",
+          "#정책실패",
+          "#외식업계"
+        ],
+        "stance": "경제 양극화 심화에 대한 정부의 책임 있는 대응을 촉구하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Editorial: Stock Market Plunge Leaves Nation Empty-Handed, Restaurants Ghost in Year-End Rush",
+        "summaryTr": [
+          "Despite the semiconductor boom, 14.42 million individual investors suffered losses from the stock market collapse.",
+          "With the consumer economy in slump, the restaurant industry has fallen into recession heading into year-end.",
+          "The government must demonstrate accountability for its policy failures."
+        ],
+        "bodyTr": "The editorial points to stock market collapse and policy failures as causes of economic stagnation in people's livelihoods, contrasting sharply with the semiconductor boom. It highlights the losses suffered by 14.42 million individual investors and the downturn in the food service industry, while calling for the government to take responsible action.",
+        "perspective": "정부 책임론 목청",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부 정책 실패와 경제 양극화(반도체 호황 vs 민생 침체)를 구조적 문제로 비판하며 정부 책임을 강조하는 프레이밍이 진보적 관점을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 폭주 여당 견제 못 하고 ‘흙탕물 싸움’, 이러고도 제1 야당인가",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 30면 보수 진영 원로들이 “이재명 정권은 헌정 질서 파괴를 중단하라”며 조희대 대법원장 탄핵소추 철회와 한준호 행정안전부 장관 파면 등을 요구하면서 보수 대통합을 촉구하는 성명을 발표했다. 김무성·이재오 상임고문 등 국민의힘 계열 전직 의원 110명은 “정권의 폭주로 나라가 위기인 지금 대의를 위해 소리(小利))를 버려야 한다”고 했다. 특히 “투쟁 동력 상실의 가장 큰 원인은 국민의힘 분열”이라고 질타했다. 제1 야당이 제 역할을 하지 못하고 사분오열된 상황을 겨냥한 쓴소리다. 그럼에도 장동혁 국민의힘 대표의 현실 인식은 실망을 넘어 우려를 낳는다. 그는 원로들과의 면담에서 통합론에 대해 “여러 목소리가 싸움의 동력을 떨어뜨린다”며 선을 그었다. 연대와 통합의 범위·시기에 대해선 ‘정무적 판단’을 운운하며 뭉개고 말았다. 장 대표는 앞서 보수 통합론을 생수통에 흙탕물을 넣는 것에 비유해 논란을 자초했다. 범여권의 대법원장 탄핵으로 헌정 질서가 위태로운 중대 국면에 이런 식의 편 가르기가 무슨 도움이 되겠는가. 이러는 사이 정점식 국민의힘 원내대표, 한동훈 무소속 의원, 오세훈 서울시장은 각개전투식 탄핵 규탄 시위로 뿔뿔이 흩어져 있다. 대학생들이 한겨울에 밤샘 총회를 하며 헌법 수호를 외치는 상황까지 온 데에는 집안싸움에만 매몰된 야당의 책임도 크다. 장동혁 국민의힘 대표와 오세훈 서울시장, 한동훈 무소속 의원(왼쪽부터). 임현동 기자 국민의힘은 지난 18일 발표된 한국갤럽 조사에서 당 지지율 33%로 더불어민주당(32%)을 오차범위 내에서 제쳤지만, 그것을 국민의힘의 성과로 볼 상황은 아니다. 오히려 무당층이 33%에서 40%로 늘어난 건 정권 심판론이 거센 와중에도 중도·무당층 상당수는 여전히 국민의힘을 대안 세력으로 여기지 않는다는 의미다. 장 대표를 비롯해 국민의힘 인사들이 정말로 대한민국의 민주주의를 걱정하고 있다면 정치적 유불리보다 야당의 책임과 사명을 우선할 때다. 당내 민주주의 복원과 통합이 그 출발점이 돼야 하는 건 당연하다. 정권의 폭주를 바로잡고 국정 대안을 제시하는 야당의 본령을 다하지 못한다면 성난 민심은 여당뿐 아니라 야당에로 향할 수도 있다.",
+      "pullQuote": "정권의 폭주를 바로잡고 국정 대안을 제시하는 야당의 본령을 다하지 못한다면 성난 민심은 여당뿐 아니라 야당에로 향할 수도 있다.",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.joongang.co.kr/article/25490012",
+      "gated": false,
+      "summary": [
+        "보수 진영 원로들이 국민의힘에 단합을 촉구했으나 장동혁 대표가 거부했다.",
+        "야당이 내분에만 빠져 여당 견제 역할을 제대로 하지 못하고 있다.",
+        "무당층 40%가 국민의힘을 대안으로 보지 않으며 야당 책임론이 커지고 있다."
+      ],
+      "tags": [
+        "#야당분열",
+        "#보수통합",
+        "#헌정위기",
+        "#정치책임"
+      ],
+      "stance": "야당은 내부 갈등보다 헌정 수호와 국정 감시라는 본래 책임을 먼저 완수해야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: Failing to Check the Runaway Ruling Party, Just Trading Mud—Can This Really Be the Main Opposition?",
+      "summaryTr": [
+        "Conservative elder statesmen urged unity within the People Power Party, but Representative Jang Dong-hyuk refused.",
+        "The opposition party is consumed by internal divisions and failing to properly check the ruling party.",
+        "Forty percent of swing voters do not view the People Power Party as an alternative, and criticism of the opposition is growing."
+      ],
+      "bodyTr": "Senior conservatives have issued a statement urging conservative unity, calling for the Lee Jae-myung administration to cease destroying constitutional order and demanding the withdrawal of impeachment proceedings against Chief Justice Cho Hee-dae and the dismissal of Interior and Safety Minister Han Joon-ho. One hundred ten former lawmakers affiliated with the People Power Party, including standing advisors Kim Moo-sung and Lee Jae-oh, stated that \"at a time when the nation faces crisis due to the administration's recklessness, we must abandon petty interests for the greater cause.\" They particularly criticized the opposition, saying that \"the greatest cause of lost momentum in our struggle is the division within the People Power Party.\" This pointed criticism targets the main opposition party's failure to fulfill its role and its fragmented state. Yet Representative Jang Dong-hyeok's grasp of reality raises concerns beyond disappointment. In meetings with the elders, he drew a line on unification efforts, claiming that \"multiple voices weaken the momentum for action.\" He sidestepped questions about the scope and timing of cooperation and integration, invoking \"political judgment.\" Representative Jang previously drew controversy by comparing conservative unification to pouring muddy water into a bottle of purified water. How can such divisive framing help at this critical juncture when constitutional order is endangered by the ruling bloc's impeachment of the chief justice? Meanwhile, Party Floor Leader Jung Chung-sik, independent lawmaker Han Dong-hun, and Seoul Mayor Oh Se-hoon are scattered in separate impeachment rallies. The opposition party's responsibility is significant for a situation where college students hold all-night general assemblies in the depths of winter calling for constitutional protection, all while consumed by internal strife. Although the People Power Party led the Democratic Party of Korea by 33 percent to 32 percent in a Gallup survey released on the 18th, within the margin of error, this cannot be viewed as the party's achievement. Rather, the increase in independent voters from 33 percent to 40 percent means that despite intense calls for regime accountability, a considerable portion of moderate and independent voters still do not regard the People Power Party as an alternative force. If Representative Jang and other People Power Party figures genuinely care about South Korea's democracy, they must prioritize the opposition's responsibility and mission over political advantage. Restoring internal party democracy and unity must serve as the starting point. If the opposition fails to fulfill its fundamental role of correcting the administration's overreach and presenting policy alternatives, public anger may be directed not only at the ruling party but also at the opposition.",
+      "perspective": "야당 한심 타령",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "야당(국민의힘)의 분열을 맹렬히 비판하며 '헌정 질서 파괴'를 저지르는 여당(이재명 정권)에 대한 강경한 견제를 촉구하는 보수적 프레임으로, 야당 단합과 안보·법치 중심의 보수 통합론을 강조한다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 폭주 여당 견제 못 하고 ‘흙탕물 싸움’, 이러고도 제1 야당인가",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 보수 진영 원로들이 “이재명 정권은 헌정 질서 파괴를 중단하라”며 조희대 대법원장 탄핵소추 철회와 한준호 행정안전부 장관 파면 등을 요구하면서 보수 대통합을 촉구하는 성명을 발표했다. 김무성·이재오 상임고문 등 국민의힘 계열 전직 의원 110명은 “정권의 폭주로 나라가 위기인 지금 대의를 위해 소리(小利))를 버려야 한다”고 했다. 특히 “투쟁 동력 상실의 가장 큰 원인은 국민의힘 분열”이라고 질타했다. 제1 야당이 제 역할을 하지 못하고 사분오열된 상황을 겨냥한 쓴소리다. 그럼에도 장동혁 국민의힘 대표의 현실 인식은 실망을 넘어 우려를 낳는다. 그는 원로들과의 면담에서 통합론에 대해 “여러 목소리가 싸움의 동력을 떨어뜨린다”며 선을 그었다. 연대와 통합의 범위·시기에 대해선 ‘정무적 판단’을 운운하며 뭉개고 말았다. 장 대표는 앞서 보수 통합론을 생수통에 흙탕물을 넣는 것에 비유해 논란을 자초했다. 범여권의 대법원장 탄핵으로 헌정 질서가 위태로운 중대 국면에 이런 식의 편 가르기가 무슨 도움이 되겠는가. 이러는 사이 정점식 국민의힘 원내대표, 한동훈 무소속 의원, 오세훈 서울시장은 각개전투식 탄핵 규탄 시위로 뿔뿔이 흩어져 있다. 대학생들이 한겨울에 밤샘 총회를 하며 헌법 수호를 외치는 상황까지 온 데에는 집안싸움에만 매몰된 야당의 책임도 크다. 장동혁 국민의힘 대표와 오세훈 서울시장, 한동훈 무소속 의원(왼쪽부터). 임현동 기자 국민의힘은 지난 18일 발표된 한국갤럽 조사에서 당 지지율 33%로 더불어민주당(32%)을 오차범위 내에서 제쳤지만, 그것을 국민의힘의 성과로 볼 상황은 아니다. 오히려 무당층이 33%에서 40%로 늘어난 건 정권 심판론이 거센 와중에도 중도·무당층 상당수는 여전히 국민의힘을 대안 세력으로 여기지 않는다는 의미다. 장 대표를 비롯해 국민의힘 인사들이 정말로 대한민국의 민주주의를 걱정하고 있다면 정치적 유불리보다 야당의 책임과 사명을 우선할 때다. 당내 민주주의 복원과 통합이 그 출발점이 돼야 하는 건 당연하다. 정권의 폭주를 바로잡고 국정 대안을 제시하는 야당의 본령을 다하지 못한다면 성난 민심은 여당뿐 아니라 야당에로 향할 수도 있다.",
+        "pullQuote": "정권의 폭주를 바로잡고 국정 대안을 제시하는 야당의 본령을 다하지 못한다면 성난 민심은 여당뿐 아니라 야당에로 향할 수도 있다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.joongang.co.kr/article/25490012",
+        "gated": false,
+        "summary": [
+          "보수 진영 원로들이 국민의힘에 단합을 촉구했으나 장동혁 대표가 거부했다.",
+          "야당이 내분에만 빠져 여당 견제 역할을 제대로 하지 못하고 있다.",
+          "무당층 40%가 국민의힘을 대안으로 보지 않으며 야당 책임론이 커지고 있다."
+        ],
+        "tags": [
+          "#야당분열",
+          "#보수통합",
+          "#헌정위기",
+          "#정치책임"
+        ],
+        "stance": "야당은 내부 갈등보다 헌정 수호와 국정 감시라는 본래 책임을 먼저 완수해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Failing to Check the Runaway Ruling Party, Just Trading Mud—Can This Really Be the Main Opposition?",
+        "summaryTr": [
+          "Conservative elder statesmen urged unity within the People Power Party, but Representative Jang Dong-hyuk refused.",
+          "The opposition party is consumed by internal divisions and failing to properly check the ruling party.",
+          "Forty percent of swing voters do not view the People Power Party as an alternative, and criticism of the opposition is growing."
+        ],
+        "bodyTr": "Senior conservatives have issued a statement urging conservative unity, calling for the Lee Jae-myung administration to cease destroying constitutional order and demanding the withdrawal of impeachment proceedings against Chief Justice Cho Hee-dae and the dismissal of Interior and Safety Minister Han Joon-ho. One hundred ten former lawmakers affiliated with the People Power Party, including standing advisors Kim Moo-sung and Lee Jae-oh, stated that \"at a time when the nation faces crisis due to the administration's recklessness, we must abandon petty interests for the greater cause.\" They particularly criticized the opposition, saying that \"the greatest cause of lost momentum in our struggle is the division within the People Power Party.\" This pointed criticism targets the main opposition party's failure to fulfill its role and its fragmented state. Yet Representative Jang Dong-hyeok's grasp of reality raises concerns beyond disappointment. In meetings with the elders, he drew a line on unification efforts, claiming that \"multiple voices weaken the momentum for action.\" He sidestepped questions about the scope and timing of cooperation and integration, invoking \"political judgment.\" Representative Jang previously drew controversy by comparing conservative unification to pouring muddy water into a bottle of purified water. How can such divisive framing help at this critical juncture when constitutional order is endangered by the ruling bloc's impeachment of the chief justice? Meanwhile, Party Floor Leader Jung Chung-sik, independent lawmaker Han Dong-hun, and Seoul Mayor Oh Se-hoon are scattered in separate impeachment rallies. The opposition party's responsibility is significant for a situation where college students hold all-night general assemblies in the depths of winter calling for constitutional protection, all while consumed by internal strife. Although the People Power Party led the Democratic Party of Korea by 33 percent to 32 percent in a Gallup survey released on the 18th, within the margin of error, this cannot be viewed as the party's achievement. Rather, the increase in independent voters from 33 percent to 40 percent means that despite intense calls for regime accountability, a considerable portion of moderate and independent voters still do not regard the People Power Party as an alternative force. If Representative Jang and other People Power Party figures genuinely care about South Korea's democracy, they must prioritize the opposition's responsibility and mission over political advantage. Restoring internal party democracy and unity must serve as the starting point. If the opposition fails to fulfill its fundamental role of correcting the administration's overreach and presenting policy alternatives, public anger may be directed not only at the ruling party but also at the opposition.",
+        "perspective": "야당 한심 타령",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "야당(국민의힘)의 분열을 맹렬히 비판하며 '헌정 질서 파괴'를 저지르는 여당(이재명 정권)에 대한 강경한 견제를 촉구하는 보수적 프레임으로, 야당 단합과 안보·법치 중심의 보수 통합론을 강조한다."
+        }
+      },
+      {
+        "title": "[사설] 대학생들이 일깨운 민주주의와 삼권분립의 가치",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 30면 그제 밤부터 오늘 새벽까지 서울대와 서강대·중앙대·부산대·연세대에서 학생총회가 잇따라 열려 조희대 대법원장 탄핵소추 규탄 결의안이 압도적 찬성으로 채택됐다. 서울대에서 학생총회가 열린 것은 12·3 비상계엄 이후 2년 만이다. 이재명 대통령의 모교인 중앙대에선 13년 만에, 부산대에선 8년 만에 학생총회가 성사됐다. 지난 18일 고려대를 시작으로 1만여 명의 대학생들이 겨울 추위 속에서 토론을 통해 대법원장 탄핵소추가 부당하다는 결론을 낸 것은 한국 민주주의 역사의 중대 장면으로 기록될 것이다. 어제는 경희대·서울시립대·한국외대 학생들도 탄핵소추 규탄 공동 시국선언을 했다. 대학생들 주장의 핵심에는 삼권분립과 사법부 독립이라는 헌법적 가치가 있다. 국회에 탄핵소추권이 있다고 해서 이를 마구잡이로 행사하는 것은 정당하지 않으며, 국회를 지배하는 다수당일지라도 삼권분립의 원칙을 존중해야 한다는 것이다. 학생들이 고려대 총학생회 중앙비상대책위원회 총회에 참석하고자 17일 서울 성북구 고려대 중앙광장을 채우고 있다. 이날 최대 1000명의 학생이 모였지만, 개의 기준인 2000명에는 미치지 못해 ‘조희대 대법원장 탄핵소추안 가결에 대한 규탄’ 안건을 논의할 총회는 열리지 않았다. 곽주영 기자 어제 김민석 더불어민주당 대표는 탄핵 추진 과정에서 국민과의 소통과 공감대 형성 노력이 부족했다는 지적을 수용한다며 대학생들과의 대화를 제안했다. 그러나 같은 날 윤준병 민주당 의원은 대학생들이 민주당의 탄핵소추를 비판하면서 조 대법원장을 비판하지 않는 것이 이해되지 않는다고 했다. 이런 인식이 민주당의 다수 의견이라면 대학생들과 대화를 한다고 어떤 성과가 있을지 의문이다. 학생들이 제기하는 문제는 탄핵소추 과정에서의 숙의와 공감대 부족에 그치지 않는다. 어떻게 21세기 대한민국에서 집권세력이 사법부의 독립과 삼권분립을 유린하는 일이 버젓이 일어날 수 있는지를 물으며 대한민국의 민주주의를 우려하고 있는 것이다. 어제 이언주 민주당 의원은 의원총회에서 청년들의 목소리와 국민 다수의 민심을 무겁게 받아들여 조 대법원장 탄핵소추 철회를 포함한 수습 방안을 마련해야 한다고 주장했다가 비판을 받았다고 한다. 민심과 동떨어진 민주당의 현주소를 보여준다. 국회가 의결한 탄핵소추를 철회하는 것에 대한 명확한 규정은 없지만 법조계에선 불가능한 것은 아니라는 해석이 있다. 국민의힘도 탄핵 철회 결의안을 당론으로 발의하기로 했다. 대학생들이 학업과 일상을 뒤로하고 밤샘 총회에 나서 헌법적 가치를 일깨웠고, 그 움직임은 더욱 확산되고 있다. 민주당은 더는 민심을 거스르지 말고 대법원장 탄핵에 대한 통렬한 반성과 함께 사태를 수습할 근본 해법을 내놓아야 할 것이다.",
+        "pullQuote": "어떻게 21세기 대한민국에서 집권세력이 사법부의 독립과 삼권분립을 유린하는 일이 버젓이 일어날 수 있는지를 물으며 대한민국의 민주주의를 우려하고 있는 것이다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.joongang.co.kr/article/25490014",
+        "gated": false,
+        "summary": [
+          "대학생 1만여 명이 겨울밤 총회로 대법원장 탄핵소추 규탄을 채택했다.",
+          "학생들은 삼권분립과 사법부 독립이라는 헌법적 가치를 주장하고 있다.",
+          "민주당은 국민 여론을 외면한 채 탄핵을 강행한 점을 반성해야 한다."
+        ],
+        "tags": [
+          "#대학생시위",
+          "#탄핵소추",
+          "#삼권분립",
+          "#민주주의"
+        ],
+        "stance": "정당의 다수당 지위도 헌법적 가치를 초월할 수 없으며, 민주당은 여론 수렴과 성숙한 소통으로 사태를 수습해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: College Students Awaken the Value of Democracy and Separation of Powers",
+        "summaryTr": [
+          "About 10,000 university students adopted a resolution condemning the impeachment motion against the Chief Justice of the Supreme Court at a late-night general assembly.",
+          "Students are asserting constitutional values of separation of powers and judicial independence.",
+          "The Democratic Party must reflect on pushing forward with impeachment while ignoring public opinion."
+        ],
+        "bodyTr": "A series of student general assemblies were held at Seoul National University, Sogang University, Chung-Ang University, Pusan National University, and Yonsei University from the night before yesterday through early this morning, with resolutions condemning the impeachment motion against Chief Justice Cho Hee-dae passed by overwhelming majorities. This marks the first student general assembly at Seoul National University in two years since the December 3 emergency martial law. At Chung-Ang University, the alma mater of President Lee Jae-myung, a student assembly was held for the first time in 13 years, while Pusan National University held one for the first time in eight years. Beginning with Korea University on the 18th, approximately 10,000 university students engaged in deliberation through the winter cold and reached the conclusion that the impeachment motion against the Chief Justice is unjust. This will be recorded as a significant moment in the history of Korean democracy. Yesterday, students from Kyung Hee University, Seoul City University, and Hankuk University of Foreign Studies also issued a joint statement condemning the impeachment motion. At the core of the students' argument lies the constitutional values of separation of powers and judicial independence. Even if the National Assembly possesses the power to impeach, exercising it recklessly is not justified, and the majority party controlling the National Assembly must still respect the principle of separation of powers. Yesterday, Democratic Party leader Kim Min-seok acknowledged concerns raised about insufficient communication and consensus-building in the impeachment process and proposed dialogue with university students. However, on the same day, Democratic Party member Yun Jun-byung expressed confusion over why students criticizing the Democratic Party's impeachment motion did not criticize Chief Justice Cho. If this represents the prevailing view within the Democratic Party, it is questionable what benefit dialogue with students would yield. The issues raised by students extend beyond insufficient deliberation and consensus-building in the impeachment process. They are voicing concerns about Korean democracy itself, asking how the ruling forces could so openly violate judicial independence and separation of powers in 21st-century South Korea. Yesterday, Democratic Party member Lee Eon-joo reportedly faced criticism after arguing at a party general meeting that the party must seriously consider public opinion and youth voices and devise solutions including withdrawal of the impeachment motion against Chief Justice Cho. This reflects the Democratic Party's current position, which has become divorced from public sentiment. While there are no clear statutory provisions for withdrawing an impeachment motion passed by the National Assembly, legal experts suggest it is not necessarily impossible. The People Power Party has also decided to introduce a resolution to withdraw the impeachment as party policy. University students have foregone their studies and daily lives to participate in all-night assemblies and awaken constitutional values, and this movement continues to spread. The Democratic Party must no longer go against public will and must present fundamental solutions to resolve the situation alongside a thorough reflection on the impeachment of the Chief Justice.",
+        "perspective": "사법부 옹호의 역설",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립과 삼권분립 원칙을 강조하며 국회 다수당(민주당)의 탄핵소추를 헌법적 위반으로 비판하고, 대학생들을 이를 지지하는 세력으로 프레이밍하여 집권세력을 견제하는 보수적 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Telemedicine’s delivery gap",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Korea launches long-delayed service amid concerns over delivery curbs, misuse A doctor can be only a screen away, but the medicine may still be out of reach. This is the paradox of South Korea’s telemedicine reform, due to take effect on Thursday. The official launch of the telemedicine system took nearly seven years after temporary authorization began in February 2020 and a pilot followed in June 2023. The milestone has been a long time coming. A pilot program for remote diagnosis began in 1988, yet legal and professional resistance kept the service in trials for 38 years. From 2020 to 2023, 13.79 million people received 36.61 million remote consultations. Formalizing the service should help those unable to reach clinics, especially in aging communities with thin medical coverage. Yet the final rules keep certain barriers that undercut its promise. The sharpest gap is between returning and first-time patients. Anyone treated in person for the same condition at the same clinic within the previous six months can consult that institution remotely regardless of location, with no limit on prescription duration. A first-time patient, by contrast, must generally use a provider in the same city or province as the patient’s registered or actual residence. Prescriptions are usually limited to seven days. A verified treatment history and a doctor's approval permit a 30-day prescription once a year. Such caution may be defensible when doctors lack a prior record or physical examination. Yet a regional boundary is a crude proxy for clinical safety. Nearly 29 percent of small local administrative units have neither a pharmacy nor a convenience store selling basic emergency medicines. A service designed to overcome distance should not leave geography as a barrier to care. The same contradiction extends to medication delivery. Most patients must collect prescriptions in person even after consulting a doctor by phone or video. Home delivery is confined to designated groups, including residents of islands and remote areas, long-term care recipients, people with registered disabilities and patients with rare diseases. Proxy collection is allowed in limited circumstances. For patients unable to travel, a digital consultation followed by a trip to the pharmacy leaves care incomplete. Korea should address this gap. The US, Britain, France, Japan and Australia have already paired remote consultations with electronic prescriptions and regulated medication delivery. There are sound reasons to guard against careless remote prescribing. During the pilot, one patient was prescribed medicines containing the same active ingredient for a cumulative 3,036 days in 2025. The rules keep primary care clinics at the center, limit remote consultations to 30 percent of an institution’s total consultations and bar remote prescriptions for narcotics, psychotropic drugs, emergency contraceptives and injectable obesity treatments. National Health Insurance coverage is also limited to two remote consultations a month at the same institution. Professional resistance has also shaped the system. The Korean Medical Association has threatened a boycott, while the Korean Pharmaceutical Association has urged pharmacies to withhold medication handovers outside their premises. To facilitate telemedicine, the government has removed the monthly cap of 500 consultations per doctor and relaxed delivery requirements, replacing mandatory compliance with best-effort obligations. But the public verification system that is needed to check eligibility and treatment histories is not expected to be ready until 2028, leaving clinics to conduct those checks manually. Policy must distinguish genuine safeguards from restrictions that protect professional territory. The government should accelerate the rollout of the public verification system, establish enforceable standards for medication delivery and pharmacist counseling, and widen home delivery in stages as safeguards become operational. Medical and pharmaceutical groups should help write workable rules rather than obstruct the service. After nearly four decades of experimentation, the country is finally moving telemedicine out of the testing room. Its success will depend on whether the medicine can catch up with the doctor on the screen. Time to buy gold? Institutional buying fuels rebound hopes, but risks remain As gold prices tumble more than 30% from their peak, central banks and major asset managers are returning to the market Student backlash over chief justice’s impeachment builds toward mass protest North Korea's per capita income just 3.6% of South's Foreign property buyers flagged for 543 suspected violations in Korea Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting Survive & Thrive A guide to living in South Korea for those new to the country World Class Conversations with education leaders shaping learning in Korea and beyond [Editorial] Free isn’t enough [Lee Byung-jong] Hard look at Korea's soft power [Editorial] Bargaining with security [Peter Singer] Preventing an AI apocalypse [Editorial] Think before moving British rock band wanted Korean pizza. It got a legal threat from Italy North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's Canada enlists HD Hyundai to speed up warship construction Time to buy gold? Major institutions' return to gold feeds rebound hopes, but uncertainties remain 46 crime suspects extradited from Cambodia",
+      "pullQuote": "A service designed to overcome distance should not leave geography as a barrier to care.",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.koreaherald.com/article/10977669",
+      "gated": false,
+      "summary": [
+        "South Korea launches telemedicine after 38 years of trials, but geographic and delivery barriers limit access for new patients.",
+        "First-time patients face regional restrictions and 7-day prescriptions, while returning patients enjoy unrestricted remote care.",
+        "Home medication delivery remains limited despite successful pilots; most patients must collect prescriptions in person."
+      ],
+      "tags": [
+        "#telemedicine",
+        "#healthcare-reform",
+        "#south-korea",
+        "#prescription-delivery"
+      ],
+      "stance": "Reform is necessary but incomplete; Korea must eliminate geographic restrictions and expand home delivery to fulfill telemedicine's promise.",
+      "topic": null,
+      "titleTr": "원격의료의 접근성 격차",
+      "summaryTr": [
+        "한국, 38년간의 시험 끝에 원격의료 시작…지역과 배송 장벽으로 신규 환자 접근성 제한",
+        "초진 환자는 지역 제한과 7일 처방약 대상, 재진 환자는 무제한 원격진료 가능",
+        "성공적인 시범 운영에도 약 배송 서비스 제한적…대다수 환자 처방약 직접 수령해야"
+      ],
+      "bodyTr": "의료원격진료 서비스가 공식 출범했지만 배송 제한과 오용 우려가 제기되고 있다. 의사는 화면 너머에 있을지 몰라도 약은 여전히 손에 닿지 않을 수 있다. 이것이 목요일부터 시행될 한국의 의료원격진료 개혁의 역설이다. 2020년 2월 임시 허가가 시작되고 2023년 6월 시범 사업을 거친 후 공식 제도 출범까지 거의 7년이 걸렸다. 이 이정표는 오래 기다려온 것이다. 1988년 원격 진단 시범 프로젝트가 시작된 이후 법적, 전문적 반발로 인해 38년간 시험 단계에 머물렀다. 2020년부터 2023년까지 1,379만 명이 3,661만 건의 원격 상담을 받았다. 이 서비스를 정식화하면 특히 의료 접근성이 취약한 고령화 지역의 진료소에 갈 수 없는 사람들에게 도움이 될 것이다. 그러나 최종 규정은 그 약속을 훼손하는 특정 장벽들을 유지하고 있다. 가장 큰 차이는 기존 환자와 신규 환자 사이에 있다. 지난 6개월 이내에 같은 진료소에서 같은 질환으로 진료받은 사람은 거주지와 관계없이 원격 상담을 받을 수 있으며 처방 기간의 제한이 없다. 반면 신규 환자는 일반적으로 환자의 주소지나 현주소와 같은 도시나 지역의 의료 제공자를 이용해야 한다. 처방약은 보통 7일로 제한된다. 확인된 치료 기록과 의사의 승인이 있으면 연 1회 30일 처방이 가능하다. 의사가 이전 진료 기록이나 직접 진찰이 없을 때 이러한 신중함은 정당할 수 있다. 그러나 지역적 경계는 임상적 안전성을 측정하는 조잡한 대리 지표다. 작은 지역 행정 단위의 약 29%에는 약국이나 기본 응급약을 판매하는 편의점이 모두 없다. 거리를 극복하기 위해 설계된 서비스가 지리적 조건을 의료 접근의 장벽으로 남겨서는 안 된다. 같은 모순이 약 배송까지 확대된다. 대부분의 환자는 의사와 전화나 영상으로 상담한 후에도 처방약을 직접 약국에 가서 받아야 한다. 약 배송은 섬과 오지 주민, 요양 시설 입소자, 등록된 장애인, 희귀질환자를 포함한 지정된 집단으로만 제한된다. 대리 수령은 제한된 경우에만 허용된다. 이동이 어려운 환자에게 디지털 상담 후 약국 방문은 의료 서비스를 완성하지 못한다. 한국은 이 간극을 해결해야 한다. 미국, 영국, 프랑스, 일본, 호주는 이미 원격 상담과 전자 처방, 규제된 약 배송을 연계하고 있다. 부주의한 원격 처방을 경계할 타당한 이유들이 있다. 시범 사업 중 한 환자가 2025년에 같은 활성 성분을 포함한 약을 누적 3,036일분 처방받았다. 규정은 1차 의료 클리닉을 중심에 두고 원격 상담을 의료 기관 전체 상담의 30%로 제한하며 마약, 향정신성 약물, 응급 피임약, 주사형 비만 치료제의 원격 처방을 금지한다. 국민건강보험 적용도 같은 의료 기관에서 월 2건의 원격 상담으로 제한된다. 전문직 저항도 체계에 영향을 미쳤다. 대한의사협회는 보이콧을 위협했고 대한약사회는 약국 밖 약 배송 중단을 촉구했다. 원격진료를 활성화하기 위해 정부는 의사당 월 500건 상담 한도를 폐지하고 배송 요구 사항을 완화했으며 의무적 준수를 최선의 노력 의무로 대체했다. 그러나 적격성과 치료 기록을 확인하는 데 필요한 공공 검증 시스템은 2028년까지 준비되지 않을 것으로 예상되어 진료소가 수동으로 확인해야 한다. 정책은 진정한 안전 장치와 전문직 영역을 보호하는 제약을 구분해야 한다. 정부는 공공 검증 시스템의 출범을 가속화하고 약 배송 및 약사 상담에 대한 강제 기준을 수립하며 안전 장치가 작동하면서 단계적으로 가정 배송을 확대해야 한다. 의료 및 제약 단체는 서비스를 방해하기보다는 실행 가능한 규정 작성에 도움을 주어야 한다. 거의 40년의 실험 끝에 한국은 마침내 원격진료를 시험실 밖으로 내보내고 있다. 그 성공은 약이 화면 속 의사를 따라잡을 수 있느냐에 달려 있다.",
+      "perspective": "rollout skepticism with caveats",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial critiques professional resistance and territorial protection by medical/pharmaceutical associations as obstructing public access to healthcare, while advocating for regulatory reform to expand telemedicine delivery—framing service expansion as overcoming structural barriers to care."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Telemedicine’s delivery gap",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Korea launches long-delayed service amid concerns over delivery curbs, misuse A doctor can be only a screen away, but the medicine may still be out of reach. This is the paradox of South Korea’s telemedicine reform, due to take effect on Thursday. The official launch of the telemedicine system took nearly seven years after temporary authorization began in February 2020 and a pilot followed in June 2023. The milestone has been a long time coming. A pilot program for remote diagnosis began in 1988, yet legal and professional resistance kept the service in trials for 38 years. From 2020 to 2023, 13.79 million people received 36.61 million remote consultations. Formalizing the service should help those unable to reach clinics, especially in aging communities with thin medical coverage. Yet the final rules keep certain barriers that undercut its promise. The sharpest gap is between returning and first-time patients. Anyone treated in person for the same condition at the same clinic within the previous six months can consult that institution remotely regardless of location, with no limit on prescription duration. A first-time patient, by contrast, must generally use a provider in the same city or province as the patient’s registered or actual residence. Prescriptions are usually limited to seven days. A verified treatment history and a doctor's approval permit a 30-day prescription once a year. Such caution may be defensible when doctors lack a prior record or physical examination. Yet a regional boundary is a crude proxy for clinical safety. Nearly 29 percent of small local administrative units have neither a pharmacy nor a convenience store selling basic emergency medicines. A service designed to overcome distance should not leave geography as a barrier to care. The same contradiction extends to medication delivery. Most patients must collect prescriptions in person even after consulting a doctor by phone or video. Home delivery is confined to designated groups, including residents of islands and remote areas, long-term care recipients, people with registered disabilities and patients with rare diseases. Proxy collection is allowed in limited circumstances. For patients unable to travel, a digital consultation followed by a trip to the pharmacy leaves care incomplete. Korea should address this gap. The US, Britain, France, Japan and Australia have already paired remote consultations with electronic prescriptions and regulated medication delivery. There are sound reasons to guard against careless remote prescribing. During the pilot, one patient was prescribed medicines containing the same active ingredient for a cumulative 3,036 days in 2025. The rules keep primary care clinics at the center, limit remote consultations to 30 percent of an institution’s total consultations and bar remote prescriptions for narcotics, psychotropic drugs, emergency contraceptives and injectable obesity treatments. National Health Insurance coverage is also limited to two remote consultations a month at the same institution. Professional resistance has also shaped the system. The Korean Medical Association has threatened a boycott, while the Korean Pharmaceutical Association has urged pharmacies to withhold medication handovers outside their premises. To facilitate telemedicine, the government has removed the monthly cap of 500 consultations per doctor and relaxed delivery requirements, replacing mandatory compliance with best-effort obligations. But the public verification system that is needed to check eligibility and treatment histories is not expected to be ready until 2028, leaving clinics to conduct those checks manually. Policy must distinguish genuine safeguards from restrictions that protect professional territory. The government should accelerate the rollout of the public verification system, establish enforceable standards for medication delivery and pharmacist counseling, and widen home delivery in stages as safeguards become operational. Medical and pharmaceutical groups should help write workable rules rather than obstruct the service. After nearly four decades of experimentation, the country is finally moving telemedicine out of the testing room. Its success will depend on whether the medicine can catch up with the doctor on the screen. Time to buy gold? Institutional buying fuels rebound hopes, but risks remain As gold prices tumble more than 30% from their peak, central banks and major asset managers are returning to the market Student backlash over chief justice’s impeachment builds toward mass protest North Korea's per capita income just 3.6% of South's Foreign property buyers flagged for 543 suspected violations in Korea Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting Survive & Thrive A guide to living in South Korea for those new to the country World Class Conversations with education leaders shaping learning in Korea and beyond [Editorial] Free isn’t enough [Lee Byung-jong] Hard look at Korea's soft power [Editorial] Bargaining with security [Peter Singer] Preventing an AI apocalypse [Editorial] Think before moving British rock band wanted Korean pizza. It got a legal threat from Italy North Korea's economy grows for 3rd straight year, but per capita income just 3.6% of South's Canada enlists HD Hyundai to speed up warship construction Time to buy gold? Major institutions' return to gold feeds rebound hopes, but uncertainties remain 46 crime suspects extradited from Cambodia",
+        "pullQuote": "A service designed to overcome distance should not leave geography as a barrier to care.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.koreaherald.com/article/10977669",
+        "gated": false,
+        "summary": [
+          "South Korea launches telemedicine after 38 years of trials, but geographic and delivery barriers limit access for new patients.",
+          "First-time patients face regional restrictions and 7-day prescriptions, while returning patients enjoy unrestricted remote care.",
+          "Home medication delivery remains limited despite successful pilots; most patients must collect prescriptions in person."
+        ],
+        "tags": [
+          "#telemedicine",
+          "#healthcare-reform",
+          "#south-korea",
+          "#prescription-delivery"
+        ],
+        "stance": "Reform is necessary but incomplete; Korea must eliminate geographic restrictions and expand home delivery to fulfill telemedicine's promise.",
+        "topic": null,
+        "titleTr": "원격의료의 접근성 격차",
+        "summaryTr": [
+          "한국, 38년간의 시험 끝에 원격의료 시작…지역과 배송 장벽으로 신규 환자 접근성 제한",
+          "초진 환자는 지역 제한과 7일 처방약 대상, 재진 환자는 무제한 원격진료 가능",
+          "성공적인 시범 운영에도 약 배송 서비스 제한적…대다수 환자 처방약 직접 수령해야"
+        ],
+        "bodyTr": "의료원격진료 서비스가 공식 출범했지만 배송 제한과 오용 우려가 제기되고 있다. 의사는 화면 너머에 있을지 몰라도 약은 여전히 손에 닿지 않을 수 있다. 이것이 목요일부터 시행될 한국의 의료원격진료 개혁의 역설이다. 2020년 2월 임시 허가가 시작되고 2023년 6월 시범 사업을 거친 후 공식 제도 출범까지 거의 7년이 걸렸다. 이 이정표는 오래 기다려온 것이다. 1988년 원격 진단 시범 프로젝트가 시작된 이후 법적, 전문적 반발로 인해 38년간 시험 단계에 머물렀다. 2020년부터 2023년까지 1,379만 명이 3,661만 건의 원격 상담을 받았다. 이 서비스를 정식화하면 특히 의료 접근성이 취약한 고령화 지역의 진료소에 갈 수 없는 사람들에게 도움이 될 것이다. 그러나 최종 규정은 그 약속을 훼손하는 특정 장벽들을 유지하고 있다. 가장 큰 차이는 기존 환자와 신규 환자 사이에 있다. 지난 6개월 이내에 같은 진료소에서 같은 질환으로 진료받은 사람은 거주지와 관계없이 원격 상담을 받을 수 있으며 처방 기간의 제한이 없다. 반면 신규 환자는 일반적으로 환자의 주소지나 현주소와 같은 도시나 지역의 의료 제공자를 이용해야 한다. 처방약은 보통 7일로 제한된다. 확인된 치료 기록과 의사의 승인이 있으면 연 1회 30일 처방이 가능하다. 의사가 이전 진료 기록이나 직접 진찰이 없을 때 이러한 신중함은 정당할 수 있다. 그러나 지역적 경계는 임상적 안전성을 측정하는 조잡한 대리 지표다. 작은 지역 행정 단위의 약 29%에는 약국이나 기본 응급약을 판매하는 편의점이 모두 없다. 거리를 극복하기 위해 설계된 서비스가 지리적 조건을 의료 접근의 장벽으로 남겨서는 안 된다. 같은 모순이 약 배송까지 확대된다. 대부분의 환자는 의사와 전화나 영상으로 상담한 후에도 처방약을 직접 약국에 가서 받아야 한다. 약 배송은 섬과 오지 주민, 요양 시설 입소자, 등록된 장애인, 희귀질환자를 포함한 지정된 집단으로만 제한된다. 대리 수령은 제한된 경우에만 허용된다. 이동이 어려운 환자에게 디지털 상담 후 약국 방문은 의료 서비스를 완성하지 못한다. 한국은 이 간극을 해결해야 한다. 미국, 영국, 프랑스, 일본, 호주는 이미 원격 상담과 전자 처방, 규제된 약 배송을 연계하고 있다. 부주의한 원격 처방을 경계할 타당한 이유들이 있다. 시범 사업 중 한 환자가 2025년에 같은 활성 성분을 포함한 약을 누적 3,036일분 처방받았다. 규정은 1차 의료 클리닉을 중심에 두고 원격 상담을 의료 기관 전체 상담의 30%로 제한하며 마약, 향정신성 약물, 응급 피임약, 주사형 비만 치료제의 원격 처방을 금지한다. 국민건강보험 적용도 같은 의료 기관에서 월 2건의 원격 상담으로 제한된다. 전문직 저항도 체계에 영향을 미쳤다. 대한의사협회는 보이콧을 위협했고 대한약사회는 약국 밖 약 배송 중단을 촉구했다. 원격진료를 활성화하기 위해 정부는 의사당 월 500건 상담 한도를 폐지하고 배송 요구 사항을 완화했으며 의무적 준수를 최선의 노력 의무로 대체했다. 그러나 적격성과 치료 기록을 확인하는 데 필요한 공공 검증 시스템은 2028년까지 준비되지 않을 것으로 예상되어 진료소가 수동으로 확인해야 한다. 정책은 진정한 안전 장치와 전문직 영역을 보호하는 제약을 구분해야 한다. 정부는 공공 검증 시스템의 출범을 가속화하고 약 배송 및 약사 상담에 대한 강제 기준을 수립하며 안전 장치가 작동하면서 단계적으로 가정 배송을 확대해야 한다. 의료 및 제약 단체는 서비스를 방해하기보다는 실행 가능한 규정 작성에 도움을 주어야 한다. 거의 40년의 실험 끝에 한국은 마침내 원격진료를 시험실 밖으로 내보내고 있다. 그 성공은 약이 화면 속 의사를 따라잡을 수 있느냐에 달려 있다.",
+        "perspective": "rollout skepticism with caveats",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial critiques professional resistance and territorial protection by medical/pharmaceutical associations as obstructing public access to healthcare, while advocating for regulatory reform to expand telemedicine delivery—framing service expansion as overcoming structural barriers to care."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 불법 성착취 사이트 ‘돈줄’ 끊는 법안 조속히 처리해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "정부가 불법 성착취 사이트 대응을 강화하고 있지만 근절에 어려움을 겪고 있다. 국외에 서버를 둔 사이트를 폐쇄하기 쉽지 않은데다, 폐쇄해도 주소를 바꿔 되살아나는 ‘좀비’ 사이트가 많기 때문이다. 범죄 수익을 차단해 불법 사이트 운영의 실익을 없애는 것만이 근본적인 해",
+      "pullQuote": "폐쇄해도 주소를 바꿔 되살아나는 '좀비' 사이트가 많기 때문이다.",
+      "date": "2026-12-22",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293219.html",
+      "gated": false,
+      "summary": [
+        "정부의 불법 성착취 사이트 대응에도 근절이 어려운 상황이다.",
+        "해외 서버와 '좀비' 사이트로 인해 폐쇄 후에도 재출현한다.",
+        "범죄 수익 차단이 불법 사이트 근절의 근본적 해결책이다."
+      ],
+      "tags": [
+        "#성착취",
+        "#불법사이트",
+        "#범죄수익",
+        "#디지털범죄"
+      ],
+      "stance": "불법 성착취 사이트의 돈줄을 차단하는 법안의 조속한 처리가 필수적이다.",
+      "topic": null,
+      "titleTr": "[Opinion] Bill to Cut Off Funding for Illegal Sexual Exploitation Sites Must Be Passed Urgently",
+      "summaryTr": [
+        "Despite government efforts to crack down on illegal sexual exploitation sites, they remain difficult to eradicate.",
+        "They reappear even after closure due to overseas servers and 'zombie' sites.",
+        "Cutting off criminal proceeds is a fundamental solution to eliminating illegal sites."
+      ],
+      "bodyTr": "The government is strengthening its response to illegal sexual exploitation sites, but eradicating them remains challenging. Shutting down sites with servers located abroad is not easy, and many sites resurrect themselves as \"zombies\" by changing their addresses even after being shut down. The only fundamental solution lies in cutting off criminal proceeds to eliminate the financial incentive for operating illegal sites.",
+      "perspective": "돈줄 끊기 현실주의",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "사회적 해악(성착취)에 대한 정부 개입을 지지하되, 특정 정치진영의 이념적 프레임(재벌 비판, 복지 확대, 증세 등)을 포함하지 않은 실용적 정책 제안으로 좌우 편향이 없음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 불법 성착취 사이트 ‘돈줄’ 끊는 법안 조속히 처리해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 불법 성착취 사이트 대응을 강화하고 있지만 근절에 어려움을 겪고 있다. 국외에 서버를 둔 사이트를 폐쇄하기 쉽지 않은데다, 폐쇄해도 주소를 바꿔 되살아나는 ‘좀비’ 사이트가 많기 때문이다. 범죄 수익을 차단해 불법 사이트 운영의 실익을 없애는 것만이 근본적인 해",
+        "pullQuote": "폐쇄해도 주소를 바꿔 되살아나는 '좀비' 사이트가 많기 때문이다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293219.html",
+        "gated": false,
+        "summary": [
+          "정부의 불법 성착취 사이트 대응에도 근절이 어려운 상황이다.",
+          "해외 서버와 '좀비' 사이트로 인해 폐쇄 후에도 재출현한다.",
+          "범죄 수익 차단이 불법 사이트 근절의 근본적 해결책이다."
+        ],
+        "tags": [
+          "#성착취",
+          "#불법사이트",
+          "#범죄수익",
+          "#디지털범죄"
+        ],
+        "stance": "불법 성착취 사이트의 돈줄을 차단하는 법안의 조속한 처리가 필수적이다.",
+        "topic": null,
+        "titleTr": "[Opinion] Bill to Cut Off Funding for Illegal Sexual Exploitation Sites Must Be Passed Urgently",
+        "summaryTr": [
+          "Despite government efforts to crack down on illegal sexual exploitation sites, they remain difficult to eradicate.",
+          "They reappear even after closure due to overseas servers and 'zombie' sites.",
+          "Cutting off criminal proceeds is a fundamental solution to eliminating illegal sites."
+        ],
+        "bodyTr": "The government is strengthening its response to illegal sexual exploitation sites, but eradicating them remains challenging. Shutting down sites with servers located abroad is not easy, and many sites resurrect themselves as \"zombies\" by changing their addresses even after being shut down. The only fundamental solution lies in cutting off criminal proceeds to eliminate the financial incentive for operating illegal sites.",
+        "perspective": "돈줄 끊기 현실주의",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "사회적 해악(성착취)에 대한 정부 개입을 지지하되, 특정 정치진영의 이념적 프레임(재벌 비판, 복지 확대, 증세 등)을 포함하지 않은 실용적 정책 제안으로 좌우 편향이 없음."
+        }
+      },
+      {
+        "title": "[사설] ‘탄핵 각하’ 주장하는 조희대 대리인단, 정치공세 아닌가",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "조희대 대법원장 탄핵심판 대리인단이 지난 21일 헌법재판소에 낸 답변서에서 “국회가 탄핵소추권을 남용했다”며 변론 개시 전에 각하해야 한다고 주장했다. 22일에는 대리인단의 좌장인 이종석 전 헌재 소장이 “국민 다수가 이 소추를 반대하고 있다. 대법원장 개",
+        "pullQuote": "국회가 탄핵소추권을 남용했다며 변론 개시 전에 각하해야 한다고 주장했다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293201.html",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵심판 대리인단이 국회의 탄핵소추권 남용을 주장했다.",
+          "헌법재판소에 변론 개시 전 탄핵안 각하를 요청했다.",
+          "대리인단은 국민 다수가 탄핵을 반대한다고 주장했다."
+        ],
+        "tags": [
+          "#탄핵심판",
+          "#조희대",
+          "#헌법재판소",
+          "#정치공세"
+        ],
+        "stance": "탄핵 방어 과정에서 정당한 법적 주장인지, 정치적 공세인지 엄밀한 판단이 필요하다는 입장",
+        "topic": null,
+        "titleTr": "Yoon's Lawyers Pushing for Impeachment Dismissal: Political Offensive or Legal Defense?",
+        "summaryTr": [
+          "Chief Justice Cho Hee-dae's legal representatives argued that the National Assembly abused its impeachment power.",
+          "They requested the Constitutional Court to dismiss the impeachment case before oral arguments begin.",
+          "The legal team claimed that the majority of the public opposes the impeachment."
+        ],
+        "bodyTr": "Chief Justice Cho Hee-dae's legal representatives argued in their response submitted to the Constitutional Court on the 21st that \"the National Assembly abused its impeachment power\" and should dismiss the case before oral arguments begin. On the 22nd, Lee Jong-seok, the former Constitutional Court chief justice leading the defense team, stated that \"the majority of the people oppose this impeachment. The Chief Justice of the Supreme Court...",
+        "perspective": "절차 우선주의 의심",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조희대 대법원장 탄핵 방어단의 주장을 '정치공세'로 명명하며 사법부 견제와 법치주의를 강조하는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "[사설] “양극화 대응에 50조”, 속도 높이고 근본대책도 마련을",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 22일 국무회의에서 내년 경제정책방향을 발표하며, 정책의 무게중심을 민생 안정과 양극화 완화에 두겠다고 밝혔다. 경제지표는 좋은데도 성장의 과실이 일부에 쏠려 양극화가 심화하는 상황에서 바람직한 방향이다. 정책 집행에 속도를 내는 한편, 양극화의 근저에 구조적",
+        "pullQuote": "경제지표는 좋은데도 성장의 과실이 일부에 쏠려 양극화가 심화하는 상황",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293199.html",
+        "gated": false,
+        "summary": [
+          "정부, 내년 경제정책 무게중심을 민생 안정과 양극화 완화에 두기로 결정",
+          "경제지표는 양호하나 성장의 과실이 일부에 집중되며 양극화 심화 중",
+          "정책 집행 속도를 높이면서 양극화의 구조적 근본대책 마련 필요"
+        ],
+        "tags": [
+          "#양극화",
+          "#경제정책",
+          "#민생안정",
+          "#소득불평등"
+        ],
+        "stance": "양극화 해소를 위한 적극적 정책이 필요하며 근본적 구조 개혁이 뒷받침되어야 한다",
+        "topic": null,
+        "titleTr": "Editorial: \"50 Trillion Won to Combat Inequality\" — Accelerate Action and Establish Fundamental Solutions",
+        "summaryTr": [
+          "Government decides to focus next year's economic policy on stabilizing people's livelihoods and mitigating wealth disparity",
+          "Economic indicators remain favorable, but benefits of growth are concentrating among few, deepening inequality",
+          "Need to accelerate policy implementation while preparing structural fundamental measures to address inequality"
+        ],
+        "bodyTr": "The government announced its economic policy direction for next year at a cabinet meeting on the 22nd, stating that it will prioritize people's livelihoods and alleviating inequality in its policy focus. This is a desirable direction given that while economic indicators are positive, the benefits of growth are concentrated among a few, exacerbating inequality. While accelerating policy implementation, addressing the structural roots of inequality is",
+        "perspective": "서두르되 근본을 잊지 말고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "양극화를 '구조적 근본대책'으로 해결해야 한다고 프레이밍하며, 성장의 과실이 '일부에 집중'되는 불평등을 정책 무게중심의 대상으로 삼는 진보적 관점을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "국회 향하는 대학생 가두시위, 성난 민심 임계점 넘고 있다",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "한파 속 캠퍼스에서 타오른 대학생들의 분노가 마침내 여의도 국회를 향한다. 고려대를 시작으로 21~22일 중앙대·부산대·연세대가 잇달아 학생총회를 열고 조희대 대법원장 탄핵소추를 규탄하는 결의안을 통과시킨 데 이어 서울대·서강대·이화여대 등도 학생총회를 소집했다. 23일에는 전국 30여 개 대학 총학생회로 구성된 '공동행동'이 서울 신촌에서 총궐기대회를 연..",
+      "pullQuote": "한파 속 캠퍼스에서 타오른 대학생들의 분노가 마침내 여의도 국회를 향한다.",
+      "date": "2026-12-22",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12240509",
+      "gated": false,
+      "summary": [
+        "대학생 분노가 국회로 향한다. 조희대 대법원장 탄핵 규탄 움직임 확산 중.",
+        "고려대 시작으로 서울대·연세대·이화여대 등 전국 30여 개 대학이 잇따라 학생총회 개최.",
+        "23일 신촌에서 전국 대학 총학생회 공동행동 총궐기대회 예정. 민심 불만 임계점 돌파."
+      ],
+      "tags": [
+        "#대학생시위",
+        "#탄핵규탄",
+        "#조희대",
+        "#국회"
+      ],
+      "stance": "정부 사법부 결정에 대한 대학생들의 광범위한 저항이 사회적 임계점에 도달했음을 지적",
+      "topic": null,
+      "titleTr": "College Students March on Parliament as Public Anger Reaches Breaking Point",
+      "summaryTr": [
+        "College students' anger turns toward the National Assembly. Movement to condemn impeachment of Chief Justice Jo Hee-dae spreads.",
+        "Starting with Korea University, some 30 universities nationwide including Seoul National University, Yonsei University, and Ewha Womans University hold successive general student assemblies.",
+        "Joint action rally of student councils from universities nationwide scheduled for Sinchon on the 23rd. Public discontent reaches critical point."
+      ],
+      "bodyTr": "The anger burning on campuses in the bitter cold is finally heading toward the National Assembly in Yeouido. Following Korea University, Chung-Ang University, Pusan National University, and Yonsei University held general student assemblies on the 21st and 22nd, passing resolutions condemning the impeachment of Supreme Court Chief Justice Cho Hee-dae, and Seoul National University, Sogang University, and Ewha Womans University also convened student assemblies. On the 23rd, a \"joint action\" comprised of student councils from some 30 universities across the nation held a mass rally in Sinchon, Seoul...",
+      "perspective": "민심 폭발 직전 경고음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대학생 시위를 '성난 민심'으로 프레임하며 조희대 대법원장 탄핵을 규탄하는 학생 운동을 정당한 저항으로 묘사하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "국회 향하는 대학생 가두시위, 성난 민심 임계점 넘고 있다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "한파 속 캠퍼스에서 타오른 대학생들의 분노가 마침내 여의도 국회를 향한다. 고려대를 시작으로 21~22일 중앙대·부산대·연세대가 잇달아 학생총회를 열고 조희대 대법원장 탄핵소추를 규탄하는 결의안을 통과시킨 데 이어 서울대·서강대·이화여대 등도 학생총회를 소집했다. 23일에는 전국 30여 개 대학 총학생회로 구성된 '공동행동'이 서울 신촌에서 총궐기대회를 연..",
+        "pullQuote": "한파 속 캠퍼스에서 타오른 대학생들의 분노가 마침내 여의도 국회를 향한다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12240509",
+        "gated": false,
+        "summary": [
+          "대학생 분노가 국회로 향한다. 조희대 대법원장 탄핵 규탄 움직임 확산 중.",
+          "고려대 시작으로 서울대·연세대·이화여대 등 전국 30여 개 대학이 잇따라 학생총회 개최.",
+          "23일 신촌에서 전국 대학 총학생회 공동행동 총궐기대회 예정. 민심 불만 임계점 돌파."
+        ],
+        "tags": [
+          "#대학생시위",
+          "#탄핵규탄",
+          "#조희대",
+          "#국회"
+        ],
+        "stance": "정부 사법부 결정에 대한 대학생들의 광범위한 저항이 사회적 임계점에 도달했음을 지적",
+        "topic": null,
+        "titleTr": "College Students March on Parliament as Public Anger Reaches Breaking Point",
+        "summaryTr": [
+          "College students' anger turns toward the National Assembly. Movement to condemn impeachment of Chief Justice Jo Hee-dae spreads.",
+          "Starting with Korea University, some 30 universities nationwide including Seoul National University, Yonsei University, and Ewha Womans University hold successive general student assemblies.",
+          "Joint action rally of student councils from universities nationwide scheduled for Sinchon on the 23rd. Public discontent reaches critical point."
+        ],
+        "bodyTr": "The anger burning on campuses in the bitter cold is finally heading toward the National Assembly in Yeouido. Following Korea University, Chung-Ang University, Pusan National University, and Yonsei University held general student assemblies on the 21st and 22nd, passing resolutions condemning the impeachment of Supreme Court Chief Justice Cho Hee-dae, and Seoul National University, Sogang University, and Ewha Womans University also convened student assemblies. On the 23rd, a \"joint action\" comprised of student councils from some 30 universities across the nation held a mass rally in Sinchon, Seoul...",
+        "perspective": "민심 폭발 직전 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대학생 시위를 '성난 민심'으로 프레임하며 조희대 대법원장 탄핵을 규탄하는 학생 운동을 정당한 저항으로 묘사하고 있음."
+        }
+      },
+      {
+        "title": "50조 투입해 민생살리기, 청년 일자리 증가가 관건",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "정부가 내년 일자리·서민금융·주거 등 3대 민생 프로젝트에 올해보다 16조원 많은 50조원을 투입한다는 내용의 '2027년 경제정책방향'을 22일 발표했다. 올해 3.8% 성장이 예상되지만, 1~9월 가계의 실질소득은 오히려 0.1% 감소한 상황이다. 성장의 과실이 가계로 흐르지 않는다는 방증이다. 정부가 이 같은 양극화 문제를 직시하고 민생을 살리겠다는 ..",
+        "pullQuote": "올해 3.8% 성장이 예상되지만, 1~9월 가계의 실질소득은 오히려 0.1% 감소한 상황이다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12240510",
+        "gated": false,
+        "summary": [
+          "정부, 내년 민생 3대 프로젝트에 50조원 투입 결정.",
+          "경제 성장에도 가계 실질소득 감소로 양극화 심화.",
+          "청년 일자리 창출이 민생 회복의 핵심 과제."
+        ],
+        "tags": [
+          "#민생경제",
+          "#일자리",
+          "#양극화",
+          "#경제정책"
+        ],
+        "stance": "성장의 과실이 가계에 돌아갈 수 있도록 구체적이고 실질적인 일자리 정책 추진을 촉구한다.",
+        "topic": null,
+        "titleTr": "50 Trillion Won to Rescue Economy; Youth Employment Growth Key to Success",
+        "summaryTr": [
+          "Government decides to invest 50 trillion won in three major people-focused projects next year.",
+          "Despite economic growth, widening inequality as household real income declines.",
+          "Creating jobs for young people is key to recovering people's livelihoods."
+        ],
+        "bodyTr": "The government announced its \"2027 Economic Policy Direction\" on the 22nd, stating that it will invest 50 trillion won—16 trillion won more than this year—into three major livelihood projects: jobs, financial services for ordinary citizens, and housing. While this year's economic growth is expected to reach 3.8%, real household income for the first through ninth months actually declined by 0.1%. This is evidence that the fruits of economic growth are not flowing down to households. The government appears to be taking a hard look at this polarization problem and expressing determination to revitalize people's livelihoods.",
+        "perspective": "돈으로 때우려는 심정",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "양극화 문제를 직시하고 성장의 과실이 가계로 흐르지 않는다는 구조적 불평등 프레임으로 복지 확대 정책(50조 투입)을 옹호하는 진보적 논리"
+        }
+      },
+      {
+        "title": "美의회 中겨냥 역대급 '칩 워' 선포 … K반도체에 튈 불똥 경계를",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "중국을 상대로 첨단 인공지능(AI) 반도체 및 관련 기술 접근을 차단하는 법안이 미국 상·하원을 통과했다. 반도체 수출에 대한 의회 감독을 강화하는 'AI 감시법', 첨단 반도체의 위치를 추적해 밀반출을 막는 '칩 보안법', 동맹국의 반도체 제조장비 수출 통제를 미국 수준으로 끌어올리는 '매치법' 등 3개 법안이다. 역대 미국의 반도체 수출 제한 조치 중 ..",
+        "pullQuote": "중국을 상대로 첨단 AI 반도체 및 관련 기술 접근을 차단하는 법안이 미국 상·하원을 통과했다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12240511",
+        "gated": false,
+        "summary": [
+          "미국 의회, 중국의 AI 반도체 접근 차단하는 역대급 법안 통과.",
+          "AI 감시법·칩 보안법·매치법 등 3개 법안으로 수출 규제 강화.",
+          "한국 반도체 산업에 미칠 영향에 대한 경계 필요."
+        ],
+        "tags": [
+          "#반도체전쟁",
+          "#미국중국",
+          "#AI칩",
+          "#K반도체"
+        ],
+        "stance": "미국의 반도체 패권 경쟁 심화로 한국 산업의 전략적 대응이 시급한 상황.",
+        "topic": null,
+        "titleTr": "U.S. Congress Declares Unprecedented 'Chip War' Against China ... Korea's Semiconductor Industry Braces for Fallout",
+        "summaryTr": [
+          "U.S. Congress passes unprecedented bill to block China's access to AI semiconductors.",
+          "Export controls tightened through three bills: AI Surveillance Act, Chip Security Act, and MATCH Act.",
+          "Vigilance needed regarding potential impact on South Korea's semiconductor industry."
+        ],
+        "bodyTr": "China-focused bills restricting advanced artificial intelligence semiconductor and related technology access have passed both houses of the U.S. Congress. Three bills are involved: the \"AI Surveillance Act,\" which strengthens congressional oversight of semiconductor exports; the \"Chip Security Act,\" which tracks the location of advanced semiconductors to prevent smuggling; and the \"Match Act,\" which brings allied nations' export controls on semiconductor manufacturing equipment up to U.S. standards. Among the most stringent semiconductor export restrictions the United States has ever implemented...",
+        "perspective": "옆불 튈까봐 조심스러운",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "미국의 대중국 반도체 규제를 긍정적으로 보도하며 한국의 산업 피해를 '경계'할 대상으로만 프레이밍하여, 미국 주도 안보 체계와 경제적 역할 분담을 당연시하는 보수적 국제관을 반영함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "美, 중국 봉쇄 '칩 3법' 의결…K반도체에 불똥 최소화해야 [사설]",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "美, 중국 봉쇄 '칩 3법' 의결…K반도체에 불똥 최소화해야 [사설] , 오피니언",
+      "pullQuote": "미국의 중국 봉쇄 정책이 강화되는 가운데 한국 반도체 산업의 신중한 대응이 필요하다.",
+      "date": "2026-12-22",
+      "sourceUrl": "https://www.hankyung.com/article/2026122261671",
+      "gated": false,
+      "summary": [
+        "미국이 중국 반도체 봉쇄를 위한 '칩 3법'을 의결했다.",
+        "한국 반도체 산업이 미·중 갈등의 피해를 최소화해야 한다.",
+        "K반도체 기업들의 전략적 대응이 시급한 상황이다."
+      ],
+      "tags": [
+        "#반도체",
+        "#미중갈등",
+        "#칩3법",
+        "#K반도체"
+      ],
+      "stance": "미·중 반도체 전쟁에서 한국은 현명한 외교와 기술 혁신으로 위기를 기회로 삼아야 한다.",
+      "topic": null,
+      "titleTr": "U.S. Passes 'Chip Trifecta' to Contain China...Korea Must Shield Its Semiconductor Industry [Editorial]",
+      "summaryTr": [
+        "The United States has passed the 'Chips Act' to impose a semiconductor blockade on China.",
+        "South Korea's semiconductor industry must minimize damage from U.S.-China tensions.",
+        "Strategic responses from Korean semiconductor companies are urgently needed."
+      ],
+      "bodyTr": "",
+      "perspective": "줄타기 전략 필요",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "미·중 갈등에서 한국 산업 보호라는 실리적 입장을 취하며, 진보적 대북 평화론이나 보수적 한미동맹 강화론 중 명확한 쪽으로 기울지 않고 기술혁신과 외교적 균형을 중립적으로 제시하고 있음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "美, 중국 봉쇄 '칩 3법' 의결…K반도체에 불똥 최소화해야 [사설]",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "美, 중국 봉쇄 '칩 3법' 의결…K반도체에 불똥 최소화해야 [사설] , 오피니언",
+        "pullQuote": "미국의 중국 봉쇄 정책이 강화되는 가운데 한국 반도체 산업의 신중한 대응이 필요하다.",
+        "date": "2026-12-22",
+        "sourceUrl": "https://www.hankyung.com/article/2026122261671",
+        "gated": false,
+        "summary": [
+          "미국이 중국 반도체 봉쇄를 위한 '칩 3법'을 의결했다.",
+          "한국 반도체 산업이 미·중 갈등의 피해를 최소화해야 한다.",
+          "K반도체 기업들의 전략적 대응이 시급한 상황이다."
+        ],
+        "tags": [
+          "#반도체",
+          "#미중갈등",
+          "#칩3법",
+          "#K반도체"
+        ],
+        "stance": "미·중 반도체 전쟁에서 한국은 현명한 외교와 기술 혁신으로 위기를 기회로 삼아야 한다.",
+        "topic": null,
+        "titleTr": "U.S. Passes 'Chip Trifecta' to Contain China...Korea Must Shield Its Semiconductor Industry [Editorial]",
+        "summaryTr": [
+          "The United States has passed the 'Chips Act' to impose a semiconductor blockade on China.",
+          "South Korea's semiconductor industry must minimize damage from U.S.-China tensions.",
+          "Strategic responses from Korean semiconductor companies are urgently needed."
+        ],
+        "bodyTr": "",
+        "perspective": "줄타기 전략 필요",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "미·중 갈등에서 한국 산업 보호라는 실리적 입장을 취하며, 진보적 대북 평화론이나 보수적 한미동맹 강화론 중 명확한 쪽으로 기울지 않고 기술혁신과 외교적 균형을 중립적으로 제시하고 있음."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
