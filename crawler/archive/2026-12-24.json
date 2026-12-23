@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Democracy flourishes on campus",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Public outrage over the ruling party’s abuse of impeachment is spreading. Korea University students' adoption of a resolution condemning the motion...",
+      "pullQuote": "Korea University students' adoption of a resolution condemning the motion...",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261223/ed-democracy-flourishes-on-campus",
+      "gated": false,
+      "summary": [
+        "Public anger grows over ruling party's misuse of impeachment powers.",
+        "Korea University students passed a resolution condemning the motion.",
+        "Campus activism demonstrates democracy thriving among young citizens."
+      ],
+      "tags": [
+        "#democracy",
+        "#impeachment",
+        "#student-activism",
+        "#korea-politics"
+      ],
+      "stance": "Student-led democratic action is vital pushback against executive overreach.",
+      "topic": null,
+      "titleTr": "캠퍼스에 꽃피는 민주주의",
+      "summaryTr": [
+        "여당의 탄핵권 남용에 국민 분노 커진다.",
+        "고려대 학생들이 해당 소추에 규탄하는 결의안을 통과시켰다.",
+        "캠퍼스 운동은 젊은 시민들 사이에서 민주주의가 살아 숨 쉬고 있음을 보여준다."
+      ],
+      "bodyTr": "여당의 탄핵 남용에 대한 국민 분노가 확산하고 있다. 고려대학교 학생들이 탄핵안을 규탄하는 결의안을 채택한 것을 시작으로...",
+      "perspective": "Youth-powered democratic alarm",
+      "leanScore": {
+        "score": 1,
+        "label": "Strongly progressive",
+        "rationale": "Editorial frames ruling party's impeachment use as 'abuse' and 'overreach,' praises student activism as democratic resistance, and treats criticism of executive power as common sense rather than contestable."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Democracy flourishes on campus",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Public outrage over the ruling party’s abuse of impeachment is spreading. Korea University students' adoption of a resolution condemning the motion...",
+        "pullQuote": "Korea University students' adoption of a resolution condemning the motion...",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261223/ed-democracy-flourishes-on-campus",
+        "gated": false,
+        "summary": [
+          "Public anger grows over ruling party's misuse of impeachment powers.",
+          "Korea University students passed a resolution condemning the motion.",
+          "Campus activism demonstrates democracy thriving among young citizens."
+        ],
+        "tags": [
+          "#democracy",
+          "#impeachment",
+          "#student-activism",
+          "#korea-politics"
+        ],
+        "stance": "Student-led democratic action is vital pushback against executive overreach.",
+        "topic": null,
+        "titleTr": "캠퍼스에 꽃피는 민주주의",
+        "summaryTr": [
+          "여당의 탄핵권 남용에 국민 분노 커진다.",
+          "고려대 학생들이 해당 소추에 규탄하는 결의안을 통과시켰다.",
+          "캠퍼스 운동은 젊은 시민들 사이에서 민주주의가 살아 숨 쉬고 있음을 보여준다."
+        ],
+        "bodyTr": "여당의 탄핵 남용에 대한 국민 분노가 확산하고 있다. 고려대학교 학생들이 탄핵안을 규탄하는 결의안을 채택한 것을 시작으로...",
+        "perspective": "Youth-powered democratic alarm",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "Editorial frames ruling party's impeachment use as 'abuse' and 'overreach,' praises student activism as democratic resistance, and treats criticism of executive power as common sense rather than contestable."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "탄핵 규탄 총궐기 나선 학생들, 대통령이 답할 차례다",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 조희대 대법원장 탄핵소추에 반대하는 여러 대학 학생들이 서울에서 국회까지 행진했습니다. ② 기사에서는 더불어민주당과 이재명 대통령이 학생들의 문제 제기에 침묵하며 거리를 둔다고 비판했습니다. ③ 기사에서는 대통령이 책임 있는 입장을 밝히고 국정 혼란을 막는 조치를 해야 한다고 주장했습니다.",
+      "summary": [
+        "조희대 대법원장 탄핵 반대 학생들이 국회까지 행진했다.",
+        "민주당과 이재명 대통령이 학생 문제에 침묵으로 일관했다.",
+        "대통령은 책임 있는 입장 표명과 국정 혼란 방지 조치를 해야 한다."
+      ],
+      "pullQuote": "대통령이 책임 있는 입장을 밝히고 국정 혼란을 막는 조치를 해야 한다.",
+      "date": "2026-12-24",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122315320004297",
+      "gated": false,
+      "tags": [
+        "#탄핵",
+        "#대법원장",
+        "#학생시위",
+        "#대통령책임"
+      ],
+      "stance": "정치 지도자는 국민의 목소리에 침묵할 것이 아니라 책임 있는 응답을 해야 한다.",
+      "topic": null,
+      "titleTr": "Students Launch Mass Rally Against Impeachment; Now It's the President's Turn to Respond",
+      "summaryTr": [
+        "Students opposing the impeachment of Chief Justice Jo Hee-dae marched to the National Assembly.",
+        "The Democratic Party and President Lee Jae-myung have remained silent on the student issue.",
+        "The president must take a responsible stance and implement measures to prevent government chaos."
+      ],
+      "bodyTr": "Several university students opposing the impeachment of Chief Justice Jo Hee-dae marched from Seoul to the National Assembly. The article criticized the Democratic Party and President Lee Jae-myung for maintaining silence and distance in response to the students' concerns. The article argued that the president should take a responsible stance and implement measures to prevent national governance chaos.",
+      "perspective": "대통령에게 볼 까치발",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "대법원장 탄핵을 반대하는 학생들을 지지하고 민주당·이재명 대통령의 침묵을 비판하며, 사법부 독립성 수호와 보수 진영의 입장을 명확히 옹호하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "탄핵 규탄 총궐기 나선 학생들, 대통령이 답할 차례다",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 조희대 대법원장 탄핵소추에 반대하는 여러 대학 학생들이 서울에서 국회까지 행진했습니다. ② 기사에서는 더불어민주당과 이재명 대통령이 학생들의 문제 제기에 침묵하며 거리를 둔다고 비판했습니다. ③ 기사에서는 대통령이 책임 있는 입장을 밝히고 국정 혼란을 막는 조치를 해야 한다고 주장했습니다.",
+        "summary": [
+          "조희대 대법원장 탄핵 반대 학생들이 국회까지 행진했다.",
+          "민주당과 이재명 대통령이 학생 문제에 침묵으로 일관했다.",
+          "대통령은 책임 있는 입장 표명과 국정 혼란 방지 조치를 해야 한다."
+        ],
+        "pullQuote": "대통령이 책임 있는 입장을 밝히고 국정 혼란을 막는 조치를 해야 한다.",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122315320004297",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#학생시위",
+          "#대통령책임"
+        ],
+        "stance": "정치 지도자는 국민의 목소리에 침묵할 것이 아니라 책임 있는 응답을 해야 한다.",
+        "topic": null,
+        "titleTr": "Students Launch Mass Rally Against Impeachment; Now It's the President's Turn to Respond",
+        "summaryTr": [
+          "Students opposing the impeachment of Chief Justice Jo Hee-dae marched to the National Assembly.",
+          "The Democratic Party and President Lee Jae-myung have remained silent on the student issue.",
+          "The president must take a responsible stance and implement measures to prevent government chaos."
+        ],
+        "bodyTr": "Several university students opposing the impeachment of Chief Justice Jo Hee-dae marched from Seoul to the National Assembly. The article criticized the Democratic Party and President Lee Jae-myung for maintaining silence and distance in response to the students' concerns. The article argued that the president should take a responsible stance and implement measures to prevent national governance chaos.",
+        "perspective": "대통령에게 볼 까치발",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "대법원장 탄핵을 반대하는 학생들을 지지하고 민주당·이재명 대통령의 침묵을 비판하며, 사법부 독립성 수호와 보수 진영의 입장을 명확히 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "헌재 첫 재판소원 인용, 잘못된 사법관행 바꾸는 계기로",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 헌법재판소는 대법원 확정 판결이 기본권을 침해했다며 재판을 다시 하라고 처음으로 결정했습니다. ② 헌법재판소는 녹십자 사건에서 대법원이 이유 설명 없이 심리불속행 기각을 한 점이 공정한 재판을 해쳤다고 판단했습니다. ③ 헌법재판소는 참고인에게도 압수수색 영장 사본을 주지 않는 처분이 차별이라고 보고 관련 법 조항에 헌법불합치 결정을 했습니다.",
+        "summary": [
+          "헌재, 대법원 판결 위헌 결정 처음 내려",
+          "녹십자 사건서 공정한 재판 거부 지적",
+          "압수수색 영장 미제공 차별 판단, 법 개정 필요"
+        ],
+        "pullQuote": "헌법재판소는 녹십자 사건에서 대법원이 이유 설명 없이 심리불속행 기각을 한 점이 공정한 재판을 해쳤다고 판단했습니다.",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122317000001253",
+        "gated": false,
+        "tags": [
+          "#헌법재판소",
+          "#사법개혁",
+          "#기본권침해",
+          "#재판소원"
+        ],
+        "stance": "오랜 사법관행의 위헌성을 인정한 첫 결정, 법치주의 개선의 전환점이 되어야 한다",
+        "topic": null,
+        "titleTr": "Constitutional Court Accepts First Judicial Petition, Opening Door to Reform of Improper Legal Practices",
+        "summaryTr": [
+          "Constitutional Court rules top court verdict unconstitutional for first time",
+          "Fair trial denial pointed out in Green Cross case",
+          "Discriminatory warrant non-disclosure ruled, legal reform needed"
+        ],
+        "bodyTr": "The Constitutional Court has for the first time ruled that a final Supreme Court verdict violated fundamental rights and ordered a retrial. In the Green Cross case, the Constitutional Court determined that the Supreme Court's dismissal of a request for further proceedings without explanation infringed upon the right to a fair trial. The Constitutional Court also found that the practice of not providing copies of search and seizure warrants to reference witnesses constitutes discrimination, issuing a ruling of constitutional non-conformity against the relevant statutory provision.",
+        "perspective": "사법부 견제의 칼",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "사법부의 관행을 비판하고 기본권 침해와 차별을 중심으로 법치주의 개선을 강조하며, 제도적 부정의를 구조적으로 지적하는 진보적 사법부 견제 프레이밍"
+        }
+      },
+      {
+        "title": "금감원·국책은행 서울 남고, 한은만 세종 가는 기준 뭔가",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 정부는 2차 공공기관 지방 이전 계획에 따라 서울과 수도권 공공기관 174곳을 2027년 하반기부터 지방으로 옮기겠다고 발표했습니다. ② 정부는 한국은행은 세종으로 보내면서 금융감독원과 국책은행은 서울에 남겨 기준이 일관되지 않다는 비판이 나왔습니다. ③ 한국은행과 농협중앙회에서는 반발이 이어졌고 정부는 충분한 협의와 설명을 통해 균형발전 기반을 마련해야 한다는 지적이 제기됐습니다.",
+        "summary": [
+          "정부, 174개 공공기관을 2027년부터 지방으로 이전",
+          "한은는 세종, 금감원·국책은행은 서울 남겨 기준 불일치",
+          "한은·농협 반발, 충분한 협의 필요하다는 지적"
+        ],
+        "pullQuote": "한국은행은 세종으로 보내면서 금융감독원과 국책은행은 서울에 남겨 기준이 일관되지 않다",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122312220003827",
+        "gated": false,
+        "tags": [
+          "#공공기관이전",
+          "#지방균형발전",
+          "#한국은행",
+          "#금융감독원"
+        ],
+        "stance": "지역 균형발전 정책의 일관성 있는 기준 수립이 선행되어야 한다",
+        "topic": null,
+        "titleTr": "Financial Regulators and State Banks Stay in Seoul, But Why Is Only the Central Bank Heading to Sejong?",
+        "summaryTr": [
+          "Government to relocate 174 public institutions to provinces starting in 2027",
+          "Bank of Korea stays in Sejong, financial regulators and state banks remain in Seoul amid inconsistent standards",
+          "Bank of Korea and NH Bank oppose plan, calls for more sufficient consultation"
+        ],
+        "bodyTr": "The government announced its plan to relocate 174 public institutions from Seoul and the metropolitan area to regional cities starting in the second half of 2027 under its second round of decentralization initiative. However, criticism has emerged over inconsistent standards, as the government plans to move the Bank of Korea to Sejong while keeping the Financial Supervisory Service and state-run banks in Seoul. Both the Bank of Korea and the National Agricultural Cooperative Federation have expressed strong opposition, and there are calls for the government to establish a foundation for balanced regional development through sufficient consultation and explanation.",
+        "perspective": "기준 헷갈린 정부 질책",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "편집증은 정부 정책의 일관성 부족을 중립적으로 지적하며, 특정 이념적 입장(재벌 비판, 복지 확대, 한미동맹 등)을 드러내지 않고 절차적 공정성 문제만 제기함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] “선 넘은 탄핵이 계엄만큼 나쁘다” 받아들여야 문제 풀린다",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "전국 24개 대학 총학생회와 시민 8500여 명이 서울 신촌에서 조희대 대법원장 탄핵을 규탄하는 집회를 열었습니다. 참가자들은 탄핵을 사법 정의를 훼손하는 정치 보복으로 규정했으나, 더불어민주당은 이를 헌법상 정당한 권리라며 학생들의 주장을 폄하하는 등 강 대 강 대치가 이어지고 있습니다.",
+      "pullQuote": "탄핵을 사법 정의를 훼손하는 정치 보복으로 규정했으나, 더불어민주당은 이를 헌법상 정당한 권리라며 주장을 폄하",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/24/K2RPJQ4AHRDCTO4N57BDHPXICY/",
+      "gated": false,
+      "summary": [
+        "24개 대학 총학생회와 시민 8500명이 조희대 대법원장 탄핵 규탄 집회 개최",
+        "탄핵을 정치 보복으로 규정하는 학생들과 헌법적 정당성 주장하는 더불어민주당 대립",
+        "사법부 독립성과 정치적 절차의 경계 문제로 사회적 갈등 심화 중"
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부",
+        "#정치보복",
+        "#헌법"
+      ],
+      "stance": "선을 넘은 탄핵은 계엄만큼 위험하며, 이를 인정해야만 국가적 분열 해결이 가능하다는 입장",
+      "topic": null,
+      "titleTr": "Op-Ed: \"Impeachment Overreach Is as Dangerous as Martial Law\" — We Must Accept This to Solve the Crisis",
+      "summaryTr": [
+        "Students from 24 universities and 8,500 citizens hold rally condemning impeachment of Chief Justice Cho Hee-dae",
+        "Students characterizing impeachment as political retaliation clash with Democratic Party asserting constitutional legitimacy",
+        "Social conflict intensifies over issues of judicial independence and boundaries of political procedure"
+      ],
+      "bodyTr": "More than 8,500 citizens and student councils from 24 universities across the nation held a rally in Seoul's Sinchon district condemning the impeachment of Chief Justice Cho Hee-dae. Participants characterized the impeachment as political retaliation that undermines judicial justice, while the Democratic Party of Korea dismissed their claims, asserting that impeachment is a constitutionally legitimate right. The confrontation between the two sides continues unabated.",
+      "perspective": "중도적 경고음",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "사법부 독립성 수호를 강조하고 여당의 탄핵을 '선을 넘은' 위험한 정치 보복으로 비판하며, 학생·시민의 규탄 집회를 정당하게 대변하는 프레이밍을 취함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] “선 넘은 탄핵이 계엄만큼 나쁘다” 받아들여야 문제 풀린다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "전국 24개 대학 총학생회와 시민 8500여 명이 서울 신촌에서 조희대 대법원장 탄핵을 규탄하는 집회를 열었습니다. 참가자들은 탄핵을 사법 정의를 훼손하는 정치 보복으로 규정했으나, 더불어민주당은 이를 헌법상 정당한 권리라며 학생들의 주장을 폄하하는 등 강 대 강 대치가 이어지고 있습니다.",
+        "pullQuote": "탄핵을 사법 정의를 훼손하는 정치 보복으로 규정했으나, 더불어민주당은 이를 헌법상 정당한 권리라며 주장을 폄하",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/24/K2RPJQ4AHRDCTO4N57BDHPXICY/",
+        "gated": false,
+        "summary": [
+          "24개 대학 총학생회와 시민 8500명이 조희대 대법원장 탄핵 규탄 집회 개최",
+          "탄핵을 정치 보복으로 규정하는 학생들과 헌법적 정당성 주장하는 더불어민주당 대립",
+          "사법부 독립성과 정치적 절차의 경계 문제로 사회적 갈등 심화 중"
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부",
+          "#정치보복",
+          "#헌법"
+        ],
+        "stance": "선을 넘은 탄핵은 계엄만큼 위험하며, 이를 인정해야만 국가적 분열 해결이 가능하다는 입장",
+        "topic": null,
+        "titleTr": "Op-Ed: \"Impeachment Overreach Is as Dangerous as Martial Law\" — We Must Accept This to Solve the Crisis",
+        "summaryTr": [
+          "Students from 24 universities and 8,500 citizens hold rally condemning impeachment of Chief Justice Cho Hee-dae",
+          "Students characterizing impeachment as political retaliation clash with Democratic Party asserting constitutional legitimacy",
+          "Social conflict intensifies over issues of judicial independence and boundaries of political procedure"
+        ],
+        "bodyTr": "More than 8,500 citizens and student councils from 24 universities across the nation held a rally in Seoul's Sinchon district condemning the impeachment of Chief Justice Cho Hee-dae. Participants characterized the impeachment as political retaliation that undermines judicial justice, while the Democratic Party of Korea dismissed their claims, asserting that impeachment is a constitutionally legitimate right. The confrontation between the two sides continues unabated.",
+        "perspective": "중도적 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립성 수호를 강조하고 여당의 탄핵을 '선을 넘은' 위험한 정치 보복으로 비판하며, 학생·시민의 규탄 집회를 정당하게 대변하는 프레이밍을 취함."
+        }
+      },
+      {
+        "title": "[사설] “계엄 반대” 성명 똑같이 안 낸 헌재는 왜 탄핵 대상 아닌가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "조희대 대법원장 탄핵을 추진하는 민주당의 논리적 모순을 지적함. 계엄 당시 침묵한 헌법재판소와 격려금을 수령한 헌재 소장 사례를 들어, 대법원장 탄핵의 정당성에 의문을 제기하며 민주당의 이중적 태도를 비판하는 내용을 담고 있음.",
+        "pullQuote": "계엄 당시 침묵한 헌법재판소와 격려금 수령한 헌재 소장 사례로 대법원장 탄핵의 정당성에 의문",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/24/NXGAWTFO75GHXEELJVHPBIXT3I/",
+        "gated": false,
+        "summary": [
+          "민주당, 조희대 대법원장 탄핵 추진 중",
+          "계엄 때 침묵한 헌재는 왜 탄핵 대상 아닌가",
+          "대법원장만 겨냥한 이중잣대 비판"
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#헌법재판소",
+          "#이중기준"
+        ],
+        "stance": "정치 진영에 따른 차별적 탄핵 추진의 논리적 모순을 지적",
+        "topic": null,
+        "titleTr": "Editorial: Why isn't the Constitutional Court a target of impeachment for not issuing statements against martial law like others did?",
+        "summaryTr": [
+          "Democratic Party Pushes for Impeachment of Chief Justice Cho Hee-dae",
+          "Why Isn't the Constitutional Court, Silent During Martial Law, a Target for Impeachment?",
+          "Criticism of Double Standard Targeting Only the Chief Justice"
+        ],
+        "bodyTr": "We point out the logical contradictions in the Democratic Party's push to impeach Chief Justice Jo Hee-dae. By citing the Constitutional Court's silence during martial law and the case of a Constitutional Court chief justice who received incentive payments, the editorial raises questions about the legitimacy of impeaching the chief justice and criticizes the Democratic Party's double standards.",
+        "perspective": "이중잣대 경찰",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵 추진을 '이중잣대'와 '논리적 모순'으로 프레이밍하며 여권 인사(조희대 대법원장)를 방어하고 야당 정치를 강하게 비판하는 보수적 입장"
+        }
+      },
+      {
+        "title": "[사설] ‘1차 이전’도 20년째 미완인데 또 174곳 지방으로, 해법 맞나",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "정부가 2차 지방 이전 계획으로 174개 공공기관의 이전을 발표했으나, 1차 이전의 부진한 성과와 정주 여건 미비로 인해 실효성 논란이 일고 있습니다. 선정 기준의 불투명성과 노동계의 반발, 법 개정 이슈 등이 겹치며 단순한 기관 이동보다는 실질적인 일자리와 인프라 구축 중심의 균형 발전 대책이 필요하다는 지적이 제기되었습니다.",
+        "pullQuote": "1차 이전의 부진한 성과와 정주 여건 미비로 인해 실효성 논란이 일고 있습니다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/24/4C4KACPIEZDI5DNZAJXW7LJ7I4/",
+        "gated": false,
+        "summary": [
+          "정부가 174개 공공기관 2차 지방이전을 발표했다.",
+          "1차 이전은 20년째 미완성 상태로 실효성 논란이 크다.",
+          "단순 이전보다 일자리·인프라 중심의 균형발전이 필요하다."
+        ],
+        "tags": [
+          "#지방이전",
+          "#공공기관",
+          "#지역균형발전",
+          "#정주여건"
+        ],
+        "stance": "기관 이동의 겉치레보다 실질적 인프라와 일자리 구축 중심의 근본적 대책을 요구한다.",
+        "topic": null,
+        "titleTr": "Editorial: Government Pushes 174 More Facilities to Provinces While First Relocation Remains Unfinished After 20 Years—Is This the Right Answer?",
+        "summaryTr": [
+          "The government announced the second wave of relocation for 174 public institutions to provincial areas.",
+          "The first wave of relocation remains incomplete after 20 years, raising questions about its effectiveness.",
+          "Beyond simple relocation, balanced regional development centered on job creation and infrastructure is necessary."
+        ],
+        "bodyTr": "The government announced plans to relocate 174 public institutions as part of its second decentralization initiative, but concerns about effectiveness have emerged due to the lackluster results of the first phase and inadequate settlement conditions. With overlapping issues including lack of transparency in selection criteria, labor opposition, and legislative reform matters, experts point out that a balanced development strategy focused on creating actual jobs and building infrastructure is needed, rather than simply moving institutions.",
+        "perspective": "같은 실수 또 하나",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부 정책의 실효성을 비판하고 노동계 반발을 언급하며 단순 기관 이동보다 실질적 일자리·인프라·균형발전을 강조하는 진보적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 정부가 어제 수도권 174개 기관을 지방으로 옮기는 2차 공공기관 이전 계획을 내놨다. 당장 내년 하반기부터 순차적으로 이전하는 ‘속도전’도 예고했다. 하지만 반발이 만만찮다. 이전 기관과 잔류 기관을 가르는 기준이 모호한 데다 정주 여건 마련 등 효과를 극대화하기 위한 전략이 제시되지 않으면서다. 발표 전부터 논란이 불거진 한국은행이 대표적이다. 정부는 한은의 세종 이전을 추진하겠다고 밝히면서도 시기나 범위는 못 박지 않았다. 중앙은행의 독립성 침해 논란까지 불거지자 “협의해 결정하겠다”며 한발 후퇴했지만 한은 노조는 ‘전면전’을 선언하고 나섰다. 향후 협의 과정에서 진통이 불가피해 보인다. 이는 정부가 자초한 측면이 크다. 중앙은행의 특수성과 역할을 감안하면 애초 충분한 협의와 숙의가 필요한 문제였는데, 이를 건너뛴 채 일방통행식으로 추진하려다 벌어진 사달이기 때문이다. 23일 서울 중구 한국은행 앞에서 열린 한국은행 본점 이전 반대 및 중앙은행 독립성 사수 투쟁집회에서 직원들이 항의 피켓을 들고 있다. 뉴스1 모호한 기준도 반발을 키우는 요인이다. 이번 이전 대상에서 한은과 같은 무자본 특수법인 형태인 금융감독원은 물론 국책은행인 산업은행, 수출입은행 등은 빠졌다. ‘경제 수도’ 서울 육성을 위해 필요한 기관이자 금융시장 접근성이 중요한 기관이라는 이유다. 하지만 같은 논리에서 한은도 금융 중심지에 남겨야 한다는 반론도 충분히 제기될 수 있다. 여기에 민간 단체인 농협중앙회, 수협중앙회, 새마을금고중앙회가 이전 대상에 포함된 것을 놓고도 납득하기 어렵다는 반응이 나온다. 지방 균형 발전의 대의에 공감하지 않는 국민은 없다. 하지만 ‘닥치고 이전’ 식의 추진은 소모적 갈등과 논란만 키우고, 이전 효과도 반감시킬 뿐이다. 아울러 정부가 이전 속도보다 신경 써야 하는 건 지방의 정주 여건 개선과 자생력 키우기다. 앞선 1차 공공기관 이전의 결과는 기대에 한참 못 미친다. 국토연구원에 따르면 전국 10개 혁신도시 전입 인구 중 수도권에서 옮겨 온 비중은 15%에 그친다. 대다수인 69.8%는 인근 시·도에서 옮겨왔다. 그마저도 한계에 달하면서 일부 혁신도시들은 인구가 감소세로 반전됐고, 상가 공실률은 38.3%에 달한다. 선택과 집중을 통해 사람과 산업이 스스로 모여드는 생태계를 만들지 못하고 ‘나눠먹기’식 분산에 그친다면 또다시 실패의 전철을 밟을 수밖에 없다.",
+      "pullQuote": "닥치고 이전 식의 추진은 소모적 갈등과 논란만 키우고, 이전 효과도 반감시킬 뿐이다.",
+      "date": "2026-12-24",
+      "sourceUrl": "https://www.joongang.co.kr/article/25490395",
+      "gated": false,
+      "summary": [
+        "정부가 수도권 174개 공공기관을 지방으로 이전하는 2차 계획을 발표했다.",
+        "한국은행 세종 이전을 둘러싼 논란과 기준의 모호성이 반발을 키우고 있다.",
+        "1차 이전의 저조한 성과를 반복하지 않으려면 지방 정주 여건 개선이 급선무다."
+      ],
+      "tags": [
+        "#공공기관이전",
+        "#지방균형발전",
+        "#한국은행",
+        "#세종이동"
+      ],
+      "stance": "충분한 협의 없는 일방적 추진을 중단하고, 지방 자생력 강화에 집중해야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: Central Bank Leaves, But Mountains Remain...What's the Standard for Moving Public Institutions?",
+      "summaryTr": [
+        "The government announced a second phase plan to relocate 174 public institutions from the Seoul metropolitan area to provincial regions.",
+        "Controversy surrounding the relocation of the Bank of Korea to Sejong and ambiguous selection criteria are fueling backlash.",
+        "To avoid repeating the lackluster results of the first phase relocation, improving local residential conditions is an urgent priority."
+      ],
+      "bodyTr": "The government unveiled its second-stage plan yesterday to relocate 174 public institutions from the Seoul metropolitan area to provincial regions. It also announced a \"speed campaign\" with phased relocations beginning in the second half of next year. However, the backlash is significant. The criteria for distinguishing which institutions will move and which will remain are ambiguous, and no strategy has been presented to maximize effectiveness, such as improving residential conditions in destination areas. The Bank of Korea is a prime example of controversy that emerged even before the announcement. While the government stated it would pursue the relocation of the central bank to Sejong, it failed to specify the timing or scope. When concerns about violations of central bank independence arose, it retreated by saying it would \"decide through consultation,\" but the Bank of Korea's labor union declared \"all-out war.\" Friction appears inevitable in future negotiations. This is largely a problem of the government's own making. Given the special nature and role of a central bank, this was an issue that required sufficient consultation and deliberation from the outset, but discord has resulted from attempting to push it through unilaterally without such steps.\n\nAmbiguous criteria are also fueling resistance. Among the institutions excluded from this relocation plan are the Financial Supervisory Service, which like the Bank of Korea operates as a non-capital special corporation, as well as state-owned banks such as the Industrial Bank of Korea and the Export-Import Bank of Korea. The rationale is that these are necessary institutions for fostering Seoul as an \"economic capital\" and require proximity to financial markets. However, by the same logic, one could reasonably argue that the Bank of Korea should also remain in the financial hub. Additionally, there is incomprehension over the inclusion of private organizations such as the National Agricultural Cooperative Federation, the National Fisheries Cooperative Federation, and the National Saemaul Geumgo Central Association in the relocation plan.\n\nNo citizen disagrees with the cause of balanced regional development. However, pushing forward with a \"relocation at any cost\" approach only generates wasteful conflict and controversy while diminishing the relocation's intended effects. Moreover, what the government should prioritize over relocation speed is improving residential conditions in provincial areas and building their self-sufficiency. The results of the first-stage public institution relocation fell far short of expectations. According to the Korea Research Institute for Human Settlements, only 15 percent of the population that moved to the nation's ten innovation cities came from the Seoul metropolitan area. The majority, 69.8 percent, came from nearby provinces and cities. As the possibilities have become exhausted, populations in some innovation cities have begun to decline, and commercial vacancy rates have reached 38.3 percent. If the approach remains a \"distribution-based\" dispersal rather than creating an ecosystem through selective concentration where people and industries naturally converge, it will inevitably repeat the failures of the past.",
+      "perspective": "기준 없는 이전 의심",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "정부의 일방적 추진 비판, 노조 투쟁권 존중, 지방 균형 발전 대의 공감, 재벌·금융기관 중심부 비판 등 진보적 프레이밍이 뚜렷함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 한은 보내고 산은 남고…‘공공기관’ 이전 기준은 뭔가",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 정부가 어제 수도권 174개 기관을 지방으로 옮기는 2차 공공기관 이전 계획을 내놨다. 당장 내년 하반기부터 순차적으로 이전하는 ‘속도전’도 예고했다. 하지만 반발이 만만찮다. 이전 기관과 잔류 기관을 가르는 기준이 모호한 데다 정주 여건 마련 등 효과를 극대화하기 위한 전략이 제시되지 않으면서다. 발표 전부터 논란이 불거진 한국은행이 대표적이다. 정부는 한은의 세종 이전을 추진하겠다고 밝히면서도 시기나 범위는 못 박지 않았다. 중앙은행의 독립성 침해 논란까지 불거지자 “협의해 결정하겠다”며 한발 후퇴했지만 한은 노조는 ‘전면전’을 선언하고 나섰다. 향후 협의 과정에서 진통이 불가피해 보인다. 이는 정부가 자초한 측면이 크다. 중앙은행의 특수성과 역할을 감안하면 애초 충분한 협의와 숙의가 필요한 문제였는데, 이를 건너뛴 채 일방통행식으로 추진하려다 벌어진 사달이기 때문이다. 23일 서울 중구 한국은행 앞에서 열린 한국은행 본점 이전 반대 및 중앙은행 독립성 사수 투쟁집회에서 직원들이 항의 피켓을 들고 있다. 뉴스1 모호한 기준도 반발을 키우는 요인이다. 이번 이전 대상에서 한은과 같은 무자본 특수법인 형태인 금융감독원은 물론 국책은행인 산업은행, 수출입은행 등은 빠졌다. ‘경제 수도’ 서울 육성을 위해 필요한 기관이자 금융시장 접근성이 중요한 기관이라는 이유다. 하지만 같은 논리에서 한은도 금융 중심지에 남겨야 한다는 반론도 충분히 제기될 수 있다. 여기에 민간 단체인 농협중앙회, 수협중앙회, 새마을금고중앙회가 이전 대상에 포함된 것을 놓고도 납득하기 어렵다는 반응이 나온다. 지방 균형 발전의 대의에 공감하지 않는 국민은 없다. 하지만 ‘닥치고 이전’ 식의 추진은 소모적 갈등과 논란만 키우고, 이전 효과도 반감시킬 뿐이다. 아울러 정부가 이전 속도보다 신경 써야 하는 건 지방의 정주 여건 개선과 자생력 키우기다. 앞선 1차 공공기관 이전의 결과는 기대에 한참 못 미친다. 국토연구원에 따르면 전국 10개 혁신도시 전입 인구 중 수도권에서 옮겨 온 비중은 15%에 그친다. 대다수인 69.8%는 인근 시·도에서 옮겨왔다. 그마저도 한계에 달하면서 일부 혁신도시들은 인구가 감소세로 반전됐고, 상가 공실률은 38.3%에 달한다. 선택과 집중을 통해 사람과 산업이 스스로 모여드는 생태계를 만들지 못하고 ‘나눠먹기’식 분산에 그친다면 또다시 실패의 전철을 밟을 수밖에 없다.",
+        "pullQuote": "닥치고 이전 식의 추진은 소모적 갈등과 논란만 키우고, 이전 효과도 반감시킬 뿐이다.",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.joongang.co.kr/article/25490395",
+        "gated": false,
+        "summary": [
+          "정부가 수도권 174개 공공기관을 지방으로 이전하는 2차 계획을 발표했다.",
+          "한국은행 세종 이전을 둘러싼 논란과 기준의 모호성이 반발을 키우고 있다.",
+          "1차 이전의 저조한 성과를 반복하지 않으려면 지방 정주 여건 개선이 급선무다."
+        ],
+        "tags": [
+          "#공공기관이전",
+          "#지방균형발전",
+          "#한국은행",
+          "#세종이동"
+        ],
+        "stance": "충분한 협의 없는 일방적 추진을 중단하고, 지방 자생력 강화에 집중해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Central Bank Leaves, But Mountains Remain...What's the Standard for Moving Public Institutions?",
+        "summaryTr": [
+          "The government announced a second phase plan to relocate 174 public institutions from the Seoul metropolitan area to provincial regions.",
+          "Controversy surrounding the relocation of the Bank of Korea to Sejong and ambiguous selection criteria are fueling backlash.",
+          "To avoid repeating the lackluster results of the first phase relocation, improving local residential conditions is an urgent priority."
+        ],
+        "bodyTr": "The government unveiled its second-stage plan yesterday to relocate 174 public institutions from the Seoul metropolitan area to provincial regions. It also announced a \"speed campaign\" with phased relocations beginning in the second half of next year. However, the backlash is significant. The criteria for distinguishing which institutions will move and which will remain are ambiguous, and no strategy has been presented to maximize effectiveness, such as improving residential conditions in destination areas. The Bank of Korea is a prime example of controversy that emerged even before the announcement. While the government stated it would pursue the relocation of the central bank to Sejong, it failed to specify the timing or scope. When concerns about violations of central bank independence arose, it retreated by saying it would \"decide through consultation,\" but the Bank of Korea's labor union declared \"all-out war.\" Friction appears inevitable in future negotiations. This is largely a problem of the government's own making. Given the special nature and role of a central bank, this was an issue that required sufficient consultation and deliberation from the outset, but discord has resulted from attempting to push it through unilaterally without such steps.\n\nAmbiguous criteria are also fueling resistance. Among the institutions excluded from this relocation plan are the Financial Supervisory Service, which like the Bank of Korea operates as a non-capital special corporation, as well as state-owned banks such as the Industrial Bank of Korea and the Export-Import Bank of Korea. The rationale is that these are necessary institutions for fostering Seoul as an \"economic capital\" and require proximity to financial markets. However, by the same logic, one could reasonably argue that the Bank of Korea should also remain in the financial hub. Additionally, there is incomprehension over the inclusion of private organizations such as the National Agricultural Cooperative Federation, the National Fisheries Cooperative Federation, and the National Saemaul Geumgo Central Association in the relocation plan.\n\nNo citizen disagrees with the cause of balanced regional development. However, pushing forward with a \"relocation at any cost\" approach only generates wasteful conflict and controversy while diminishing the relocation's intended effects. Moreover, what the government should prioritize over relocation speed is improving residential conditions in provincial areas and building their self-sufficiency. The results of the first-stage public institution relocation fell far short of expectations. According to the Korea Research Institute for Human Settlements, only 15 percent of the population that moved to the nation's ten innovation cities came from the Seoul metropolitan area. The majority, 69.8 percent, came from nearby provinces and cities. As the possibilities have become exhausted, populations in some innovation cities have begun to decline, and commercial vacancy rates have reached 38.3 percent. If the approach remains a \"distribution-based\" dispersal rather than creating an ecosystem through selective concentration where people and industries naturally converge, it will inevitably repeat the failures of the past.",
+        "perspective": "기준 없는 이전 의심",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 일방적 추진 비판, 노조 투쟁권 존중, 지방 균형 발전 대의 공감, 재벌·금융기관 중심부 비판 등 진보적 프레이밍이 뚜렷함"
+        }
+      },
+      {
+        "title": "[사설] 위기의 헌법 질서 지키자는 대학생들의 외침",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 대한민국 민주화의 중대 국면마다 민주주의를 지키려는 피 끓는 대학생들이 있었다. 2026년 12월 다시 그 역사가 되살아나고 있다. 집권당의 조희대 대법원장 탄핵소추를 규탄하는 대학생들이 마침내 거리로 나왔다. ‘민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동’(공동행동)은 어제 서울 신촌에 모여 총궐기 집회를 열고 여의도 국회의사당까지 가두행진을 벌였다. 전국 24개 대학 약 8500명의 학생이 참여했다. 86세대가 1987년 거리에서 독재 타도를 외친 이래 39년 만이다. 시민들은 학생들에게 박수와 환호를 보내며 이들을 응원했다. 공동행동은 어제 전국 32개 대학이 연명한 공동 시국선언문에서 “우리는 이번 탄핵을 재판 결과에 불복하고 사법부에 가한 정치 보복으로 규정한다”며 “한 세력이 입법부와 행정부를 모두 손에 쥔 채 ‘탄핵소추권’을 도구 삼아 사법부마저 장악하려는 것으로밖에 보이지 않는다”고 강조했다. 국회 다수 의석을 활용해 탄핵소추를 응징과 보복의 수단으로 써 온 여권에 대한 엄한 질책이 아닐 수 없다. 22일 오후 서울 관악구 서울대학교 아크로폴리스 광장에서 열린 ‘국회의 대법원장 탄핵소추 규탄 여부에 관한 서울대 전체학생총회'에서 학생들이 찬반토론 종료 찬성에 대한 거수표결을 하고 있다. 뉴스1 지난 18일 고려대를 시작으로 대법원장 탄핵소추 규탄 결의안을 채택한 대학은 어제까지 서울대·연세대 등 15곳에 이른다. 대학생들이 이 겨울 추위에 밤샘 토론까지 불사하면서 탄핵소추 규탄에 나선 건 삼권분립 원칙이 무너지고 사법부 독립이 훼손되는 등 헌정 질서가 무너질 위기에 처했다는 인식 때문일 것이다. 대학생들은 결의안 채택 과정에서 성숙한 토론과 압도적인 찬성률을 통해 대법원장 탄핵소추 규탄이 좌우 진영을 넘은 민주시민으로서의 공통된 위기감에서 비롯된 것임을 보여줬다. 그럼에도 ‘진영 프레임’에 갇힌 기성 정치권은 낯 뜨거운 본색을 드러내고 있다. 친여 성향 유튜버인 김어준씨는 “대학생이 내놓는 논리나 문장에는 핵심이 빠져 있다”고 비난했고, 보수 유튜버인 전한길씨는 “탄핵에 나선 대학생이 12·3 비상계엄으로 계몽돼 깨어났다”고 아전인수식 주장을 펼쳤다. 무엇보다 헌법 수호 책무를 진 이재명 대통령의 방관자적 침묵은 작금의 사태를 더 악화시키고 있다. “대법원장 탄핵은 국회가 한 것”이라는 청와대의 설명은 국민의 분노를 더욱 증폭시킬 뿐이다. 이 대통령과 여당은 더 늦기 전에 민심을 겸허하게 받아들여 사법부를 통제하려는 저급한 발상을 접고 대법원장 탄핵소추 철회를 포함한 수습 방안을 마련해야 한다. 진보 정당인 정의당도 어제 탄핵 철회를 공개 요구했다. 청와대와 여당은 이 한겨울 목이 터져라 ‘헌정 질서 수호’를 외치는 젊은 대학생들의 외침에 정녕 부끄럽지 않은가.",
+        "pullQuote": "한 세력이 입법부와 행정부를 모두 손에 쥔 채 '탄핵소추권'을 도구 삼아 사법부마저 장악하려는 것으로밖에 보이지 않는다",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.joongang.co.kr/article/25490396",
+        "gated": false,
+        "summary": [
+          "대학생 8500명이 대법원장 탄핵소추 규탄 집회 개최, 39년 만의 전국 단위 학생 시위",
+          "삼권분립 원칙 붕괴와 사법부 독립 훼손이라는 헌정 위기에 대한 세대 간 공감대 형성",
+          "이재명 대통령과 여당은 헌정질서 수호를 외치는 학생들의 목소리에 귀 기울여야 한다"
+        ],
+        "tags": [
+          "#헌정위기",
+          "#탄핵규탄",
+          "#대학생시위",
+          "#삼권분립"
+        ],
+        "stance": "정치 보복으로 헌정질서를 훼손하는 여권의 행태를 엄단하고 대법원장 탄핵소추 철회를 촉구한다",
+        "topic": null,
+        "titleTr": "[Editorial] College Students Call to Protect Constitution Under Threat",
+        "summaryTr": [
+          "8,500 university students hold rally condemning impeachment of Chief Justice of Supreme Court, marking first nationwide student protest in 39 years",
+          "Intergenerational consensus forms over constitutional crisis of collapse in separation of powers and damage to judicial independence",
+          "President Lee Jae-myung and the ruling party must listen to students' voices calling for protection of constitutional order"
+        ],
+        "bodyTr": "At pivotal moments in South Korea's democratization, there have always been passionate university students determined to protect democracy. That history is coming alive again in December 2026. University students protesting the ruling party's impeachment motion against Chief Justice Cho Hee-dae have finally taken to the streets. The \"National University Student Council Joint Action for Upholding Democratic Constitutional Order\" held a rally in Sinchon, Seoul yesterday and marched to the National Assembly building in Yeouido. Approximately 8,500 students from 24 universities across the nation participated. This marks the first time in 39 years since the 86 generation took to the streets in 1987 demanding the overthrow of dictatorship. Citizens showed their support by applauding and cheering the students. In a joint statement signed by 32 universities nationwide yesterday, the joint action stated: \"We define this impeachment as non-compliance with judicial proceedings and political retaliation against the judiciary,\" emphasizing that \"one faction, controlling both the legislative and executive branches, appears to be using the 'impeachment power' as a tool to seize control of the judiciary as well.\" This is undoubtedly a stern rebuke of the ruling camp's use of impeachment as a means of punishment and retaliation by leveraging their legislative majority. Beginning with Korea University on the 18th, universities that have adopted resolutions condemning the impeachment motion against the Chief Justice have reached 15 as of yesterday, including Seoul National University and Yonsei University. University students undertaking this condemnation amid winter's harsh cold, even forgoing sleep for debates, likely stems from their awareness that the principle of separation of powers is crumbling and the constitutional order faces the danger of collapse due to damage to judicial independence. Through mature debate and overwhelming approval rates in adopting their resolutions, university students demonstrated that condemning the Chief Justice's impeachment transcends ideological divides and stems from shared concerns among democratic citizens. Nevertheless, the established political sphere, trapped in \"factional frames,\" is revealing its shameful true nature. Kim Eo-jun, a pro-ruling YouTuber, criticized the students, saying their logic and statements lack substance, while conservative YouTuber Jeon Han-gil claimed that \"university students leading the impeachment were enlightened by the December 3 martial law.\" Most significantly, President Lee Jae-myung's passive silence on his responsibility to uphold the Constitution is worsening the current situation. The presidential office's explanation that \"the impeachment was done by the National Assembly\" only amplifies public anger. President Lee and the ruling party must, before it is too late, humbly accept public sentiment, abandon their base attempts to control the judiciary, and devise measures to resolve the crisis, including withdrawal of the impeachment motion against the Chief Justice. The progressive Justice Party also publicly demanded the withdrawal of impeachment yesterday. Should not the presidential office and the ruling party be ashamed before these young university students crying out with hoarse voices to \"uphold the constitutional order\" on this harsh winter day?",
+        "perspective": "헌법 수호 목소리 증폭",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "사법부 독립과 삼권분립 원칙 훼손을 비판하며 여당의 '저급한 발상'을 규탄하고 탄핵 철회를 명시적으로 요구하는 등 현 정권의 권력 집중을 강력히 견제하는 프레임을 채택"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Korea’s chip dilemma",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "US export curbs bring risks, opportunities; Korea needs diplomacy as well as technology The US Congress has passed the so-called Export Controls Modernization Act, aimed at preventing China from acquiring advanced artificial intelligence chips and developing the capacity to manufacture them domestically. The bill now awaits only President Donald Trump’s signature to become law. The legislative package born of the Nvidia controversy carries three chip bills. The AI Overwatch Act restricts exports of advanced AI chips to China and strengthens congressional oversight. The Chip Security Act mandates location tracking of exported advanced semiconductors to prevent China from obtaining them through third countries. The MATCH Act requires semiconductor equipment companies in allied countries such as South Korea, Japan and the Netherlands that use US technology to impose export controls on China at the same level as those enforced by the United States. The legislation presents both risks and opportunities for South Korea’s semiconductor industry. The biggest concern is the potential impact of the MATCH Act. If restrictions extend beyond new equipment sales to China to include the maintenance, servicing and remote diagnostics of equipment already sold, South Korean small and midsize equipment makers could suffer a significant blow. The Chinese production facilities of Samsung Electronics and SK hynix are also at risk. Even if these plants are exempted from the new restrictions on the grounds that they are existing facilities, it remains uncertain whether they would be able to bring in the equipment needed to upgrade production lines and transition to next-generation processes in a timely manner. If China finds it harder to secure AI chips, demand for South Korean memory semiconductors could also weaken. This is because demand for memory chips used in AI servers is closely tied to the growth of China's AI industry. There are, of course, potential benefits as well. If US restrictions delay China's efforts to expand its advanced semiconductor manufacturing capabilities, they could also slow the growth of ChangXin Memory Technologies (CXMT) and Yangtze Memory Technologies (YMTC), which have both been pursuing Samsung Electronics and SK hynix. If Chinese companies find it harder to obtain advanced manufacturing equipment and technology, South Korean firms could gain an opportunity to widen their technological lead over their Chinese rivals. However, this is hardly cause for unqualified optimism. China could accelerate efforts to localize semiconductor equipment and materials to reduce its reliance on foreign suppliers, while stepping up attempts to acquire South Korean technology and recruit Korean talent. Moreover, China is unlikely to sit idly by. Beijing has strongly criticized the US measures and hinted at possible retaliation. There are concerns that it could once again tighten export controls on critical minerals, including rare earths. As a country heavily dependent on foreign supplies of raw materials and critical components, South Korea must prepare for the possibility that US-China tensions could spread beyond semiconductors to resources and trade more broadly. Nor can the possibility be ruled out that China could target South Korean companies for retaliation if Seoul cooperated with Washington on export controls. The South Korean government must actively engage with the US administration and Congress to explain the unique circumstances of Korean companies and negotiate on their behalf. It must also ensure that Korean companies are not saddled with unnecessary burdens as the US administration draws up detailed lists of equipment subject to restrictions following the law's implementation. At the same time, South Korean companies must prepare for possible Chinese retaliation by diversifying their supply chains for rare earths and other critical materials and reviewing their stockpiling systems. South Korea is a US ally but also maintains deep economic ties with China. It cannot afford to be drawn unilaterally into the demands of either side at the expense of its interests with the other. Ultimately, technological prowess is the foundation of semiconductor competitiveness, but preserving that edge requires diplomatic skills and strong trade negotiation capabilities. It is time for the government and businesses to work closely together to develop a strategy that maximizes South Korea's national interests. Students' rally against chief justice's impeachment ends after five hours Thousands of students from at least 24 universities across South Korea took to the streets of Seoul on Wednesday evening to protest the impeachment of Supreme Court Chief Justice Jo Hee-de. Participan The cold reality of Mar-a-Lago: What did Korea actually gain? Seoul wants its own Times Square. Is Myeong-dong ready? K-drama Wrap-up: Biggest hits, surprises, misses Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting Survive & Thrive A guide to living in South Korea for those new to the country World Class Conversations with education leaders shaping learning in Korea and beyond [Editorial] Bargaining with security [Editorial] Think before moving [Peter Singer] Preventing an AI apocalypse [Editorial] Telemedicine’s delivery gap [Stefanie Stantcheva] Why people wait to have children Students' rally against chief justice's impeachment ends after five hours [K-drama Wrap-up 2026] Biggest hits, surprises, misses British rock band wanted Korean pizza. It got a legal threat from Italy Korea University professor sets AI trap, catches 120 students cheating Seoul wants its own Times Square. Is Myeong-dong ready?",
+      "pullQuote": "South Korea must prepare for the possibility that US-China tensions could spread beyond semiconductors to resources.",
+      "date": "2026-12-24",
+      "sourceUrl": "https://www.koreaherald.com/article/10978910",
+      "gated": false,
+      "summary": [
+        "US export controls on AI chips to China create risks and opportunities for South Korea's semiconductor industry.",
+        "Korean chipmakers face supply chain threats and potential Chinese retaliation, especially under the MATCH Act.",
+        "Seoul must negotiate with Washington while preparing defenses against Beijing's possible countermeasures on rare earths."
+      ],
+      "tags": [
+        "#semiconductors",
+        "#us-china-tension",
+        "#south-korea",
+        "#export-controls"
+      ],
+      "stance": "South Korea needs active diplomacy with the US and defensive supply chain strategies to navigate geopolitical chip wars.",
+      "topic": null,
+      "titleTr": "한국의 반도체 딜레마",
+      "summaryTr": [
+        "미국의 중국 향 AI 칩 수출 규제는 한국 반도체 산업에 위험과 기회를 만들어낸다.",
+        "한국 반도체 제조업체들은 공급망 위협과 MATCH 법안 하에서의 중국 보복 가능성에 직면해 있다.",
+        "서울은 워싱턴과 협상하면서 동시에 희토류를 둘러싼 베이징의 보복 조치에 대비해야 한다."
+      ],
+      "bodyTr": "미국의 수출 규제는 위험과 기회를 동시에 가져온다. 한국은 외교력도 필요하다\n\n미국 의회가 중국의 첨단 인공지능 칩 획득과 국내 제조 능력 개발을 방지하기 위한 이른바 수출통제현대화법을 통과시켰다. 이제 이 법안은 도널드 트럼프 대통령의 서명만 남겨두고 있다. 엔비디아 논란에서 비롯된 이 입법 패키지는 세 가지 칩 관련 법안을 담고 있다. AI감시법은 중국으로의 첨단 AI 칩 수출을 제한하고 의회의 감시를 강화한다. 칩 보안법은 중국이 제3국을 통해 칩을 획득하는 것을 방지하기 위해 수출된 첨단 반도체의 위치 추적을 의무화한다. MATCH법은 미국 기술을 사용하는 한국, 일본, 네덜란드 같은 동맹국의 반도체 장비 회사들이 미국과 동일한 수준의 중국 대상 수출통제를 시행하도록 요구한다.\n\n이 입법은 한국 반도체 산업에 위험과 기회를 동시에 제시한다. 가장 큰 우려는 MATCH법의 잠재적 영향이다. 만약 규제가 중국으로의 신규 장비 판매를 넘어 이미 판매된 장비의 유지보수, 서비스, 원격 진단까지 확대된다면, 한국 중소 장비 제조업체들은 큰 타격을 입을 수 있다. 삼성전자와 SK하이닉스의 중국 생산 시설도 위험에 처해 있다. 이들 공장이 기존 시설이라는 이유로 새로운 규제에서 제외되더라도, 생산 라인 업그레이드와 차세대 공정으로의 전환에 필요한 장비를 적시에 도입할 수 있을지는 불확실한 상태다. 만약 중국이 AI 칩 확보를 더 어렵게 된다면, 한국 메모리 반도체에 대한 수요도 약해질 수 있다. AI 서버에 사용되는 메모리 칩에 대한 수요가 중국의 AI 산업 성장과 밀접하게 연결되어 있기 때문이다.\n\n물론 긍정적인 측면도 있다. 미국의 규제가 중국의 첨단 반도체 제조 능력 확대 노력을 지연시킨다면, 삼성전자와 SK하이닉스를 추격 중인 창신메모리테크놀로지(CXMT)와 양쯔메모리테크놀로지(YMTC)의 성장도 늦출 수 있다. 중국 기업들이 첨단 제조 장비와 기술 확보를 더 어렵게 된다면, 한국 기업들은 중국 경쟁사에 대한 기술 우위를 더욱 확대할 기회를 얻을 수 있다.\n\n하지만 이것이 순진한 낙관의 이유가 되기는 어렵다. 중국은 외국 공급업체에 대한 의존도를 줄이기 위해 반도체 장비와 소재의 현지화 노력을 가속화할 수 있으며, 한국 기술 획득과 한국 인재 영입 시도를 강화할 가능성이 높다. 더욱이 중국이 가만히 있을 가능성은 낮다. 베이징은 미국의 조치를 강하게 비판했으며 보복 가능성을 암시했다. 희토류를 포함한 전략물자의 수출통제를 다시 강화할 가능성이 우려된다. 원자재와 전략 부품의 해외 의존도가 높은 한국은 미중 긴장이 반도체를 넘어 자원과 무역 전반으로 확산될 가능성에 대비해야 한다. 한국이 미국의 수출통제에 협력한다면 중국이 한국 기업을 보복 대상으로 삼을 가능성도 배제할 수 없다.\n\n한국 정부는 미국 행정부와 의회와 적극적으로 소통하면서 한국 기업의 특수한 상황을 설명하고 그들을 대신해 협상해야 한다. 또한 미국 행정부가 법 시행 이후 규제 대상 장비의 세부 목록을 작성할 때 한국 기업에 불필요한 부담이 지워지지 않도록 해야 한다. 동시에 한국 기업들은 희토류 등 전략물자의 공급망을 다각화하고 비축 체계를 재검토함으로써 중국의 보복 가능성에 대비해야 한다.\n\n한국은 미국의 동맹이면서 동시에 중국과 깊은 경제 관계를 유지하고 있다. 한쪽의 요구에만 일방적으로 끌려가서 다른 한쪽과의 이익을 포기할 수 없는 입장이다. 결국 반도체 경쟁력의 기초는 기술력이지만, 그 우위를 유지하려면 외교력과 강한 통상 협상 능력이 필수다. 정부와 기업이 긴밀히 협력하여 한국의 국익을 최대화하는 전략을 개발해야 할 시점이다.",
+      "perspective": "Caught in the middle nervously",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial presents balanced analysis of both risks and opportunities from US export controls without advocating for a clear ideological position, focusing instead on pragmatic diplomacy and corporate risk management that could serve Korean national interests regardless of political orientation."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Korea’s chip dilemma",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "US export curbs bring risks, opportunities; Korea needs diplomacy as well as technology The US Congress has passed the so-called Export Controls Modernization Act, aimed at preventing China from acquiring advanced artificial intelligence chips and developing the capacity to manufacture them domestically. The bill now awaits only President Donald Trump’s signature to become law. The legislative package born of the Nvidia controversy carries three chip bills. The AI Overwatch Act restricts exports of advanced AI chips to China and strengthens congressional oversight. The Chip Security Act mandates location tracking of exported advanced semiconductors to prevent China from obtaining them through third countries. The MATCH Act requires semiconductor equipment companies in allied countries such as South Korea, Japan and the Netherlands that use US technology to impose export controls on China at the same level as those enforced by the United States. The legislation presents both risks and opportunities for South Korea’s semiconductor industry. The biggest concern is the potential impact of the MATCH Act. If restrictions extend beyond new equipment sales to China to include the maintenance, servicing and remote diagnostics of equipment already sold, South Korean small and midsize equipment makers could suffer a significant blow. The Chinese production facilities of Samsung Electronics and SK hynix are also at risk. Even if these plants are exempted from the new restrictions on the grounds that they are existing facilities, it remains uncertain whether they would be able to bring in the equipment needed to upgrade production lines and transition to next-generation processes in a timely manner. If China finds it harder to secure AI chips, demand for South Korean memory semiconductors could also weaken. This is because demand for memory chips used in AI servers is closely tied to the growth of China's AI industry. There are, of course, potential benefits as well. If US restrictions delay China's efforts to expand its advanced semiconductor manufacturing capabilities, they could also slow the growth of ChangXin Memory Technologies (CXMT) and Yangtze Memory Technologies (YMTC), which have both been pursuing Samsung Electronics and SK hynix. If Chinese companies find it harder to obtain advanced manufacturing equipment and technology, South Korean firms could gain an opportunity to widen their technological lead over their Chinese rivals. However, this is hardly cause for unqualified optimism. China could accelerate efforts to localize semiconductor equipment and materials to reduce its reliance on foreign suppliers, while stepping up attempts to acquire South Korean technology and recruit Korean talent. Moreover, China is unlikely to sit idly by. Beijing has strongly criticized the US measures and hinted at possible retaliation. There are concerns that it could once again tighten export controls on critical minerals, including rare earths. As a country heavily dependent on foreign supplies of raw materials and critical components, South Korea must prepare for the possibility that US-China tensions could spread beyond semiconductors to resources and trade more broadly. Nor can the possibility be ruled out that China could target South Korean companies for retaliation if Seoul cooperated with Washington on export controls. The South Korean government must actively engage with the US administration and Congress to explain the unique circumstances of Korean companies and negotiate on their behalf. It must also ensure that Korean companies are not saddled with unnecessary burdens as the US administration draws up detailed lists of equipment subject to restrictions following the law's implementation. At the same time, South Korean companies must prepare for possible Chinese retaliation by diversifying their supply chains for rare earths and other critical materials and reviewing their stockpiling systems. South Korea is a US ally but also maintains deep economic ties with China. It cannot afford to be drawn unilaterally into the demands of either side at the expense of its interests with the other. Ultimately, technological prowess is the foundation of semiconductor competitiveness, but preserving that edge requires diplomatic skills and strong trade negotiation capabilities. It is time for the government and businesses to work closely together to develop a strategy that maximizes South Korea's national interests. Students' rally against chief justice's impeachment ends after five hours Thousands of students from at least 24 universities across South Korea took to the streets of Seoul on Wednesday evening to protest the impeachment of Supreme Court Chief Justice Jo Hee-de. Participan The cold reality of Mar-a-Lago: What did Korea actually gain? Seoul wants its own Times Square. Is Myeong-dong ready? K-drama Wrap-up: Biggest hits, surprises, misses Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting Survive & Thrive A guide to living in South Korea for those new to the country World Class Conversations with education leaders shaping learning in Korea and beyond [Editorial] Bargaining with security [Editorial] Think before moving [Peter Singer] Preventing an AI apocalypse [Editorial] Telemedicine’s delivery gap [Stefanie Stantcheva] Why people wait to have children Students' rally against chief justice's impeachment ends after five hours [K-drama Wrap-up 2026] Biggest hits, surprises, misses British rock band wanted Korean pizza. It got a legal threat from Italy Korea University professor sets AI trap, catches 120 students cheating Seoul wants its own Times Square. Is Myeong-dong ready?",
+        "pullQuote": "South Korea must prepare for the possibility that US-China tensions could spread beyond semiconductors to resources.",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.koreaherald.com/article/10978910",
+        "gated": false,
+        "summary": [
+          "US export controls on AI chips to China create risks and opportunities for South Korea's semiconductor industry.",
+          "Korean chipmakers face supply chain threats and potential Chinese retaliation, especially under the MATCH Act.",
+          "Seoul must negotiate with Washington while preparing defenses against Beijing's possible countermeasures on rare earths."
+        ],
+        "tags": [
+          "#semiconductors",
+          "#us-china-tension",
+          "#south-korea",
+          "#export-controls"
+        ],
+        "stance": "South Korea needs active diplomacy with the US and defensive supply chain strategies to navigate geopolitical chip wars.",
+        "topic": null,
+        "titleTr": "한국의 반도체 딜레마",
+        "summaryTr": [
+          "미국의 중국 향 AI 칩 수출 규제는 한국 반도체 산업에 위험과 기회를 만들어낸다.",
+          "한국 반도체 제조업체들은 공급망 위협과 MATCH 법안 하에서의 중국 보복 가능성에 직면해 있다.",
+          "서울은 워싱턴과 협상하면서 동시에 희토류를 둘러싼 베이징의 보복 조치에 대비해야 한다."
+        ],
+        "bodyTr": "미국의 수출 규제는 위험과 기회를 동시에 가져온다. 한국은 외교력도 필요하다\n\n미국 의회가 중국의 첨단 인공지능 칩 획득과 국내 제조 능력 개발을 방지하기 위한 이른바 수출통제현대화법을 통과시켰다. 이제 이 법안은 도널드 트럼프 대통령의 서명만 남겨두고 있다. 엔비디아 논란에서 비롯된 이 입법 패키지는 세 가지 칩 관련 법안을 담고 있다. AI감시법은 중국으로의 첨단 AI 칩 수출을 제한하고 의회의 감시를 강화한다. 칩 보안법은 중국이 제3국을 통해 칩을 획득하는 것을 방지하기 위해 수출된 첨단 반도체의 위치 추적을 의무화한다. MATCH법은 미국 기술을 사용하는 한국, 일본, 네덜란드 같은 동맹국의 반도체 장비 회사들이 미국과 동일한 수준의 중국 대상 수출통제를 시행하도록 요구한다.\n\n이 입법은 한국 반도체 산업에 위험과 기회를 동시에 제시한다. 가장 큰 우려는 MATCH법의 잠재적 영향이다. 만약 규제가 중국으로의 신규 장비 판매를 넘어 이미 판매된 장비의 유지보수, 서비스, 원격 진단까지 확대된다면, 한국 중소 장비 제조업체들은 큰 타격을 입을 수 있다. 삼성전자와 SK하이닉스의 중국 생산 시설도 위험에 처해 있다. 이들 공장이 기존 시설이라는 이유로 새로운 규제에서 제외되더라도, 생산 라인 업그레이드와 차세대 공정으로의 전환에 필요한 장비를 적시에 도입할 수 있을지는 불확실한 상태다. 만약 중국이 AI 칩 확보를 더 어렵게 된다면, 한국 메모리 반도체에 대한 수요도 약해질 수 있다. AI 서버에 사용되는 메모리 칩에 대한 수요가 중국의 AI 산업 성장과 밀접하게 연결되어 있기 때문이다.\n\n물론 긍정적인 측면도 있다. 미국의 규제가 중국의 첨단 반도체 제조 능력 확대 노력을 지연시킨다면, 삼성전자와 SK하이닉스를 추격 중인 창신메모리테크놀로지(CXMT)와 양쯔메모리테크놀로지(YMTC)의 성장도 늦출 수 있다. 중국 기업들이 첨단 제조 장비와 기술 확보를 더 어렵게 된다면, 한국 기업들은 중국 경쟁사에 대한 기술 우위를 더욱 확대할 기회를 얻을 수 있다.\n\n하지만 이것이 순진한 낙관의 이유가 되기는 어렵다. 중국은 외국 공급업체에 대한 의존도를 줄이기 위해 반도체 장비와 소재의 현지화 노력을 가속화할 수 있으며, 한국 기술 획득과 한국 인재 영입 시도를 강화할 가능성이 높다. 더욱이 중국이 가만히 있을 가능성은 낮다. 베이징은 미국의 조치를 강하게 비판했으며 보복 가능성을 암시했다. 희토류를 포함한 전략물자의 수출통제를 다시 강화할 가능성이 우려된다. 원자재와 전략 부품의 해외 의존도가 높은 한국은 미중 긴장이 반도체를 넘어 자원과 무역 전반으로 확산될 가능성에 대비해야 한다. 한국이 미국의 수출통제에 협력한다면 중국이 한국 기업을 보복 대상으로 삼을 가능성도 배제할 수 없다.\n\n한국 정부는 미국 행정부와 의회와 적극적으로 소통하면서 한국 기업의 특수한 상황을 설명하고 그들을 대신해 협상해야 한다. 또한 미국 행정부가 법 시행 이후 규제 대상 장비의 세부 목록을 작성할 때 한국 기업에 불필요한 부담이 지워지지 않도록 해야 한다. 동시에 한국 기업들은 희토류 등 전략물자의 공급망을 다각화하고 비축 체계를 재검토함으로써 중국의 보복 가능성에 대비해야 한다.\n\n한국은 미국의 동맹이면서 동시에 중국과 깊은 경제 관계를 유지하고 있다. 한쪽의 요구에만 일방적으로 끌려가서 다른 한쪽과의 이익을 포기할 수 없는 입장이다. 결국 반도체 경쟁력의 기초는 기술력이지만, 그 우위를 유지하려면 외교력과 강한 통상 협상 능력이 필수다. 정부와 기업이 긴밀히 협력하여 한국의 국익을 최대화하는 전략을 개발해야 할 시점이다.",
+        "perspective": "Caught in the middle nervously",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial presents balanced analysis of both risks and opportunities from US export controls without advocating for a clear ideological position, focusing instead on pragmatic diplomacy and corporate risk management that could serve Korean national interests regardless of political orientation."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "여권의 조희대 대법원장 탄핵 소추를 비판하는 대학생들의 장외집회가 23일 서울 신촌과 여의도 국회 주변에서 열렸다. 학생들이 대학 교정을 벗어나 거리와 광장에서 정치 현안에 대해 집단으로 목소리를 낸 것은 12·3 불법계엄 직후인 탄핵 정국에 이어 2년 만이다. 내란세",
+      "pullQuote": "학생들이 대학 교정을 벗어나 거리와 광장에서 정치 현안에 대해 집단으로 목소리를 냈다.",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
+      "gated": false,
+      "summary": [
+        "대학생들이 조희대 대법원장 탄핵 소추에 반대하는 집회를 열었다.",
+        "서울 신촌과 여의도 국회 주변에서 2년 만에 대규모 거리 집회가 개최됐다.",
+        "대통령과 여당은 학생들의 목소리에 책임감 있게 응답해야 한다."
+      ],
+      "tags": [
+        "#탄핵정국",
+        "#대학생집회",
+        "#조희대",
+        "#정치참여"
+      ],
+      "stance": "정부는 학생들의 정당한 정치 참여에 책임감 있게 대응해야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Students Taking to Streets Demand Responsible Response from President and Ruling Party",
+      "summaryTr": [
+        "College students held a rally opposing the impeachment motion against Chief Justice Cho Hee-dae.",
+        "Large-scale street protests were held around Seoul's Sinchon district and the National Assembly in Yeouido for the first time in two years.",
+        "The president and ruling party must respond responsibly to the students' voices."
+      ],
+      "bodyTr": "The ruling party's impeachment motion against Supreme Court Chief Justice Cho Hee-dae prompted university students to hold rallies outside the National Assembly in Sinchon and Yeouido on the 23rd. This marks the first time in two years, following the impeachment crisis after the December 3rd illegal martial law incident, that students have stepped off campus to collectively voice their positions on political issues in streets and public squares. The charge of insurrection",
+      "perspective": "여론에 등떠밀려 답하라",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대통령·여당에게 '책임있는 응답'을 요구하며 학생들의 반탄핵 집회를 '정당한 정치 참여'로 프레이밍하되, 조희대 탄핵 자체에 대한 명확한 비판 없이 양측 균형을 추구하려는 시도가 보여 진정한 중도(3)라기보다는 진보 쪽으로 미묘하게 경사된 것으로 판단됨."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 거리로 나선 학생들, 대통령·여당은 책임있게 응답해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "여권의 조희대 대법원장 탄핵 소추를 비판하는 대학생들의 장외집회가 23일 서울 신촌과 여의도 국회 주변에서 열렸다. 학생들이 대학 교정을 벗어나 거리와 광장에서 정치 현안에 대해 집단으로 목소리를 낸 것은 12·3 불법계엄 직후인 탄핵 정국에 이어 2년 만이다. 내란세",
+        "pullQuote": "학생들이 대학 교정을 벗어나 거리와 광장에서 정치 현안에 대해 집단으로 목소리를 냈다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293425.html",
+        "gated": false,
+        "summary": [
+          "대학생들이 조희대 대법원장 탄핵 소추에 반대하는 집회를 열었다.",
+          "서울 신촌과 여의도 국회 주변에서 2년 만에 대규모 거리 집회가 개최됐다.",
+          "대통령과 여당은 학생들의 목소리에 책임감 있게 응답해야 한다."
+        ],
+        "tags": [
+          "#탄핵정국",
+          "#대학생집회",
+          "#조희대",
+          "#정치참여"
+        ],
+        "stance": "정부는 학생들의 정당한 정치 참여에 책임감 있게 대응해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Students Taking to Streets Demand Responsible Response from President and Ruling Party",
+        "summaryTr": [
+          "College students held a rally opposing the impeachment motion against Chief Justice Cho Hee-dae.",
+          "Large-scale street protests were held around Seoul's Sinchon district and the National Assembly in Yeouido for the first time in two years.",
+          "The president and ruling party must respond responsibly to the students' voices."
+        ],
+        "bodyTr": "The ruling party's impeachment motion against Supreme Court Chief Justice Cho Hee-dae prompted university students to hold rallies outside the National Assembly in Sinchon and Yeouido on the 23rd. This marks the first time in two years, following the impeachment crisis after the December 3rd illegal martial law incident, that students have stepped off campus to collectively voice their positions on political issues in streets and public squares. The charge of insurrection",
+        "perspective": "여론에 등떠밀려 답하라",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령·여당에게 '책임있는 응답'을 요구하며 학생들의 반탄핵 집회를 '정당한 정치 참여'로 프레이밍하되, 조희대 탄핵 자체에 대한 명확한 비판 없이 양측 균형을 추구하려는 시도가 보여 진정한 중도(3)라기보다는 진보 쪽으로 미묘하게 경사된 것으로 판단됨."
+        }
+      },
+      {
+        "title": "[사설] 2차 공공기관 이전, 빈틈없는 추진으로 성과 내길",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 수도권 소재 공공기관 174곳의 지방 이전을 뼈대로 한 ‘2차 공공기관 지방 이전 계획’을 23일 발표했다. 수도권 과밀로 인한 병폐와 지역 소멸 문제를 완화하기 위한 균형성장 정책은 그 필요성과 당위성이 크다. 정부는 기관 이전이 실질적인 성과로 이어지도록 지",
+        "pullQuote": "수도권 과밀로 인한 병폐와 지역 소멸 문제를 완화하기 위한 균형성장 정책은 그 필요성과 당위성이 크다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293409.html",
+        "gated": false,
+        "summary": [
+          "정부가 수도권 공공기관 174곳의 지방 이전 계획을 발표했다.",
+          "수도권 과밀과 지역 소멸 문제 해결을 위한 균형성장 정책이다.",
+          "실질적 성과 도출을 위한 빈틈없는 추진이 필수적이다."
+        ],
+        "tags": [
+          "#공공기관이전",
+          "#지역균형발전",
+          "#수도권과밀",
+          "#지역소멸"
+        ],
+        "stance": "공공기관 지방이전은 필요하며, 정부는 실질적 성과 도출을 위해 철저히 추진해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Second Phase of Public Institution Relocation Must Be Executed Flawlessly to Deliver Results",
+        "summaryTr": [
+          "The government announced a plan to relocate 174 public institutions in the Seoul metropolitan area to provincial regions.",
+          "This is a balanced growth policy aimed at addressing overcrowding in the capital region and the problem of regional decline.",
+          "Flawless implementation is essential to achieve tangible results."
+        ],
+        "bodyTr": "The government announced on the 23rd its \"Second Plan for Relocating Public Institutions to Regional Areas,\" with the relocation of 174 public institutions based in the Seoul metropolitan area as its core. The balanced growth policy aimed at alleviating the problems stemming from overcrowding in the capital region and mitigating regional depopulation has great necessity and justification. The government must ensure that the relocation of these institutions translates into tangible results by providing sufficient",
+        "perspective": "관료적 완벽주의",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "수도권 과밀과 지역 소멸 문제를 구조적 불균형으로 진단하고 정부의 균형성장 정책을 당위성 있게 옹호하는 프레임은 진보적 지역 불평등 개선 관점을 반영함."
+        }
+      },
+      {
+        "title": "[사설] 헌재 ‘재판소원 2건’ 첫 인용, 대법원은 신속히 이행해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "헌법재판소가 23일 2건의 재판소원 청구를 인용해 대법원 판결(결정)을 취소했다. 법원의 재판도 헌법소원 대상이 되도록 한 재판소원 제도가 지난 3월 시행된 이후 9개월 만에 첫 선고가 이뤄진 것이다. 대법원은 국민 기본권 확대라는 제도 도입의 취지에 따라 관련 규칙을",
+        "pullQuote": "법원의 재판도 헌법소원 대상이 되도록 한 재판소원 제도가 지난 3월 시행된 이후 9개월 만에 첫 선고가 이뤄졌다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293406.html",
+        "gated": false,
+        "summary": [
+          "헌법재판소가 재판소원 2건을 첫 인용하며 대법원 판결을 취소했다.",
+          "지난 3월 시행된 재판소원 제도가 9개월 만에 첫 선고를 이뤘다.",
+          "대법원은 국민 기본권 확대 취지에 따라 신속히 이행해야 한다."
+        ],
+        "tags": [
+          "#헌법재판소",
+          "#재판소원",
+          "#기본권",
+          "#대법원"
+        ],
+        "stance": "헌재의 재판소원 인용 결정을 환영하며 대법원의 신속한 이행을 촉구하는 입장",
+        "topic": null,
+        "titleTr": "Editorial: Constitutional Court Grants First Re試Trial Petitions; Supreme Court Must Act Swiftly",
+        "summaryTr": [
+          "The Constitutional Court accepted two constitutional complaints for the first time, overturning Supreme Court rulings.",
+          "The constitutional complaint system, implemented last March, delivered its first decision after nine months.",
+          "The Supreme Court must promptly implement the ruling in accordance with the intent to expand fundamental rights for citizens."
+        ],
+        "bodyTr": "The Constitutional Court accepted two cases of trial constitutional complaints on the 23rd, overturning Supreme Court decisions. This marks the first ruling nine months after the trial constitutional complaint system, which allows court decisions themselves to become subjects of constitutional challenges, went into effect last March. The Supreme Court should revise relevant rules in accordance with the original intent of the system to expand citizens' fundamental rights.",
+        "perspective": "헌재 손들어주기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "헌법재판소의 재판소원 인용을 '국민 기본권 확대'로 긍정 평가하고 사법부에 신속한 이행을 촉구하는 것은 국민 권리 확대와 사법부 견제의 진보적 입장을 반영"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "여의도 가득 메운 청년들을 보았는가",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "조희대 대법원장 탄핵소추에 반대하는 대학생들이 거리로 나섰다. '민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동'은 23일 서울 신촌에서 총궐기 집회를 연 후 국회의사당까지 행진했다. 전국 24개 대학에서 8500명이 넘는 학생들이 참여한 이번 집회는 단순한 집회 이상의 의미를 갖는다. 권력을 감시하고 민주주의 원칙을 지키는 일에 여야와 진영을 따지..",
+      "pullQuote": "권력을 감시하고 민주주의 원칙을 지키는 일에 여야와 진영을 따지지 않는다",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12241781",
+      "gated": false,
+      "summary": [
+        "조희대 대법원장 탄핵 반대 대학생들이 여의도로 행진했다.",
+        "전국 24개 대학 8500명 이상이 민주 헌정질서 수호를 외쳤다.",
+        "청년들이 권력 감시와 민주주의 원칙 수호에 나섰다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#대학생",
+        "#민주주의",
+        "#집회"
+      ],
+      "stance": "청년세대의 민주적 참여와 헌정질서 수호 의지를 긍정적으로 평가",
+      "topic": null,
+      "titleTr": "Have You Seen the Young People Flooding Yeouido?",
+      "summaryTr": [
+        "University students opposed to the impeachment of Chief Justice Cho Hee-dae marched to Yeouido.",
+        "More than 8,500 students from 24 universities nationwide called for the protection of democratic constitutional order.",
+        "Young people took action to monitor power and uphold democratic principles."
+      ],
+      "bodyTr": "University students opposed to the impeachment of Chief Justice Cho Hee-dae took to the streets. The \"National University Student Council Joint Action for the Protection of Democratic Constitutional Order\" held a mass rally in Sinchon, Seoul on the 23rd before marching to the National Assembly. This gathering, which drew over 8,500 students from 24 universities across the country, carries significance beyond a simple demonstration. In the work of monitoring power and upholding democratic principles, there should be no division between ruling and opposition parties or ideological camps...",
+      "perspective": "청년 민주주의 수호자",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "조희대 대법원장 탄핵소추 반대 집회를 '민주 헌정질서 수호'로 프레이밍하며 사법부 독립성 강화와 검찰·권력 견제 반대 입장을 옹호"
+      }
+    },
+    "editorials": [
+      {
+        "title": "여의도 가득 메운 청년들을 보았는가",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "조희대 대법원장 탄핵소추에 반대하는 대학생들이 거리로 나섰다. '민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동'은 23일 서울 신촌에서 총궐기 집회를 연 후 국회의사당까지 행진했다. 전국 24개 대학에서 8500명이 넘는 학생들이 참여한 이번 집회는 단순한 집회 이상의 의미를 갖는다. 권력을 감시하고 민주주의 원칙을 지키는 일에 여야와 진영을 따지..",
+        "pullQuote": "권력을 감시하고 민주주의 원칙을 지키는 일에 여야와 진영을 따지지 않는다",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12241781",
+        "gated": false,
+        "summary": [
+          "조희대 대법원장 탄핵 반대 대학생들이 여의도로 행진했다.",
+          "전국 24개 대학 8500명 이상이 민주 헌정질서 수호를 외쳤다.",
+          "청년들이 권력 감시와 민주주의 원칙 수호에 나섰다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#대학생",
+          "#민주주의",
+          "#집회"
+        ],
+        "stance": "청년세대의 민주적 참여와 헌정질서 수호 의지를 긍정적으로 평가",
+        "topic": null,
+        "titleTr": "Have You Seen the Young People Flooding Yeouido?",
+        "summaryTr": [
+          "University students opposed to the impeachment of Chief Justice Cho Hee-dae marched to Yeouido.",
+          "More than 8,500 students from 24 universities nationwide called for the protection of democratic constitutional order.",
+          "Young people took action to monitor power and uphold democratic principles."
+        ],
+        "bodyTr": "University students opposed to the impeachment of Chief Justice Cho Hee-dae took to the streets. The \"National University Student Council Joint Action for the Protection of Democratic Constitutional Order\" held a mass rally in Sinchon, Seoul on the 23rd before marching to the National Assembly. This gathering, which drew over 8,500 students from 24 universities across the country, carries significance beyond a simple demonstration. In the work of monitoring power and upholding democratic principles, there should be no division between ruling and opposition parties or ideological camps...",
+        "perspective": "청년 민주주의 수호자",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "조희대 대법원장 탄핵소추 반대 집회를 '민주 헌정질서 수호'로 프레이밍하며 사법부 독립성 강화와 검찰·권력 견제 반대 입장을 옹호"
+        }
+      },
+      {
+        "title": "산은·수은은 서울, 한은은 세종 … 기준 알 수 없는 공공기관 이전",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "정부가 23일 174개 기관을 지방으로 옮기는 제2차 공공기관 이전계획을 발표했는데, 그 기준을 납득하기 어렵다. 국책은행인 산업은행과 수출입은행은 서울에 남는데, 한국은행은 세종으로 이전한다. 농어업인의 '자주적인 협동조직'이라고 법에 명시돼 있는 농협과 수협의 중앙회는 각각 전북과 전남광주로 옮긴다. 중앙회 소재지까지 정부가 정하면, 그게 자주적 조직 ..",
+        "pullQuote": "중앙회 소재지까지 정부가 정하면, 그게 자주적 조직이라고 할 수 있나.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12241420",
+        "gated": false,
+        "summary": [
+          "정부가 174개 공공기관 지방이전을 발표했으나 기준이 불명확하다.",
+          "산은·수은은 서울 유지, 한은은 세종 이전으로 일관성이 없다.",
+          "자주적 조직인 농협·수협 중앙회까지 정부가 배치하는 모순을 지적한다."
+        ],
+        "tags": [
+          "#공공기관이전",
+          "#지방분산",
+          "#정책일관성",
+          "#한국은행"
+        ],
+        "stance": "공공기관 이전정책의 기준 부재와 자의성을 비판하는 입장",
+        "topic": null,
+        "titleTr": "State Banks Move to Seoul, Central Bank to Sejong … Public Institutions' Relocation Criteria Remain Unclear",
+        "summaryTr": [
+          "The government announced the relocation of 174 public institutions to provincial areas, but the criteria remain unclear.",
+          "The Industrial Bank of Korea and Export-Import Bank stay in Seoul while the Bank of Korea moves to Sejong, showing a lack of consistency.",
+          "Critics point out the contradiction of the government assigning even autonomous organizations like the National Agricultural Cooperative Federation and National Fisheries Cooperative Federation."
+        ],
+        "bodyTr": "The government announced on the 23rd its second phase of public institution relocation plan, moving 174 organizations to provincial areas, but the criteria are difficult to accept. The Industrial Bank of Korea and the Export-Import Bank of Korea, which are policy banks, remain in Seoul, while the Bank of Korea is being relocated to Sejong. The National Agricultural Cooperative Federation and the National Fisheries Cooperative Federation, whose central headquarters are stipulated by law as \"autonomous cooperative organizations\" of farmers and fishery workers, are being moved to North Jeolla and South Jeolla-Gwangju respectively. If the government determines the location of central headquarters, then it ceases to be an autonomous organization.",
+        "perspective": "기준 없는 정책 쇼",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 공공기관 이전 정책을 자의적이고 투명성 부족하다고 비판하며 국책은행 우대와 협동조직의 자주성 침해를 문제 삼는 구조적 불공정성 지적"
+        }
+      },
+      {
+        "title": "스타십 추진체·우주선 모두 회수 … 우주 개발 새역사 열다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "스페이스X가 우주 개발사에 새로운 이정표를 세웠다. 초대형 우주발사체 스타십의 1단 추진체(슈퍼헤비)와 2단 우주선을 모두 회수하는 사상 첫 '더블 캐치'에 성공했다. 추진체와 우주선을 각각 따로 회수한 적은 있지만, 단일 발사에서 두 기체를 모두 회수한 것은 이번이 처음이다. 16차 발사 끝에 이뤄낸 쾌거로, 일론 머스크가 '로켓공학의 성배'라고 불렀던 ..",
+        "pullQuote": "추진체와 우주선을 각각 따로 회수한 적은 있지만, 단일 발사에서 두 기체를 모두 회수한 것은 이번이 처음이다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12241421",
+        "gated": false,
+        "summary": [
+          "스페이스X가 스타십 추진체와 우주선을 동시에 회수했다.",
+          "단일 발사에서 두 기체를 모두 회수한 것은 사상 첫 사례다.",
+          "16차 발사 끝에 '로켓공학의 성배'를 달성했다."
+        ],
+        "tags": [
+          "#스페이스X",
+          "#스타십",
+          "#우주개발",
+          "#더블캐치"
+        ],
+        "stance": "우주 개발의 획기적 진전을 평가하며 재사용 로켓 기술의 혁신적 성과를 긍정적으로 조명한다.",
+        "topic": null,
+        "titleTr": "Starship Booster and Spacecraft Both Recovered ... Opening New Chapter in Space Development",
+        "summaryTr": [
+          "SpaceX has simultaneously recovered both the Starship booster and spacecraft.",
+          "It marks the first time both vehicles have been recovered in a single launch.",
+          "It achieved the 'holy grail of rocketry' after the 16th launch attempt."
+        ],
+        "bodyTr": "SpaceX has set a new milestone in space development history. The company achieved the first-ever \"double catch,\" successfully recovering both the first-stage booster, known as Super Heavy, and the second-stage spacecraft of the mega-sized Starship launch vehicle. While the booster and spacecraft have been recovered separately before, this marks the first time both vehicles have been recovered from a single launch. This achievement came on the 16th launch attempt and represents the accomplishment that Elon Musk has called the \"holy grail of rocketry.",
+        "perspective": "기술숭배의 환호",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "우주 기술 발전 성과를 객관적으로 보도하며 정치적 이념이나 정책 입장을 드러내지 않는 중립적 뉴스 보도 성격의 사설"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2차 공공기관 이전도 지역 안배…지방주도성장 되겠나",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 2차 공공기관 이전도 지역 안배…지방주도성장 되겠나, 오피니언",
+      "pullQuote": "2차 공공기관 이전도 지역 안배에 초점을 맞춰 지방주도성장의 실현 가능성을 검토해야 한다.",
+      "date": "2026-12-23",
+      "sourceUrl": "https://www.hankyung.com/article/2026122388411",
+      "gated": false,
+      "summary": [
+        "정부가 2차 공공기관 이전으로 지역 균형을 추구하고 있다.",
+        "지방 주도 성장이 실질적 효과를 거둘 수 있을지 의문이 제기된다.",
+        "공공기관 이전의 실효성 있는 추진이 관건이다."
+      ],
+      "tags": [
+        "#공공기관이전",
+        "#지역안배",
+        "#지방분권",
+        "#균형발전"
+      ],
+      "stance": "공공기관 이전이 실질적인 지방 균형 발전으로 이어져야 한다는 기대와 우려를 함께 제시하는 비판적 검토 입장",
+      "topic": null,
+      "titleTr": "Editorial: Will Second Wave of Public Agency Relocations Achieve Regional Balance and Local-Led Growth?",
+      "summaryTr": [
+        "The government is pursuing regional balance through a second phase of public institution relocation.",
+        "Questions are being raised about whether regionally-led growth can achieve tangible results.",
+        "The key lies in effectively implementing the relocation of public institutions."
+      ],
+      "bodyTr": "",
+      "perspective": "의심 많은 응원",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "지방 균형 발전이라는 정책 목표 자체는 중립적으로 다루되, 그 실효성에 대해 기대와 우려를 균형있게 제시하며 명확한 정치적 방향성 없이 비판적 검토 입장을 유지함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2차 공공기관 이전도 지역 안배…지방주도성장 되겠나",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 2차 공공기관 이전도 지역 안배…지방주도성장 되겠나, 오피니언",
+        "pullQuote": "2차 공공기관 이전도 지역 안배에 초점을 맞춰 지방주도성장의 실현 가능성을 검토해야 한다.",
+        "date": "2026-12-23",
+        "sourceUrl": "https://www.hankyung.com/article/2026122388411",
+        "gated": false,
+        "summary": [
+          "정부가 2차 공공기관 이전으로 지역 균형을 추구하고 있다.",
+          "지방 주도 성장이 실질적 효과를 거둘 수 있을지 의문이 제기된다.",
+          "공공기관 이전의 실효성 있는 추진이 관건이다."
+        ],
+        "tags": [
+          "#공공기관이전",
+          "#지역안배",
+          "#지방분권",
+          "#균형발전"
+        ],
+        "stance": "공공기관 이전이 실질적인 지방 균형 발전으로 이어져야 한다는 기대와 우려를 함께 제시하는 비판적 검토 입장",
+        "topic": null,
+        "titleTr": "Editorial: Will Second Wave of Public Agency Relocations Achieve Regional Balance and Local-Led Growth?",
+        "summaryTr": [
+          "The government is pursuing regional balance through a second phase of public institution relocation.",
+          "Questions are being raised about whether regionally-led growth can achieve tangible results.",
+          "The key lies in effectively implementing the relocation of public institutions."
+        ],
+        "bodyTr": "",
+        "perspective": "의심 많은 응원",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "지방 균형 발전이라는 정책 목표 자체는 중립적으로 다루되, 그 실효성에 대해 기대와 우려를 균형있게 제시하며 명확한 정치적 방향성 없이 비판적 검토 입장을 유지함"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
