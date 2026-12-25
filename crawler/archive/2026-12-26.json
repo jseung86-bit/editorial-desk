@@ -1,0 +1,902 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Unbridled DPK invites civil resistance",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "The ruling Democratic Party of Korea (DPK) has invited civil resistance through a series of unruly legislative actions. It has abused its majority...",
+      "pullQuote": "The ruling Democratic Party of Korea has invited civil resistance through a series of unruly legislative actions.",
+      "date": "2026-12-24",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261224/ed-unbridled-dpk-invites-civil-resistance",
+      "gated": false,
+      "summary": [
+        "The ruling DPK has sparked civil resistance through controversial legislative overreach.",
+        "The party abused its majority status to push through unilateral actions.",
+        "Democratic norms face strain from the government's unchecked parliamentary tactics."
+      ],
+      "tags": [
+        "#korea-politics",
+        "#democratic-party",
+        "#civil-resistance",
+        "#parliamentary-abuse"
+      ],
+      "stance": "Critical of the ruling DPK's abuse of legislative power and erosion of democratic restraint.",
+      "topic": null,
+      "titleTr": "민주당의 독주 시민 저항 초래",
+      "summaryTr": [
+        "여당 민주당이 논란이 되는 입법 월권으로 민간 저항을 촉발했다.",
+        "해당 정당은 다수당 지위를 악용해 일방적 조치를 강행했다.",
+        "민주주의 규범이 정부의 견제받지 않는 국회 전술로 인해 긴장에 직면해 있다."
+      ],
+      "bodyTr": "한국민주당(DPK)이 일련의 난폭한 입법 행동으로 시민 저항을 초래했다. 그것은 다수당으로서의 지위를 남용했다...",
+      "perspective": "Majority gone rogue",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "Editorial frames the ruling DPK's legislative majority use as 'unruly,' 'abuse,' and threatening to 'democratic norms'—conservative framing that prioritizes institutional restraint and checks on ruling party power rather than substantive policy critique."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Unbridled DPK invites civil resistance",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "The ruling Democratic Party of Korea (DPK) has invited civil resistance through a series of unruly legislative actions. It has abused its majority...",
+        "pullQuote": "The ruling Democratic Party of Korea has invited civil resistance through a series of unruly legislative actions.",
+        "date": "2026-12-24",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261224/ed-unbridled-dpk-invites-civil-resistance",
+        "gated": false,
+        "summary": [
+          "The ruling DPK has sparked civil resistance through controversial legislative overreach.",
+          "The party abused its majority status to push through unilateral actions.",
+          "Democratic norms face strain from the government's unchecked parliamentary tactics."
+        ],
+        "tags": [
+          "#korea-politics",
+          "#democratic-party",
+          "#civil-resistance",
+          "#parliamentary-abuse"
+        ],
+        "stance": "Critical of the ruling DPK's abuse of legislative power and erosion of democratic restraint.",
+        "topic": null,
+        "titleTr": "민주당의 독주 시민 저항 초래",
+        "summaryTr": [
+          "여당 민주당이 논란이 되는 입법 월권으로 민간 저항을 촉발했다.",
+          "해당 정당은 다수당 지위를 악용해 일방적 조치를 강행했다.",
+          "민주주의 규범이 정부의 견제받지 않는 국회 전술로 인해 긴장에 직면해 있다."
+        ],
+        "bodyTr": "한국민주당(DPK)이 일련의 난폭한 입법 행동으로 시민 저항을 초래했다. 그것은 다수당으로서의 지위를 남용했다...",
+        "perspective": "Majority gone rogue",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "Editorial frames the ruling DPK's legislative majority use as 'unruly,' 'abuse,' and threatening to 'democratic norms'—conservative framing that prioritizes institutional restraint and checks on ruling party power rather than substantive policy critique."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "법원이 제동 건 장동혁 징계 정치, 공당 면모 훼손 책임져야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다. ② 법원은 김종혁 전 최고위원 징계도 효력정지를 인용했고 한동훈 전 대표 징계는 공정성 훼손 의혹이 제기됐습니다. ③ 기사에서는 당내 갈등을 징계와 소송으로 키운 지도부 책임을 지적하며 사법부 판단 수용과 통합 노력을 요구했습니다.",
+      "summary": [
+        "법원이 당 윤리위 징계 3건을 무효·효력정지 판단했다.",
+        "배현진·김종혁 징계는 재량 남용, 한동훈 징계는 공정성 의혹.",
+        "지도부가 당내 갈등을 소송으로 키워 공당 면모 훼손했다."
+      ],
+      "pullQuote": "법원이 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122416130000204",
+      "gated": false,
+      "tags": [
+        "#징계정치",
+        "#윤리위",
+        "#국민의힘",
+        "#사법부판단"
+      ],
+      "stance": "당 지도부는 사법부 판단을 수용하고 갈등 해소에 나서야 한다.",
+      "topic": null,
+      "titleTr": "Court Halts Park's Discipline Politics; Party Must Answer for Damaged Image",
+      "summaryTr": [
+        "The court ruled three disciplinary cases by the party ethics committee invalid or suspended their effect.",
+        "The discipline of Bae Hyun-jin and Kim Jong-hyuk was deemed an abuse of discretion, while Han Dong-hun's discipline raised fairness concerns.",
+        "Party leadership escalated internal conflicts through litigation, damaging the party's public image."
+      ],
+      "bodyTr": "The court ruled in the first trial that the disciplinary action against lawmaker Bae Hyun-jin was an abuse of discretion by the ethics committee and declared it invalid. The court also granted a stay of execution for the disciplinary action against former Supreme Council member Kim Jong-hyuk, while allegations of compromised fairness have been raised regarding the disciplinary action against former party chairman Han Dong-hun. The article pointed out the responsibility of the party leadership for escalating internal conflict through disciplinary measures and lawsuits, calling for acceptance of the judiciary's ruling and efforts toward party unity.",
+      "perspective": "당 위기론자",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "법원의 판단을 강조하며 보수진영(윤석열 정부 측근 인물들) 지도부의 징계 남용과 당 기강 훼손을 비판하는 프레임으로, 권력 기관의 자의적 운영을 견제하는 진보적 관점을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "법원이 제동 건 장동혁 징계 정치, 공당 면모 훼손 책임져야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다. ② 법원은 김종혁 전 최고위원 징계도 효력정지를 인용했고 한동훈 전 대표 징계는 공정성 훼손 의혹이 제기됐습니다. ③ 기사에서는 당내 갈등을 징계와 소송으로 키운 지도부 책임을 지적하며 사법부 판단 수용과 통합 노력을 요구했습니다.",
+        "summary": [
+          "법원이 당 윤리위 징계 3건을 무효·효력정지 판단했다.",
+          "배현진·김종혁 징계는 재량 남용, 한동훈 징계는 공정성 의혹.",
+          "지도부가 당내 갈등을 소송으로 키워 공당 면모 훼손했다."
+        ],
+        "pullQuote": "법원이 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122416130000204",
+        "gated": false,
+        "tags": [
+          "#징계정치",
+          "#윤리위",
+          "#국민의힘",
+          "#사법부판단"
+        ],
+        "stance": "당 지도부는 사법부 판단을 수용하고 갈등 해소에 나서야 한다.",
+        "topic": null,
+        "titleTr": "Court Halts Park's Discipline Politics; Party Must Answer for Damaged Image",
+        "summaryTr": [
+          "The court ruled three disciplinary cases by the party ethics committee invalid or suspended their effect.",
+          "The discipline of Bae Hyun-jin and Kim Jong-hyuk was deemed an abuse of discretion, while Han Dong-hun's discipline raised fairness concerns.",
+          "Party leadership escalated internal conflicts through litigation, damaging the party's public image."
+        ],
+        "bodyTr": "The court ruled in the first trial that the disciplinary action against lawmaker Bae Hyun-jin was an abuse of discretion by the ethics committee and declared it invalid. The court also granted a stay of execution for the disciplinary action against former Supreme Council member Kim Jong-hyuk, while allegations of compromised fairness have been raised regarding the disciplinary action against former party chairman Han Dong-hun. The article pointed out the responsibility of the party leadership for escalating internal conflict through disciplinary measures and lawsuits, calling for acceptance of the judiciary's ruling and efforts toward party unity.",
+        "perspective": "당 위기론자",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "법원의 판단을 강조하며 보수진영(윤석열 정부 측근 인물들) 지도부의 징계 남용과 당 기강 훼손을 비판하는 프레임으로, 권력 기관의 자의적 운영을 견제하는 진보적 관점을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "전국 대학가에서 이어지는 대법원장 탄핵소추 규탄 집회와 이를 대하는 정부 및 더불어민주당의 대응 방식을 비판하며, 민심을 외면한 정치가 초래할 정치적 역풍과 시대적 변화에 대해 경고하고 있는 기사임.",
+      "pullQuote": "성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/PPC4VWCJZRBL7FXZRMWSYPII5E/",
+      "gated": false,
+      "summary": [
+        "전국 대학가에서 대법원장 탄핵 규탄 집회가 계속되고 있다.",
+        "정부와 민주당이 말장난으로 시간을 끌며 민심을 외면하고 있다.",
+        "민의를 무시한 정치는 정치적 역풍과 시대적 변화를 초래할 것이다."
+      ],
+      "tags": [
+        "#대법원장탄핵",
+        "#민심외면",
+        "#정치적역풍",
+        "#대학가집회"
+      ],
+      "stance": "정부와 여당은 국민의 목소리에 진정으로 답하고 대화해야 한다",
+      "topic": null,
+      "titleTr": "Editorial: Is This Really How You'll Dodge Public Fury—With Word Games and Delay Tactics?",
+      "summaryTr": [
+        "Rallies condemning the impeachment of the Chief Justice of the Supreme Court are continuing across university campuses nationwide.",
+        "The government and the Democratic Party are stalling with semantic games while ignoring public sentiment.",
+        "Politics that disregard the people's will shall face political backlash and generational change."
+      ],
+      "bodyTr": "University campuses across the country continue to stage rallies denouncing the impeachment motion against the Chief Justice of the Supreme Court. The government and the Democratic Party of Korea's response to these protests warrants scrutiny. Their dismissive approach toward public sentiment threatens to invite political backlash. This editorial warns of the turbulent winds that await a politics disconnected from the people's will, and signals the inevitability of generational shifts that cannot be ignored or suppressed indefinitely.",
+      "perspective": "분노한 민심 외면 비판",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대법원장 탄핵을 지지하고 정부/여당의 대응을 비판하며 '민심'과 '민의'를 강조하는 진보적 프레이밍으로, 사법부 견제와 민주적 저항을 옹호하는 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "전국 대학가에서 이어지는 대법원장 탄핵소추 규탄 집회와 이를 대하는 정부 및 더불어민주당의 대응 방식을 비판하며, 민심을 외면한 정치가 초래할 정치적 역풍과 시대적 변화에 대해 경고하고 있는 기사임.",
+        "pullQuote": "성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/PPC4VWCJZRBL7FXZRMWSYPII5E/",
+        "gated": false,
+        "summary": [
+          "전국 대학가에서 대법원장 탄핵 규탄 집회가 계속되고 있다.",
+          "정부와 민주당이 말장난으로 시간을 끌며 민심을 외면하고 있다.",
+          "민의를 무시한 정치는 정치적 역풍과 시대적 변화를 초래할 것이다."
+        ],
+        "tags": [
+          "#대법원장탄핵",
+          "#민심외면",
+          "#정치적역풍",
+          "#대학가집회"
+        ],
+        "stance": "정부와 여당은 국민의 목소리에 진정으로 답하고 대화해야 한다",
+        "topic": null,
+        "titleTr": "Editorial: Is This Really How You'll Dodge Public Fury—With Word Games and Delay Tactics?",
+        "summaryTr": [
+          "Rallies condemning the impeachment of the Chief Justice of the Supreme Court are continuing across university campuses nationwide.",
+          "The government and the Democratic Party are stalling with semantic games while ignoring public sentiment.",
+          "Politics that disregard the people's will shall face political backlash and generational change."
+        ],
+        "bodyTr": "University campuses across the country continue to stage rallies denouncing the impeachment motion against the Chief Justice of the Supreme Court. The government and the Democratic Party of Korea's response to these protests warrants scrutiny. Their dismissive approach toward public sentiment threatens to invite political backlash. This editorial warns of the turbulent winds that await a politics disconnected from the people's will, and signals the inevitability of generational shifts that cannot be ignored or suppressed indefinitely.",
+        "perspective": "분노한 민심 외면 비판",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵을 지지하고 정부/여당의 대응을 비판하며 '민심'과 '민의'를 강조하는 진보적 프레이밍으로, 사법부 견제와 민주적 저항을 옹호하는 입장"
+        }
+      },
+      {
+        "title": "[사설] 애기봉 트리 점등도 불허, 北 선의에 기대는 ‘눈치 안보’",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "경기 김포 애기봉에서 매년 개최되던 성탄 트리 점등식이 올해 안보 우려로 인해 실내 행사로 축소 진행됨. 본 기사는 정부가 북한의 도발에 소극적으로 대응하며 북한의 눈치를 보는 안보 정책을 펼치고 있다고 비판하며, 이로 인해 발생한 안보 불안과 대북 정책의 문제점을 분석함.",
+        "pullQuote": "정부가 북한의 도발에 소극적으로 대응하며 북한의 눈치를 보는 안보 정책을 펼치고 있다",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/4HGTSG3PKZAVRBIJTKBSAQXODA/",
+        "gated": false,
+        "summary": [
+          "김포 애기봉 성탄 트리 점등식이 보안 우려로 실내 행사로 축소.",
+          "정부가 북한 도발에 소극적 대응하며 눈치 보는 안보 정책 펼침.",
+          "대북 정책의 수동성이 국가 안보 불안을 초래한다고 비판."
+        ],
+        "tags": [
+          "#대북정책",
+          "#안보우려",
+          "#북한도발",
+          "#정부비판"
+        ],
+        "stance": "북한 눈치 보기식 소극적 안보 정책은 국민 안전을 위협하므로 주도적 대응이 필요하다",
+        "topic": null,
+        "titleTr": "[Editorial] Banning Even Baby Peak Tree Lighting—Seoul's 'Head-in-Sand' Approach Betting on North Korea's Goodwill",
+        "summaryTr": [
+          "Gimpo's Aegibong Christmas tree lighting ceremony scaled back to indoor event due to security concerns.",
+          "Government adopts cautious security policy, appearing hesitant in response to North Korean provocations.",
+          "Critics argue that passive North Korea policy is creating national security vulnerabilities."
+        ],
+        "bodyTr": "The annual Christmas tree lighting ceremony at Aegibong in Gimpo, Gyeonggi Province has been scaled down to an indoor event this year due to security concerns. This article criticizes the government for adopting a passive security policy that caters to North Korean sensitivities in response to provocations, and analyzes the resulting security vulnerabilities and problems in inter-Korean policy.",
+        "perspective": "눈치보기 안보정책",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "북한의 '눈치를 본다'며 정부의 대북 정책을 수동적·약하다고 비판하고 주도적 안보 강경 대응을 옹호하는 프레임으로, 전형적인 보수 진영의 대북 강경론과 안보 우선주의를 드러냄."
+        }
+      },
+      {
+        "title": "[사설] 심판이 선수로 직행하는 ‘신종 낙하산’의 출현",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "현직 금융감독원 수석부원장의 농협금융지주 회장 내정 등 공직자가 퇴직과 동시에 피감독 기관으로 이동하는 현상을 비판하며, 이는 감독 기관의 신뢰를 훼손하고 공직 사회의 기강을 무너뜨리는 심각한 인사 난맥상이라고 지적함.",
+        "pullQuote": "공직자가 퇴직과 동시에 피감독 기관으로 이동하는 현상은 감독 기관의 신뢰를 훼손하는 행위다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/KZVL53TPARFO3LD7C343UWDI5A/",
+        "gated": false,
+        "summary": [
+          "금융감독원 수석부원장이 농협금융지주 회장으로 낙하산 인사.",
+          "감시자가 피감시 기관으로 직행하는 '신종 낙하산' 출현.",
+          "감독 신뢰 훼손과 공직 기강 붕괴를 초래하는 심각한 문제."
+        ],
+        "tags": [
+          "#낙하산인사",
+          "#공직기강",
+          "#이해충돌",
+          "#감시체계"
+        ],
+        "stance": "감시자의 피감시 기관 천하낙하산은 엄격히 차단되어야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] The Troubling Rise of 'New Parachuting': When Referees Become Players Overnight",
+        "summaryTr": [
+          "The Senior Deputy Governor of the Financial Supervisory Service is parachuted in as chairman of NH Financial Group.",
+          "A 'new-style parachute appointment' emerges as a regulator moves directly to a regulated institution.",
+          "A serious problem that undermines regulatory credibility and causes the collapse of public service discipline."
+        ],
+        "bodyTr": "The appointment of the incumbent senior vice chairman of the Financial Supervisory Service to the position of chairman of Nonghyup Financial Group exemplifies a troubling trend in which government officials transition directly to institutions under their supervisory purview upon retirement. This represents a serious personnel management dysfunction that undermines public confidence in regulatory agencies and erodes discipline within the civil service.",
+        "perspective": "심판의 변절에 경악",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "공직자와 대기업 간 부당한 관계(낙하산 인사), 감시 기관의 신뢰 훼손, 기강 붕괴 등을 강력히 비판하며 권력 감시와 공직 도덕성을 강조하는 진보적 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 청년들 ‘앙시앙 레짐’ 된 86정치에 종언 고하다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 38면 조희대 대법원장 탄핵을 규탄하며 겨울 거리를 메운 20대 청년들의 외침이 깊은 울림을 던지고 있다. 대학생들이 총회를 열고 거리로 나섰지만 보수·진보 진영을 가르는 목소리는 없었다. 이들이 하나로 외친 것은 삼권분립과 민주주의 수호였다. 1980년대 군사정권에 맞서 민주화를 일궈냈다고 자부하는 선배들을 향해 되레 “민주주의는 그런 게 아니다”라고 일갈했다. 무엇보다 주목할 건 대학생들이 민주주의를 실천하는 방식이다. 이들은 교과서에서 배운 민주주의의 기본, 곧 대화와 타협, 토론과 숙의, 인내와 절제를 보여 줬다. 이화여대에선 탄핵 규탄에 반대하는 학생 100여 명이 끝까지 자리를 지켜 정족수를 채운 채 9시간30분 만에 규탄 결의안이 의결됐다. 전남대도 8시간30분을 기다려 총회 정족수를 채운 뒤 탄핵 규탄 결의안을 채택했다. 지난 10일 야당 반대에도 48분 만에 탄핵안을 일사천리로 가결시킨 민주당의 속도전과는 천양지차다. “치열하게 토론·경청하고 탄핵 규탄을 의결했는데 범여권은 이런 숙의 노력을 했느냐”는 한국외대 총학생회장의 물음에 집권여당은 부끄러움을 느껴야 마땅하다. 그런데 그럴 기미조차 없다. 다수의 힘에 중독되어 헤어나지 못하고 있기 때문이다. 23일 오후 '민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동' 주최로 열린 조희대 대법원장 탄핵소추 규탄 총궐기대회 참가 대학생들이 서강대교를 건너 여의도 국회로 행진하고 있다. 뉴스1 중앙일보가 12·23 총궐기 집회 참가 대학생 211명에게 탄핵 정당성 여부를 어떻게 판단했느냐고 물으니 ‘탄핵소추안 원문 직접 참고’를 꼽은 이들이 58.8%로 가장 많았다. 누군가의 선동에 휘둘리지 않은 주체적 선택이었다는 의미다. 그럼에도 진보를 자처하는 일부 인사들은 “반지성의 극치”(김민웅 촛불행동 상임대표)로 폄훼하고 “결국 국민의힘 논리”(김어준 친여 성향 방송인)라고 매도한다. 권력 남용을 경계하며 절제를 외치는 청년들 목소리를 이런 식으로 폄훼하는 것이야말로 민심의 본질을 호도하는 것이다. 모교인 전남대 학생들을 향해 “조희대 따위를 지키기 위해 나선 건 전남대답지 못한 일”이라고 한 이개호 더불어민주당 의원도 마찬가지다. 조 대법원장이 아니라 폭주하는 권력이 위태롭게 만든 헌법 질서를 지키려는 후배들 뜻을 왜곡한 것이다. 목소리를 내기 시작한 지식인 사회의 경고도 무겁게 받아들여야 한다. 최장집 고려대 명예교수 등 정치학자 112명이 국회에 탄핵 재론을 촉구하는 공동선언을 낸 데 이어 진보 성향 교수단체 민교협 소속 백승욱 중앙대 교수가 어제 “학생들은 민주적 숙의 부재를 비판하는데 민교협은 그와 반대”라며 탈퇴 의사를 밝혔다. 학생들은 12·3 비상계엄에 반대했듯 이번 탄핵에도 반대한다. 무력을 앞세운 행정부의 입법부 무력화 시도(비상계엄)와 의석수를 앞세운 거대 여당의 사법부 무력화 시도(대법원장 탄핵)가 본질적으로 다르지 않다고 봐서다. “민주화 역사에 독점적 계승자는 없다”는 고려대 한 학생의 발언은 86그룹 정치인들을 향한 준엄한 질책이다. 그럼에도 총학생회·전대협 간부 출신 의원이 허다한 민주당에서는 “국회가 역할을 안 하면 입법부의 직무유기”(이화여대 총학생회장 출신 서영교), “윤석열 내란이 성공했으면 집회가 가능했겠느냐”(성균관대 총학생회장 출신 조계원)며 탄핵 당위론을 편다. 정의를 독점했다는 낡은 사고와 기득권에 갇힌 독선적 태도다. 민주주의는 어느 세대의 전유물도, 특정 정당의 전유물도 아니다. 86그룹과 강성 지지층이 어지럽힌 구체제의 정치를 혁파하지 못한다면 청년들이 꺼내 든 경고장은 머지않아 퇴장 명령으로 바뀔 것이다.",
+      "pullQuote": "민주화 역사에 독점적 계승자는 없다는 고려대 학생의 발언은 86그룹 정치인들을 향한 준엄한 질책이다.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://www.joongang.co.kr/article/25490891",
+      "gated": false,
+      "summary": [
+        "20대 청년들이 86세대 정치에 종언을 고하며 민주주의 수호를 외쳤다.",
+        "대학생들은 토론과 숙의로 탄핵을 의결했고, 여당의 48분 일사천리와 대비된다.",
+        "진보진영의 폄훼 속에서도 청년들은 헌법질서 수호의 본질을 꿰뚫었다."
+      ],
+      "tags": [
+        "#청년정치",
+        "#탄핵논쟁",
+        "#민주주의",
+        "#86세대"
+      ],
+      "stance": "권력 남용을 견제하는 청년세대의 목소리에 기득권 정치는 겸허하게 귀 기울여야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Young Generation Puts End to '86 Politics' That Became the Old Regime",
+      "summaryTr": [
+        "Young people in their 20s declared an end to the politics of the '86 generation while calling for the defense of democracy.",
+        "University students deliberated and decided on impeachment through discussion, contrasting sharply with the ruling party's swift 48-minute passage.",
+        "Despite disparagement from progressive circles, young people grasped the essence of upholding constitutional order."
+      ],
+      "bodyTr": "The cry of twenty-something youth filling winter streets condemning the impeachment of Chief Justice Cho Hee-dae is resonating deeply. While university students held general assemblies and took to the streets, there were no voices dividing conservative and progressive camps. What they shouted in unison was the preservation of separation of powers and democracy. They told their predecessors, who take pride in having fought against military dictatorship in the 1980s to achieve democratization, \"That's not what democracy is.\" Most notably, what deserves attention is how university students practice democracy. They demonstrated the fundamentals of democracy they learned from textbooks—dialogue and compromise, deliberation and discussion, patience and restraint. At Ewha Womans University, about 100 students opposing the impeachment censure remained seated until quorum was met, with the censure resolution passed after nine and a half hours. Ewha Womans University waited eight and a half hours to meet quorum before adopting the censure resolution against impeachment. This stands in stark contrast to the Democratic Party's blitzkrieg approach, passing the impeachment bill in just 48 minutes despite opposition from the opposition party on the tenth. The ruling party should feel ashamed at the question posed by Korea University of Foreign Studies' student council president: \"We deliberated fiercely, listened carefully, and passed a resolution censuring the impeachment, but did the ruling coalition make such deliberative efforts?\" Yet there is no sign of this. They are addicted to the power of their majority and cannot escape it. On the afternoon of the twenty-third, university students participating in the protest rally condemning the impeachment of Chief Justice Cho, held by the National Coalition of University Student Councils to Protect Democratic Constitutional Order, marched across Segang Bridge toward the National Assembly in Yeouido. When the JoongAng Ilbo asked 211 college students attending the December 23 mass rally how they judged the legitimacy of impeachment, 58.8% cited \"directly referencing the original text of the impeachment bill\" as their answer—the most common response. This means it was a subjective choice not swayed by anyone's agitation. Nevertheless, some who claim to be progressive disdain them as \"the height of anti-intellectualism\" (Kim Min-ung, permanent representative of Candlelight Action) and denounce them as \"ultimately the logic of People Power Party\" (Kim Eo-jun, media personality with pro-government leanings). To belittle young people's voices warning against abuse of power and calling for restraint in this manner is to distort the true will of the people. Democratic Party legislator Lee Gae-ho, who told Jeonnam University students, his alma mater, that going out to defend \"someone like Cho Hee-dae\" is unbecoming of Jeonnam University, is no different. He distorted the intentions of his junior colleagues trying to protect the constitutional order that runaway power has endangered, not Chief Justice Cho. The warnings emerging from the intellectual community deserve serious consideration as well. Following 112 political scientists including Professor Choi Chang-jip, professor emeritus at Korea University, issuing a joint declaration urging the National Assembly to reconsider impeachment, Baek Seung-wook, a professor at Chung-Ang University and member of the progressive-leaning Korean University Professors Association, announced his withdrawal yesterday, stating: \"Students criticize the absence of democratic deliberation, but the association does the opposite.\" Just as students opposed the December 3 emergency martial law, they also oppose this impeachment. They view the executive branch's attempt to neutralize the legislature through force (emergency martial law) and the ruling party's attempt to neutralize the judiciary through its parliamentary majority (chief justice impeachment) as fundamentally no different. A Koryo University student's remark that \"there is no exclusive successor in the history of democratization\" is a stern rebuke to politicians from the 386 generation. Yet among the Democratic Party, where many members are former student council and confederation leaders, figures like Seo Young-gyo, a former Ewha Womans University student council president, claim impeachment was justified, saying \"if the National Assembly fails to act, it would be dereliction of duty by the legislature,\" while Cho Gye-won, a former Sungkyunkwan University student council president, asks \"would rallies have been possible if Yoon Suk-yeol's rebellion had succeeded?\" This reflects outdated thinking that monopolizes justice and an arrogant attitude trapped by vested interests. Democracy is not the monopoly of any generation or any particular party. If the 386 generation and hardline supporters cannot overhaul the old politics that has muddled the system, the warning issued by young people will soon turn into an order to leave the stage.",
+      "perspective": "청년 세대교체 찬양",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "86세대 진보 정치인과 민주당의 '권력 남용'과 '독선'을 비판하고, 청년들의 헌법 질서 수호를 '절제와 숙의'로 옹호하며, 여권의 사법부 무력화를 비상계엄과 동등하게 취급하는 프레임은 현 정부 비판으로부터 거리를 두는 보수적 균형 논리"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 청년들 ‘앙시앙 레짐’ 된 86정치에 종언 고하다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 38면 조희대 대법원장 탄핵을 규탄하며 겨울 거리를 메운 20대 청년들의 외침이 깊은 울림을 던지고 있다. 대학생들이 총회를 열고 거리로 나섰지만 보수·진보 진영을 가르는 목소리는 없었다. 이들이 하나로 외친 것은 삼권분립과 민주주의 수호였다. 1980년대 군사정권에 맞서 민주화를 일궈냈다고 자부하는 선배들을 향해 되레 “민주주의는 그런 게 아니다”라고 일갈했다. 무엇보다 주목할 건 대학생들이 민주주의를 실천하는 방식이다. 이들은 교과서에서 배운 민주주의의 기본, 곧 대화와 타협, 토론과 숙의, 인내와 절제를 보여 줬다. 이화여대에선 탄핵 규탄에 반대하는 학생 100여 명이 끝까지 자리를 지켜 정족수를 채운 채 9시간30분 만에 규탄 결의안이 의결됐다. 전남대도 8시간30분을 기다려 총회 정족수를 채운 뒤 탄핵 규탄 결의안을 채택했다. 지난 10일 야당 반대에도 48분 만에 탄핵안을 일사천리로 가결시킨 민주당의 속도전과는 천양지차다. “치열하게 토론·경청하고 탄핵 규탄을 의결했는데 범여권은 이런 숙의 노력을 했느냐”는 한국외대 총학생회장의 물음에 집권여당은 부끄러움을 느껴야 마땅하다. 그런데 그럴 기미조차 없다. 다수의 힘에 중독되어 헤어나지 못하고 있기 때문이다. 23일 오후 '민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동' 주최로 열린 조희대 대법원장 탄핵소추 규탄 총궐기대회 참가 대학생들이 서강대교를 건너 여의도 국회로 행진하고 있다. 뉴스1 중앙일보가 12·23 총궐기 집회 참가 대학생 211명에게 탄핵 정당성 여부를 어떻게 판단했느냐고 물으니 ‘탄핵소추안 원문 직접 참고’를 꼽은 이들이 58.8%로 가장 많았다. 누군가의 선동에 휘둘리지 않은 주체적 선택이었다는 의미다. 그럼에도 진보를 자처하는 일부 인사들은 “반지성의 극치”(김민웅 촛불행동 상임대표)로 폄훼하고 “결국 국민의힘 논리”(김어준 친여 성향 방송인)라고 매도한다. 권력 남용을 경계하며 절제를 외치는 청년들 목소리를 이런 식으로 폄훼하는 것이야말로 민심의 본질을 호도하는 것이다. 모교인 전남대 학생들을 향해 “조희대 따위를 지키기 위해 나선 건 전남대답지 못한 일”이라고 한 이개호 더불어민주당 의원도 마찬가지다. 조 대법원장이 아니라 폭주하는 권력이 위태롭게 만든 헌법 질서를 지키려는 후배들 뜻을 왜곡한 것이다. 목소리를 내기 시작한 지식인 사회의 경고도 무겁게 받아들여야 한다. 최장집 고려대 명예교수 등 정치학자 112명이 국회에 탄핵 재론을 촉구하는 공동선언을 낸 데 이어 진보 성향 교수단체 민교협 소속 백승욱 중앙대 교수가 어제 “학생들은 민주적 숙의 부재를 비판하는데 민교협은 그와 반대”라며 탈퇴 의사를 밝혔다. 학생들은 12·3 비상계엄에 반대했듯 이번 탄핵에도 반대한다. 무력을 앞세운 행정부의 입법부 무력화 시도(비상계엄)와 의석수를 앞세운 거대 여당의 사법부 무력화 시도(대법원장 탄핵)가 본질적으로 다르지 않다고 봐서다. “민주화 역사에 독점적 계승자는 없다”는 고려대 한 학생의 발언은 86그룹 정치인들을 향한 준엄한 질책이다. 그럼에도 총학생회·전대협 간부 출신 의원이 허다한 민주당에서는 “국회가 역할을 안 하면 입법부의 직무유기”(이화여대 총학생회장 출신 서영교), “윤석열 내란이 성공했으면 집회가 가능했겠느냐”(성균관대 총학생회장 출신 조계원)며 탄핵 당위론을 편다. 정의를 독점했다는 낡은 사고와 기득권에 갇힌 독선적 태도다. 민주주의는 어느 세대의 전유물도, 특정 정당의 전유물도 아니다. 86그룹과 강성 지지층이 어지럽힌 구체제의 정치를 혁파하지 못한다면 청년들이 꺼내 든 경고장은 머지않아 퇴장 명령으로 바뀔 것이다.",
+        "pullQuote": "민주화 역사에 독점적 계승자는 없다는 고려대 학생의 발언은 86그룹 정치인들을 향한 준엄한 질책이다.",
+        "date": "2026-12-26",
+        "sourceUrl": "https://www.joongang.co.kr/article/25490891",
+        "gated": false,
+        "summary": [
+          "20대 청년들이 86세대 정치에 종언을 고하며 민주주의 수호를 외쳤다.",
+          "대학생들은 토론과 숙의로 탄핵을 의결했고, 여당의 48분 일사천리와 대비된다.",
+          "진보진영의 폄훼 속에서도 청년들은 헌법질서 수호의 본질을 꿰뚫었다."
+        ],
+        "tags": [
+          "#청년정치",
+          "#탄핵논쟁",
+          "#민주주의",
+          "#86세대"
+        ],
+        "stance": "권력 남용을 견제하는 청년세대의 목소리에 기득권 정치는 겸허하게 귀 기울여야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Young Generation Puts End to '86 Politics' That Became the Old Regime",
+        "summaryTr": [
+          "Young people in their 20s declared an end to the politics of the '86 generation while calling for the defense of democracy.",
+          "University students deliberated and decided on impeachment through discussion, contrasting sharply with the ruling party's swift 48-minute passage.",
+          "Despite disparagement from progressive circles, young people grasped the essence of upholding constitutional order."
+        ],
+        "bodyTr": "The cry of twenty-something youth filling winter streets condemning the impeachment of Chief Justice Cho Hee-dae is resonating deeply. While university students held general assemblies and took to the streets, there were no voices dividing conservative and progressive camps. What they shouted in unison was the preservation of separation of powers and democracy. They told their predecessors, who take pride in having fought against military dictatorship in the 1980s to achieve democratization, \"That's not what democracy is.\" Most notably, what deserves attention is how university students practice democracy. They demonstrated the fundamentals of democracy they learned from textbooks—dialogue and compromise, deliberation and discussion, patience and restraint. At Ewha Womans University, about 100 students opposing the impeachment censure remained seated until quorum was met, with the censure resolution passed after nine and a half hours. Ewha Womans University waited eight and a half hours to meet quorum before adopting the censure resolution against impeachment. This stands in stark contrast to the Democratic Party's blitzkrieg approach, passing the impeachment bill in just 48 minutes despite opposition from the opposition party on the tenth. The ruling party should feel ashamed at the question posed by Korea University of Foreign Studies' student council president: \"We deliberated fiercely, listened carefully, and passed a resolution censuring the impeachment, but did the ruling coalition make such deliberative efforts?\" Yet there is no sign of this. They are addicted to the power of their majority and cannot escape it. On the afternoon of the twenty-third, university students participating in the protest rally condemning the impeachment of Chief Justice Cho, held by the National Coalition of University Student Councils to Protect Democratic Constitutional Order, marched across Segang Bridge toward the National Assembly in Yeouido. When the JoongAng Ilbo asked 211 college students attending the December 23 mass rally how they judged the legitimacy of impeachment, 58.8% cited \"directly referencing the original text of the impeachment bill\" as their answer—the most common response. This means it was a subjective choice not swayed by anyone's agitation. Nevertheless, some who claim to be progressive disdain them as \"the height of anti-intellectualism\" (Kim Min-ung, permanent representative of Candlelight Action) and denounce them as \"ultimately the logic of People Power Party\" (Kim Eo-jun, media personality with pro-government leanings). To belittle young people's voices warning against abuse of power and calling for restraint in this manner is to distort the true will of the people. Democratic Party legislator Lee Gae-ho, who told Jeonnam University students, his alma mater, that going out to defend \"someone like Cho Hee-dae\" is unbecoming of Jeonnam University, is no different. He distorted the intentions of his junior colleagues trying to protect the constitutional order that runaway power has endangered, not Chief Justice Cho. The warnings emerging from the intellectual community deserve serious consideration as well. Following 112 political scientists including Professor Choi Chang-jip, professor emeritus at Korea University, issuing a joint declaration urging the National Assembly to reconsider impeachment, Baek Seung-wook, a professor at Chung-Ang University and member of the progressive-leaning Korean University Professors Association, announced his withdrawal yesterday, stating: \"Students criticize the absence of democratic deliberation, but the association does the opposite.\" Just as students opposed the December 3 emergency martial law, they also oppose this impeachment. They view the executive branch's attempt to neutralize the legislature through force (emergency martial law) and the ruling party's attempt to neutralize the judiciary through its parliamentary majority (chief justice impeachment) as fundamentally no different. A Koryo University student's remark that \"there is no exclusive successor in the history of democratization\" is a stern rebuke to politicians from the 386 generation. Yet among the Democratic Party, where many members are former student council and confederation leaders, figures like Seo Young-gyo, a former Ewha Womans University student council president, claim impeachment was justified, saying \"if the National Assembly fails to act, it would be dereliction of duty by the legislature,\" while Cho Gye-won, a former Sungkyunkwan University student council president, asks \"would rallies have been possible if Yoon Suk-yeol's rebellion had succeeded?\" This reflects outdated thinking that monopolizes justice and an arrogant attitude trapped by vested interests. Democracy is not the monopoly of any generation or any particular party. If the 386 generation and hardline supporters cannot overhaul the old politics that has muddled the system, the warning issued by young people will soon turn into an order to leave the stage.",
+        "perspective": "청년 세대교체 찬양",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "86세대 진보 정치인과 민주당의 '권력 남용'과 '독선'을 비판하고, 청년들의 헌법 질서 수호를 '절제와 숙의'로 옹호하며, 여권의 사법부 무력화를 비상계엄과 동등하게 취급하는 프레임은 현 정부 비판으로부터 거리를 두는 보수적 균형 논리"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Relocating what works",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. Why Korea is preparing to pull plug on leveraged chip ETFs Six months ago, single-stock leveraged exchange-traded funds arrived on the Korean market amid a rush of investor enthusiasm, offering an amplified way to bet on the rally in semiconductor stocks. Now Two tankers collide off South Korea's southwestern coast, causing oil spill To press ahead or back down: DP's chief justice impeachment dilemma Inside Wednesday night’s student rally: What we saw and heard Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting [Editorial] Bargaining with security [Peter Singer] Preventing an AI apocalypse [Editorial] Think before moving [Editorial] Korea’s chip dilemma [Editorial] Telemedicine’s delivery gap Home-sharing becomes Korea’s new retirement plan Inside Wednesday night’s student rally: What we saw and heard Two tankers collide off South Korea's southwestern coast, causing oil spill Why Korea is preparing to pull plug on leveraged chip ETFs Korea Customs Service says cyberattack may have exposed 860,000 users' data",
+      "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.koreaherald.com/article/10980047",
+      "gated": false,
+      "summary": [
+        "South Korea plans to relocate 174 public institutions from Seoul to other regions, sparking protests and legal concerns.",
+        "Previous relocation efforts failed to transform regional economies or retain relocated workers and businesses long-term.",
+        "Government must clarify selection criteria and secure legislative approval before proceeding with controversial moves in 2027."
+      ],
+      "tags": [
+        "#south-korea",
+        "#regional-development",
+        "#public-sector",
+        "#relocation-policy"
+      ],
+      "stance": "Relocation needs clearer rationale, stronger safeguards, and genuine regional investment beyond moving office buildings.",
+      "topic": null,
+      "titleTr": "성공 사례 옮겨 심기",
+      "summaryTr": [
+        "한국은 서울에 있는 174개 공공기관을 다른 지역으로 이전할 계획으로, 이는 시위와 법적 우려를 촉발하고 있다.",
+        "이전 이전 시도들은 지역 경제를 변화시키거나 이전된 근로자와 기업들을 장기적으로 유지하는 데 실패했다.",
+        "정부는 2027년의 논란이 되는 이전을 진행하기 전에 선정 기준을 명확히 하고 입법부의 승인을 확보해야 한다."
+      ],
+      "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에 올라\n\n한국 정부가 수요일 수도권에서 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상 기관들의 맹렬한 반발과 할당에 불만을 품은 지방자치단체들의 항의 속에서의 발표다. 이번 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그로부터 2십 년이 지났지만, 지역 경제는 계획 옹호자들이 약속한 변화를 아직 이루어내지 못했다. 균형잡힌 발전은 여전히 국가적 필요이지만, 공공 사무소의 이전이 사람과 사업체가 새 지역에 정착함을 보장하지는 못한다. 한국은행의 이전은 특히 설명하기 어렵다. 정부는 금융감독원과 예금보험공사 근처인 세종에 한국은행을 두어 정책 조율을 개선하고자 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 수도의 금융 기능을 유지하기 위해 서울에 남긴다. 이러한 구분은 금융 시장과의 긴밀한 접촉이 필요한 중앙은행의 역할과 어울리지 않는다. 법적 문제도 있다. 한국은행법은 본점이 서울에 있어야 한다고 규정하고 있어 법 개정이 필요하다. 정부는 그 근거를 공개적으로 설명하고 국회의 검토를 받아야 한다. 한국은행 노조는 그 편에서 대결적인 전술과 수사를 피해야 하며, 그렇지 않으면 계획 반대가 세력 싸움처럼 보일 수 있다. 이전 대상 기관 선정 기준을 둘러싼 의문이 있다. 한국은행 분쟁 외에도, 정부는 전국농협과 전국수협 같은 협력 기구를 포함시켰는데, 이들의 이전도 법정 문제를 야기한다. 지역별 할당은 산업 논리보다 정치적 균형을 중시했다는 의혹을 낳았다. 세종은 27개 기관을, 대전은 19개를, 강원은 18개를 받게 되는 반면 전북은 15개를 받는다. 제주도는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞는지 의문을 제기한다. 문화·학술 기구 통합 추진도 협의가 같이 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원을 합치는 계획은 45개 학술단체의 반발을 샀다. 이들 기구는 별개의 연구 사명을 갖고 있다. 2027년 하반부부터 기관 이전이 시작되는 가운데 급히 변경을 진행하는 것은 전문적 판단을 행정 일정에 종속시킬 수 있다. 문제는 정부가 첫 번째 이전 계획에서 교훈을 얻었는가 하는 것이다. 첫 계획에서는 창출한 10개 혁신도시로 이주한 사람 중 15퍼센트만 수도권에서 왔고, 69.8퍼센트는 같은 도시나 지방 내에서 왔다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수가 됐다. 첫 번째 이전 계획의 단점은 지역 상권에서도 보인다. 혁신도시의 소매 공실률은 38.3퍼센트로 전국 평균의 거의 4배에 달했다. 이는 공공 급여만으로는 다른 지역에서 사람을 끌어들이거나 지역 경제를 유지하는 데 제한적인 힘을 갖는다는 점을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 부족하면 직원들은 출퇴근하거나 가족과 떨어져 산다. 정부는 향후 10년간 35,000명의 직원이 이전하고 50,000개의 지역 일자리가 생길 것으로 기대한다. 이러한 전망은 민간 사업체가 공공기관을 따라가는 데 달려 있다. 그런데 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 그 기준을 공개하고 국회가 논쟁이 되는 배치와 법정 변경을 충분히 검토하도록 해야 한다. 세제 및 규제 인센티브는 민간 투자를 유지할 수 있는 인프라와 함께 추진되어야 한다. 근거가 약한 곳에서는 성급함보다 수정이 낫다. 분산의 척도는 이사 트럭이 떠난 후 사업체와 가족이 뿌리를 내리는가 하는 것이다.",
+      "perspective": "Show me the evidence first",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial acknowledges balanced development as a 'national necessity' while systematically critiquing the government's execution on technocratic grounds (flawed criteria, legal issues, insufficient infrastructure planning) without ideological framing for or against state intervention itself."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Relocating what works",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. Why Korea is preparing to pull plug on leveraged chip ETFs Six months ago, single-stock leveraged exchange-traded funds arrived on the Korean market amid a rush of investor enthusiasm, offering an amplified way to bet on the rally in semiconductor stocks. Now Two tankers collide off South Korea's southwestern coast, causing oil spill To press ahead or back down: DP's chief justice impeachment dilemma Inside Wednesday night’s student rally: What we saw and heard Can foreigners vote in Korea? Your rights explained Freezing in Korea? Here's where to warm up Survive & Thrive TWS’ Kyungmin sheds boyish image with viral ‘Love Options’ performance Stars Up Close World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting [Editorial] Bargaining with security [Peter Singer] Preventing an AI apocalypse [Editorial] Think before moving [Editorial] Korea’s chip dilemma [Editorial] Telemedicine’s delivery gap Home-sharing becomes Korea’s new retirement plan Inside Wednesday night’s student rally: What we saw and heard Two tankers collide off South Korea's southwestern coast, causing oil spill Why Korea is preparing to pull plug on leveraged chip ETFs Korea Customs Service says cyberattack may have exposed 860,000 users' data",
+        "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.koreaherald.com/article/10980047",
+        "gated": false,
+        "summary": [
+          "South Korea plans to relocate 174 public institutions from Seoul to other regions, sparking protests and legal concerns.",
+          "Previous relocation efforts failed to transform regional economies or retain relocated workers and businesses long-term.",
+          "Government must clarify selection criteria and secure legislative approval before proceeding with controversial moves in 2027."
+        ],
+        "tags": [
+          "#south-korea",
+          "#regional-development",
+          "#public-sector",
+          "#relocation-policy"
+        ],
+        "stance": "Relocation needs clearer rationale, stronger safeguards, and genuine regional investment beyond moving office buildings.",
+        "topic": null,
+        "titleTr": "성공 사례 옮겨 심기",
+        "summaryTr": [
+          "한국은 서울에 있는 174개 공공기관을 다른 지역으로 이전할 계획으로, 이는 시위와 법적 우려를 촉발하고 있다.",
+          "이전 이전 시도들은 지역 경제를 변화시키거나 이전된 근로자와 기업들을 장기적으로 유지하는 데 실패했다.",
+          "정부는 2027년의 논란이 되는 이전을 진행하기 전에 선정 기준을 명확히 하고 입법부의 승인을 확보해야 한다."
+        ],
+        "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에 올라\n\n한국 정부가 수요일 수도권에서 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상 기관들의 맹렬한 반발과 할당에 불만을 품은 지방자치단체들의 항의 속에서의 발표다. 이번 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그로부터 2십 년이 지났지만, 지역 경제는 계획 옹호자들이 약속한 변화를 아직 이루어내지 못했다. 균형잡힌 발전은 여전히 국가적 필요이지만, 공공 사무소의 이전이 사람과 사업체가 새 지역에 정착함을 보장하지는 못한다. 한국은행의 이전은 특히 설명하기 어렵다. 정부는 금융감독원과 예금보험공사 근처인 세종에 한국은행을 두어 정책 조율을 개선하고자 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 수도의 금융 기능을 유지하기 위해 서울에 남긴다. 이러한 구분은 금융 시장과의 긴밀한 접촉이 필요한 중앙은행의 역할과 어울리지 않는다. 법적 문제도 있다. 한국은행법은 본점이 서울에 있어야 한다고 규정하고 있어 법 개정이 필요하다. 정부는 그 근거를 공개적으로 설명하고 국회의 검토를 받아야 한다. 한국은행 노조는 그 편에서 대결적인 전술과 수사를 피해야 하며, 그렇지 않으면 계획 반대가 세력 싸움처럼 보일 수 있다. 이전 대상 기관 선정 기준을 둘러싼 의문이 있다. 한국은행 분쟁 외에도, 정부는 전국농협과 전국수협 같은 협력 기구를 포함시켰는데, 이들의 이전도 법정 문제를 야기한다. 지역별 할당은 산업 논리보다 정치적 균형을 중시했다는 의혹을 낳았다. 세종은 27개 기관을, 대전은 19개를, 강원은 18개를 받게 되는 반면 전북은 15개를 받는다. 제주도는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞는지 의문을 제기한다. 문화·학술 기구 통합 추진도 협의가 같이 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원을 합치는 계획은 45개 학술단체의 반발을 샀다. 이들 기구는 별개의 연구 사명을 갖고 있다. 2027년 하반부부터 기관 이전이 시작되는 가운데 급히 변경을 진행하는 것은 전문적 판단을 행정 일정에 종속시킬 수 있다. 문제는 정부가 첫 번째 이전 계획에서 교훈을 얻었는가 하는 것이다. 첫 계획에서는 창출한 10개 혁신도시로 이주한 사람 중 15퍼센트만 수도권에서 왔고, 69.8퍼센트는 같은 도시나 지방 내에서 왔다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수가 됐다. 첫 번째 이전 계획의 단점은 지역 상권에서도 보인다. 혁신도시의 소매 공실률은 38.3퍼센트로 전국 평균의 거의 4배에 달했다. 이는 공공 급여만으로는 다른 지역에서 사람을 끌어들이거나 지역 경제를 유지하는 데 제한적인 힘을 갖는다는 점을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 부족하면 직원들은 출퇴근하거나 가족과 떨어져 산다. 정부는 향후 10년간 35,000명의 직원이 이전하고 50,000개의 지역 일자리가 생길 것으로 기대한다. 이러한 전망은 민간 사업체가 공공기관을 따라가는 데 달려 있다. 그런데 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 그 기준을 공개하고 국회가 논쟁이 되는 배치와 법정 변경을 충분히 검토하도록 해야 한다. 세제 및 규제 인센티브는 민간 투자를 유지할 수 있는 인프라와 함께 추진되어야 한다. 근거가 약한 곳에서는 성급함보다 수정이 낫다. 분산의 척도는 이사 트럭이 떠난 후 사업체와 가족이 뿌리를 내리는가 하는 것이다.",
+        "perspective": "Show me the evidence first",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial acknowledges balanced development as a 'national necessity' while systematically critiquing the government's execution on technocratic grounds (flawed criteria, legal issues, insufficient infrastructure planning) without ideological framing for or against state intervention itself."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소된 사건에서 무죄 확정판결을 받았다. 2024년 9월 이후 석달 동안 정국을 뒤흔들며 12·3 비상계엄 선포의 직접적 원인으로까지 지",
+      "pullQuote": "불법 정치자금 길 터준 윤석열 '공짜 여론조사 무죄' 대법 판결",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+      "gated": false,
+      "summary": [
+        "윤석열 전 대통령, 무상 여론조사 수수 혐의로 대법서 무죄 확정.",
+        "정치 브로커로부터 받은 여론조사 대가로 의원 공천 의혹.",
+        "판결로 불법 정치자금 길이 열렸다는 비판 제기."
+      ],
+      "tags": [
+        "#윤석열",
+        "#정치자금",
+        "#여론조사",
+        "#대법판결"
+      ],
+      "stance": "사설은 대법의 무죄 판결이 불법 정치자금 관행을 조장할 수 있다는 우려를 제시함.",
+      "topic": null,
+      "titleTr": "Editorial: Supreme Court's 'Free Polling Acquittal' Opens Door to Illegal Political Funds Under Yoon Suk Yeol",
+      "summaryTr": [
+        "Former President Yoon Suk-yeol acquitted in Supreme Court over allegations of receiving free opinion polls.",
+        "Suspicions of lawmaker nomination in exchange for opinion poll payments from political brokers.",
+        "Critics raise concerns that the ruling has opened a path to illegal political funding."
+      ],
+      "bodyTr": "Former President Yoon Suk-yeol has been acquitted in a case in which he was accused of receiving polling data free of charge from political broker Myung Tae-gyun and endorsing former Democratic Party member Kim Young-sun in return. Over three months beginning in September 2024, the case roiled the political landscape and was cited as a direct cause leading to the December 3 emergency martial law declaration, but the prosecution ultimately failed to prove its case.",
+      "perspective": "판결에 분노하는 중",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "윤석열 전 대통령에 대한 직접적 비판, 불법 정치자금 관행 조장 우려 제시, 사법부 판결의 부정적 영향에 대한 비판적 프레임으로 권력층 견제 성향 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소된 사건에서 무죄 확정판결을 받았다. 2024년 9월 이후 석달 동안 정국을 뒤흔들며 12·3 비상계엄 선포의 직접적 원인으로까지 지",
+        "pullQuote": "불법 정치자금 길 터준 윤석열 '공짜 여론조사 무죄' 대법 판결",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+        "gated": false,
+        "summary": [
+          "윤석열 전 대통령, 무상 여론조사 수수 혐의로 대법서 무죄 확정.",
+          "정치 브로커로부터 받은 여론조사 대가로 의원 공천 의혹.",
+          "판결로 불법 정치자금 길이 열렸다는 비판 제기."
+        ],
+        "tags": [
+          "#윤석열",
+          "#정치자금",
+          "#여론조사",
+          "#대법판결"
+        ],
+        "stance": "사설은 대법의 무죄 판결이 불법 정치자금 관행을 조장할 수 있다는 우려를 제시함.",
+        "topic": null,
+        "titleTr": "Editorial: Supreme Court's 'Free Polling Acquittal' Opens Door to Illegal Political Funds Under Yoon Suk Yeol",
+        "summaryTr": [
+          "Former President Yoon Suk-yeol acquitted in Supreme Court over allegations of receiving free opinion polls.",
+          "Suspicions of lawmaker nomination in exchange for opinion poll payments from political brokers.",
+          "Critics raise concerns that the ruling has opened a path to illegal political funding."
+        ],
+        "bodyTr": "Former President Yoon Suk-yeol has been acquitted in a case in which he was accused of receiving polling data free of charge from political broker Myung Tae-gyun and endorsing former Democratic Party member Kim Young-sun in return. Over three months beginning in September 2024, the case roiled the political landscape and was cited as a direct cause leading to the December 3 emergency martial law declaration, but the prosecution ultimately failed to prove its case.",
+        "perspective": "판결에 분노하는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "윤석열 전 대통령에 대한 직접적 비판, 불법 정치자금 관행 조장 우려 제시, 사법부 판결의 부정적 영향에 대한 비판적 프레임으로 권력층 견제 성향 드러냄"
+        }
+      },
+      {
+        "title": "[사설] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 활력 살릴 대책 절실",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "경제 지표가 개선되고 있지만 골목 상권은 연말 특수라는 말이 무색할 정도로 썰렁하기만 하다. 경제의 외형적 성장과 민생 경기 간 괴리가 커진 것이다. 소비 부진과 고금리·고비용으로 이중고를 겪는 자영업자들의 숨통을 틔워줄 조처가 절실하다. 한국은행이 지난 24일 발표한",
+        "pullQuote": "경제의 외형적 성장과 민생 경기 간 괴리가 커진 것이다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293721.html",
+        "gated": false,
+        "summary": [
+          "경제지표는 개선되고 있으나 골목상권은 연말특수를 못 느끼고 있다.",
+          "경제 외형과 민생 경기 간 괴리가 점점 커지고 있는 상황이다.",
+          "고금리·고비용으로 고통받는 자영업자 지원 대책이 시급하다."
+        ],
+        "tags": [
+          "#경제",
+          "#자영업",
+          "#소비부진",
+          "#내수활성화"
+        ],
+        "stance": "거시경제 성장만으로는 부족하며 자영업자와 서민 경제 활성화를 위한 정책적 개입이 필요하다.",
+        "topic": null,
+        "titleTr": "Editorial: Despite Upbeat Economic Indicators, Lackluster Year-End Boost Demands Urgent Steps to Revive Consumer Spending and Small Business",
+        "summaryTr": [
+          "Economic indicators are improving, but small alley shops are not feeling the year-end boost.",
+          "The gap between outward economic figures and actual consumer sentiment is widening.",
+          "Support measures for self-employed workers suffering from high interest rates and rising costs are urgently needed."
+        ],
+        "bodyTr": "Economic indicators are improving, but alleyway commercial districts remain desolate, making talk of year-end sales booms ring hollow. The gap between nominal economic growth and actual consumer spending has widened. Measures to ease the strain on self-employed merchants struggling with both sluggish consumption and the dual burden of high interest rates and rising costs are urgently needed. The Bank of Korea announced on the 24th",
+        "perspective": "통계는 웃는데 골목은 우는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "거시경제 성장과 민생 괴리를 지적하며 자영업자·서민 경제 활성화를 위한 정책적 개입을 주장하는 것은 구조적 불평등 인식과 국가의 복지·경제 조절 역할을 강조하는 진보적 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "中 로봇·희토류 수출통제는 K제조업의 아킬레스건",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "미국과 중국이 무역 휴전을 6개월 연장하기로 했지만, 기술 패권을 둘러싼 갈등은 가라앉지 않고 있다. 미국 의회가 중국의 첨단 반도체 접근을 제한하는 법안을 통과시키면서 휴전의 의미는 퇴색됐고, 중국도 핵심광물 수출 제한 등 '단호한 대응 조치'를 예고한 상태다. 미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다. 무엇보다 ..",
+      "pullQuote": "미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12242990",
+      "gated": false,
+      "summary": [
+        "미·중 무역 휴전 연장도 기술 패권 경쟁은 계속된다.",
+        "중국, 희토류·핵심광물 수출 제한으로 보복 예고했다.",
+        "K제조업이 공급망 차질의 직격탄을 맞을 위험 증가."
+      ],
+      "tags": [
+        "#미중갈등",
+        "#희토류수출통제",
+        "#공급망위기",
+        "#제조업"
+      ],
+      "stance": "한국 제조업의 공급망 리스크 관리와 기술 자립 필요성을 강조한다.",
+      "topic": null,
+      "titleTr": "China's Robot and Rare Earth Export Controls Are K-Manufacturing's Achilles Heel",
+      "summaryTr": [
+        "The U.S.-China trade truce may extend, but the technology supremacy competition continues.",
+        "China has signaled retaliation through restrictions on rare earth and critical mineral exports.",
+        "South Korean manufacturing faces growing risk of a direct hit from supply chain disruptions."
+      ],
+      "bodyTr": "The United States and China have agreed to extend their trade truce for six months, but tensions over technological dominance show no signs of abating. As the U.S. Congress passed legislation restricting China's access to advanced semiconductors, the significance of the truce has faded, and China has signaled \"firm countermeasures\" including limits on rare earth mineral exports. The U.S.-China conflict is evolving into a prolonged competition for technological and strategic resource dominance. Most importantly...",
+      "perspective": "한국이 샌드위치 신세",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "한국 제조업의 경쟁력 약화를 우려하며 미·중 기술 패권 경쟁에서 한국의 산업 생존을 중심으로 프레이밍하는 것은 기업·투자 환경 보호 관점의 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "中 로봇·희토류 수출통제는 K제조업의 아킬레스건",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "미국과 중국이 무역 휴전을 6개월 연장하기로 했지만, 기술 패권을 둘러싼 갈등은 가라앉지 않고 있다. 미국 의회가 중국의 첨단 반도체 접근을 제한하는 법안을 통과시키면서 휴전의 의미는 퇴색됐고, 중국도 핵심광물 수출 제한 등 '단호한 대응 조치'를 예고한 상태다. 미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다. 무엇보다 ..",
+        "pullQuote": "미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12242990",
+        "gated": false,
+        "summary": [
+          "미·중 무역 휴전 연장도 기술 패권 경쟁은 계속된다.",
+          "중국, 희토류·핵심광물 수출 제한으로 보복 예고했다.",
+          "K제조업이 공급망 차질의 직격탄을 맞을 위험 증가."
+        ],
+        "tags": [
+          "#미중갈등",
+          "#희토류수출통제",
+          "#공급망위기",
+          "#제조업"
+        ],
+        "stance": "한국 제조업의 공급망 리스크 관리와 기술 자립 필요성을 강조한다.",
+        "topic": null,
+        "titleTr": "China's Robot and Rare Earth Export Controls Are K-Manufacturing's Achilles Heel",
+        "summaryTr": [
+          "The U.S.-China trade truce may extend, but the technology supremacy competition continues.",
+          "China has signaled retaliation through restrictions on rare earth and critical mineral exports.",
+          "South Korean manufacturing faces growing risk of a direct hit from supply chain disruptions."
+        ],
+        "bodyTr": "The United States and China have agreed to extend their trade truce for six months, but tensions over technological dominance show no signs of abating. As the U.S. Congress passed legislation restricting China's access to advanced semiconductors, the significance of the truce has faded, and China has signaled \"firm countermeasures\" including limits on rare earth mineral exports. The U.S.-China conflict is evolving into a prolonged competition for technological and strategic resource dominance. Most importantly...",
+        "perspective": "한국이 샌드위치 신세",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "한국 제조업의 경쟁력 약화를 우려하며 미·중 기술 패권 경쟁에서 한국의 산업 생존을 중심으로 프레이밍하는 것은 기업·투자 환경 보호 관점의 보수적 입장"
+        }
+      },
+      {
+        "title": "\"국민 목소리 귀 기울이는 게 정치\"… 李, 탄핵반대 민심에 답할 때",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "이재명 대통령이 25일 성탄절 메시지에서 국민 목소리에 귀 기울이는 것이 \"정치의 책임\"이라고 했다. 국민을 \"국정의 나침반\"이라고 불렀다. 옳은 말이다. 그러나 듣기만 하고 답하지 않으면 공허하다. 들은 말에 책임 있게 대응하는 게 국정 최고 책임자인 대통령이 할 일이다. 지금 온 나라를 흔드는 조희대 대법원장 탄핵이 바로 그런 사안이다. 민심의 방향은 ..",
+        "pullQuote": "국민 목소리에 귀 기울이는 것이 정치의 책임이다. 들은 말에 책임 있게 대응하는 게 대통령이 할 일이다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12242991",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 국민 목소리 경청을 정치의 책임이라고 주장했다.",
+          "하지만 듣기만 하고 답하지 않으면 공허하다고 지적했다.",
+          "조희대 대법원장 탄핵 사안에서 대통령의 책임 있는 대응을 촉구했다."
+        ],
+        "tags": [
+          "#이재mammals정부",
+          "#탄핵",
+          "#민심",
+          "#국정책임"
+        ],
+        "stance": "대통령은 국민의 의견을 경청한 후 실제로 책임감 있게 행동해야 한다.",
+        "topic": null,
+        "titleTr": "Lee Vows to Heed Public Voice as Anti-Impeachment Sentiment Surges",
+        "summaryTr": [
+          "President Lee Jae-myung argued that listening to the people's voice is a responsibility of politics.",
+          "However, he pointed out that it becomes hollow if one merely listens without responding.",
+          "He urged the president to take responsible action in the matter of Chief Justice Cho Hee-dae's impeachment."
+        ],
+        "bodyTr": "President Lee Jae-myung said in his Christmas message on the 25th that listening to the voice of the people is a \"responsibility of politics.\" He called the people the \"compass of state affairs.\" That is correct. However, merely listening without responding is hollow. The president, as the nation's top official, must respond responsibly to what has been heard. The impeachment of Chief Justice Cho Hee-dae, which is shaking the entire nation right now, is precisely such a matter. The direction of public sentiment is...",
+        "perspective": "말만 많고 행동 없네",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "조희대 대법원장 탄핵을 지지하는 '민심'을 대통령이 따라야 한다는 프레이밍으로, 검찰 견제와 사법부 견책의 진보적 입장을 옹호하고 있음."
+        }
+      },
+      {
+        "title": "내란기소 줄줄이 무죄를 '曺탄핵 탓'으로 돌리는 특검",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "12·3 비상계엄에 연루된 군 관계자들에게 잇따라 무죄가 선고되고 있다. 서울중앙지법은 지난 22일 홍창식 전 국방부 법무관리관의 직무 유기 혐의에, 24일에는 김명수 전 합참의장 등 4명의 내란 중요 임무 종사 등 혐의도 모두 무죄를 선고했다. 특검이 낸 증거만으로는 내란의 고의나 국헌문란 목적을 인정하기 어렵다고 판단한 것이다. 2차 종합특검의 무리한 ..",
+        "pullQuote": "특검이 낸 증거만으로는 내란의 고의나 국헌문란 목적을 인정하기 어렵다고 판단한 것이다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12242992",
+        "gated": false,
+        "summary": [
+          "12·3 비상계엄 관련 군 관계자들에게 잇따라 무죄 판결이 나오고 있다.",
+          "서울중앙지법은 홍창식, 김명수 등에게 내란 혐의를 모두 무죄로 판단했다.",
+          "특검의 증거로는 내란의 고의나 국헌문란 목적을 입증하기 어렵다고 봤다."
+        ],
+        "tags": [
+          "#비상계엄",
+          "#무죄판결",
+          "#특검",
+          "#내란혐의"
+        ],
+        "stance": "특검의 무리한 기소로 인한 무죄 판결이 연쇄적으로 나오는 상황을 비판적으로 보도",
+        "topic": null,
+        "titleTr": "Special Counsel Blames Cho's Impeachment for String of Acquittals in Insurrection Charges",
+        "summaryTr": [
+          "Military officials related to the December 3rd emergency martial law are receiving acquittals one after another.",
+          "The Seoul Central District Court acquitted Hong Chang-sik, Kim Myung-soo, and others of all insurrection charges.",
+          "The court determined that the special prosecution's evidence made it difficult to prove intent for insurrection or the purpose of undermining the Constitution."
+        ],
+        "bodyTr": "Military officials involved in the December 3 emergency martial law are being acquitted one after another. On the 22nd, the Seoul Central District Court acquitted Hong Chang-sik, former director of the Defense Ministry's Legal Affairs Bureau, of dereliction of duty, and on the 24th, it also acquitted Kim Myung-soo, former chairman of the Joint Chiefs of Staff, and three others of charges including engagement in major duties related to insurrection. The court determined that the evidence submitted by the special prosecution alone was insufficient to establish intent to commit insurrection or intent to violate the Constitution. The second comprehensive special prosecution's overextension...",
+        "perspective": "특검 무능론 타이밍",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "군 관계자들의 무죄 판결을 긍정적으로 평가하고 특검의 기소를 '무리한' 것으로 비판하며 검찰 수사에 대한 견제 논리를 제시하는 보수적 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야, 오피니언",
+      "pullQuote": "미·중 반도체 충돌에서 한국의 역할이 커지는 만큼 정부와 기업이 비상한 각오로 대비해야 한다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hankyung.com/article/2026122524471",
+      "gated": false,
+      "summary": [
+        "미국과 중국의 반도체 패권 경쟁이 격화되고 있다.",
+        "한국 정부와 기업은 긴급한 준비 태세를 갖춰야 한다.",
+        "반도체 산업의 전략적 위치 강화가 필수적이다."
+      ],
+      "tags": [
+        "#반도체",
+        "#미중갈등",
+        "#산업정책",
+        "#경제안보"
+      ],
+      "stance": "미중 반도체 갈등 심화 속에서 한국의 전략적 대응과 산업 경쟁력 강화의 필요성을 강조",
+      "topic": null,
+      "titleTr": "[Editorial] U.S.-China 'Chip War'...Government and Business Must Prepare With Urgent Resolve",
+      "summaryTr": [
+        "The semiconductor hegemony competition between the United States and China is intensifying.",
+        "The Korean government and businesses must prepare with a sense of urgency.",
+        "Strengthening the strategic position of the semiconductor industry is essential."
+      ],
+      "bodyTr": "",
+      "perspective": "긴급모드 가동 권고",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "미중 경쟁에서 한국 기업의 경쟁력 강화와 산업 전략적 위치 강화를 강조하며 시장경제·기업 환경 우선의 보수적 프레임을 취하고 있음"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야, 오피니언",
+        "pullQuote": "미·중 반도체 충돌에서 한국의 역할이 커지는 만큼 정부와 기업이 비상한 각오로 대비해야 한다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hankyung.com/article/2026122524471",
+        "gated": false,
+        "summary": [
+          "미국과 중국의 반도체 패권 경쟁이 격화되고 있다.",
+          "한국 정부와 기업은 긴급한 준비 태세를 갖춰야 한다.",
+          "반도체 산업의 전략적 위치 강화가 필수적이다."
+        ],
+        "tags": [
+          "#반도체",
+          "#미중갈등",
+          "#산업정책",
+          "#경제안보"
+        ],
+        "stance": "미중 반도체 갈등 심화 속에서 한국의 전략적 대응과 산업 경쟁력 강화의 필요성을 강조",
+        "topic": null,
+        "titleTr": "[Editorial] U.S.-China 'Chip War'...Government and Business Must Prepare With Urgent Resolve",
+        "summaryTr": [
+          "The semiconductor hegemony competition between the United States and China is intensifying.",
+          "The Korean government and businesses must prepare with a sense of urgency.",
+          "Strengthening the strategic position of the semiconductor industry is essential."
+        ],
+        "bodyTr": "",
+        "perspective": "긴급모드 가동 권고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "미중 경쟁에서 한국 기업의 경쟁력 강화와 산업 전략적 위치 강화를 강조하며 시장경제·기업 환경 우선의 보수적 프레임을 취하고 있음"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
