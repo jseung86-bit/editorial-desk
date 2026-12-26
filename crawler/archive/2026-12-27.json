@@ -1,0 +1,722 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Caretaker era at the UN: Exposing the deeper crisis",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "As the United Nations prepares to enter 2027 without a duly elected leader, the prevailing mood across its New York headquarters is one of deep con...",
+      "pullQuote": "The UN prepares to enter 2027 without a duly elected leader.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261226/ed-caretaker-era-at-the-un-exposing-the-deeper-crisis",
+      "gated": false,
+      "summary": [
+        "UN enters 2027 without an elected leader, creating a leadership vacuum.",
+        "Deep institutional crisis grips the organization's New York headquarters.",
+        "Caretaker status exposes fundamental structural problems within the UN."
+      ],
+      "tags": [
+        "#un-crisis",
+        "#global-governance",
+        "#leadership-vacuum",
+        "#institutional-reform"
+      ],
+      "stance": "The editorial argues the UN's leadership crisis reflects systemic dysfunction requiring urgent structural reform.",
+      "topic": null,
+      "titleTr": "UN의 임시관리 시대: 깊어지는 위기의 민낯",
+      "summaryTr": [
+        "유엔이 선출된 지도자 없이 2027년에 진입하면서 지도부 공백이 발생했다.",
+        "심각한 제도적 위기가 뉴욕 본부의 조직을 휘감고 있다.",
+        "임시 운영 체제는 유엔 내 근본적인 구조적 문제를 노출했다."
+      ],
+      "bodyTr": "I'm ready to translate the editorial, but the text appears to be incomplete. It ends mid-word (\"con...\"). \n\nCould you please provide the complete editorial text so I can deliver an accurate, full translation into Korean? Once you share the complete version, I'll translate it immediately with appropriate journalistic tone and structure preserved.",
+      "perspective": "Structural decay narrative",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial critiques UN institutional dysfunction and structural problems without advocating for a specific ideological position, left-wing or right-wing policy, or partisan stance."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Caretaker era at the UN: Exposing the deeper crisis",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "As the United Nations prepares to enter 2027 without a duly elected leader, the prevailing mood across its New York headquarters is one of deep con...",
+        "pullQuote": "The UN prepares to enter 2027 without a duly elected leader.",
+        "date": "2026-12-26",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261226/ed-caretaker-era-at-the-un-exposing-the-deeper-crisis",
+        "gated": false,
+        "summary": [
+          "UN enters 2027 without an elected leader, creating a leadership vacuum.",
+          "Deep institutional crisis grips the organization's New York headquarters.",
+          "Caretaker status exposes fundamental structural problems within the UN."
+        ],
+        "tags": [
+          "#un-crisis",
+          "#global-governance",
+          "#leadership-vacuum",
+          "#institutional-reform"
+        ],
+        "stance": "The editorial argues the UN's leadership crisis reflects systemic dysfunction requiring urgent structural reform.",
+        "topic": null,
+        "titleTr": "UN의 임시관리 시대: 깊어지는 위기의 민낯",
+        "summaryTr": [
+          "유엔이 선출된 지도자 없이 2027년에 진입하면서 지도부 공백이 발생했다.",
+          "심각한 제도적 위기가 뉴욕 본부의 조직을 휘감고 있다.",
+          "임시 운영 체제는 유엔 내 근본적인 구조적 문제를 노출했다."
+        ],
+        "bodyTr": "I'm ready to translate the editorial, but the text appears to be incomplete. It ends mid-word (\"con...\"). \n\nCould you please provide the complete editorial text so I can deliver an accurate, full translation into Korean? Once you share the complete version, I'll translate it immediately with appropriate journalistic tone and structure preserved.",
+        "perspective": "Structural decay narrative",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial critiques UN institutional dysfunction and structural problems without advocating for a specific ideological position, left-wing or right-wing policy, or partisan stance."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "법원이 제동 건 장동혁 징계 정치, 공당 면모 훼손 책임져야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다. ② 법원은 김종혁 전 최고위원 징계도 효력정지를 인용했고 한동훈 전 대표 징계는 공정성 훼손 의혹이 제기됐습니다. ③ 기사에서는 당내 갈등을 징계와 소송으로 키운 지도부 책임을 지적하며 사법부 판단 수용과 통합 노력을 요구했습니다.",
+      "summary": [
+        "법원이 당 윤리위의 징계 결정을 연이어 무효 판단했다.",
+        "배현진·김종혁 징계 무효, 한동훈 징계도 공정성 논란에 휩싸였다.",
+        "지도부는 당내 갈등을 소송으로 키운 책임을 져야 한다."
+      ],
+      "pullQuote": "법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122416130000204",
+      "gated": false,
+      "tags": [
+        "#정당갈등",
+        "#징계소송",
+        "#사법부판단",
+        "#야권통합"
+      ],
+      "stance": "당 지도부는 사법부 판단을 수용하고 반복되는 징계 분쟁으로 훼손된 공당 면모 복구에 나서야 한다.",
+      "topic": null,
+      "titleTr": "Court Halts Park's Disciplinary Politics; Party Must Answer for Damaged Image",
+      "summaryTr": [
+        "The court successively ruled the party ethics committee's disciplinary decisions invalid.",
+        "Disciplinary actions against Bae Hyun-jin and Kim Jong-hyuk were nullified, while Han Dong-hun's disciplinary case became embroiled in fairness controversies.",
+        "Party leadership must take responsibility for escalating internal party conflicts into lawsuits."
+      ],
+      "bodyTr": "The court ruled in its first instance that the disciplinary action against Representative Bae Hyun-jin was an abuse of discretion by the ethics committee and therefore invalid. The court also granted a suspension of effect for the disciplinary action against former Supreme Council member Kim Jong-hyuk, and questions have been raised about compromised fairness in the disciplinary action against former Chairman Han Dong-hun. The article pointed out the responsibility of the party leadership for escalating internal conflicts through disciplinary actions and lawsuits, calling for the acceptance of judicial decisions and efforts toward unity.",
+      "perspective": "법원에 항복한 당 지도부",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "법원의 징계 무효 판단을 지지하며 당 지도부의 '윤리위 재량 남용'과 '공정성 훼손'을 비판하고, 사법부를 견제하는 권력에 대한 견제 입장을 드러냄."
+      }
+    },
+    "editorials": [
+      {
+        "title": "법원이 제동 건 장동혁 징계 정치, 공당 면모 훼손 책임져야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다. ② 법원은 김종혁 전 최고위원 징계도 효력정지를 인용했고 한동훈 전 대표 징계는 공정성 훼손 의혹이 제기됐습니다. ③ 기사에서는 당내 갈등을 징계와 소송으로 키운 지도부 책임을 지적하며 사법부 판단 수용과 통합 노력을 요구했습니다.",
+        "summary": [
+          "법원이 당 윤리위의 징계 결정을 연이어 무효 판단했다.",
+          "배현진·김종혁 징계 무효, 한동훈 징계도 공정성 논란에 휩싸였다.",
+          "지도부는 당내 갈등을 소송으로 키운 책임을 져야 한다."
+        ],
+        "pullQuote": "법원은 배현진 의원 징계가 윤리위 재량 남용이라며 1심에서 무효로 판단했습니다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122416130000204",
+        "gated": false,
+        "tags": [
+          "#정당갈등",
+          "#징계소송",
+          "#사법부판단",
+          "#야권통합"
+        ],
+        "stance": "당 지도부는 사법부 판단을 수용하고 반복되는 징계 분쟁으로 훼손된 공당 면모 복구에 나서야 한다.",
+        "topic": null,
+        "titleTr": "Court Halts Park's Disciplinary Politics; Party Must Answer for Damaged Image",
+        "summaryTr": [
+          "The court successively ruled the party ethics committee's disciplinary decisions invalid.",
+          "Disciplinary actions against Bae Hyun-jin and Kim Jong-hyuk were nullified, while Han Dong-hun's disciplinary case became embroiled in fairness controversies.",
+          "Party leadership must take responsibility for escalating internal party conflicts into lawsuits."
+        ],
+        "bodyTr": "The court ruled in its first instance that the disciplinary action against Representative Bae Hyun-jin was an abuse of discretion by the ethics committee and therefore invalid. The court also granted a suspension of effect for the disciplinary action against former Supreme Council member Kim Jong-hyuk, and questions have been raised about compromised fairness in the disciplinary action against former Chairman Han Dong-hun. The article pointed out the responsibility of the party leadership for escalating internal conflicts through disciplinary actions and lawsuits, calling for the acceptance of judicial decisions and efforts toward unity.",
+        "perspective": "법원에 항복한 당 지도부",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "법원의 징계 무효 판단을 지지하며 당 지도부의 '윤리위 재량 남용'과 '공정성 훼손'을 비판하고, 사법부를 견제하는 권력에 대한 견제 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "전국 대학가에서 이어지는 대법원장 탄핵소추 규탄 집회와 이를 대하는 정부 및 더불어민주당의 대응 방식을 비판하며, 민심을 외면한 정치가 초래할 정치적 역풍과 시대적 변화에 대해 경고하고 있는 기사임.",
+      "pullQuote": "성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/PPC4VWCJZRBL7FXZRMWSYPII5E/",
+      "gated": false,
+      "summary": [
+        "전국 대학가에서 대법원장 탄핵소추 규탄 집회가 이어지고 있다.",
+        "정부와 민주당이 말장난으로 시간을 끌며 민심을 외면하고 있다.",
+        "민의를 무시한 정치는 결국 정치적 역풍을 초래할 것이다."
+      ],
+      "tags": [
+        "#대법원장탄핵",
+        "#민심",
+        "#정치개혁",
+        "#정부대응"
+      ],
+      "stance": "민의에 응하지 않는 정부와 여당의 태도는 시대에 뒤떨어진 정치로 비판받아 마땅하다",
+      "topic": null,
+      "titleTr": "Editorial: Is the Government Really Going to Stonewall with Word Games While Public Anger Boils Over?",
+      "summaryTr": [
+        "Rallies condemning the impeachment motion against the Chief Justice of the Supreme Court are continuing across university campuses nationwide.",
+        "The government and the Democratic Party are stalling with semantic games while ignoring public sentiment.",
+        "Politics that disregards the will of the people will ultimately invite political backlash."
+      ],
+      "bodyTr": "University campuses across the nation continue to host rallies condemning the impeachment motion against the Chief Justice of the Supreme Court. The government and the Democratic Party of Korea's response to these demonstrations has drawn criticism. This article warns of the political backlash that will result from politics that ignores public sentiment, and cautions against the tide of change sweeping through the times.",
+      "perspective": "분노한 목소리 외면 비판",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대법원장 탄핵소추를 지지하는 대학 집회를 정당하고 정부·여당의 대응을 '민심 외면', '말장난'으로 비판하는 프레이밍이 진보적 사법부 견제 기조를 반영함."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "전국 대학가에서 이어지는 대법원장 탄핵소추 규탄 집회와 이를 대하는 정부 및 더불어민주당의 대응 방식을 비판하며, 민심을 외면한 정치가 초래할 정치적 역풍과 시대적 변화에 대해 경고하고 있는 기사임.",
+        "pullQuote": "성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/26/PPC4VWCJZRBL7FXZRMWSYPII5E/",
+        "gated": false,
+        "summary": [
+          "전국 대학가에서 대법원장 탄핵소추 규탄 집회가 이어지고 있다.",
+          "정부와 민주당이 말장난으로 시간을 끌며 민심을 외면하고 있다.",
+          "민의를 무시한 정치는 결국 정치적 역풍을 초래할 것이다."
+        ],
+        "tags": [
+          "#대법원장탄핵",
+          "#민심",
+          "#정치개혁",
+          "#정부대응"
+        ],
+        "stance": "민의에 응하지 않는 정부와 여당의 태도는 시대에 뒤떨어진 정치로 비판받아 마땅하다",
+        "topic": null,
+        "titleTr": "Editorial: Is the Government Really Going to Stonewall with Word Games While Public Anger Boils Over?",
+        "summaryTr": [
+          "Rallies condemning the impeachment motion against the Chief Justice of the Supreme Court are continuing across university campuses nationwide.",
+          "The government and the Democratic Party are stalling with semantic games while ignoring public sentiment.",
+          "Politics that disregards the will of the people will ultimately invite political backlash."
+        ],
+        "bodyTr": "University campuses across the nation continue to host rallies condemning the impeachment motion against the Chief Justice of the Supreme Court. The government and the Democratic Party of Korea's response to these demonstrations has drawn criticism. This article warns of the political backlash that will result from politics that ignores public sentiment, and cautions against the tide of change sweeping through the times.",
+        "perspective": "분노한 목소리 외면 비판",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵소추를 지지하는 대학 집회를 정당하고 정부·여당의 대응을 '민심 외면', '말장난'으로 비판하는 프레이밍이 진보적 사법부 견제 기조를 반영함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+      "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용에 해당한다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+        "편집국은 헌법적 근거 부족으로 이를 정치적 보복이라 비판한다.",
+        "사법부 독립 훼손과 국가 판단 공백이 우려된다고 경고한다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#헌법",
+        "#민주주의"
+      ],
+      "stance": "다수당의 정치적 의도로 헌법 질서와 삼권분립이 훼손되었으며, 헌법재판소의 신속하고 공정한 판단을 촉구한다.",
+      "topic": null,
+      "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+      "summaryTr": [
+        "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Jo Hee-dae in the plenary session.",
+        "The editorial bureau criticizes this as political retaliation, citing lack of constitutional grounds.",
+        "It warns of concerns over damage to judicial independence and a vacuum in state decision-making."
+      ],
+      "bodyTr": "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by majority vote. While an impeachment bill against a chief justice was previously initiated in 1985 under the leadership of the New Democratic Republican Party but was rejected in the plenary vote, this is the first time such a motion has been approved in constitutional history. In accordance with constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the constitution. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted to the legislature by our constitution. Since the chief justice is also a public official, there is no particular reason to exclude that position. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violation must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards. The party pointed to the exceptional early remand of President Lee Jae-myung's election law violation case before the presidential election. While the conduct of trials is fundamentally within the discretion of the court, the law specifically mandates swift trials in election law violation cases. At the time, the president's trial had been delayed for over two years in violation of such provisions, so conducting the appellate proceedings quickly could not be unlawful. The claim that the chief justice failed to declare the emergency martial law unconstitutional is equally baseless. The chief justice has no obligation to express a determination of unconstitutionality, nor can failing to do so constitute a constitutional violation. The issue of delays in recommending justices and refusal to recommend again involves conflicting constitutional interpretations, and one cannot simply declare unconstitutionality based on the opposing interpretation. The remaining reasons—refusal to appear as a witness before the National Assembly and execution of operation funds—are matters hardly worth mentioning.\n\nGiven these grounds, there were not a few voices within the Democratic Party expressing skepticism about the likelihood of the impeachment being upheld. Ultimately, the Democratic Party's expedited impeachment cannot be seen as anything other than politically motivated. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election campaign regarding the remand of the Lee case. Impeaching the head of the judiciary because a verdict is unsatisfactory or because the president's will was not followed regarding personnel appointments amounts to abuse of authority. Furthermore, it undermines the very foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes routine, can judicial independence truly be protected? This is precisely why international organizations such as the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that judicial independence and the rule of law could be threatened.\n\nThe suspension of Chief Justice Cho's duties is likely to lead to judicial administrative and trial vacancies. The Supreme Court's en banc proceedings require the participation of at least ten justices, but currently one seat is vacant, and the justice concurrently serving as head of court administration does not participate in trials. If, in addition to Chief Justice Cho's suspension, disqualification or challenge issues arise regarding specific justices in certain cases, there is a possibility that final judgments on major national cases could be delayed due to lack of quorum. As the vacuum in the chief justice position persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to fairly and swiftly resolve disputes related to their livelihoods. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the opportunity itself for constitutional judgment on the anti-democratic abuse of power by the parliamentary majority could disappear. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible without wavering from political pressure, guided solely by the constitution, laws, and reason, and reach a conclusion.",
+      "perspective": "헌법 위기 경고",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 기초 허물기'로 비판하며 사법부 독립과 법치주의 수호를 절대적 가치로 프레이밍하고, 대법원장 개인의 판단을 옹호하는 강한 보수적 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용에 해당한다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+          "편집국은 헌법적 근거 부족으로 이를 정치적 보복이라 비판한다.",
+          "사법부 독립 훼손과 국가 판단 공백이 우려된다고 경고한다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#헌법",
+          "#민주주의"
+        ],
+        "stance": "다수당의 정치적 의도로 헌법 질서와 삼권분립이 훼손되었으며, 헌법재판소의 신속하고 공정한 판단을 촉구한다.",
+        "topic": null,
+        "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Jo Hee-dae in the plenary session.",
+          "The editorial bureau criticizes this as political retaliation, citing lack of constitutional grounds.",
+          "It warns of concerns over damage to judicial independence and a vacuum in state decision-making."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by majority vote. While an impeachment bill against a chief justice was previously initiated in 1985 under the leadership of the New Democratic Republican Party but was rejected in the plenary vote, this is the first time such a motion has been approved in constitutional history. In accordance with constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues this is not a matter of judicial independence but rather holding the head of the judiciary personally accountable under the constitution. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted to the legislature by our constitution. Since the chief justice is also a public official, there is no particular reason to exclude that position. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violation must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards. The party pointed to the exceptional early remand of President Lee Jae-myung's election law violation case before the presidential election. While the conduct of trials is fundamentally within the discretion of the court, the law specifically mandates swift trials in election law violation cases. At the time, the president's trial had been delayed for over two years in violation of such provisions, so conducting the appellate proceedings quickly could not be unlawful. The claim that the chief justice failed to declare the emergency martial law unconstitutional is equally baseless. The chief justice has no obligation to express a determination of unconstitutionality, nor can failing to do so constitute a constitutional violation. The issue of delays in recommending justices and refusal to recommend again involves conflicting constitutional interpretations, and one cannot simply declare unconstitutionality based on the opposing interpretation. The remaining reasons—refusal to appear as a witness before the National Assembly and execution of operation funds—are matters hardly worth mentioning.\n\nGiven these grounds, there were not a few voices within the Democratic Party expressing skepticism about the likelihood of the impeachment being upheld. Ultimately, the Democratic Party's expedited impeachment cannot be seen as anything other than politically motivated. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential election campaign regarding the remand of the Lee case. Impeaching the head of the judiciary because a verdict is unsatisfactory or because the president's will was not followed regarding personnel appointments amounts to abuse of authority. Furthermore, it undermines the very foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes routine, can judicial independence truly be protected? This is precisely why international organizations such as the International Association of Judges and the UN Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that judicial independence and the rule of law could be threatened.\n\nThe suspension of Chief Justice Cho's duties is likely to lead to judicial administrative and trial vacancies. The Supreme Court's en banc proceedings require the participation of at least ten justices, but currently one seat is vacant, and the justice concurrently serving as head of court administration does not participate in trials. If, in addition to Chief Justice Cho's suspension, disqualification or challenge issues arise regarding specific justices in certain cases, there is a possibility that final judgments on major national cases could be delayed due to lack of quorum. As the vacuum in the chief justice position persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to fairly and swiftly resolve disputes related to their livelihoods. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the opportunity itself for constitutional judgment on the anti-democratic abuse of power by the parliamentary majority could disappear. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible without wavering from political pressure, guided solely by the constitution, laws, and reason, and reach a conclusion.",
+        "perspective": "헌법 위기 경고",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 기초 허물기'로 비판하며 사법부 독립과 법치주의 수호를 절대적 가치로 프레이밍하고, 대법원장 개인의 판단을 옹호하는 강한 보수적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Relocating what works",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots Temperatures stay below freezing even at midday as Jeju sees 60 flights canceled, major roads closed Coast Guard investigating cause of oil tanker collision off southwestern coast Three siblings die in fire as parents shop for Christmas gifts Lee calls on main opposition to drop filibuster blocking key livelihood bills Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting [Editorial] Think before moving [Editorial] Korea’s chip dilemma [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Editorial] Telemedicine’s delivery gap [Editorial] Relocating what works Kim Jong-un opens new ski resort near Chinese border Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots Three siblings die in fire as parents shop for Christmas gifts Real history behind ‘100 Days of Deception’ Wind chill hits minus 20 degrees in Seoul",
+      "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.koreaherald.com/article/10980047",
+      "gated": false,
+      "summary": [
+        "South Korea plans to relocate 174 public institutions from Seoul to other regions, repeating a 2005 strategy that failed to transform regional economies.",
+        "Moving the Bank of Korea to Sejong contradicts keeping other financial bodies in Seoul and violates existing law requiring the central bank remain in Seoul.",
+        "Past relocation drives created ghost offices with 38% retail vacancy; success requires private investment and better schools/hospitals, not just government payrolls."
+      ],
+      "tags": [
+        "#korea",
+        "#relocation",
+        "#regional-development",
+        "#policy"
+      ],
+      "stance": "Bold relocation ambitions need rigorous scrutiny, clearer criteria, and evidence that supporting infrastructure will actually attract sustained investment and residents.",
+      "topic": null,
+      "titleTr": "작동하는 것의 재배치",
+      "summaryTr": [
+        "남한이 서울의 174개 공공기관을 다른 지역으로 이전할 계획이며, 지역 경제를 변화시키지 못한 2005년 전략을 반복하고 있다.",
+        "한국은행을 세종으로 이전하는 것은 다른 금융기관을 서울에 유지하는 것과 모순되며, 중앙은행이 서울에 남아야 한다는 기존 법률을 위반한다.",
+        "과거 이전 추진으로 소매점 공실률이 38%에 달하는 유령 사무실이 생겼으며, 성공을 위해서는 정부 급여만이 아닌 민간 투자와 더 나은 학교·병원이 필요하다."
+      ],
+      "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에\n\n한국 정부가 수요일 수도권의 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상이 된 일부 기관의 반발과 배분에 불만을 품은 지방자치단체의 항의 속에서의 발표였다. 이번 두 번째 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그 뒤 20년 동안 지역 경제는 계획 추진론자들이 약속한 변화를 이루지 못했다. 균형 발전은 여전히 국가적 필요성이지만, 공공기관을 이전하는 것이 사람들과 기업이 새로운 지역에 정착함을 보장하지는 못한다.\n\n한국은행의 이전 계획은 특히 설명하기 어렵다. 정부는 중앙은행을 금융감독위원회와 예금보험공사 근처인 세종으로 옮겨 정책 조율을 개선하려 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 서울에 남겨두어 수도권의 금융 역할을 유지하려 한다. 이러한 구분은 금융 시장과의 긴밀한 접촉이 필요한 중앙은행의 입장과 맞지 않는다. 법적 문제도 있다. 한국은행법은 본점을 서울에 두도록 규정하고 있어 법 개정이 필요하다. 정부는 그 근거를 공개적으로 설명하고 국회가 이를 검토하게 해야 한다. 한편 한국은행 노조는 대립적 전술과 수사를 피하고, 이 계획에 대한 반대가 기관 간 이해다툼처럼 보이지 않도록 해야 한다.\n\n이전 대상 기관 선정 기준에 대한 의문도 있다. 한국은행 분쟁 외에도 정부는 농협과 수협 같은 협동 기구를 포함시켰는데, 이들의 이전도 법적 문제를 야기한다. 지역 배분은 산업 논리보다 정치적 균형이 우선시되었다는 의심을 불러일으켰다. 세종은 27개, 대전 19개, 강원 18개를 받으며 전북은 15개를 받는다. 제주도는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞는지 의문을 제기한다.\n\n문화·학술 기구 통합에 대해서도 협의가 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원 통합 계획은 45개 학술단체의 반발을 불러일으켰다. 이들 기관은 고유한 연구 사명을 가지고 있다. 2027년 하반기부터 기관 이전이 시작되는 가운데 변화를 급하게 추진하면 행정 일정이 전문적 판단을 압도할 수 있다.\n\n문제는 정부가 첫 번째 이전 계획의 교훈을 얻었는가 하는 것이다. 첫 번째 계획에서 정부가 조성한 10개 혁신도시로 이주한 사람 중 수도권 출신은 15%에 불과했고 69.8%는 같은 도시나 도 내에서 이주했다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수가 되었다. 첫 번째 이전 계획의 부족함은 지역 상권에서도 보인다. 혁신도시의 소매점 공실률은 38.3%로 전국 평균의 거의 4배에 달한다. 이는 공공급여만으로는 다른 지역의 사람들을 끌어들이거나 지역 경제를 유지할 힘이 제한적임을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 뒤떨어져 있으면 직원들은 출퇴근하거나 가족과 떨어져 산다.\n\n정부는 향후 10년간 35,000명의 직원이 이전되고 50,000개의 지역 일자리가 창출될 것으로 예상한다. 이러한 전망은 민간 기업들이 공공기관을 따라가는 데 달려 있다. 그러나 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 선정 기준을 공개하고 국회가 논쟁이 되는 배치와 법정 변경 사항을 철저히 검토하도록 해야 한다. 세제와 규제 인센티브는 민간 투자를 지속할 수 있는 인프라와 함께 추진되어야 한다. 근거가 약한 경우 성급함보다 수정이 낫다. 분산 정책의 성공 여부는 이사 트럭이 떠난 후 기업과 가족이 뿌리내리는가로 판단된다.",
+      "perspective": "Expensive déjà vu",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial acknowledges the policy's legitimate goal (balanced regional development) while systematically critiquing its execution failures with evidence-based skepticism, without advocating for either progressive welfare expansion or conservative market deregulation."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Relocating what works",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots Temperatures stay below freezing even at midday as Jeju sees 60 flights canceled, major roads closed Coast Guard investigating cause of oil tanker collision off southwestern coast Three siblings die in fire as parents shop for Christmas gifts Lee calls on main opposition to drop filibuster blocking key livelihood bills Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords Stars Up Close A spotlight on Korean artists who rose to prominence in unexpected ways, and moments behind their breakthroughs K-parenting 101 Dive into the world of Korean parenting [Editorial] Think before moving [Editorial] Korea’s chip dilemma [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Editorial] Telemedicine’s delivery gap [Editorial] Relocating what works Kim Jong-un opens new ski resort near Chinese border Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots Three siblings die in fire as parents shop for Christmas gifts Real history behind ‘100 Days of Deception’ Wind chill hits minus 20 degrees in Seoul",
+        "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.koreaherald.com/article/10980047",
+        "gated": false,
+        "summary": [
+          "South Korea plans to relocate 174 public institutions from Seoul to other regions, repeating a 2005 strategy that failed to transform regional economies.",
+          "Moving the Bank of Korea to Sejong contradicts keeping other financial bodies in Seoul and violates existing law requiring the central bank remain in Seoul.",
+          "Past relocation drives created ghost offices with 38% retail vacancy; success requires private investment and better schools/hospitals, not just government payrolls."
+        ],
+        "tags": [
+          "#korea",
+          "#relocation",
+          "#regional-development",
+          "#policy"
+        ],
+        "stance": "Bold relocation ambitions need rigorous scrutiny, clearer criteria, and evidence that supporting infrastructure will actually attract sustained investment and residents.",
+        "topic": null,
+        "titleTr": "작동하는 것의 재배치",
+        "summaryTr": [
+          "남한이 서울의 174개 공공기관을 다른 지역으로 이전할 계획이며, 지역 경제를 변화시키지 못한 2005년 전략을 반복하고 있다.",
+          "한국은행을 세종으로 이전하는 것은 다른 금융기관을 서울에 유지하는 것과 모순되며, 중앙은행이 서울에 남아야 한다는 기존 법률을 위반한다.",
+          "과거 이전 추진으로 소매점 공실률이 38%에 달하는 유령 사무실이 생겼으며, 성공을 위해서는 정부 급여만이 아닌 민간 투자와 더 나은 학교·병원이 필요하다."
+        ],
+        "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에\n\n한국 정부가 수요일 수도권의 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상이 된 일부 기관의 반발과 배분에 불만을 품은 지방자치단체의 항의 속에서의 발표였다. 이번 두 번째 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그 뒤 20년 동안 지역 경제는 계획 추진론자들이 약속한 변화를 이루지 못했다. 균형 발전은 여전히 국가적 필요성이지만, 공공기관을 이전하는 것이 사람들과 기업이 새로운 지역에 정착함을 보장하지는 못한다.\n\n한국은행의 이전 계획은 특히 설명하기 어렵다. 정부는 중앙은행을 금융감독위원회와 예금보험공사 근처인 세종으로 옮겨 정책 조율을 개선하려 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 서울에 남겨두어 수도권의 금융 역할을 유지하려 한다. 이러한 구분은 금융 시장과의 긴밀한 접촉이 필요한 중앙은행의 입장과 맞지 않는다. 법적 문제도 있다. 한국은행법은 본점을 서울에 두도록 규정하고 있어 법 개정이 필요하다. 정부는 그 근거를 공개적으로 설명하고 국회가 이를 검토하게 해야 한다. 한편 한국은행 노조는 대립적 전술과 수사를 피하고, 이 계획에 대한 반대가 기관 간 이해다툼처럼 보이지 않도록 해야 한다.\n\n이전 대상 기관 선정 기준에 대한 의문도 있다. 한국은행 분쟁 외에도 정부는 농협과 수협 같은 협동 기구를 포함시켰는데, 이들의 이전도 법적 문제를 야기한다. 지역 배분은 산업 논리보다 정치적 균형이 우선시되었다는 의심을 불러일으켰다. 세종은 27개, 대전 19개, 강원 18개를 받으며 전북은 15개를 받는다. 제주도는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞는지 의문을 제기한다.\n\n문화·학술 기구 통합에 대해서도 협의가 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원 통합 계획은 45개 학술단체의 반발을 불러일으켰다. 이들 기관은 고유한 연구 사명을 가지고 있다. 2027년 하반기부터 기관 이전이 시작되는 가운데 변화를 급하게 추진하면 행정 일정이 전문적 판단을 압도할 수 있다.\n\n문제는 정부가 첫 번째 이전 계획의 교훈을 얻었는가 하는 것이다. 첫 번째 계획에서 정부가 조성한 10개 혁신도시로 이주한 사람 중 수도권 출신은 15%에 불과했고 69.8%는 같은 도시나 도 내에서 이주했다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수가 되었다. 첫 번째 이전 계획의 부족함은 지역 상권에서도 보인다. 혁신도시의 소매점 공실률은 38.3%로 전국 평균의 거의 4배에 달한다. 이는 공공급여만으로는 다른 지역의 사람들을 끌어들이거나 지역 경제를 유지할 힘이 제한적임을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 뒤떨어져 있으면 직원들은 출퇴근하거나 가족과 떨어져 산다.\n\n정부는 향후 10년간 35,000명의 직원이 이전되고 50,000개의 지역 일자리가 창출될 것으로 예상한다. 이러한 전망은 민간 기업들이 공공기관을 따라가는 데 달려 있다. 그러나 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 선정 기준을 공개하고 국회가 논쟁이 되는 배치와 법정 변경 사항을 철저히 검토하도록 해야 한다. 세제와 규제 인센티브는 민간 투자를 지속할 수 있는 인프라와 함께 추진되어야 한다. 근거가 약한 경우 성급함보다 수정이 낫다. 분산 정책의 성공 여부는 이사 트럭이 떠난 후 기업과 가족이 뿌리내리는가로 판단된다.",
+        "perspective": "Expensive déjà vu",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial acknowledges the policy's legitimate goal (balanced regional development) while systematically critiquing its execution failures with evidence-based skepticism, without advocating for either progressive welfare expansion or conservative market deregulation."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소된 사건에서 무죄 확정판결을 받았다. 2024년 9월 이후 석달 동안 정국을 뒤흔들며 12·3 비상계엄 선포의 직접적 원인으로까지 지",
+      "pullQuote": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+      "gated": false,
+      "summary": [
+        "윤석열 전 대통령, 무상 여론조사 수수 혐의로 대법원 무죄 확정.",
+        "정치 브로커로부터 받은 조사 결과 대가로 국민의힘 의원 공천.",
+        "정치자금 비리 길을 열어준 판결이라는 비판 제기."
+      ],
+      "tags": [
+        "#윤석열",
+        "#정치자금",
+        "#대법판결",
+        "#여론조사"
+      ],
+      "stance": "불법 정치자금 거래의 문이 열렸다는 비판 입장",
+      "topic": null,
+      "titleTr": "Editorial: Supreme Court's \"Free Poll Acquittal\" Opens Door for Illegal Political Funds Under Yoon Suk Yeol",
+      "summaryTr": [
+        "Former President Yoon Suk-yeol's acquittal finalized by Supreme Court over allegations of accepting free polling in exchange for favors.",
+        "People Power Party candidate nominations given in return for poll results received from political brokers.",
+        "Critics argue the ruling opens the door to political funding irregularities."
+      ],
+      "bodyTr": "Former President Yoon Suk-yeol has been acquitted in a trial where he was accused of receiving poll results free of charge from political broker Myung Tae-gyun and endorsing former People Power Party member Kim Young-sun as a candidate in return. For three months following September 2024, this case shook the political landscape and became a direct cause leading to the December 3rd emergency martial law proclamation, which",
+      "perspective": "사법부의 정치 면죄부",
+      "leanScore": {
+        "score": 1,
+        "label": "Strongly progressive",
+        "rationale": "윤석열 전 대통령을 직접 비판하고 대법원 판결을 '불법 정치자금 길을 열어준 판결'로 프레이밍하며 법치와 검찰 견제를 강조하는 진보적 논조"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소된 사건에서 무죄 확정판결을 받았다. 2024년 9월 이후 석달 동안 정국을 뒤흔들며 12·3 비상계엄 선포의 직접적 원인으로까지 지",
+        "pullQuote": "윤석열 전 대통령이 정치 브로커 명태균씨로부터 무상으로 여론조사 결과를 받고, 그 대가로 김영선 전 국민의힘 의원을 공천해준 혐의로 기소",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293723.html",
+        "gated": false,
+        "summary": [
+          "윤석열 전 대통령, 무상 여론조사 수수 혐의로 대법원 무죄 확정.",
+          "정치 브로커로부터 받은 조사 결과 대가로 국민의힘 의원 공천.",
+          "정치자금 비리 길을 열어준 판결이라는 비판 제기."
+        ],
+        "tags": [
+          "#윤석열",
+          "#정치자금",
+          "#대법판결",
+          "#여론조사"
+        ],
+        "stance": "불법 정치자금 거래의 문이 열렸다는 비판 입장",
+        "topic": null,
+        "titleTr": "Editorial: Supreme Court's \"Free Poll Acquittal\" Opens Door for Illegal Political Funds Under Yoon Suk Yeol",
+        "summaryTr": [
+          "Former President Yoon Suk-yeol's acquittal finalized by Supreme Court over allegations of accepting free polling in exchange for favors.",
+          "People Power Party candidate nominations given in return for poll results received from political brokers.",
+          "Critics argue the ruling opens the door to political funding irregularities."
+        ],
+        "bodyTr": "Former President Yoon Suk-yeol has been acquitted in a trial where he was accused of receiving poll results free of charge from political broker Myung Tae-gyun and endorsing former People Power Party member Kim Young-sun as a candidate in return. For three months following September 2024, this case shook the political landscape and became a direct cause leading to the December 3rd emergency martial law proclamation, which",
+        "perspective": "사법부의 정치 면죄부",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "윤석열 전 대통령을 직접 비판하고 대법원 판결을 '불법 정치자금 길을 열어준 판결'로 프레이밍하며 법치와 검찰 견제를 강조하는 진보적 논조"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "中 로봇·희토류 수출통제는 K제조업의 아킬레스건",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "미국과 중국이 무역 휴전을 6개월 연장하기로 했지만, 기술 패권을 둘러싼 갈등은 가라앉지 않고 있다. 미국 의회가 중국의 첨단 반도체 접근을 제한하는 법안을 통과시키면서 휴전의 의미는 퇴색됐고, 중국도 핵심광물 수출 제한 등 '단호한 대응 조치'를 예고한 상태다. 미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다. 무엇보다 ..",
+      "pullQuote": "미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12242990",
+      "gated": false,
+      "summary": [
+        "미·중 무역 휴전 연장도 기술 패권 경쟁은 계속된다.",
+        "미국은 반도체 규제, 중국은 희토류 수출 제한으로 대응.",
+        "K제조업이 핵심 자원 수급 불안정에 직면했다."
+      ],
+      "tags": [
+        "#미중갈등",
+        "#기술패권",
+        "#희토류",
+        "#제조업위기"
+      ],
+      "stance": "한국 제조업의 공급망 다각화와 소재 기술 자립이 시급하다.",
+      "topic": null,
+      "titleTr": "China's Robot and Rare Earth Export Controls Threaten South Korea's Manufacturing Achilles Heel",
+      "summaryTr": [
+        "The US-China trade truce may be extended, but the tech hegemony competition continues.",
+        "The US counters with semiconductor restrictions, while China responds with rare earth export limits.",
+        "Korean manufacturing faces supply instability in critical resources."
+      ],
+      "bodyTr": "The United States and China have agreed to extend their trade truce for another six months, but the conflict over technological hegemony shows no signs of abating. The significance of the ceasefire has diminished as the U.S. Congress passed legislation restricting China's access to advanced semiconductors, while China has signaled \"resolute countermeasures\" including limits on critical mineral exports. The U.S.-China conflict is transforming into a prolonged hegemonic competition centered on technology and essential resources. Most importantly...",
+      "perspective": "한숨 나오는 샌드위치",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "한국 제조업의 경쟁력 약화를 우려하며 미·중 기술 갈등의 부작용에 초점을 맞춰, 기업 입장에서의 경제적 취약성을 강조하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "中 로봇·희토류 수출통제는 K제조업의 아킬레스건",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "미국과 중국이 무역 휴전을 6개월 연장하기로 했지만, 기술 패권을 둘러싼 갈등은 가라앉지 않고 있다. 미국 의회가 중국의 첨단 반도체 접근을 제한하는 법안을 통과시키면서 휴전의 의미는 퇴색됐고, 중국도 핵심광물 수출 제한 등 '단호한 대응 조치'를 예고한 상태다. 미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다. 무엇보다 ..",
+        "pullQuote": "미·중 갈등이 기술과 핵심 자원을 둘러싼 장기적 패권 경쟁으로 바뀌고 있는 것이다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12242990",
+        "gated": false,
+        "summary": [
+          "미·중 무역 휴전 연장도 기술 패권 경쟁은 계속된다.",
+          "미국은 반도체 규제, 중국은 희토류 수출 제한으로 대응.",
+          "K제조업이 핵심 자원 수급 불안정에 직면했다."
+        ],
+        "tags": [
+          "#미중갈등",
+          "#기술패권",
+          "#희토류",
+          "#제조업위기"
+        ],
+        "stance": "한국 제조업의 공급망 다각화와 소재 기술 자립이 시급하다.",
+        "topic": null,
+        "titleTr": "China's Robot and Rare Earth Export Controls Threaten South Korea's Manufacturing Achilles Heel",
+        "summaryTr": [
+          "The US-China trade truce may be extended, but the tech hegemony competition continues.",
+          "The US counters with semiconductor restrictions, while China responds with rare earth export limits.",
+          "Korean manufacturing faces supply instability in critical resources."
+        ],
+        "bodyTr": "The United States and China have agreed to extend their trade truce for another six months, but the conflict over technological hegemony shows no signs of abating. The significance of the ceasefire has diminished as the U.S. Congress passed legislation restricting China's access to advanced semiconductors, while China has signaled \"resolute countermeasures\" including limits on critical mineral exports. The U.S.-China conflict is transforming into a prolonged hegemonic competition centered on technology and essential resources. Most importantly...",
+        "perspective": "한숨 나오는 샌드위치",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "한국 제조업의 경쟁력 약화를 우려하며 미·중 기술 갈등의 부작용에 초점을 맞춰, 기업 입장에서의 경제적 취약성을 강조하는 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야, 오피니언",
+      "pullQuote": "미·중 반도체 충돌 속에서 한국이 생존하려면 정부와 기업의 긴밀한 협력이 필수적이다.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.hankyung.com/article/2026122524471",
+      "gated": false,
+      "summary": [
+        "미국과 중국의 반도체 패권 경쟁이 심화되고 있다.",
+        "한국 정부와 기업은 비상한 각오로 대비해야 한다.",
+        "반도체 산업의 미래 경쟁력 확보가 절실하다."
+      ],
+      "tags": [
+        "#반도체전쟁",
+        "#미중갈등",
+        "#산업정책",
+        "#경쟁력"
+      ],
+      "stance": "한국은 미중 반도체 갈등의 소용돌이 속에서 전략적 선택과 과감한 투자로 주도권을 확보해야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] U.S.-China 'Chip Clash'...Government and Industry Must Prepare with Utmost Resolve",
+      "summaryTr": [
+        "The semiconductor hegemony competition between the United States and China is intensifying.",
+        "The Korean government and businesses must prepare with exceptional resolve.",
+        "Securing future competitiveness in the semiconductor industry is imperative."
+      ],
+      "bodyTr": "",
+      "perspective": "긴장 속 분발 촉구",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "기업의 투자와 경쟁력 강화를 강조하고 미중 갈등 속 한국의 전략적 선택을 옹호하는 프레이밍으로, 시장 중심의 경제 논리와 기업 역할을 중시하는 보수적 입장이 드러남."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야, 오피니언",
+        "pullQuote": "미·중 반도체 충돌 속에서 한국이 생존하려면 정부와 기업의 긴밀한 협력이 필수적이다.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.hankyung.com/article/2026122524471",
+        "gated": false,
+        "summary": [
+          "미국과 중국의 반도체 패권 경쟁이 심화되고 있다.",
+          "한국 정부와 기업은 비상한 각오로 대비해야 한다.",
+          "반도체 산업의 미래 경쟁력 확보가 절실하다."
+        ],
+        "tags": [
+          "#반도체전쟁",
+          "#미중갈등",
+          "#산업정책",
+          "#경쟁력"
+        ],
+        "stance": "한국은 미중 반도체 갈등의 소용돌이 속에서 전략적 선택과 과감한 투자로 주도권을 확보해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] U.S.-China 'Chip Clash'...Government and Industry Must Prepare with Utmost Resolve",
+        "summaryTr": [
+          "The semiconductor hegemony competition between the United States and China is intensifying.",
+          "The Korean government and businesses must prepare with exceptional resolve.",
+          "Securing future competitiveness in the semiconductor industry is imperative."
+        ],
+        "bodyTr": "",
+        "perspective": "긴장 속 분발 촉구",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "기업의 투자와 경쟁력 강화를 강조하고 미중 갈등 속 한국의 전략적 선택을 옹호하는 프레이밍으로, 시장 중심의 경제 논리와 기업 역할을 중시하는 보수적 입장이 드러남."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
