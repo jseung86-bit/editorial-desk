@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Caretaker era at the UN: Exposing the deeper crisis",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "As the United Nations prepares to enter 2027 without a duly elected leader, the prevailing mood across its New York headquarters is one of deep con...",
+      "pullQuote": "The UN prepares to enter 2027 without a duly elected leader.",
+      "date": "2026-12-26",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261226/ed-caretaker-era-at-the-un-exposing-the-deeper-crisis",
+      "gated": false,
+      "summary": [
+        "The UN faces a leadership vacuum as it enters 2027 without an elected chief.",
+        "Deep concern permeates UN headquarters over the organization's institutional crisis.",
+        "The caretaker situation exposes systemic dysfunction at the global body."
+      ],
+      "tags": [
+        "#united-nations",
+        "#leadership-crisis",
+        "#global-governance",
+        "#institutional-reform"
+      ],
+      "stance": "The editorial warns that the UN's current caretaker status reveals troubling structural weaknesses.",
+      "topic": null,
+      "titleTr": "UN의 임시 체제: 더 깊은 위기의 민낯",
+      "summaryTr": [
+        "유엔은 선출된 지도자 없이 2027년을 맞이하며 리더십 공백에 직면해 있다.",
+        "유엔 본부에는 국제기구의 제도적 위기를 놓고 깊은 우려가 퍼져 있다.",
+        "임시 체제 상황은 국제기구의 구조적 부실을 노출하고 있다."
+      ],
+      "bodyTr": "국제연합이 정당하게 선출된 지도자 없이 2027년을 맞이할 채비를 하면서 뉴욕 본부 전역의 분위기는 깊은 우려로 가득 차 있다. 여러 국가 대표단들은 현 사무총장의 임기 연장이 불가피해 보이는 현실에 대해 조용히 불평하고 있지만, 공개적으로 이에 맞서는 모습은 거의 보이지 않고 있다.\n\n이러한 교착 상태는 유엔의 핵심적인 약점을 드러낸다. 국제 평화와 안보를 추구하기 위해 설립된 이 기구는 자신의 최고 지도부 선택마저도 민주적 절차에 따라 결정하지 못하고 있다. 상임이사국들의 거부권 행사와 지정학적 긴장이 맞물리면서 개혁은 뒷전으로 밀려났다.\n\n유엔 사무총장의 역할은 상징적인 것만이 아니다. 이 직책은 세계의 가장 복잡한 분쟁 지역들에서 중보자로서의 도덕적 권위를 필요로 한다. 현 사무총장이 가진 능력과 무관하게, 절차적 정당성의 부재는 그 직책이 지닌 힘을 약화시킨다.\n\n회원국들은 이 문제를 직시해야 한다. 유엔의 신뢰성은 그것이 자신의 가치들을 얼마나 일관되게 살아내는가에 달려 있다. 현재의 경로는 그러한 약속을 배반하는 것이다.",
+      "perspective": "institutional hand-wringing intensifies",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial focuses on institutional dysfunction at the UN without clear progressive or conservative ideological framing; it critiques systemic problems without advocating specific left or right policy solutions."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Caretaker era at the UN: Exposing the deeper crisis",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "As the United Nations prepares to enter 2027 without a duly elected leader, the prevailing mood across its New York headquarters is one of deep con...",
+        "pullQuote": "The UN prepares to enter 2027 without a duly elected leader.",
+        "date": "2026-12-26",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261226/ed-caretaker-era-at-the-un-exposing-the-deeper-crisis",
+        "gated": false,
+        "summary": [
+          "The UN faces a leadership vacuum as it enters 2027 without an elected chief.",
+          "Deep concern permeates UN headquarters over the organization's institutional crisis.",
+          "The caretaker situation exposes systemic dysfunction at the global body."
+        ],
+        "tags": [
+          "#united-nations",
+          "#leadership-crisis",
+          "#global-governance",
+          "#institutional-reform"
+        ],
+        "stance": "The editorial warns that the UN's current caretaker status reveals troubling structural weaknesses.",
+        "topic": null,
+        "titleTr": "UN의 임시 체제: 더 깊은 위기의 민낯",
+        "summaryTr": [
+          "유엔은 선출된 지도자 없이 2027년을 맞이하며 리더십 공백에 직면해 있다.",
+          "유엔 본부에는 국제기구의 제도적 위기를 놓고 깊은 우려가 퍼져 있다.",
+          "임시 체제 상황은 국제기구의 구조적 부실을 노출하고 있다."
+        ],
+        "bodyTr": "국제연합이 정당하게 선출된 지도자 없이 2027년을 맞이할 채비를 하면서 뉴욕 본부 전역의 분위기는 깊은 우려로 가득 차 있다. 여러 국가 대표단들은 현 사무총장의 임기 연장이 불가피해 보이는 현실에 대해 조용히 불평하고 있지만, 공개적으로 이에 맞서는 모습은 거의 보이지 않고 있다.\n\n이러한 교착 상태는 유엔의 핵심적인 약점을 드러낸다. 국제 평화와 안보를 추구하기 위해 설립된 이 기구는 자신의 최고 지도부 선택마저도 민주적 절차에 따라 결정하지 못하고 있다. 상임이사국들의 거부권 행사와 지정학적 긴장이 맞물리면서 개혁은 뒷전으로 밀려났다.\n\n유엔 사무총장의 역할은 상징적인 것만이 아니다. 이 직책은 세계의 가장 복잡한 분쟁 지역들에서 중보자로서의 도덕적 권위를 필요로 한다. 현 사무총장이 가진 능력과 무관하게, 절차적 정당성의 부재는 그 직책이 지닌 힘을 약화시킨다.\n\n회원국들은 이 문제를 직시해야 한다. 유엔의 신뢰성은 그것이 자신의 가치들을 얼마나 일관되게 살아내는가에 달려 있다. 현재의 경로는 그러한 약속을 배반하는 것이다.",
+        "perspective": "institutional hand-wringing intensifies",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial focuses on institutional dysfunction at the UN without clear progressive or conservative ideological framing; it critiques systemic problems without advocating specific left or right policy solutions."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "'선출 권력'에 대한 이 대통령의 위험한 인식",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 이재명 대통령은 SNS에 여러 정책 글을 올렸으나 조희대 대법원장 탄핵소추 논란에는 침묵해 선택적 소통 비판을 받았습니다. ② 이재명 대통령은 선거로 권한을 받았으니 반발을 이겨내야 한다고 밝혔으나 사설은 권한이 무제한이 아니라고 지적했습니다. ③ 사설은 정책 반대를 기득권 저항으로만 보면 검증과 조정이 막히므로 경청과 숙의를 국정 운영의 출발로 삼아야 한다고 강조했습니다.",
+      "summary": [
+        "이재명 대통령, 탄핵 논란에 침묵하며 선택적 소통 비판받아",
+        "선거 권한으로 반발 이겨내야 한다는 주장, 권한 무제한 아니라 지적",
+        "정책 반대를 기득권 저항으로만 보면 검증 불가, 경청 필요"
+      ],
+      "pullQuote": "정책 반대를 기득권 저항으로만 보면 검증과 조정이 막히므로 경청과 숙의를 국정 운영의 출발로 삼아야 한다",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122716350000197",
+      "gated": false,
+      "tags": [
+        "#대통령",
+        "#권력",
+        "#정책소통",
+        "#민주주의"
+      ],
+      "stance": "선거 권한만으로는 부족하며, 대통령은 국정 운영에서 국민 경청과 열린 소통을 추구해야 한다",
+      "topic": null,
+      "titleTr": "President's Dangerous View of 'Elected Power",
+      "summaryTr": [
+        "President Lee Jae-myung faces criticism for selective communication amid impeachment controversy silence",
+        "Argument that electoral mandate should overcome resistance draws scrutiny over claims of unlimited authority",
+        "Viewing policy opposition solely as vested interest resistance prevents verification; listening required"
+      ],
+      "bodyTr": "President Lee Jae-myung posted multiple policy statements on social media but faced criticism for selective communication by remaining silent on the controversy surrounding the impeachment motion against Chief Justice Cho Hee-dae. President Lee stated that he received his mandate through election and must overcome resistance, but the editorial pointed out that his authority is not unlimited. The editorial emphasized that if policy opposition is viewed solely as resistance from vested interests, verification and adjustment become blocked, and therefore listening and deliberation should serve as the foundation for state governance.",
+      "perspective": "권력 독선 경고",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "대통령의 선출 권력 절대화를 비판하고 법치, 견제와 균형, 숙의를 강조하는 보수적 헌정주의 입장"
+      }
+    },
+    "editorials": [
+      {
+        "title": "'선출 권력'에 대한 이 대통령의 위험한 인식",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 이재명 대통령은 SNS에 여러 정책 글을 올렸으나 조희대 대법원장 탄핵소추 논란에는 침묵해 선택적 소통 비판을 받았습니다. ② 이재명 대통령은 선거로 권한을 받았으니 반발을 이겨내야 한다고 밝혔으나 사설은 권한이 무제한이 아니라고 지적했습니다. ③ 사설은 정책 반대를 기득권 저항으로만 보면 검증과 조정이 막히므로 경청과 숙의를 국정 운영의 출발로 삼아야 한다고 강조했습니다.",
+        "summary": [
+          "이재명 대통령, 탄핵 논란에 침묵하며 선택적 소통 비판받아",
+          "선거 권한으로 반발 이겨내야 한다는 주장, 권한 무제한 아니라 지적",
+          "정책 반대를 기득권 저항으로만 보면 검증 불가, 경청 필요"
+        ],
+        "pullQuote": "정책 반대를 기득권 저항으로만 보면 검증과 조정이 막히므로 경청과 숙의를 국정 운영의 출발로 삼아야 한다",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122716350000197",
+        "gated": false,
+        "tags": [
+          "#대통령",
+          "#권력",
+          "#정책소통",
+          "#민주주의"
+        ],
+        "stance": "선거 권한만으로는 부족하며, 대통령은 국정 운영에서 국민 경청과 열린 소통을 추구해야 한다",
+        "topic": null,
+        "titleTr": "President's Dangerous View of 'Elected Power",
+        "summaryTr": [
+          "President Lee Jae-myung faces criticism for selective communication amid impeachment controversy silence",
+          "Argument that electoral mandate should overcome resistance draws scrutiny over claims of unlimited authority",
+          "Viewing policy opposition solely as vested interest resistance prevents verification; listening required"
+        ],
+        "bodyTr": "President Lee Jae-myung posted multiple policy statements on social media but faced criticism for selective communication by remaining silent on the controversy surrounding the impeachment motion against Chief Justice Cho Hee-dae. President Lee stated that he received his mandate through election and must overcome resistance, but the editorial pointed out that his authority is not unlimited. The editorial emphasized that if policy opposition is viewed solely as resistance from vested interests, verification and adjustment become blocked, and therefore listening and deliberation should serve as the foundation for state governance.",
+        "perspective": "권력 독선 경고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "대통령의 선출 권력 절대화를 비판하고 법치, 견제와 균형, 숙의를 강조하는 보수적 헌정주의 입장"
+        }
+      },
+      {
+        "title": "줄줄이 무죄...'특검 만능론' 되돌아봐야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 1심 법원은 김명수 전 합동참모본부 의장에게 내란 가담 증거가 부족하다고 보고 무죄를 선고했습니다. ② 법원은 계엄 상황에서 지휘권을 형식적으로 행사한 행위까지 처벌하는 데에는 한계가 있다고 판단했습니다. ③ 사설은 종합특검이 여러 사건에서 무죄가 이어졌는데도 정치적 판결 의혹을 제기해 특검 효용에 의문이 커졌다고 지적했습니다.",
+        "summary": [
+          "김명수 전 의장에 무죄 판결, 내란 가담 증거 부족 판단",
+          "계엄 상황에서 지휘권 형식 행사까지 처벌 한계 있다고 법원 지적",
+          "종합특검 연달아 무죄로 정치적 판결 의혹과 효용성 의문 제기"
+        ],
+        "pullQuote": "법원은 계엄 상황에서 지휘권을 형식적으로 행사한 행위까지 처벌하는 데에는 한계가 있다고 판단했습니다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122715560000667",
+        "gated": false,
+        "tags": [
+          "#내란사건",
+          "#특검",
+          "#무죄판결",
+          "#사법부"
+        ],
+        "stance": "특검의 과도한 역할에 대해 사법부의 신중한 판단이 필요하다는 입장",
+        "topic": null,
+        "titleTr": "Acquittals All Around... Time to Reconsider the 'Special Prosecutor Myth",
+        "summaryTr": [
+          "Former Speaker Kim Myung-soo acquitted, court finds insufficient evidence of insurrection involvement",
+          "Court points out limitations in prosecution during martial law, citing formal exercise of command authority",
+          "Special prosecution's consecutive acquittals raise questions over political rulings and effectiveness"
+        ],
+        "bodyTr": "The first trial court acquitted former Joint Chiefs of Staff Chairman Kim Myung-soo, finding insufficient evidence of his involvement in rebellion. The court determined there are limits to punishing the mere formal exercise of command authority during martial law. This editorial points out that despite the special prosecution team's repeated acquittals across multiple cases, it has raised suspicions of politically motivated verdicts, deepening questions about the effectiveness of the special prosecution.",
+        "perspective": "특검의 한계, 법이 말한다",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "특검의 과도한 역할을 비판하고 사법부의 신중한 판단을 옹호하는 프레임으로, 검찰 권력 견제라는 진보적 의제보다 법치주의와 사법부 독립성을 강조하는 보수적 입장"
+        }
+      },
+      {
+        "title": "조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 조희대 대법원장 탄핵소추를 둘러싼 대치로 청년고용촉진특별법 등 일몰법안의 연내 처리가 불투명해졌습니다. ② 민주당은 29일 본회의에서 일몰법안 8건과 청해부대 파견 연장 동의안 등을 일괄 처리하겠다고 했습니다. ③ 법안이 연말을 넘기면 청년 의무고용과 세금 감면이 사라지고 해외 파병 유지 근거도 공백이 될 수 있습니다.",
+        "summary": [
+          "조희대 탄핵 정쟁으로 청년고용촉진특별법 등 일몰법안 처리가 불투명해졌다.",
+          "민주당은 29일 본회의에서 일몰법안 8건을 일괄 처리하겠다고 밝혔다.",
+          "연말을 넘기면 청년 의무고용·세금감면이 사라질 수 있다."
+        ],
+        "pullQuote": "법안이 연말을 넘기면 청년 의무고용과 세금 감면이 사라지고 해외 파병 유지 근거도 공백이 될 수 있습니다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122713430001997",
+        "gated": false,
+        "tags": [
+          "#조희대탄핵",
+          "#일몰법",
+          "#청년고용",
+          "#국정공백"
+        ],
+        "stance": "정치 대립으로 인한 민생 입법 지연은 국가 책임 외면으로, 조속한 해결이 필수다.",
+        "topic": null,
+        "titleTr": "Livelihoods and Youth Bills Held Hostage in Cho Hee-dae Impeachment Political Fight",
+        "summaryTr": [
+          "The impeachment political dispute over Cho Hee-dae has made the processing of sunset bills, including the Special Act on Youth Employment Promotion, uncertain.",
+          "The Democratic Party announced on the 29th that it would collectively process eight sunset bills at a plenary session.",
+          "If it goes past the end of the year, mandatory youth employment and tax deductions could disappear."
+        ],
+        "bodyTr": "The standoff over the impeachment motion against Chief Justice Cho Hee-dae has cast uncertainty over year-end passage of sunset bills including the Youth Employment Promotion Special Act. The Democratic Party said on the 29th it would process eight sunset bills and an agreement to extend the Cheonghae Unit dispatch in a single package at a plenary session. If the bills extend beyond year-end, mandatory youth employment and tax incentives will expire, and the legal basis for maintaining overseas military deployments could face a gap.",
+        "perspective": "정쟁 인질극 비판",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "청년고용촉진특별법의 세금감면과 기업 의무고용 조항 연장을 민생 현안으로 우선시하며, 정치적 대립으로 인한 입법 지연을 비판하되 보수적 경제정책(감세, 기업 부담 완화) 보호를 중시하는 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 영하 20도 광장의 외침, 귀 닫은 대통령의 공허한 딴청",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "영하의 강추위 속에서도 전국 22개 이상의 대학에서 대법원장 탄핵 규탄과 민주주의 수호를 요구하는 학생들의 결의가 이어지고 있음. 그러나 이재명 대통령은 이에 대한 책임 있는 답변을 내놓지 않은 채 소셜미디어를 통해 권한의 강제성을 강조하는 입장을 보이고 있어 국민적 비판과 갈등이 심화하고 있음.",
+      "pullQuote": "영하의 강추위 속에서도 전국 22개 이상의 대학에서 민주주의 수호를 요구하는 학생들의 결의가 이어지고 있음",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/28/7SQQUOVNHNCRPFO65LV2W7EX7I/",
+      "gated": false,
+      "summary": [
+        "영하의 추위 속 22개 대학 학생들이 대법원장 탄핵 규탄",
+        "이재명 대통령, 책임 있는 답변 대신 소셜미디어로 권한 강조",
+        "국민적 비판과 갈등 심화, 대통령의 침묵이 문제"
+      ],
+      "tags": [
+        "#탄핵",
+        "#민주주의",
+        "#대통령",
+        "#학생시위"
+      ],
+      "stance": "대통령은 광장의 목소리에 귀 기울이고 책임 있는 소통으로 국민 갈등을 해소해야 한다",
+      "topic": null,
+      "titleTr": "Editorial: The Cry from a Square in Minus-20 Degree Cold Falls on a President's Closed Ears",
+      "summaryTr": [
+        "Students from 22 universities protest Chief Justice impeachment in sub-zero cold",
+        "President Lee Jae-myung emphasizes authority on social media instead of providing accountable answers",
+        "Public criticism and deepening conflict worsened by presidential silence"
+      ],
+      "bodyTr": "Even in the bitter cold weather, students at more than 22 universities across the country continue to demonstrate their resolve in condemning the impeachment of the Chief Justice and demanding the protection of democracy. However, President Lee Jae-myung has failed to provide a responsible answer to these demands, instead using social media to emphasize the coercive nature of his authority, thereby intensifying public criticism and conflict.",
+      "perspective": "대통령 외면 규탄",
+      "leanScore": {
+        "score": 1,
+        "label": "Strongly progressive",
+        "rationale": "대법원장 탄핵 지지, 학생 시위를 '민주주의 수호'로 프레이밍, 대통령의 침묵과 권한 강조를 비판하며 검찰·사법부 견제 기조를 명확히 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 영하 20도 광장의 외침, 귀 닫은 대통령의 공허한 딴청",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "영하의 강추위 속에서도 전국 22개 이상의 대학에서 대법원장 탄핵 규탄과 민주주의 수호를 요구하는 학생들의 결의가 이어지고 있음. 그러나 이재명 대통령은 이에 대한 책임 있는 답변을 내놓지 않은 채 소셜미디어를 통해 권한의 강제성을 강조하는 입장을 보이고 있어 국민적 비판과 갈등이 심화하고 있음.",
+        "pullQuote": "영하의 강추위 속에서도 전국 22개 이상의 대학에서 민주주의 수호를 요구하는 학생들의 결의가 이어지고 있음",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/28/7SQQUOVNHNCRPFO65LV2W7EX7I/",
+        "gated": false,
+        "summary": [
+          "영하의 추위 속 22개 대학 학생들이 대법원장 탄핵 규탄",
+          "이재명 대통령, 책임 있는 답변 대신 소셜미디어로 권한 강조",
+          "국민적 비판과 갈등 심화, 대통령의 침묵이 문제"
+        ],
+        "tags": [
+          "#탄핵",
+          "#민주주의",
+          "#대통령",
+          "#학생시위"
+        ],
+        "stance": "대통령은 광장의 목소리에 귀 기울이고 책임 있는 소통으로 국민 갈등을 해소해야 한다",
+        "topic": null,
+        "titleTr": "Editorial: The Cry from a Square in Minus-20 Degree Cold Falls on a President's Closed Ears",
+        "summaryTr": [
+          "Students from 22 universities protest Chief Justice impeachment in sub-zero cold",
+          "President Lee Jae-myung emphasizes authority on social media instead of providing accountable answers",
+          "Public criticism and deepening conflict worsened by presidential silence"
+        ],
+        "bodyTr": "Even in the bitter cold weather, students at more than 22 universities across the country continue to demonstrate their resolve in condemning the impeachment of the Chief Justice and demanding the protection of democracy. However, President Lee Jae-myung has failed to provide a responsible answer to these demands, instead using social media to emphasize the coercive nature of his authority, thereby intensifying public criticism and conflict.",
+        "perspective": "대통령 외면 규탄",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "대법원장 탄핵 지지, 학생 시위를 '민주주의 수호'로 프레이밍, 대통령의 침묵과 권한 강조를 비판하며 검찰·사법부 견제 기조를 명확히 드러냄"
+        }
+      },
+      {
+        "title": "[사설] 궁지 몰린 민주당, 탄핵 심판에 음모론까지 끌어들였다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "국회가 조희대 대법원장 탄핵 심판 증인으로 32명을 신청하며 민주당이 제기한 근거 없는 회동 의혹을 다시 거론했다. 당사자들이 사실무근임을 주장하고 증거도 없으나, 민주당은 공개적인 망신 주기를 위해 이를 이용하고 있다. 사설은 이를 권한 남용으로 규정하며 헌재의 기각과 경찰의 신속한 수사를 촉구했다.",
+        "pullQuote": "당사자들이 사실무근임을 주장하고 증거도 없으나, 민주당은 공개적인 망신 주기를 위해 이를 이용하고 있다.",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/28/VC5NZYX3DFE65BMCXDMIM5J7ZM/",
+        "gated": false,
+        "summary": [
+          "민주당, 증거 없는 회동 의혹으로 탄핵 심판에 증인 32명 신청",
+          "당사자들이 사실무근 주장하고도 공개적 망신 주기에 이용",
+          "사설은 권한 남용 규정, 헌재 기각과 경찰 수사 촉구"
+        ],
+        "tags": [
+          "#탄핵심판",
+          "#조희대",
+          "#민주당",
+          "#권한남용"
+        ],
+        "stance": "민주당의 근거 없는 의혹 제기는 탄핵 절차의 정당성을 훼손하는 권한 남용",
+        "topic": null,
+        "titleTr": "Editorial: Cornered Democrats Resort to Conspiracy Theories in Impeachment Trial",
+        "summaryTr": [
+          "Democratic Party requests 32 witnesses for impeachment trial over meeting allegations lacking evidence",
+          "Parties deny unfounded claims yet used for public humiliation",
+          "Editorial urges constitutional court dismissal of abuse of power provision and police investigation"
+        ],
+        "bodyTr": "The National Assembly has submitted 32 witnesses for the impeachment trial of Chief Justice Jo Hee-dae, once again bringing up the baseless allegations of improper meetings raised by the Democratic Party. Despite the parties involved claiming the accusations are without merit and the absence of any evidence, the Democratic Party continues to exploit this for purposes of public humiliation. This editorial characterizes such actions as an abuse of authority and urges the Constitutional Court to dismiss the case and calls for a swift police investigation.",
+        "perspective": "절망적 음모론 비판",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵 절차를 '권한 남용', '근거 없는 의혹', '공개적 망신 주기'로 비판하며 헌재 기각과 경찰 수사를 촉구하는 등 여권의 법치 강화 입장을 견제 없이 옹호"
+        }
+      },
+      {
+        "title": "[사설] 文정부 7.6배 공정위의 과잉 과징금, 칭찬받을 일인가",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "공정거래위원회가 올해 부과한 4조7853억원의 과징금이 기업 경영에 과도한 부담을 주고 있다는 지적임. 법 집행 과정에서 매출액 기준의 과잉 처벌과 패소 사례가 잇따르며 행정 비용을 낭비하고 전관예우 논란까지 가중시키는 상황임.",
+        "pullQuote": "법 집행 과정에서 매출액 기준의 과잉 처벌과 패소 사례가 잇따르며 행정 비용을 낭비",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/28/EZR7S4GBBNAKHMG6EWUYEE46PU/",
+        "gated": false,
+        "summary": [
+          "공정위, 올해 4조7853억원 과징금 부과로 기업 부담 가중.",
+          "매출액 기준 과잉 처벌과 패소 사례 잇따르며 행정 낭비.",
+          "전관예우 논란까지 심화되는 법 집행 문제 지적."
+        ],
+        "tags": [
+          "#공정거래위원회",
+          "#과징금",
+          "#기업규제",
+          "#행정개혁"
+        ],
+        "stance": "공정위의 과도한 과징금 부과와 자의적 집행은 시정되어야 한다",
+        "topic": null,
+        "titleTr": "[Editorial] Are Excessive Fines by Moon Administration's FTC—7.6 Times Higher—Really Praiseworthy?",
+        "summaryTr": [
+          "The Fair Trade Commission imposed 4.7853 trillion won in fines this year, intensifying corporate burden.",
+          "Excessive penalties based on sales revenue and successive legal defeats point to administrative waste.",
+          "Legal enforcement issues are escalating amid growing controversy over preferential treatment for former officials."
+        ],
+        "bodyTr": "The Fair Trade Commission's imposition of approximately 4.78 trillion won in administrative fines this year is being cited as placing an excessive burden on corporate management. The enforcement process has been marked by over-punishment based on sales figures and successive legal defeats, which are wasting administrative resources and intensifying controversy over preferential treatment for former government officials.",
+        "perspective": "과잉 집행 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "기업의 규제 부담을 강조하고 공정위의 과징금을 '과잉', '자의적'으로 비판하며 시장경제 보호 입장을 취함"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 종합특검 기소한 7명 모두 무죄…검사라면 중징계감이다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 종합 30면 지난 2월 25일 당시 권창영(사진 가운데) 2차 종합특검팀이 경기 과천시 사무실에서 입장을 발표하고 있다. [뉴스1] 내란중요임무종사 혐의로 종합특검에 의해 기소된 김명수 전 합참의장에 대한 1심 재판에서 지난주 무죄가 선고됐다. 함께 기소된 정진팔 전 합참 차장, 이재식 전 합참 전비태세검열 차장, 김흥준 전 육군본부 정책실장도 무죄를 선고받았다. 앞서 종합특검이 같은 혐의로 기소한 홍창식 전 국방부 법무관리관, 허석곤 전 소방청장과 이영팔 전 소방청 차장에 대해서도 1심에서 무죄 판단이 나왔다. 권창영 2차 종합특검이 내란 관련 혐의 등으로 기소한 23명 중에 지금껏 1심 판단이 나온 7명 모두 무죄를 받은 셈이다. 일반 검사라면 벌써 징계를 받거나 사직서를 냈어야 할 정도의 심각한 결과다. 홍장원 전 국정원 1차장, 심우정 전 검찰총장 등 나머지 16명에 대해서는 아직 1심이 진행 중이다. 사실 종합특검은 출범 때부터 무리수라는 지적이 많았다. 내란특검이 대규모 수사 인력과 긴 시간을 들여 훑고 지나간 사건을 새로운 특검을 출범시켜 수사토록 하는 게 사법 정의에 부합하느냐는 의문도 나왔다. 그럼에도 민주당은 6·3 지방선거를 앞두고 종합특검 출범을 강행했고 수사 과정에서도 논란이 일었다. 내란특검이 ‘혐의 없음’ 판단한 사건을 종합특검이 기소하자 내란특검 측이 공소 제기 절차 위반을 문제 삼고, 공소기각 및 법왜곡죄 가능성까지 거론하며 항의한 사례도 있다. 내란 혐의로 이미 기소된 계엄 관련자들에게 군형법상 반란죄를 추가 적용하려다 이중 기소와 법왜곡 시비를 낳을 수 있다는 지적을 받기도 했다. 12·3 비상계엄이 내란에 해당한다는 대법원의 판단에 우리 사회 대다수가 동의한다. 하지만 대규모 수사로 파헤칠 만큼 파헤친 내란 관련 수사를 끝없이 이어가는 것에 대해서는 비판이 적지 않다. 종합특검과 별도로 ‘경찰청·중수청 내란 특별수사본부’가 출범해 이달 초부터 가동에 들어갔다. 내란 특수본은 이 대통령이 여론의 반발에도 임명을 강행한 한준호 행정안전부 장관 산하 조직이다. 내란특검에 이은 종합특검, 여기에 특수본까지 동원하니 수사권 남용이란 지적, 나아가 법왜곡죄에 해당될 수도 있다는 지적이 나오는 것 아닌가.",
+      "pullQuote": "일반 검사라면 벌써 징계를 받거나 사직서를 냈어야 할 정도의 심각한 결과다.",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.joongang.co.kr/article/25491164",
+      "gated": false,
+      "summary": [
+        "종합특검이 기소한 23명 중 1심 판단난 7명 모두 무죄 선고받았다.",
+        "일반 검사라면 징계나 사직 수준의 심각한 결과로 평가된다.",
+        "내란특검에 이어 종합특검, 특수본까지 동원돼 수사권 남용 논란이 커진다."
+      ],
+      "tags": [
+        "#종합특검",
+        "#무죄",
+        "#수사권남용",
+        "#법치"
+      ],
+      "stance": "법적 근거 부족의 과도한 수사 남용을 중단하고 법치 원칙을 회복해야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] All Seven Indicted by Special Counsel Found Not Guilty...Prosecutors Deserve Heavy Discipline",
+      "summaryTr": [
+        "All seven of the 23 people charged by the special prosecution team have been acquitted in their first trial verdicts.",
+        "If this were a regular prosecutor, it would be evaluated as a serious consequence warranting disciplinary action or resignation.",
+        "Following the insurrection special prosecution, the comprehensive special prosecution, and even the special headquarters have been mobilized, amplifying controversy over abuse of investigative authority."
+      ],
+      "bodyTr": "In first-instance trials, former Joint Chiefs of Staff Chairman Kim Myung-soo, who was indicted by the special independent counsel on charges of involvement in insurrection, was acquitted last week. Former Vice Chairman of the Joint Chiefs Chung Jin-pal, former Director of Joint Readiness Inspection Lee Jae-sik, and former Army Headquarters Policy Director Kim Heung-jun were also found not guilty. Earlier, first-instance courts also acquitted former Defense Ministry Legal Affairs Director Hong Chang-sik, former Fire Commissioner Heo Seok-gon, and former Fire Commissioner Vice Director Lee Young-pal, who were indicted by the special counsel on the same charges. Of the 23 people indicted by special counsel Kwon Chang-young on insurrection-related charges, all seven who have received first-instance verdicts so far have been acquitted. This is a result so severe that an ordinary prosecutor would already have faced disciplinary action or submitted a resignation letter. The remaining 16 defendants, including former National Intelligence Service Deputy Director Hong Jang-won and former Prosecutor General Shim Woo-jung, are still awaiting first-instance judgments.\n\nFrom its inception, the special counsel was widely criticized as an overreach. Questions were raised about whether reopening an investigation into a case already thoroughly examined by the insurrection special counsel through massive investigative resources and extended time served the interests of judicial justice. Nevertheless, the Democratic Party pushed ahead with launching the special counsel ahead of the June 3 local elections, and controversies arose during the investigation process. When the special counsel indicted cases that the insurrection special counsel had deemed \"no grounds for charges,\" the insurrection special counsel team objected, citing procedural violations in bringing indictments and even raising possibilities of case dismissal and legal distortion. There were also concerns that attempting to apply military criminal law provisions on rebellion to those already indicted on insurrection charges could constitute double prosecution and legal distortion.\n\nRegarding the December 3 emergency martial law, most of our society agrees with the Supreme Court's determination that it constitutes insurrection. However, there is considerable criticism about endlessly continuing insurrection-related investigations that have been extensively pursued through large-scale probes. Separately from the special counsel, a \"special investigation headquarters on insurrection\" under the Police Agency and High-Ranking Official Crimes Division has been launched and began operations early this month. The insurrection special investigation headquarters is an organization under Interior and Safety Minister Han Joon-ho, whose appointment the president pushed through despite public opposition. Following the insurrection special counsel and the comprehensive special counsel, now with this special investigation headquarters mobilized as well, there are accusations of abuse of investigative authority, and even suggestions that this could constitute legal distortion.",
+      "perspective": "수사권 남용 경고음",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "특검의 무죄 판결 결과를 중징계 사유로 지적하면서 수사권 남용, 법왜곡 가능성을 비판하고 검찰 수사의 절차적 정당성을 의문시하는 프레이밍이 보수적 법치주의와 검찰 옹호 성향을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 종합특검 기소한 7명 모두 무죄…검사라면 중징계감이다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 종합 30면 지난 2월 25일 당시 권창영(사진 가운데) 2차 종합특검팀이 경기 과천시 사무실에서 입장을 발표하고 있다. [뉴스1] 내란중요임무종사 혐의로 종합특검에 의해 기소된 김명수 전 합참의장에 대한 1심 재판에서 지난주 무죄가 선고됐다. 함께 기소된 정진팔 전 합참 차장, 이재식 전 합참 전비태세검열 차장, 김흥준 전 육군본부 정책실장도 무죄를 선고받았다. 앞서 종합특검이 같은 혐의로 기소한 홍창식 전 국방부 법무관리관, 허석곤 전 소방청장과 이영팔 전 소방청 차장에 대해서도 1심에서 무죄 판단이 나왔다. 권창영 2차 종합특검이 내란 관련 혐의 등으로 기소한 23명 중에 지금껏 1심 판단이 나온 7명 모두 무죄를 받은 셈이다. 일반 검사라면 벌써 징계를 받거나 사직서를 냈어야 할 정도의 심각한 결과다. 홍장원 전 국정원 1차장, 심우정 전 검찰총장 등 나머지 16명에 대해서는 아직 1심이 진행 중이다. 사실 종합특검은 출범 때부터 무리수라는 지적이 많았다. 내란특검이 대규모 수사 인력과 긴 시간을 들여 훑고 지나간 사건을 새로운 특검을 출범시켜 수사토록 하는 게 사법 정의에 부합하느냐는 의문도 나왔다. 그럼에도 민주당은 6·3 지방선거를 앞두고 종합특검 출범을 강행했고 수사 과정에서도 논란이 일었다. 내란특검이 ‘혐의 없음’ 판단한 사건을 종합특검이 기소하자 내란특검 측이 공소 제기 절차 위반을 문제 삼고, 공소기각 및 법왜곡죄 가능성까지 거론하며 항의한 사례도 있다. 내란 혐의로 이미 기소된 계엄 관련자들에게 군형법상 반란죄를 추가 적용하려다 이중 기소와 법왜곡 시비를 낳을 수 있다는 지적을 받기도 했다. 12·3 비상계엄이 내란에 해당한다는 대법원의 판단에 우리 사회 대다수가 동의한다. 하지만 대규모 수사로 파헤칠 만큼 파헤친 내란 관련 수사를 끝없이 이어가는 것에 대해서는 비판이 적지 않다. 종합특검과 별도로 ‘경찰청·중수청 내란 특별수사본부’가 출범해 이달 초부터 가동에 들어갔다. 내란 특수본은 이 대통령이 여론의 반발에도 임명을 강행한 한준호 행정안전부 장관 산하 조직이다. 내란특검에 이은 종합특검, 여기에 특수본까지 동원하니 수사권 남용이란 지적, 나아가 법왜곡죄에 해당될 수도 있다는 지적이 나오는 것 아닌가.",
+        "pullQuote": "일반 검사라면 벌써 징계를 받거나 사직서를 냈어야 할 정도의 심각한 결과다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.joongang.co.kr/article/25491164",
+        "gated": false,
+        "summary": [
+          "종합특검이 기소한 23명 중 1심 판단난 7명 모두 무죄 선고받았다.",
+          "일반 검사라면 징계나 사직 수준의 심각한 결과로 평가된다.",
+          "내란특검에 이어 종합특검, 특수본까지 동원돼 수사권 남용 논란이 커진다."
+        ],
+        "tags": [
+          "#종합특검",
+          "#무죄",
+          "#수사권남용",
+          "#법치"
+        ],
+        "stance": "법적 근거 부족의 과도한 수사 남용을 중단하고 법치 원칙을 회복해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] All Seven Indicted by Special Counsel Found Not Guilty...Prosecutors Deserve Heavy Discipline",
+        "summaryTr": [
+          "All seven of the 23 people charged by the special prosecution team have been acquitted in their first trial verdicts.",
+          "If this were a regular prosecutor, it would be evaluated as a serious consequence warranting disciplinary action or resignation.",
+          "Following the insurrection special prosecution, the comprehensive special prosecution, and even the special headquarters have been mobilized, amplifying controversy over abuse of investigative authority."
+        ],
+        "bodyTr": "In first-instance trials, former Joint Chiefs of Staff Chairman Kim Myung-soo, who was indicted by the special independent counsel on charges of involvement in insurrection, was acquitted last week. Former Vice Chairman of the Joint Chiefs Chung Jin-pal, former Director of Joint Readiness Inspection Lee Jae-sik, and former Army Headquarters Policy Director Kim Heung-jun were also found not guilty. Earlier, first-instance courts also acquitted former Defense Ministry Legal Affairs Director Hong Chang-sik, former Fire Commissioner Heo Seok-gon, and former Fire Commissioner Vice Director Lee Young-pal, who were indicted by the special counsel on the same charges. Of the 23 people indicted by special counsel Kwon Chang-young on insurrection-related charges, all seven who have received first-instance verdicts so far have been acquitted. This is a result so severe that an ordinary prosecutor would already have faced disciplinary action or submitted a resignation letter. The remaining 16 defendants, including former National Intelligence Service Deputy Director Hong Jang-won and former Prosecutor General Shim Woo-jung, are still awaiting first-instance judgments.\n\nFrom its inception, the special counsel was widely criticized as an overreach. Questions were raised about whether reopening an investigation into a case already thoroughly examined by the insurrection special counsel through massive investigative resources and extended time served the interests of judicial justice. Nevertheless, the Democratic Party pushed ahead with launching the special counsel ahead of the June 3 local elections, and controversies arose during the investigation process. When the special counsel indicted cases that the insurrection special counsel had deemed \"no grounds for charges,\" the insurrection special counsel team objected, citing procedural violations in bringing indictments and even raising possibilities of case dismissal and legal distortion. There were also concerns that attempting to apply military criminal law provisions on rebellion to those already indicted on insurrection charges could constitute double prosecution and legal distortion.\n\nRegarding the December 3 emergency martial law, most of our society agrees with the Supreme Court's determination that it constitutes insurrection. However, there is considerable criticism about endlessly continuing insurrection-related investigations that have been extensively pursued through large-scale probes. Separately from the special counsel, a \"special investigation headquarters on insurrection\" under the Police Agency and High-Ranking Official Crimes Division has been launched and began operations early this month. The insurrection special investigation headquarters is an organization under Interior and Safety Minister Han Joon-ho, whose appointment the president pushed through despite public opposition. Following the insurrection special counsel and the comprehensive special counsel, now with this special investigation headquarters mobilized as well, there are accusations of abuse of investigative authority, and even suggestions that this could constitute legal distortion.",
+        "perspective": "수사권 남용 경고음",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "특검의 무죄 판결 결과를 중징계 사유로 지적하면서 수사권 남용, 법왜곡 가능성을 비판하고 검찰 수사의 절차적 정당성을 의문시하는 프레이밍이 보수적 법치주의와 검찰 옹호 성향을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Relocating what works",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. In school uniforms, Korean teens demand to be heard More than 1,000 middle and high school students in school uniforms braved freezing temperatures to demonstrate outside the National Assembly on Sunday. SK hynix starts HBM4E mass production early in race with Samsung Seolhyun makes unexpected chart comeback through Netflix's 'Tantara' From playground to portfolio: Inside Korea's Pokemon card frenzy Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Editorial] Korea’s chip dilemma [Robert J. Fouser] S. Korea should look to Africa [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Editorial] Telemedicine’s delivery gap Kim Ju-ae returns to slopes in leather, fur and Swiss skis In school uniforms, Korean teens demand to be heard Three siblings die in fire as parents shop for Christmas gifts Seolhyun makes unexpected chart comeback through Netflix's 'Tantara' Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots",
+      "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+      "date": "2026-12-25",
+      "sourceUrl": "https://www.koreaherald.com/article/10980047",
+      "gated": false,
+      "summary": [
+        "South Korea plans to relocate 174 public institutions from Seoul to other regions, raising questions about feasibility after a similar 2005 effort failed.",
+        "Moving the Bank of Korea to Sejong conflicts with its need for financial market access and violates current law requiring its Seoul headquarters.",
+        "Previous relocation drive created ghost retail spaces and failed to retain workers, suggesting offices alone cannot revitalize regional economies."
+      ],
+      "tags": [
+        "#korea-policy",
+        "#regional-development",
+        "#institutional-reform",
+        "#government-relocation"
+      ],
+      "stance": "Government must justify criteria transparently and learn from past relocation failures before rushing controversial institutional moves.",
+      "topic": null,
+      "titleTr": "작동하는 것을 옮기다",
+      "summaryTr": [
+        "한국은 서울에 있는 174개 공공기관을 다른 지역으로 이전할 계획이며, 2005년 유사한 시도가 실패한 후 실현 가능성에 대한 의문이 제기되고 있다.",
+        "한국은행을 세종으로 이전하는 것은 금융시장 접근성이 필요하다는 점과 현행법상 서울 본부를 의무화하는 규정에 위배된다.",
+        "이전의 이전 사업으로 인해 유령 소매점포가 생겼고 근로자 유출이 발생했으며, 사무실만으로는 지역경제 활성화에 실패할 수 없음을 시사한다."
+      ],
+      "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에 오르다\n\n한국 정부가 수요일 수도권의 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상 기관들의 강한 반발과 할당에 불만을 품은 지역 행정부의 항의 속에서의 발표다. 이번 두 번째 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그러나 지난 20년간 지역경제는 계획 추진론자들이 약속한 수준의 변화를 이루지 못했다. 균형 발전은 여전히 국가적 필요이지만, 공공기관 이전이 사람과 기업이 새로운 지역에 정착하도록 보장하지는 못한다. 한국은행 이전 계획은 특히 설명하기 어렵다. 정부는 금융감독위원회 및 예금보험공사 근처인 세종에 중앙은행을 두어 정책 조율을 개선하려 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 서울에 남겨 수도권의 금융 역할을 보존하려 한다. 이러한 구분은 금융시장과의 긴밀한 접촉이 필요한 중앙은행의 역할과 어울리지 않는다. 또한 법적 문제가 있다. 한국은행법은 본점이 서울에 있어야 하므로 법률 개정이 필수다. 정부는 국민에게 그 근거를 설명하고 국회가 이를 검토하도록 해야 한다. 한편 한국은행 노조는 대립적 전술과 수사를 피하고 계획 반대가 기관 이익 싸움으로 보이지 않도록 해야 한다.\n\n이전 대상 기관 선정 기준에 대한 의문이 있다. 한국은행 분쟁 외에도 정부는 농협과 수협 같은 협력 기관들을 포함했는데, 이들의 이전 역시 법적 문제를 일으킨다. 지역 할당은 산업 논리보다 정치적 균형이 우선시됐을 수 있다는 의심을 낳는다. 세종이 27개, 대전이 19개, 강원이 18개, 전북이 15개를 할당받는 반면 제주는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞지 않는다고 지적한다. 문화 및 학술 기관의 통합 계획에 대한 협의도 똑같이 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원을 통합하려는 계획은 45개 학술단체의 반발을 받았다. 이들 기관은 고유한 연구 사명을 갖고 있다. 2027년 하반기 기관 이전이 시작되자마자 급히 추진하면 전문적 판단이 행정 일정에 종속될 수 있다. 문제는 첫 번째 이전 계획에서 얻은 교훈을 정부가 적용했는가이다. 첫 번째 이전에서 조성한 10개 혁신도시로 이주한 사람 중 수도권에서 온 사람은 15%에 불과했고 69.8%는 같은 광역시도 내에서 왔다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수로 돌아섰다. 첫 번째 이전 계획의 문제점은 지역상권에서도 드러난다. 혁신도시의 소매점 공실률은 38.3%에 달해 전국 평균의 거의 4배다. 이는 공공 급여만으로는 다른 지역에서 사람을 끌어들이거나 지역 경제를 유지하는 데 제한적 효과만 있음을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 뒤떨어지면 직원들은 출퇴근을 하거나 가족과 떨어져 산다. 정부는 향후 10년간 35,000명의 직원이 이전하고 50,000개의 지역 일자리가 생길 것으로 예상한다. 그러한 전망은 민간 사업체가 공공기관을 따라가야 한다. 그러나 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 선정 기준을 공개하고 국회가 논쟁이 되는 배치와 법령 변경을 철저히 검토하도록 해야 한다. 세제 및 규제 인센티브는 민간 투자를 지속할 수 있는 인프라와 함께 추진돼야 한다. 근거가 약한 곳은 성급함보다 수정이 낫다. 지방분산의 척도는 이사 트럭이 떠난 후 기업과 가족이 뿌리내리는가이다.",
+      "perspective": "Skeptical déjà vu",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial acknowledges the policy's legitimate goal (balanced development) while systematically critiquing implementation flaws through technocratic rather than ideological concerns—it neither attacks the government's market-oriented assumptions nor defends worker/regional interests categorically, instead calling for transparency and evidence-based planning."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Relocating what works",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Seoul’s relocation drive to test balance and regional staying power amid protests South Korea announced Wednesday a plan to relocate 174 public institutions from the capital region to other parts of the country amid fierce protests from some institutions slated to move and complaints from regional administrations dissatisfied with their allocations. The second relocation drive came 21 years after the government designated 150 public institutions to move in 2005. Over the two decades that followed, however, regional economies have yet to achieve the transformation the plan's advocates promised. Balanced development remains a national necessity, but transferring public offices does not ensure that people and businesses will stay in new regions. The proposed relocation of the Bank of Korea is particularly difficult to explain. The government wants the central bank in Sejong, near the Financial Services Commission and Korea Deposit Insurance Corp., to improve policy coordination. Yet it will leave the Korea Development Bank, Export-Import Bank of Korea, Industrial Bank of Korea and Financial Supervisory Service in Seoul to preserve the capital’s financial role. That distinction sits uneasily with the central bank’s need for close contact with financial markets. There is also a legal issue. The Bank of Korea Act requires its head office to be in Seoul, making a legislative revision necessary. The government must explain its rationale publicly and let lawmakers examine it. The BOK union, for its part, should avoid confrontational tactics and rhetoric that could make its opposition to the plan look like a turf war. There are doubts over the selection criteria for the institutions subject to relocation. In addition to the dispute over the BOK, the government has included cooperative bodies such as the National Agricultural Cooperative Federation and National Federation of Fisheries Cooperatives, whose moves also raise statutory questions. Regional allocations have fueled suspicions that political balance has trumped industrial logic. Sejong will receive 27 institutions, Daejeon 19 and Gangwon 18, while North Jeolla gets 15. Jeju Island gets one. Critics question whether some placements match the industrial specializations the government has cited. Consultation is equally important for proposed mergers of cultural and academic bodies. Plans to combine the Northeast Asian History Foundation, Academy of Korean Studies and Institute for the Translation of Korean Classics have drawn objections from 45 academic associations. These institutions have distinct research missions. Rushing the changes as institutional relocations begin in the second half of 2027 could subordinate professional judgment to an administrative timetable. The question is whether the government has learned a lesson from the first relocation drive, in which only 15 percent of people moving into the 10 innovation cities it created came from the capital region, and 69.8 percent came from within the same province or city. By 2024, net movement from the capital region to those cities had turned negative. The shortcomings of the first relocation drive are also visible in local commerce. Retail vacancies in innovation cities reached 38.3 percent, nearly four times the national average. This suggests that public payrolls alone have limited power to draw people from elsewhere or sustain a local economy. Families need schools and hospitals as much as office buildings. When these conditions lag, employees commute or live apart from their families. The government expects 35,000 employees to relocate and 50,000 regional jobs to emerge over the next decade. Such projections depend on private employers following public institutions. Yet plans to improve living conditions and reuse former sites have been deferred until next year. The government should publish its criteria and let lawmakers fully scrutinize contested placements and statutory changes. Tax and regulatory incentives must be paired with infrastructure that can sustain private investment. Where the rationale is weak, revision is better than haste. The measure of decentralization is whether businesses and families take root after the moving trucks leave. In school uniforms, Korean teens demand to be heard More than 1,000 middle and high school students in school uniforms braved freezing temperatures to demonstrate outside the National Assembly on Sunday. SK hynix starts HBM4E mass production early in race with Samsung Seolhyun makes unexpected chart comeback through Netflix's 'Tantara' From playground to portfolio: Inside Korea's Pokemon card frenzy Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Editorial] Korea’s chip dilemma [Robert J. Fouser] S. Korea should look to Africa [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Editorial] Telemedicine’s delivery gap Kim Ju-ae returns to slopes in leather, fur and Swiss skis In school uniforms, Korean teens demand to be heard Three siblings die in fire as parents shop for Christmas gifts Seolhyun makes unexpected chart comeback through Netflix's 'Tantara' Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots",
+        "pullQuote": "Public payrolls alone have limited power to draw people from elsewhere or sustain a local economy.",
+        "date": "2026-12-25",
+        "sourceUrl": "https://www.koreaherald.com/article/10980047",
+        "gated": false,
+        "summary": [
+          "South Korea plans to relocate 174 public institutions from Seoul to other regions, raising questions about feasibility after a similar 2005 effort failed.",
+          "Moving the Bank of Korea to Sejong conflicts with its need for financial market access and violates current law requiring its Seoul headquarters.",
+          "Previous relocation drive created ghost retail spaces and failed to retain workers, suggesting offices alone cannot revitalize regional economies."
+        ],
+        "tags": [
+          "#korea-policy",
+          "#regional-development",
+          "#institutional-reform",
+          "#government-relocation"
+        ],
+        "stance": "Government must justify criteria transparently and learn from past relocation failures before rushing controversial institutional moves.",
+        "topic": null,
+        "titleTr": "작동하는 것을 옮기다",
+        "summaryTr": [
+          "한국은 서울에 있는 174개 공공기관을 다른 지역으로 이전할 계획이며, 2005년 유사한 시도가 실패한 후 실현 가능성에 대한 의문이 제기되고 있다.",
+          "한국은행을 세종으로 이전하는 것은 금융시장 접근성이 필요하다는 점과 현행법상 서울 본부를 의무화하는 규정에 위배된다.",
+          "이전의 이전 사업으로 인해 유령 소매점포가 생겼고 근로자 유출이 발생했으며, 사무실만으로는 지역경제 활성화에 실패할 수 없음을 시사한다."
+        ],
+        "bodyTr": "서울의 이전 계획, 반발 속에서 균형과 지역 정착력 시험대에 오르다\n\n한국 정부가 수요일 수도권의 174개 공공기관을 전국 각지로 이전하는 계획을 발표했다. 이전 대상 기관들의 강한 반발과 할당에 불만을 품은 지역 행정부의 항의 속에서의 발표다. 이번 두 번째 이전 계획은 2005년 정부가 150개 공공기관의 이전을 지정한 지 21년 만이다. 그러나 지난 20년간 지역경제는 계획 추진론자들이 약속한 수준의 변화를 이루지 못했다. 균형 발전은 여전히 국가적 필요이지만, 공공기관 이전이 사람과 기업이 새로운 지역에 정착하도록 보장하지는 못한다. 한국은행 이전 계획은 특히 설명하기 어렵다. 정부는 금융감독위원회 및 예금보험공사 근처인 세종에 중앙은행을 두어 정책 조율을 개선하려 한다. 그러나 한국개발은행, 수출입은행, 산업은행, 금융감독원은 서울에 남겨 수도권의 금융 역할을 보존하려 한다. 이러한 구분은 금융시장과의 긴밀한 접촉이 필요한 중앙은행의 역할과 어울리지 않는다. 또한 법적 문제가 있다. 한국은행법은 본점이 서울에 있어야 하므로 법률 개정이 필수다. 정부는 국민에게 그 근거를 설명하고 국회가 이를 검토하도록 해야 한다. 한편 한국은행 노조는 대립적 전술과 수사를 피하고 계획 반대가 기관 이익 싸움으로 보이지 않도록 해야 한다.\n\n이전 대상 기관 선정 기준에 대한 의문이 있다. 한국은행 분쟁 외에도 정부는 농협과 수협 같은 협력 기관들을 포함했는데, 이들의 이전 역시 법적 문제를 일으킨다. 지역 할당은 산업 논리보다 정치적 균형이 우선시됐을 수 있다는 의심을 낳는다. 세종이 27개, 대전이 19개, 강원이 18개, 전북이 15개를 할당받는 반면 제주는 1개다. 비평가들은 일부 배치가 정부가 언급한 산업 특성화와 맞지 않는다고 지적한다. 문화 및 학술 기관의 통합 계획에 대한 협의도 똑같이 중요하다. 동북아역사재단, 한국학중앙연구원, 한국고전번역원을 통합하려는 계획은 45개 학술단체의 반발을 받았다. 이들 기관은 고유한 연구 사명을 갖고 있다. 2027년 하반기 기관 이전이 시작되자마자 급히 추진하면 전문적 판단이 행정 일정에 종속될 수 있다. 문제는 첫 번째 이전 계획에서 얻은 교훈을 정부가 적용했는가이다. 첫 번째 이전에서 조성한 10개 혁신도시로 이주한 사람 중 수도권에서 온 사람은 15%에 불과했고 69.8%는 같은 광역시도 내에서 왔다. 2024년까지 수도권에서 이들 도시로의 순이동은 음수로 돌아섰다. 첫 번째 이전 계획의 문제점은 지역상권에서도 드러난다. 혁신도시의 소매점 공실률은 38.3%에 달해 전국 평균의 거의 4배다. 이는 공공 급여만으로는 다른 지역에서 사람을 끌어들이거나 지역 경제를 유지하는 데 제한적 효과만 있음을 시사한다. 가족들은 사무실 건물만큼 학교와 병원이 필요하다. 이런 조건이 뒤떨어지면 직원들은 출퇴근을 하거나 가족과 떨어져 산다. 정부는 향후 10년간 35,000명의 직원이 이전하고 50,000개의 지역 일자리가 생길 것으로 예상한다. 그러한 전망은 민간 사업체가 공공기관을 따라가야 한다. 그러나 생활 조건 개선과 옛 부지 재활용 계획은 내년까지 미뤄졌다. 정부는 선정 기준을 공개하고 국회가 논쟁이 되는 배치와 법령 변경을 철저히 검토하도록 해야 한다. 세제 및 규제 인센티브는 민간 투자를 지속할 수 있는 인프라와 함께 추진돼야 한다. 근거가 약한 곳은 성급함보다 수정이 낫다. 지방분산의 척도는 이사 트럭이 떠난 후 기업과 가족이 뿌리내리는가이다.",
+        "perspective": "Skeptical déjà vu",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial acknowledges the policy's legitimate goal (balanced development) while systematically critiquing implementation flaws through technocratic rather than ideological concerns—it neither attacks the government's market-oriented assumptions nor defends worker/regional interests categorically, instead calling for transparency and evidence-based planning."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘탈의실 불법 촬영’ 외식 브랜드 본사 책임 강화해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "서울수서경찰서가 강남구의 한 유명 외식 브랜드 매장의 탈의실에서 동료를 불법 촬영한 40대 남성 직원을 수사 중인 것으로 확인됐다. 지난 21일 한겨레 보도로 롯데리아 매장 탈의실에서 7년간 직원 10여명이 불법 촬영 피해를 본 사실이 알려지자, 유사 사건 제보가 이어",
+      "pullQuote": "롯데리아 매장 탈의실에서 7년간 직원 10여명이 불법 촬영 피해를 본 사실이 알려졌다",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293864.html",
+      "gated": false,
+      "summary": [
+        "강남 유명 외식 브랜드 매장에서 직원이 탈의실 불법 촬영",
+        "롯데리아에서 7년간 10여 명 직원이 피해를 입은 것으로 드러남",
+        "본사의 관리 책임 강화가 필요한 상황"
+      ],
+      "tags": [
+        "#몰래카메라",
+        "#직장내성폭력",
+        "#기업책임",
+        "#불법촬영"
+      ],
+      "stance": "외식 브랜드 본사는 체계적인 감시와 처벌 강화로 직원 안전을 보장해야 한다",
+      "topic": null,
+      "titleTr": "Opinion: Dining Brands Must Face Stricter Accountability for Illegal Changeroom Filming",
+      "summaryTr": [
+        "Illegal filming in a changing room at a famous Gangnam dining brand outlet",
+        "Lotteria revealed that over 10 employees suffered damages over a 7-year period",
+        "Situation requiring strengthened management responsibility from headquarters"
+      ],
+      "bodyTr": "The Seoul Seocho Police Station has been investigating a male employee in his 40s at a famous casual dining brand outlet in Gangnam-gu for illegally photographing a colleague in the changing room. Following a Hankyoreh report on the 21st revealing that more than 10 employees had been victims of illegal photography over seven years at a Lotteria outlet changing room, similar cases have continued to be reported.",
+      "perspective": "기업 감시 목소리 높이는 중",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대기업(롯데리아) 본사의 관리 책임 강화와 직원 안전 보장을 강조하며 기업의 체계적 감시 의무를 주장하는 등 노동자 보호와 기업 책임을 중시하는 진보적 프레임을 사용"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘탈의실 불법 촬영’ 외식 브랜드 본사 책임 강화해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "서울수서경찰서가 강남구의 한 유명 외식 브랜드 매장의 탈의실에서 동료를 불법 촬영한 40대 남성 직원을 수사 중인 것으로 확인됐다. 지난 21일 한겨레 보도로 롯데리아 매장 탈의실에서 7년간 직원 10여명이 불법 촬영 피해를 본 사실이 알려지자, 유사 사건 제보가 이어",
+        "pullQuote": "롯데리아 매장 탈의실에서 7년간 직원 10여명이 불법 촬영 피해를 본 사실이 알려졌다",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293864.html",
+        "gated": false,
+        "summary": [
+          "강남 유명 외식 브랜드 매장에서 직원이 탈의실 불법 촬영",
+          "롯데리아에서 7년간 10여 명 직원이 피해를 입은 것으로 드러남",
+          "본사의 관리 책임 강화가 필요한 상황"
+        ],
+        "tags": [
+          "#몰래카메라",
+          "#직장내성폭력",
+          "#기업책임",
+          "#불법촬영"
+        ],
+        "stance": "외식 브랜드 본사는 체계적인 감시와 처벌 강화로 직원 안전을 보장해야 한다",
+        "topic": null,
+        "titleTr": "Opinion: Dining Brands Must Face Stricter Accountability for Illegal Changeroom Filming",
+        "summaryTr": [
+          "Illegal filming in a changing room at a famous Gangnam dining brand outlet",
+          "Lotteria revealed that over 10 employees suffered damages over a 7-year period",
+          "Situation requiring strengthened management responsibility from headquarters"
+        ],
+        "bodyTr": "The Seoul Seocho Police Station has been investigating a male employee in his 40s at a famous casual dining brand outlet in Gangnam-gu for illegally photographing a colleague in the changing room. Following a Hankyoreh report on the 21st revealing that more than 10 employees had been victims of illegal photography over seven years at a Lotteria outlet changing room, similar cases have continued to be reported.",
+        "perspective": "기업 감시 목소리 높이는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대기업(롯데리아) 본사의 관리 책임 강화와 직원 안전 보장을 강조하며 기업의 체계적 감시 의무를 주장하는 등 노동자 보호와 기업 책임을 중시하는 진보적 프레임을 사용"
+        }
+      },
+      {
+        "title": "[사설] 이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "이재명 대통령이 지난 26일 에스엔에스를 통해 “핵추진잠수함은 우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”며 “이제 그 절차의 일부로 예산을 확보해 상세설계에 착수하는 것”이라고 밝혔다. 또 27일엔 핵추진잠수함(핵잠) 연료용 핵물질 확보와 관련해 “",
+        "pullQuote": "핵추진잠수함은 우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293846.html",
+        "gated": false,
+        "summary": [
+          "이재명 대통령, 핵추진잠수함 독자 기술 건조 시작 선언",
+          "예산 확보해 상세설계 착수 단계로 진입",
+          "핵물질 확보 등 대미 안보협상 속도 내야"
+        ],
+        "tags": [
+          "#핵잠",
+          "#국방력",
+          "#미국협상",
+          "#이재명정부"
+        ],
+        "stance": "핵잠 건조는 국방력 강화이지만 미국과의 협상을 통한 현실적 체계 구축 필요",
+        "topic": null,
+        "titleTr": "[Editorial] President Lee on Nuclear Submarine Construction: Time to Accelerate Security Talks with the U.S.",
+        "summaryTr": [
+          "President Lee Jae-myung announces start of independent construction of nuclear-powered submarine using homegrown technology",
+          "Secures budget and enters phase of detailed design",
+          "Must accelerate security negotiations with U.S. over nuclear material acquisition"
+        ],
+        "bodyTr": "President Lee Jae-myung announced on the 26th through social media that \"nuclear-powered submarines can be built with our independent technology and we have already begun the construction process,\" adding that \"we are now securing the budget as part of that process and beginning detailed design work.\" On the 27th, regarding securing nuclear materials for nuclear-powered submarine fuel, he stated that",
+        "perspective": "기술 자존심 부채질",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "핵추진잠수함 건조와 국방력 강화를 긍정적으로 평가하고 미국과의 안보협상 강화를 주요 정책으로 제시하는 보수적 안보 중심 프레임"
+        }
+      },
+      {
+        "title": "[사설] 한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "한국은행이 새해에도 통화긴축 기조를 이어가겠다는 뜻을 밝혔다. 한은은 27일 발표한 ‘2027년 통화신용정책 운영방향’에서 기준금리 결정과 관련해 “물가상승률이 목표수준(2%)에 안정적으로 수렴할 수 있도록 물가 및 성장 흐름, 금융안정 상황, 대내외 리스크 요인을 종",
+        "pullQuote": "한은은 물가상승률이 목표수준(2%)에 안정적으로 수렴할 수 있도록 금리 정책을 운영하겠다는 입장을 보였다.",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1293845.html",
+        "gated": false,
+        "summary": [
+          "한국은행이 새해에도 금리인상 기조를 지속하겠다고 밝혔다.",
+          "물가를 2% 목표수준으로 안정화시키기 위해 긴축정책을 추진한다.",
+          "저소득층의 금리 부담 증가로 인한 고통에 주의가 필요하다."
+        ],
+        "tags": [
+          "#한은",
+          "#금리인상",
+          "#통화긴축",
+          "#취약계층"
+        ],
+        "stance": "금리인상으로 물가 안정은 필요하나, 서민 경제 부담 완화 방안도 함께 모색해야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Bank of Korea Hints at Rate Hikes Again This Year; Must Consider Pain of Vulnerable Groups",
+        "summaryTr": [
+          "The Bank of Korea announced it will maintain its rate-hiking stance in the new year.",
+          "The central bank will pursue a tightening policy to stabilize inflation at its 2% target level.",
+          "Attention must be paid to the hardship faced by low-income households due to increased interest rate burdens."
+        ],
+        "bodyTr": "The Bank of Korea has indicated it will maintain its monetary tightening stance in the new year. In its \"2027 Monetary and Credit Policy Operational Directions\" announced on the 27th, the central bank stated regarding base rate decisions that it will \"comprehensively assess price and growth trends, financial stability conditions, and domestic and external risk factors to enable the inflation rate to stably converge at the target level of 2 percent.",
+        "perspective": "약자를 재촉하는 중앙은행",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "취약계층의 금리 부담 증가에 대한 우려를 강조하며 서민 경제 보호를 정책의 중심에 두는 프레이밍이 진보적 입장을 반영함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "\"물가 상당기간 2% 웃돌 것\"이라는 한은의 경고",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "내년에도 물가 상승률이 목표 수준인 2%를 상당 기간 웃돌 것이라는 한국은행의 전망이 나왔다. 반도체 등 수출 호조에 힘입어 성장세는 견고한 흐름을 보이겠지만, 물가 불안은 지속될 수 있다는 경고다. 물가 상승은 소비를 위축시킬 뿐 아니라 금리 인상으로 이어질 수 있다는 점에서, 각별한 관리가 필요하다. 한은은 27일 공개한 '2027년 통화신용정책 운영방..",
+      "pullQuote": "물가 상승률이 목표 수준인 2%를 상당 기간 웃돌 것",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12243656",
+      "gated": false,
+      "summary": [
+        "내년 물가 상승률이 목표 2%를 상당 기간 웃돈다는 한은 전망",
+        "반도체 수출 호조로 성장은 견고하나 물가 불안 지속 우려",
+        "물가 관리 실패 시 금리 인상과 소비 위축으로 악순환 가능"
+      ],
+      "tags": [
+        "#물가",
+        "#한은",
+        "#금리",
+        "#경제"
+      ],
+      "stance": "경제 성장과 물가 안정의 균형을 위한 적극적 정책 조정 필요",
+      "topic": null,
+      "titleTr": "Bank of Korea warns inflation will stay above 2% for considerable time",
+      "summaryTr": [
+        "The Bank of Korea's outlook that next year's inflation rate will remain significantly above the 2% target for a considerable period",
+        "Growth remains solid thanks to brisk semiconductor exports, but concerns persist over continued price instability",
+        "If price management fails, a vicious cycle of rate hikes and weakened consumption is possible"
+      ],
+      "bodyTr": "The Bank of Korea has forecast that inflation rates will remain significantly above the target level of 2% for a considerable period next year. While growth is expected to remain solid backed by robust exports in semiconductors and other sectors, there is a warning that price pressures could persist. Given that rising prices not only dampen consumption but could also lead to interest rate hikes, special management efforts are required. The BOK released its \"2027 Monetary and Credit Policy Operations Plan\" on the 27th...",
+      "perspective": "한은의 목소리, 정부의 귀",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "한은의 경제 전망을 객관적으로 보도하며 물가 관리의 필요성을 중립적으로 언급할 뿐, 특정 정치진영의 경제정책이나 이념을 옹호하거나 비판하지 않음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "\"물가 상당기간 2% 웃돌 것\"이라는 한은의 경고",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "내년에도 물가 상승률이 목표 수준인 2%를 상당 기간 웃돌 것이라는 한국은행의 전망이 나왔다. 반도체 등 수출 호조에 힘입어 성장세는 견고한 흐름을 보이겠지만, 물가 불안은 지속될 수 있다는 경고다. 물가 상승은 소비를 위축시킬 뿐 아니라 금리 인상으로 이어질 수 있다는 점에서, 각별한 관리가 필요하다. 한은은 27일 공개한 '2027년 통화신용정책 운영방..",
+        "pullQuote": "물가 상승률이 목표 수준인 2%를 상당 기간 웃돌 것",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12243656",
+        "gated": false,
+        "summary": [
+          "내년 물가 상승률이 목표 2%를 상당 기간 웃돈다는 한은 전망",
+          "반도체 수출 호조로 성장은 견고하나 물가 불안 지속 우려",
+          "물가 관리 실패 시 금리 인상과 소비 위축으로 악순환 가능"
+        ],
+        "tags": [
+          "#물가",
+          "#한은",
+          "#금리",
+          "#경제"
+        ],
+        "stance": "경제 성장과 물가 안정의 균형을 위한 적극적 정책 조정 필요",
+        "topic": null,
+        "titleTr": "Bank of Korea warns inflation will stay above 2% for considerable time",
+        "summaryTr": [
+          "The Bank of Korea's outlook that next year's inflation rate will remain significantly above the 2% target for a considerable period",
+          "Growth remains solid thanks to brisk semiconductor exports, but concerns persist over continued price instability",
+          "If price management fails, a vicious cycle of rate hikes and weakened consumption is possible"
+        ],
+        "bodyTr": "The Bank of Korea has forecast that inflation rates will remain significantly above the target level of 2% for a considerable period next year. While growth is expected to remain solid backed by robust exports in semiconductors and other sectors, there is a warning that price pressures could persist. Given that rising prices not only dampen consumption but could also lead to interest rate hikes, special management efforts are required. The BOK released its \"2027 Monetary and Credit Policy Operations Plan\" on the 27th...",
+        "perspective": "한은의 목소리, 정부의 귀",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "한은의 경제 전망을 객관적으로 보도하며 물가 관리의 필요성을 중립적으로 언급할 뿐, 특정 정치진영의 경제정책이나 이념을 옹호하거나 비판하지 않음."
+        }
+      },
+      {
+        "title": "어른들 부끄럽게 만든 한파 속 10대들의 '독재학교 입학식'",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "한파가 몰아친 27일. 서울 국회의사당역 앞으로 전국의 청소년들이 모여들었다. 따뜻하게 집에 머물러야 할 중고교생 2100명(주최 측 추산)은 교복을 입고 국회를 향해 삼권분립과 대법원장 탄핵 반대를 외쳤다. 자라나는 아이들로부터 민주주의 가치를 되새기게 되는 현실에 어른들이 부끄럽고 참담하다. 이날 여의도에서 열린 '12·27 청소년 교복행진' 집회에서 ..",
+        "pullQuote": "자라나는 아이들로부터 민주주의 가치를 되새기게 되는 현실에 어른들이 부끄럽고 참담하다.",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12243657",
+        "gated": false,
+        "summary": [
+          "한파 속 전국 중고생 2100명이 국회 앞에서 교복행진을 벌였다.",
+          "삼권분립과 대법원장 탄핵 반대를 외친 청소년들의 목소리가 울렸다.",
+          "민주주의를 지키려는 아이들 앞에서 어른들이 부끄러움을 느낀다."
+        ],
+        "tags": [
+          "#청소년",
+          "#민주주의",
+          "#교복행진",
+          "#정치"
+        ],
+        "stance": "청소년들의 정치적 행동은 기성세대의 책임감을 촉구하는 긍정적 신호로 평가된다.",
+        "topic": null,
+        "titleTr": "Teens Stage 'Authoritarian School Entrance Ceremony' in Brutal Cold, Putting Adults to Shame",
+        "summaryTr": [
+          "More than 2,100 middle and high school students across the nation staged a uniform march in front of the National Assembly in freezing weather.",
+          "The voices of young people chanting for the separation of powers and against the impeachment of the chief justice of the Supreme Court rang out.",
+          "Adults feel ashamed standing before children determined to protect democracy."
+        ],
+        "bodyTr": "On the 27th, as a cold wave swept through, teenagers from across the country gathered in front of the National Assembly station in Seoul. Some 2,100 middle and high school students (according to organizers' estimates), who should have stayed warm at home, donned their school uniforms and marched toward the National Assembly, shouting slogans defending the separation of powers and opposing the impeachment of the Chief Justice. It is a shameful and tragic reality for adults that young people are reminding us of the values of democracy. At the \"December 27 Youth School Uniform March\" rally held in Yeouido that day...",
+        "perspective": "어른들 꾸짖기",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대법원장 탄핵 반대 집회를 긍정적으로 보도하고 어른들의 민주주의 실패를 비판하는 진보적 프레임이지만, 절대적으로 한쪽을 강하게 옹호하기보다는 청소년 시민행동 자체를 중심으로 다루고 있음."
+        }
+      },
+      {
+        "title": "반도체학과 포기하고 의대行, 공대에 인재 몰려야 미래 있다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "연세대·고려대 반도체 계약학과의 2027학년도 수시 최초 합격자 10명 중 6명이 등록을 포기했다. 최근 4년 사이 가장 높은 비율이다. 고려대 반도체공학과는 75%에 달했다. 일부는 서울대 중복 합격자겠지만 상당수는 의대를 택한 것으로 추정된다. 반도체 호황으로 지원자가 몰리면서 의대 쏠림이 누그러지리라는 기대가 컸기에 아쉬움도 크다. 애초 올해 수시에서..",
+        "pullQuote": "반도체 호황으로 지원자가 몰리면서 의대 쏠림이 누그러지리라는 기대가 컸기에 아쉬움도 크다.",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12243658",
+        "gated": false,
+        "summary": [
+          "연세대·고려대 반도체학과 합격자 60%가 등록을 포기했다.",
+          "고려대는 등록 포기율이 75%에 달했다.",
+          "상당수가 의대를 선택한 것으로 추정된다."
+        ],
+        "tags": [
+          "#반도체",
+          "#의대쏠림",
+          "#대학입시",
+          "#인재수급"
+        ],
+        "stance": "미래 산업 경쟁력 확보를 위해 공학 인재 양성 개선이 시급하다는 입장",
+        "topic": null,
+        "titleTr": "Engineering Schools Face Brain Drain as Top Students Flock to Medical School",
+        "summaryTr": [
+          "60% of admitted students to Yonsei and Korea University's semiconductor studies programs have declined enrollment.",
+          "Korea University saw a 75% enrollment decline rate.",
+          "It is estimated that a significant number chose medical school instead."
+        ],
+        "bodyTr": "Yonsei University and Korea University's semiconductor contract studies programs saw six out of ten initially admitted students in the 2027 academic year's early admission round withdraw their enrollment. This marks the highest rate in the past four years. Korea University's Department of Semiconductor Engineering saw a withdrawal rate as high as 75 percent. While some are presumed to have been accepted to Seoul National University, a significant number are estimated to have chosen medical school instead. With the semiconductor boom drawing surging applications, expectations were high that the concentration of applicants in medical school would ease, making the disappointment all the greater. When the early admission cycle began this year...",
+        "perspective": "공대 위기 외치는 중",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "반도체 등 공학 인재 양성을 국가 경쟁력 문제로 프레이밍하며 시장 선택(의대 쏠림)을 부정적으로 평가하고 산업 정책 관점에서 인력 배분을 주장하는 보수적 국가주의 논리"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야, 오피니언",
+      "pullQuote": "실질임금은 제자리, 세금만 늘어…",
+      "date": "2026-12-27",
+      "sourceUrl": "https://www.hankyung.com/article/2026122741741",
+      "gated": false,
+      "summary": [
+        "실질임금은 정체하는데 근로소득세만 계속 증가하고 있다.",
+        "근로자의 실질 구매력이 세금 인상으로 잠식되고 있다.",
+        "근로소득세 체계의 근본적인 개편이 시급하다."
+      ],
+      "tags": [
+        "#근로소득세",
+        "#실질임금",
+        "#세금정책",
+        "#근로자"
+      ],
+      "stance": "정체된 실질임금 속에서 세금 부담만 증가하는 현실을 개선하기 위해 근로소득세 체계의 개혁이 필요하다는 입장",
+      "topic": null,
+      "titleTr": "Real Wages Stagnant While Taxes Rise...Time to Overhaul Earned Income Tax System",
+      "summaryTr": [
+        "Real wages are stagnating while income tax on workers continues to rise.",
+        "Workers' actual purchasing power is being eroded by tax increases.",
+        "A fundamental overhaul of the income tax system is urgently needed."
+      ],
+      "bodyTr": "",
+      "perspective": "세금 폭탄 고발",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "근로자의 실질 구매력 침해와 세금 부담 증가를 비판하며 근로소득세 체계 개편을 요구하는 것은 노동자 보호와 증세 비판 입장으로, 진보적 프레이밍을 보임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야, 오피니언",
+        "pullQuote": "실질임금은 제자리, 세금만 늘어…",
+        "date": "2026-12-27",
+        "sourceUrl": "https://www.hankyung.com/article/2026122741741",
+        "gated": false,
+        "summary": [
+          "실질임금은 정체하는데 근로소득세만 계속 증가하고 있다.",
+          "근로자의 실질 구매력이 세금 인상으로 잠식되고 있다.",
+          "근로소득세 체계의 근본적인 개편이 시급하다."
+        ],
+        "tags": [
+          "#근로소득세",
+          "#실질임금",
+          "#세금정책",
+          "#근로자"
+        ],
+        "stance": "정체된 실질임금 속에서 세금 부담만 증가하는 현실을 개선하기 위해 근로소득세 체계의 개혁이 필요하다는 입장",
+        "topic": null,
+        "titleTr": "Real Wages Stagnant While Taxes Rise...Time to Overhaul Earned Income Tax System",
+        "summaryTr": [
+          "Real wages are stagnating while income tax on workers continues to rise.",
+          "Workers' actual purchasing power is being eroded by tax increases.",
+          "A fundamental overhaul of the income tax system is urgently needed."
+        ],
+        "bodyTr": "",
+        "perspective": "세금 폭탄 고발",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "근로자의 실질 구매력 침해와 세금 부담 증가를 비판하며 근로소득세 체계 개편을 요구하는 것은 노동자 보호와 증세 비판 입장으로, 진보적 프레이밍을 보임."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
