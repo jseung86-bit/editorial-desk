@@ -1,0 +1,992 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "US curb on chips to China",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "U.S. President Donald Trump's recent reversals demonstrate the potential impact on global trade of a sweeping U.S. law intended to curb the sale of...",
+      "pullQuote": "U.S. President Donald Trump's recent reversals demonstrate the potential impact on global trade of a sweeping U.S. law.",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261228/ed-us-curb-on-chips-to-china",
+      "gated": false,
+      "summary": [
+        "Trump reverses course on chip sales restrictions to China.",
+        "U.S. law aimed at curbing semiconductor exports faces policy shifts.",
+        "Global trade faces uncertainty from changing U.S. export controls."
+      ],
+      "tags": [
+        "#trade-war",
+        "#semiconductors",
+        "#us-china",
+        "#tech-policy"
+      ],
+      "stance": "Editorial questions consistency of U.S. chip export policy amid Trump administration reversals.",
+      "topic": null,
+      "titleTr": "미국의 대중국 반도체 규제",
+      "summaryTr": [
+        "트럼프, 대중국 반도체 판매 제한 정책 번복",
+        "반도체 수출 억제 목표 미국 법안, 정책 변화에 직면",
+        "변화하는 미국 수출 규제로 글로벌 무역 불확실성 직면"
+      ],
+      "bodyTr": "I'd be happy to help translate this editorial text into Korean, but the text appears to be incomplete. The passage ends mid-sentence with \"...curb the sale of...\" \n\nCould you please provide the complete editorial text? Once you share the full content, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure.",
+      "perspective": "Whiplash diplomacy theater",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "Editorial critiques U.S. policy inconsistency on chip exports without advocating for either protectionist or free-trade positions, presenting the issue as a neutral observation of policy flux rather than framing it through ideological lines."
+      }
+    },
+    "editorials": [
+      {
+        "title": "US curb on chips to China",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "U.S. President Donald Trump's recent reversals demonstrate the potential impact on global trade of a sweeping U.S. law intended to curb the sale of...",
+        "pullQuote": "U.S. President Donald Trump's recent reversals demonstrate the potential impact on global trade of a sweeping U.S. law.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261228/ed-us-curb-on-chips-to-china",
+        "gated": false,
+        "summary": [
+          "Trump reverses course on chip sales restrictions to China.",
+          "U.S. law aimed at curbing semiconductor exports faces policy shifts.",
+          "Global trade faces uncertainty from changing U.S. export controls."
+        ],
+        "tags": [
+          "#trade-war",
+          "#semiconductors",
+          "#us-china",
+          "#tech-policy"
+        ],
+        "stance": "Editorial questions consistency of U.S. chip export policy amid Trump administration reversals.",
+        "topic": null,
+        "titleTr": "미국의 대중국 반도체 규제",
+        "summaryTr": [
+          "트럼프, 대중국 반도체 판매 제한 정책 번복",
+          "반도체 수출 억제 목표 미국 법안, 정책 변화에 직면",
+          "변화하는 미국 수출 규제로 글로벌 무역 불확실성 직면"
+        ],
+        "bodyTr": "I'd be happy to help translate this editorial text into Korean, but the text appears to be incomplete. The passage ends mid-sentence with \"...curb the sale of...\" \n\nCould you please provide the complete editorial text? Once you share the full content, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure.",
+        "perspective": "Whiplash diplomacy theater",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "Editorial critiques U.S. policy inconsistency on chip exports without advocating for either protectionist or free-trade positions, presenting the issue as a neutral observation of policy flux rather than framing it through ideological lines."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "미중 반도체-희토류 충돌 현실화, 둑 단단히 쌓아야",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 미국 의회가 대중 반도체 수출통제 강화법을 통과시키자 중국도 희토류 수출통제로 맞대응하겠다고 했습니다. ② 트럼프 대통령이 법안 서명을 거부했지만 법안은 2027년 1월 1일 자동 발효됩니다. ③ 매치법이 동맹국 기업까지 규제할 수 있어 한국 정부는 예외 적용과 희토류 공급망 대응을 서둘러야 합니다.",
+      "summary": [
+        "미국이 대중 반도체 수출통제법을 통과, 중국은 희토류 수출통제로 대응",
+        "트럼프 거부에도 2027년 1월 자동 발효되어 실질적 효력 발생",
+        "한국 정부, 동맹국 규제 예외 적용과 희토류 공급망 확보 시급"
+      ],
+      "pullQuote": "매치법이 동맹국 기업까지 규제할 수 있어 한국 정부는 예외 적용과 희토류 공급망 대응을 서둘러야 합니다.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122815300001156",
+      "gated": false,
+      "tags": [
+        "#미중갈등",
+        "#반도체전쟁",
+        "#희토류",
+        "#공급망안보"
+      ],
+      "stance": "미중 기술패권 싸움에서 한국은 선제적 외교와 공급망 다각화로 피해 최소화해야 한다",
+      "topic": null,
+      "titleTr": "U.S.-China Semiconductor and Rare Earth Clash Looms; Time to Build Stronger Defenses",
+      "summaryTr": [
+        "U.S. passes semiconductor export control law targeting China; Beijing responds with rare earth export restrictions",
+        "Despite Trump's veto, law takes automatic effect in January 2027, gaining practical force",
+        "South Korean government urgently seeks allied exemptions and securing rare earth supply chains"
+      ],
+      "bodyTr": "When the U.S. Congress passed legislation strengthening export controls on commercial semiconductors, China responded by saying it would retaliate with restrictions on rare earth exports. Although President Trump refused to sign the bill, it will automatically take effect on January 1, 2027. Since the CHIPS Act can regulate even allied companies, the Korean government must urgently pursue exemptions and prepare countermeasures for rare earth supply chains.",
+      "perspective": "둑 쌓기에 바쁜 한국",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "미중 기술패권 경쟁에서 한국의 한미동맹 강화와 공급망 다각화를 강조하며 미국 중심의 안보 전략을 옹호하는 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "미중 반도체-희토류 충돌 현실화, 둑 단단히 쌓아야",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 미국 의회가 대중 반도체 수출통제 강화법을 통과시키자 중국도 희토류 수출통제로 맞대응하겠다고 했습니다. ② 트럼프 대통령이 법안 서명을 거부했지만 법안은 2027년 1월 1일 자동 발효됩니다. ③ 매치법이 동맹국 기업까지 규제할 수 있어 한국 정부는 예외 적용과 희토류 공급망 대응을 서둘러야 합니다.",
+        "summary": [
+          "미국이 대중 반도체 수출통제법을 통과, 중국은 희토류 수출통제로 대응",
+          "트럼프 거부에도 2027년 1월 자동 발효되어 실질적 효력 발생",
+          "한국 정부, 동맹국 규제 예외 적용과 희토류 공급망 확보 시급"
+        ],
+        "pullQuote": "매치법이 동맹국 기업까지 규제할 수 있어 한국 정부는 예외 적용과 희토류 공급망 대응을 서둘러야 합니다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122815300001156",
+        "gated": false,
+        "tags": [
+          "#미중갈등",
+          "#반도체전쟁",
+          "#희토류",
+          "#공급망안보"
+        ],
+        "stance": "미중 기술패권 싸움에서 한국은 선제적 외교와 공급망 다각화로 피해 최소화해야 한다",
+        "topic": null,
+        "titleTr": "U.S.-China Semiconductor and Rare Earth Clash Looms; Time to Build Stronger Defenses",
+        "summaryTr": [
+          "U.S. passes semiconductor export control law targeting China; Beijing responds with rare earth export restrictions",
+          "Despite Trump's veto, law takes automatic effect in January 2027, gaining practical force",
+          "South Korean government urgently seeks allied exemptions and securing rare earth supply chains"
+        ],
+        "bodyTr": "When the U.S. Congress passed legislation strengthening export controls on commercial semiconductors, China responded by saying it would retaliate with restrictions on rare earth exports. Although President Trump refused to sign the bill, it will automatically take effect on January 1, 2027. Since the CHIPS Act can regulate even allied companies, the Korean government must urgently pursue exemptions and prepare countermeasures for rare earth supply chains.",
+        "perspective": "둑 쌓기에 바쁜 한국",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "미중 기술패권 경쟁에서 한국의 한미동맹 강화와 공급망 다각화를 강조하며 미국 중심의 안보 전략을 옹호하는 프레이밍"
+        }
+      },
+      {
+        "title": "탄핵 기각돼도 물러나지 않겠다는 여당 대표의 무책임",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 김민석 더불어민주당 대표는 조희대 대법원장 탄핵이 기각돼도 대표직과는 무관하다고 말했습니다. ② 기사에서는 탄핵소추로 사회 혼란과 국정 부담이 커졌고 여론 다수가 반대한다고 전했습니다. ③ 김 대표는 탄핵 철회 주장에 징계 가능성을 시사했으며 기사에서는 내부 반대와 학생 비판을 막는 태도라고 지적했습니다.",
+        "summary": [
+          "민주당 대표, 탄핵 기각돼도 사직 거부 의사 표현",
+          "탄핵소추로 사회 혼란 커졌으나 책임 회피",
+          "내부 반대 의견 징계로 억압하려는 태도 비판"
+        ],
+        "pullQuote": "탄핵 기각돼도 대표직과는 무관하다는 여당 대표의 무책임한 태도",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122814420004413",
+        "gated": false,
+        "tags": [
+          "#탄핵",
+          "#민주당",
+          "#정치책임",
+          "#여당"
+        ],
+        "stance": "사회 혼란을 초래했음에도 책임을 회피하고 내부 반대마저 억누르려는 태도는 민주주의 가치에 어긋난다",
+        "topic": null,
+        "titleTr": "Ruling Party Leader Refuses to Step Down Even If Impeachment Dismissed",
+        "summaryTr": [
+          "Democratic Party leader expresses refusal to resign even if impeachment is dismissed",
+          "Social turmoil has grown due to impeachment, but responsibility is being evaded",
+          "Critical of attitude attempting to suppress internal dissenting opinions through disciplinary action"
+        ],
+        "bodyTr": "Kim Min-seok, the Democratic Party leader, stated that his position as party leader remains unaffected even if the impeachment of Chief Justice Cho Hee-dae is dismissed. The article reported that the impeachment motion has increased social confusion and the burden on state affairs, with a majority of public opinion opposing it. Leader Kim suggested possible disciplinary measures against those calling for withdrawal of the impeachment, and the article pointed out that this stance is intended to block internal opposition and student criticism.",
+        "perspective": "무책임한 권력 집착",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "민주당 대표의 책임회피와 내부 이의 억압을 비판하며 민주주의 가치를 강조하는 진보적 프레임을 사용하고 있음"
+        }
+      },
+      {
+        "title": "교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 국가교육위원회는 2028년부터 2037년까지 교육발전계획 시안을 내면서도 대입 제도 개편을 넣지 않았습니다. ② 국가교육위원회는 의견 수렴을 이유로 발표를 미뤘지만 입시 개혁이 빠진 채 방향을 못 잡았다는 비판을 받았습니다. ③ 기사에서는 2028년 시행 정책을 내년에 정해 공론화와 법제화까지 하려는 일정이 무리이며 기능 환원 요구도 커졌다고 전했습니다.",
+        "summary": [
+          "국가교육위원회, 2028년 교육계획에서 대입제도 개편 누락.",
+          "1년간 의견수렴만 하다 입시 개혁 방향 못 잡았다는 비판.",
+          "내년 정책 확정 후 공론화·법제화는 일정상 무리라는 지적."
+        ],
+        "pullQuote": "2028년 시행 정책을 내년에 정해 공론화와 법제화까지 하려는 일정이 무리",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122814170005167",
+        "gated": false,
+        "tags": [
+          "#교육정책",
+          "#대입제도",
+          "#국가교육위",
+          "#입시개혁"
+        ],
+        "stance": "국교위의 미흡한 준비 과정과 뒤바뀐 추진 일정을 질타하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Education Roadmap Leaves Out College Admissions... What Has the National Education Committee Done for a Year?",
+        "summaryTr": [
+          "National Education Committee omits college entrance system overhaul from 2028 education plan.",
+          "Criticism that only gathering opinions for a year failed to establish direction for entrance exam reform.",
+          "Observation that public deliberation and legislation would be difficult to schedule after confirming next year's policy."
+        ],
+        "bodyTr": "The National Education Committee released a draft of its education development plan for 2028 through 2037 without including college admissions system reform. The National Education Committee delayed its announcement citing the need to gather public input, but faced criticism for failing to chart a clear direction with entrance exam reform left out. According to reports, the timeline of deciding on policies to be implemented in 2028 next year and then conducting public deliberation and legislation is unrealistic, and demands for restoring the committee's functions have grown.",
+        "perspective": "무능의 적나라한 고발",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부 교육위원회의 무능과 지연을 비판하며 입시 제도 개편이라는 구조적 교육 개혁 의제를 옹호하는 프레임으로, 기존 체제 개선을 요구하는 진보적 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "조희대 대법원장 탄핵을 주도한 김민석 더불어민주당 대표가 탄핵 기각 시 책임론에 대해 대표직 유지 의사를 밝힘. 당론을 앞세워 책임을 회피하고 반대 의원을 징계하겠다는 태도와 학생들의 비판을 성장통으로 치부한 발언이 논란이 됨. 민주당의 연이은 탄핵 남발과 그에 따른 책임 부재에 대해 유권자의 심판이 필요하다는 지적이 제기됨.",
+      "pullQuote": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표의 이중잣대",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
+      "gated": false,
+      "summary": [
+        "민주당 대표, 탄핵 기각 시에도 대표직 유지 의사 표현",
+        "당론 앞세워 책임 회피, 반대 의원 징계 위협 논란",
+        "탄핵 남발과 책임 부재에 유권자 심판 촉구"
+      ],
+      "tags": [
+        "#탄핵",
+        "#민주당",
+        "#책임론",
+        "#정치"
+      ],
+      "stance": "당의 책임성 회피와 책임 있는 정치 부재를 비판하는 입장",
+      "topic": null,
+      "titleTr": "Floor Leader Claims Impeachment is Own Decision, But Responsibility Falls on Others",
+      "summaryTr": [
+        "Democratic Party Leader Expresses Intent to Retain Post Even if Impeachment is Dismissed",
+        "Party Line Used to Evade Responsibility, Controversy Over Threats to Discipline Opposing Members",
+        "Call for Voter Judgment on Impeachment Abuse and Lack of Accountability"
+      ],
+      "bodyTr": "Democratic Party leader Kim Min-seok, who led the impeachment of Chief Justice Jo Hee-dae, expressed his intention to remain in his position despite potential criticism should the impeachment be dismissed. His stance of prioritizing party positions to evade responsibility and his threat to discipline dissenting members have drawn controversy. His remarks characterizing students' criticism as growing pains have also sparked backlash. Critics have pointed out that voters need to pass judgment on the Democratic Party's repeated impeachment filings and the absence of accountability that follows.",
+      "perspective": "책임회피 적발기",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "민주당의 탄핵 남발을 비판하고 책임 회피, 반대 의원 징계 위협 등을 문제 삼으며 법치와 책임정치를 강조하는 보수적 프레임을 사용"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "조희대 대법원장 탄핵을 주도한 김민석 더불어민주당 대표가 탄핵 기각 시 책임론에 대해 대표직 유지 의사를 밝힘. 당론을 앞세워 책임을 회피하고 반대 의원을 징계하겠다는 태도와 학생들의 비판을 성장통으로 치부한 발언이 논란이 됨. 민주당의 연이은 탄핵 남발과 그에 따른 책임 부재에 대해 유권자의 심판이 필요하다는 지적이 제기됨.",
+        "pullQuote": "탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표의 이중잣대",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/29/AV23ER5D2NAI3I2K2TSEXNV7CU/",
+        "gated": false,
+        "summary": [
+          "민주당 대표, 탄핵 기각 시에도 대표직 유지 의사 표현",
+          "당론 앞세워 책임 회피, 반대 의원 징계 위협 논란",
+          "탄핵 남발과 책임 부재에 유권자 심판 촉구"
+        ],
+        "tags": [
+          "#탄핵",
+          "#민주당",
+          "#책임론",
+          "#정치"
+        ],
+        "stance": "당의 책임성 회피와 책임 있는 정치 부재를 비판하는 입장",
+        "topic": null,
+        "titleTr": "Floor Leader Claims Impeachment is Own Decision, But Responsibility Falls on Others",
+        "summaryTr": [
+          "Democratic Party Leader Expresses Intent to Retain Post Even if Impeachment is Dismissed",
+          "Party Line Used to Evade Responsibility, Controversy Over Threats to Discipline Opposing Members",
+          "Call for Voter Judgment on Impeachment Abuse and Lack of Accountability"
+        ],
+        "bodyTr": "Democratic Party leader Kim Min-seok, who led the impeachment of Chief Justice Jo Hee-dae, expressed his intention to remain in his position despite potential criticism should the impeachment be dismissed. His stance of prioritizing party positions to evade responsibility and his threat to discipline dissenting members have drawn controversy. His remarks characterizing students' criticism as growing pains have also sparked backlash. Critics have pointed out that voters need to pass judgment on the Democratic Party's repeated impeachment filings and the absence of accountability that follows.",
+        "perspective": "책임회피 적발기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "민주당의 탄핵 남발을 비판하고 책임 회피, 반대 의원 징계 위협 등을 문제 삼으며 법치와 책임정치를 강조하는 보수적 프레임을 사용"
+        }
+      },
+      {
+        "title": "[사설] “계엄 옳았다” 세력과 단절 못한 국힘, 힘이 실리지 않는다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "국민의힘이 사법부 탄핵을 추진하는 야당에 맞서지 못하고 내부 갈등과 12·3 계엄에 대한 어정쩡한 태도로 민심을 잃고 있음. 대학가 총궐기가 확산되는 가운데, 장동혁 대표가 강성 지지층과 단절하고 헌법 가치를 바로 세워야 한다는 비판이 제기됨.",
+        "pullQuote": "국민의힘이 사법부 탄핵을 추진하는 야당에 맞서지 못하고 내부 갈등과 12·3 계엄에 대한 어정쩡한 태도로 민심을 잃고 있음",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/29/EVHCNQGF4VDSVPEUSH6ANVAEAU/",
+        "gated": false,
+        "summary": [
+          "국민의힘이 내부 갈등과 계엄 태도 모호로 민심 상실 중",
+          "야당의 사법부 탄핵 추진에 제대로 맞서지 못하고 있어",
+          "장동혁 대표는 강성층 단절하고 헌법 가치 세워야 한다"
+        ],
+        "tags": [
+          "#국민의힘",
+          "#계엄정국",
+          "#정치갈등",
+          "#민심이반"
+        ],
+        "stance": "국민의힘은 계엄 정당화 세력과 단절하고 헌법 가치에 충실해야 국정 주도권을 회복할 수 있다",
+        "topic": null,
+        "titleTr": "Opinion: PPP's Failure to Break With Pro-Martial Law Faction Weakens Its Authority",
+        "summaryTr": [
+          "The People Power Party is losing public support amid internal conflict and ambiguous stance on martial law",
+          "The ruling party has failed to properly counter the opposition's move to impeach the judiciary",
+          "Representative Jang Dong-hyuk says the party must break with hardliners and restore constitutional values"
+        ],
+        "bodyTr": "The People Power Party is failing to stand up to the opposition's push for judicial impeachment and is losing public trust due to internal conflict and an ambiguous stance on the December 3rd martial law declaration. As a massive student rally spreads across universities, criticism is mounting that party leader Jang Dong-hyuk must break away from hardline supporters and restore constitutional values.",
+        "perspective": "국힘의 도덕적 나약함 질책",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "계엄령을 비판하고 야당의 사법부 탄핵을 정당화하며, 보수 진영(국민의힘)의 '강성 지지층'과 단절을 촉구하는 명확한 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "[사설] “공소취소 뒤탈 날라” 특검에 검사 안 오고 경찰은 강제 차출",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "조작기소 특검이 파견 검사 모집에 실패하고 경찰 등 수사 인력 확보를 위해 강제 차출을 시행하는 등 파행을 겪고 있음. 수사 참여 시 향후 법왜곡죄로 처벌받을 가능성을 우려한 실무자들의 기피 현상이 원인으로 지목되며, 정치적 압박 수단으로 도입된 법왜곡죄가 오히려 특검 수사의 족쇄가 된 상황을 다룸.",
+        "pullQuote": "정치적 압박 수단으로 도입된 법왜곡죄가 오히려 특검 수사의 족쇄가 된 상황",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/29/OQPTFX25R5DFHKORJJCOHKBF54/",
+        "gated": false,
+        "summary": [
+          "조작기소 특검이 파견 검사 모집에 실패했다.",
+          "법왜곡죄 처벌 우려로 실무자들이 수사 참여를 기피 중이다.",
+          "정치 도구로 도입된 법이 특검 수사를 방해하고 있다."
+        ],
+        "tags": [
+          "#특검",
+          "#법왜곡죄",
+          "#검찰개혁",
+          "#수사파행"
+        ],
+        "stance": "법의 도구화는 사법부 독립성을 훼손하며 결국 정의 실현을 방해한다.",
+        "topic": null,
+        "titleTr": "[Editorial] 'Dodge Charges After Withdrawal' — Prosecutors Skip Special Probe, Police Forcibly Drafted",
+        "summaryTr": [
+          "The special prosecutor for the manipulation indictment failed to recruit dispatched prosecutors.",
+          "Practitioners are avoiding participation in the investigation due to concerns about punishment under the law distortion charge.",
+          "A law introduced as a political tool is obstructing the special prosecutor's investigation."
+        ],
+        "bodyTr": "The special prosecution team for manipulation charges is experiencing dysfunction, having failed to recruit dispatched prosecutors and resorting to forced deployment of investigative personnel from the police and other agencies. The cause has been attributed to frontline workers' reluctance to participate in investigations due to concerns about potential punishment under the law distortion statute in the future. The editorial addresses how the law distortion statute, which was introduced as a political pressure tool, has ironically become a shackle on the special prosecution's investigation.",
+        "perspective": "제도의 역설에 한숨",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "검찰 독립성 훼손과 사법부 정치 도구화를 비판하며 보수 진영의 법왜곡죄 도입을 간접적으로 견제하는 프레이밍"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+      "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 오히려 권한 남용이자 삼권분립의 기초를 허무는 일이다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+      "gated": false,
+      "summary": [
+        "더불어민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+        "헌정 사상 처음 대법원장 탄핵안이 통과됐으며 직무가 정지된다.",
+        "사법부 독립이 훼손되고 국민 피해가 클 것이라는 우려가 제기된다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#삼권분립",
+        "#헌법질서"
+      ],
+      "stance": "민주당의 탄핵은 정치적 의도에 따른 것으로 사법부 독립과 민주주의를 훼손하는 위헌적 행위다.",
+      "topic": null,
+      "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+      "summaryTr": [
+        "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae in the plenary session.",
+        "For the first time in constitutional history, an impeachment motion against a Supreme Court chief justice has been approved, and his duties are suspended.",
+        "Concerns have been raised that judicial independence will be undermined and the damage to the public will be significant."
+      ],
+      "bodyTr": "The Democratic Party passed an impeachment motion against Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by virtue of its majority seats. While an impeachment motion against a chief justice was previously initiated in 1985 under the leadership of the New Democratic Republican Party but was rejected in a plenary vote, its passage this time marks the first in constitutional history. Under constitutional provisions, Chief Justice Cho's duties are suspended. The Democratic Party argues that this addresses the constitutional responsibility of the head of the judiciary as an individual, not an issue of judicial independence. However, what the Democratic Party has undermined is not Chief Justice Cho personally, but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted to the legislative branch by our constitution. As the chief justice is also a public official, there is no particular reason to exclude him from its scope. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violation must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards. The Democratic Party cited the extraordinary early remand of President Lee Jae-myung's election law violation case prior to the presidential election as grounds. Fundamentally, the conduct of trials lies within judicial discretion, but election law violations are specifically regulated by law to be tried expeditiously. At the time, the president's trial had already been delayed over two years in violation of such provisions, so conducting the appeals proceedings quickly could not constitute illegal action. The claim that he failed to declare unconstitutionality when the emergency martial law was declared is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can failing to do so constitute a constitutional violation. The issues of delayed appointment of justices and refusal to reappoint involve conflicting constitutional interpretations, so one cannot simply deem it unconstitutional based on the opposing interpretation. The remaining reasons, including refusal to attend parliamentary hearings and execution of operational expenses, hardly merit discussion. For these reasons, even within Democratic Party circles, there were considerable skeptical views about the likelihood of impeachment being upheld. Ultimately, the Democratic Party's forced expedited processing of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential campaign to remand Chief Justice Cho's case. Impeaching the head of the judiciary because a ruling is displeasing or because the chief justice did not comply with the president's will regarding personnel appointments actually constitutes an abuse of authority. Moreover, it undermines the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary occurs without consequence, can judicial independence truly be protected? This is precisely why international organizations such as the International Association of Judges and the United Nations Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that judicial independence and the rule of law could be threatened. The suspension of Chief Justice Cho's duties is likely to result in a vacuum in judicial administration and trials. For the Supreme Court's full bench proceedings to take place, a minimum of ten justices must participate. Currently, one seat is vacant, and the justice concurrently serving as head of the Court Administration Office does not participate in trials. If, in addition to Chief Justice Cho's suspension, any recusal or conflict circumstances arise involving specific justices, there is a possibility that the final determination in major national cases could stall due to lack of quorum. The longer the chief justice vacancy persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their lives fairly and promptly. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the very opportunity for a constitutional judgment on the undemocratic abuse of power by the parliamentary majority could disappear. For this reason, the Constitutional Court must deliberate and reach conclusions as swiftly as possible, guided solely by the constitution, laws, and common sense, without wavering in the face of political pressure.",
+      "perspective": "사법부 경고음",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵을 '권한 남용', '삼권분립 훼손', '민주주의 탄핵'으로 프레이밍하며 대법원장과 사법부 독립을 절대적으로 옹호하고, 여당 의원들의 항의를 정당하게 표현하며, 판결 결과 불만을 정치적 보복으로 비판하는 강한 보수 입장을 드러냄."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 오히려 권한 남용이자 삼권분립의 기초를 허무는 일이다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+        "gated": false,
+        "summary": [
+          "더불어민주당이 조희대 대법원장 탄핵안을 본회의에서 가결시켰다.",
+          "헌정 사상 처음 대법원장 탄핵안이 통과됐으며 직무가 정지된다.",
+          "사법부 독립이 훼손되고 국민 피해가 클 것이라는 우려가 제기된다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#삼권분립",
+          "#헌법질서"
+        ],
+        "stance": "민주당의 탄핵은 정치적 의도에 따른 것으로 사법부 독립과 민주주의를 훼손하는 위헌적 행위다.",
+        "topic": null,
+        "titleTr": "Editorial: Democracy Impeached on December 10, 2026",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae in the plenary session.",
+          "For the first time in constitutional history, an impeachment motion against a Supreme Court chief justice has been approved, and his duties are suspended.",
+          "Concerns have been raised that judicial independence will be undermined and the damage to the public will be significant."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment motion against Chief Justice Cho Hee-dae through the National Assembly plenary session yesterday by virtue of its majority seats. While an impeachment motion against a chief justice was previously initiated in 1985 under the leadership of the New Democratic Republican Party but was rejected in a plenary vote, its passage this time marks the first in constitutional history. Under constitutional provisions, Chief Justice Cho's duties are suspended. The Democratic Party argues that this addresses the constitutional responsibility of the head of the judiciary as an individual, not an issue of judicial independence. However, what the Democratic Party has undermined is not Chief Justice Cho personally, but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nImpeachment is indeed a power granted to the legislative branch by our constitution. As the chief justice is also a public official, there is no particular reason to exclude him from its scope. However, according to legal principles established by the Constitutional Court, concrete violations of the constitution and laws must be proven. Moreover, the degree of such violation must be serious enough to warrant removal from office. Yet the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards. The Democratic Party cited the extraordinary early remand of President Lee Jae-myung's election law violation case prior to the presidential election as grounds. Fundamentally, the conduct of trials lies within judicial discretion, but election law violations are specifically regulated by law to be tried expeditiously. At the time, the president's trial had already been delayed over two years in violation of such provisions, so conducting the appeals proceedings quickly could not constitute illegal action. The claim that he failed to declare unconstitutionality when the emergency martial law was declared is equally absurd. The chief justice has no obligation to express a determination of unconstitutionality, nor can failing to do so constitute a constitutional violation. The issues of delayed appointment of justices and refusal to reappoint involve conflicting constitutional interpretations, so one cannot simply deem it unconstitutional based on the opposing interpretation. The remaining reasons, including refusal to attend parliamentary hearings and execution of operational expenses, hardly merit discussion. For these reasons, even within Democratic Party circles, there were considerable skeptical views about the likelihood of impeachment being upheld. Ultimately, the Democratic Party's forced expedited processing of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly expressed their dissatisfaction with the decision made during the presidential campaign to remand Chief Justice Cho's case. Impeaching the head of the judiciary because a ruling is displeasing or because the chief justice did not comply with the president's will regarding personnel appointments actually constitutes an abuse of authority. Moreover, it undermines the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary occurs without consequence, can judicial independence truly be protected? This is precisely why international organizations such as the International Association of Judges and the United Nations Special Rapporteur on the Independence of Judges and Lawyers have expressed concern that judicial independence and the rule of law could be threatened. The suspension of Chief Justice Cho's duties is likely to result in a vacuum in judicial administration and trials. For the Supreme Court's full bench proceedings to take place, a minimum of ten justices must participate. Currently, one seat is vacant, and the justice concurrently serving as head of the Court Administration Office does not participate in trials. If, in addition to Chief Justice Cho's suspension, any recusal or conflict circumstances arise involving specific justices, there is a possibility that the final determination in major national cases could stall due to lack of quorum. The longer the chief justice vacancy persists, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their lives fairly and promptly. Particularly since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the very opportunity for a constitutional judgment on the undemocratic abuse of power by the parliamentary majority could disappear. For this reason, the Constitutional Court must deliberate and reach conclusions as swiftly as possible, guided solely by the constitution, laws, and common sense, without wavering in the face of political pressure.",
+        "perspective": "사법부 경고음",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '권한 남용', '삼권분립 훼손', '민주주의 탄핵'으로 프레이밍하며 대법원장과 사법부 독립을 절대적으로 옹호하고, 여당 의원들의 항의를 정당하게 표현하며, 판결 결과 불만을 정치적 보복으로 비판하는 강한 보수 입장을 드러냄."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "Heed students' pleas",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Rallies spread to middle and high schools; President Lee silent amid growing dissent Protests to counter the impeachment motion against Supreme Court Chief Justice Jo Hee-de have spread beyond university campuses to middle and high schools. On Sunday, more than 2,000 secondary school students from across the country braved bitterly cold weather to rally outside the National Assembly, calling for the withdrawal of the impeachment motion and chanting, “Let young people defend the separation of powers taught in our textbooks.” University students have already held rallies and marches and adopted resolutions condemning the impeachment at campuses nationwide. Student assemblies on the issue are scheduled at more than 70 universities this week. It is highly unusual for so many middle and high school students to take to the streets in the depths of winter. Their participation underscores the gravity of the situation. The students' concerns go beyond the fate of an individual chief justice. They are about the constitutional principles of separation of powers and judicial independence. The National Assembly's power to impeach must not become a political instrument for interfering with judicial decisions. The students are demanding that the constitutional principles they learn in textbooks be upheld in the real world. Yet the leadership of the ruling Democratic Party of Korea, which spearheaded the impeachment motion, remains unyielding. Party leader Kim Min-seok has repeatedly insisted that impeaching the chief justice is a historic duty in the pursuit of justice and the eradication of insurrection, vowing to press ahead without wavering. Kim is seeking talks with university students, but genuine dialogue will be difficult if the meetings serve merely as an opportunity to explain why the impeachment is justified. It is also significant that voices calling for the withdrawal of the impeachment motion have emerged even within the Democratic Party. Reps. Lee Un-ju and Kwak Sang-eon have publicly called for its withdrawal. If the party leadership ignores dissent within its own ranks and dismisses students' spontaneous protests as a passing wave of youthful enthusiasm, or simply tries to wait them out, it risks provoking even stronger backlash. President Lee Jae Myung, meanwhile, has stayed silent on the impeachment. He has spoken out on a range of government affairs at Cabinet meetings and other public events and has posted frequently on social media. On Saturday alone, he published nine posts. Yet he has not said a word about the growing nationwide protests against the impeachment of the chief justice. Some have questioned whether the president's silence has something to do with his own legal troubles. The president has a duty to safeguard the Constitution. With students across the country taking to the streets out of concern that the impeachment undermines the separation of powers and judicial independence, it is only proper for him to state his position. Instead, Lee recently wrote on social media that “power is the ability to compel others against their will,” adding that “having been entrusted with that power, one must accomplish what needs to be done, despite criticism and opposition.” But being entrusted with authority through an election does not give a leader license to disregard public opposition and criticism. That post, apparently referring to the backlash against the government's recently unveiled plan to relocate public institutions, raises the question of whether Lee intends to defy public opinion on the impeachment issue, just as his Democratic Party does. The responsibility for resolving this crisis rests with those in power. The middle and high school students who have braved the winter cold to protest should serve as a warning that public discontent runs deep. Neither the ruling party nor the presidential office should take these voices lightly. They must listen to the students' concerns, confront the constitutional questions they have raised and recognize that no government can afford to turn a deaf ear to public sentiment. US strikes on Cuba unlikely to shift N. Korea's strategy: experts US military strikes against Cuba are unlikely to significantly alter North Korea's strategic calculations, as Pyongyang has long viewed nuclear weapons as essential to its security, experts said. Six grounds for impeachment. Enough to oust Korea’s chief justice? Uniqlo wins back Korean shoppers 7 years after boycott 'Possible Love' wins best int'l film at Capri festival Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Robert J. Fouser] S. Korea should look to Africa [Editorial] Korea’s chip dilemma [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Lee Moon-won] Face shows last night, hair last season Jennie to turn former Iraqi Embassy site into six-story complex Rapper, streamers among 71 caught in Seoul nightlife drug bust Kim Ju-ae returns to slopes in leather, fur and Swiss skis Six grounds for impeachment. Enough to oust Korea’s chief justice? Ateez’s San denies latest dating rumor",
+      "pullQuote": "The students are demanding that the constitutional principles they learn in textbooks be upheld in the real world.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.koreaherald.com/article/10982130",
+      "gated": false,
+      "summary": [
+        "Thousands of middle and high school students rallied against Supreme Court Chief Justice impeachment, citing separation of powers concerns.",
+        "Ruling Democratic Party leadership refuses dialogue while dissent grows within party ranks and President Lee remains conspicuously silent.",
+        "Editorial warns that ignoring students' constitutional concerns risks severe backlash and threatens democratic principles."
+      ],
+      "tags": [
+        "#impeachment",
+        "#separation-of-powers",
+        "#student-protests",
+        "#judicial-independence"
+      ],
+      "stance": "The government must heed students' legitimate constitutional concerns about impeachment as a political tool, or face growing public resistance.",
+      "topic": null,
+      "titleTr": "학생들의 호소에 귀 기울여야 한다",
+      "summaryTr": [
+        "수천 명의 중·고등학생들이 삼권분립 우려를 이유로 대법원장 탄핵에 반대하는 집회를 열었다.",
+        "여당 지도부가 대화를 거부하는 가운데 당내 이견이 커지고 있으며 이준석 대통령은 눈에 띄게 침묵하고 있다.",
+        "사설은 학생들의 헌법적 우려를 무시할 경우 심각한 반발을 초래하고 민주주의 원칙을 위협할 수 있다고 경고했다."
+      ],
+      "bodyTr": "대학을 넘어 중·고등학교로 확산된 집회, 침묵하는 이준석 대통령…국민 반발 커져\n\n조희대 대법원장 탄핵 소추에 반대하는 집회가 대학 캠퍼스를 넘어 중학교와 고등학교로 확산되고 있다. 지난 주말 전국의 중·고등학교 학생 2천여 명이 혹독한 추위 속에서 국회 앞에 모여 탄핵 소추안의 철회를 촉구하고 \"교과서에서 배운 삼권분립을 우리가 지키겠다\"고 외쳤다. 대학생들은 이미 전국 캠퍼스에서 집회와 행진을 열었고 탄핵을 규탄하는 결의안을 채택했다. 이번 주 70개 이상의 대학에서 이 문제에 관한 학생총회가 예정되어 있다. 겨울의 한복판에서 이토록 많은 중·고등학교 학생들이 거리로 나선 것은 극히 이례적인 일이다. 그들의 참여는 현 상황의 심각성을 잘 보여준다. 학생들의 우려는 한 명의 대법원장의 운명을 넘어선다. 그것은 삼권분립과 사법부 독립이라는 헌법적 원칙에 관한 것이다. 국회의 탄핵권이 사법부 판단에 개입하는 정치적 도구가 되어서는 안 된다. 학생들은 교과서에서 배운 헌법적 원칙이 현실에서도 지켜질 것을 요구하고 있다. 그러나 탄핵 소추안을 주도한 더불어민주당의 지도부는 여전히 완강하다. 김민석 당대표는 대법원장 탄핵이 정의 추구와 반란 척결을 위한 역사적 소명이라고 거듭 주장하며 흔들리지 않겠다고 다짐했다. 김 당대표는 대학생들과의 대화를 추구하고 있지만, 그 대화가 단순히 탄핵이 정당한 이유를 설명하는 기회로만 여겨진다면 진정한 대화는 어려울 것이다. 더불어민주당 내에서도 탄핵 소추안 철회를 촉구하는 목소리가 나왔다는 점도 주목할 만하다. 이은주·곽상언 의원은 공개적으로 철회를 촉구했다. 당 지도부가 자신의 진영 내 목소리는 무시하고 학생들의 자발적 항의를 단순한 청년층의 일시적 열기로 치부하거나 시간이 지나가기를 기다린다면, 더욱 강한 반발을 초래할 위험이 있다. 한편 이준석 대통령은 탄핵 문제에 침묵을 지키고 있다. 국무회의 등 공개 행사에서 정부 업무 전반에 대해 발언했으며 소셜미디어에도 자주 글을 올리고 있다. 지난 주만 해도 9개의 글을 게시했다. 그런데 대법원장 탄핵에 반대하는 전국적 항의에 대해서는 한마디도 하지 않고 있다. 대통령의 침묵이 본인의 법적 문제와 연관이 있지 않은지 의문을 제기하는 목소리도 있다. 대통령은 헌법을 수호할 의무가 있다. 탄핵이 삼권분립과 사법부 독립을 훼손한다는 우려로 전국의 학생들이 거리로 나선 만큼, 자신의 입장을 분명히 하는 것이 마땅하다. 그런데 이 대통령은 최근 소셜미디어에 \"권력이란 타인의 의사에 반해 강제하는 능력\"이라고 썼고, \"그 권력을 위임받은 만큼 비판과 반대에도 불구하고 해야 할 일을 해내야 한다\"고 덧붙였다. 선거를 통해 위임받은 권한이 국민의 반대와 비판을 무시할 허락장이 아니다. 이 글은 정부의 최근 공공기관 이전 계획에 대한 반발을 염두에 둔 듯하지만, 대통령이 탄핵 문제에서도 더불어민주당처럼 국민 여론을 외면할 의도는 없는지 의문을 제기하게 한다. 이 위기를 풀어야 할 책임은 권력자들에게 있다. 겨울 추위를 무릅쓰고 항의에 나선 중·고등학교 학생들의 목소리는 국민의 불만이 얼마나 깊은지를 보여주는 경고가 되어야 한다. 여당도, 대통령실도 이 목소리를 가볍게 여겨서는 안 된다. 학생들의 우려에 귀 기울이고, 그들이 제기한 헌법적 질문과 직면하며, 국민 여론의 목소리에 귀를 닫을 수 없다는 것을 인식해야 한다.",
+      "perspective": "Youth wisdom trumps party",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial frames impeachment as a threat to 'separation of powers' and 'judicial independence' rather than legitimate legislative oversight, while criticizing the ruling Democratic Party's power exercise and President Lee's silence—positioning institutional constraints on executive/judicial power as the core principle being defended."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Heed students' pleas",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Rallies spread to middle and high schools; President Lee silent amid growing dissent Protests to counter the impeachment motion against Supreme Court Chief Justice Jo Hee-de have spread beyond university campuses to middle and high schools. On Sunday, more than 2,000 secondary school students from across the country braved bitterly cold weather to rally outside the National Assembly, calling for the withdrawal of the impeachment motion and chanting, “Let young people defend the separation of powers taught in our textbooks.” University students have already held rallies and marches and adopted resolutions condemning the impeachment at campuses nationwide. Student assemblies on the issue are scheduled at more than 70 universities this week. It is highly unusual for so many middle and high school students to take to the streets in the depths of winter. Their participation underscores the gravity of the situation. The students' concerns go beyond the fate of an individual chief justice. They are about the constitutional principles of separation of powers and judicial independence. The National Assembly's power to impeach must not become a political instrument for interfering with judicial decisions. The students are demanding that the constitutional principles they learn in textbooks be upheld in the real world. Yet the leadership of the ruling Democratic Party of Korea, which spearheaded the impeachment motion, remains unyielding. Party leader Kim Min-seok has repeatedly insisted that impeaching the chief justice is a historic duty in the pursuit of justice and the eradication of insurrection, vowing to press ahead without wavering. Kim is seeking talks with university students, but genuine dialogue will be difficult if the meetings serve merely as an opportunity to explain why the impeachment is justified. It is also significant that voices calling for the withdrawal of the impeachment motion have emerged even within the Democratic Party. Reps. Lee Un-ju and Kwak Sang-eon have publicly called for its withdrawal. If the party leadership ignores dissent within its own ranks and dismisses students' spontaneous protests as a passing wave of youthful enthusiasm, or simply tries to wait them out, it risks provoking even stronger backlash. President Lee Jae Myung, meanwhile, has stayed silent on the impeachment. He has spoken out on a range of government affairs at Cabinet meetings and other public events and has posted frequently on social media. On Saturday alone, he published nine posts. Yet he has not said a word about the growing nationwide protests against the impeachment of the chief justice. Some have questioned whether the president's silence has something to do with his own legal troubles. The president has a duty to safeguard the Constitution. With students across the country taking to the streets out of concern that the impeachment undermines the separation of powers and judicial independence, it is only proper for him to state his position. Instead, Lee recently wrote on social media that “power is the ability to compel others against their will,” adding that “having been entrusted with that power, one must accomplish what needs to be done, despite criticism and opposition.” But being entrusted with authority through an election does not give a leader license to disregard public opposition and criticism. That post, apparently referring to the backlash against the government's recently unveiled plan to relocate public institutions, raises the question of whether Lee intends to defy public opinion on the impeachment issue, just as his Democratic Party does. The responsibility for resolving this crisis rests with those in power. The middle and high school students who have braved the winter cold to protest should serve as a warning that public discontent runs deep. Neither the ruling party nor the presidential office should take these voices lightly. They must listen to the students' concerns, confront the constitutional questions they have raised and recognize that no government can afford to turn a deaf ear to public sentiment. US strikes on Cuba unlikely to shift N. Korea's strategy: experts US military strikes against Cuba are unlikely to significantly alter North Korea's strategic calculations, as Pyongyang has long viewed nuclear weapons as essential to its security, experts said. Six grounds for impeachment. Enough to oust Korea’s chief justice? Uniqlo wins back Korean shoppers 7 years after boycott 'Possible Love' wins best int'l film at Capri festival Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Robert J. Fouser] S. Korea should look to Africa [Editorial] Korea’s chip dilemma [Wang Son-taek] Hidden paradoxes of US troop presence in Korea [Lee Moon-won] Face shows last night, hair last season Jennie to turn former Iraqi Embassy site into six-story complex Rapper, streamers among 71 caught in Seoul nightlife drug bust Kim Ju-ae returns to slopes in leather, fur and Swiss skis Six grounds for impeachment. Enough to oust Korea’s chief justice? Ateez’s San denies latest dating rumor",
+        "pullQuote": "The students are demanding that the constitutional principles they learn in textbooks be upheld in the real world.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.koreaherald.com/article/10982130",
+        "gated": false,
+        "summary": [
+          "Thousands of middle and high school students rallied against Supreme Court Chief Justice impeachment, citing separation of powers concerns.",
+          "Ruling Democratic Party leadership refuses dialogue while dissent grows within party ranks and President Lee remains conspicuously silent.",
+          "Editorial warns that ignoring students' constitutional concerns risks severe backlash and threatens democratic principles."
+        ],
+        "tags": [
+          "#impeachment",
+          "#separation-of-powers",
+          "#student-protests",
+          "#judicial-independence"
+        ],
+        "stance": "The government must heed students' legitimate constitutional concerns about impeachment as a political tool, or face growing public resistance.",
+        "topic": null,
+        "titleTr": "학생들의 호소에 귀 기울여야 한다",
+        "summaryTr": [
+          "수천 명의 중·고등학생들이 삼권분립 우려를 이유로 대법원장 탄핵에 반대하는 집회를 열었다.",
+          "여당 지도부가 대화를 거부하는 가운데 당내 이견이 커지고 있으며 이준석 대통령은 눈에 띄게 침묵하고 있다.",
+          "사설은 학생들의 헌법적 우려를 무시할 경우 심각한 반발을 초래하고 민주주의 원칙을 위협할 수 있다고 경고했다."
+        ],
+        "bodyTr": "대학을 넘어 중·고등학교로 확산된 집회, 침묵하는 이준석 대통령…국민 반발 커져\n\n조희대 대법원장 탄핵 소추에 반대하는 집회가 대학 캠퍼스를 넘어 중학교와 고등학교로 확산되고 있다. 지난 주말 전국의 중·고등학교 학생 2천여 명이 혹독한 추위 속에서 국회 앞에 모여 탄핵 소추안의 철회를 촉구하고 \"교과서에서 배운 삼권분립을 우리가 지키겠다\"고 외쳤다. 대학생들은 이미 전국 캠퍼스에서 집회와 행진을 열었고 탄핵을 규탄하는 결의안을 채택했다. 이번 주 70개 이상의 대학에서 이 문제에 관한 학생총회가 예정되어 있다. 겨울의 한복판에서 이토록 많은 중·고등학교 학생들이 거리로 나선 것은 극히 이례적인 일이다. 그들의 참여는 현 상황의 심각성을 잘 보여준다. 학생들의 우려는 한 명의 대법원장의 운명을 넘어선다. 그것은 삼권분립과 사법부 독립이라는 헌법적 원칙에 관한 것이다. 국회의 탄핵권이 사법부 판단에 개입하는 정치적 도구가 되어서는 안 된다. 학생들은 교과서에서 배운 헌법적 원칙이 현실에서도 지켜질 것을 요구하고 있다. 그러나 탄핵 소추안을 주도한 더불어민주당의 지도부는 여전히 완강하다. 김민석 당대표는 대법원장 탄핵이 정의 추구와 반란 척결을 위한 역사적 소명이라고 거듭 주장하며 흔들리지 않겠다고 다짐했다. 김 당대표는 대학생들과의 대화를 추구하고 있지만, 그 대화가 단순히 탄핵이 정당한 이유를 설명하는 기회로만 여겨진다면 진정한 대화는 어려울 것이다. 더불어민주당 내에서도 탄핵 소추안 철회를 촉구하는 목소리가 나왔다는 점도 주목할 만하다. 이은주·곽상언 의원은 공개적으로 철회를 촉구했다. 당 지도부가 자신의 진영 내 목소리는 무시하고 학생들의 자발적 항의를 단순한 청년층의 일시적 열기로 치부하거나 시간이 지나가기를 기다린다면, 더욱 강한 반발을 초래할 위험이 있다. 한편 이준석 대통령은 탄핵 문제에 침묵을 지키고 있다. 국무회의 등 공개 행사에서 정부 업무 전반에 대해 발언했으며 소셜미디어에도 자주 글을 올리고 있다. 지난 주만 해도 9개의 글을 게시했다. 그런데 대법원장 탄핵에 반대하는 전국적 항의에 대해서는 한마디도 하지 않고 있다. 대통령의 침묵이 본인의 법적 문제와 연관이 있지 않은지 의문을 제기하는 목소리도 있다. 대통령은 헌법을 수호할 의무가 있다. 탄핵이 삼권분립과 사법부 독립을 훼손한다는 우려로 전국의 학생들이 거리로 나선 만큼, 자신의 입장을 분명히 하는 것이 마땅하다. 그런데 이 대통령은 최근 소셜미디어에 \"권력이란 타인의 의사에 반해 강제하는 능력\"이라고 썼고, \"그 권력을 위임받은 만큼 비판과 반대에도 불구하고 해야 할 일을 해내야 한다\"고 덧붙였다. 선거를 통해 위임받은 권한이 국민의 반대와 비판을 무시할 허락장이 아니다. 이 글은 정부의 최근 공공기관 이전 계획에 대한 반발을 염두에 둔 듯하지만, 대통령이 탄핵 문제에서도 더불어민주당처럼 국민 여론을 외면할 의도는 없는지 의문을 제기하게 한다. 이 위기를 풀어야 할 책임은 권력자들에게 있다. 겨울 추위를 무릅쓰고 항의에 나선 중·고등학교 학생들의 목소리는 국민의 불만이 얼마나 깊은지를 보여주는 경고가 되어야 한다. 여당도, 대통령실도 이 목소리를 가볍게 여겨서는 안 된다. 학생들의 우려에 귀 기울이고, 그들이 제기한 헌법적 질문과 직면하며, 국민 여론의 목소리에 귀를 닫을 수 없다는 것을 인식해야 한다.",
+        "perspective": "Youth wisdom trumps party",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial frames impeachment as a threat to 'separation of powers' and 'judicial independence' rather than legitimate legislative oversight, while criticizing the ruling Democratic Party's power exercise and President Lee's silence—positioning institutional constraints on executive/judicial power as the core principle being defended."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 대통령·여당 ‘독선’ ‘무책임’ 비치지 않도록 경계해야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "이재명 대통령은 28일 엑스(X)에 국민의힘을 향해 “정당하고 합리적인 국정수행을 독재라 비난하기 전에 불법계엄으로 독재를 시도하고 심지어 이를 비호하며 독재를 미화·찬양하고 있는 자신에 대해 반성하기를 권한다”고 직격탄을 날렸다. 지난 26일 공공기관 지방 이전 필요",
+      "pullQuote": "정당하고 합리적인 국정수행을 독재라 비난하기 전에 불법계엄으로 독재를 시도한 자신에 대해 반성하기를 권한다.",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294053.html",
+      "gated": false,
+      "summary": [
+        "이재명 대통령이 국민의힘을 향해 과거 계엄 사태 반성을 촉구했다.",
+        "정당한 국정수행을 독재로 비난하지 말 것을 직격탄으로 지적했다.",
+        "여당의 독선과 무책임이 드러나지 않도록 경계가 필요하다는 주장이다."
+      ],
+      "tags": [
+        "#대통령",
+        "#계엄사태",
+        "#정치갈등",
+        "#국정수행"
+      ],
+      "stance": "대통령과 여당은 과거 위법행위에 대한 책임 있는 성찰로 정치적 신뢰를 회복해야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: President and Ruling Party Must Guard Against Appearing Self-Serving and Irresponsible",
+      "summaryTr": [
+        "President Lee Jae-myung urged the People Power Party to reflect on the past martial law crisis.",
+        "He directly pointed out that legitimate state affairs should not be denounced as dictatorship.",
+        "The argument is that vigilance is necessary to prevent the ruling party's arbitrariness and irresponsibility from being exposed."
+      ],
+      "bodyTr": "President Lee Jae-myung fired a direct shot at the People Power Party on the 28th via X, saying \"Before criticizing legitimate and rational state affairs as dictatorship, I recommend that you reflect on yourselves, who attempted dictatorship through an illegal martial law declaration and even shielded it while beautifying and praising dictatorship.\" On the 26th, the relocation of public institutions to regional areas was deemed necessary",
+      "perspective": "양쪽 다 경고하는 중",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "야당(국민의힘)의 '불법계엄' 책임을 강조하고 현 정부의 '정당한 국정수행'을 옹호하며, 여당의 독선 경계라는 명목으로 실질적으로 보수진영의 과거 위법행위를 비판하는 진보적 프레이밍"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 대통령·여당 ‘독선’ ‘무책임’ 비치지 않도록 경계해야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "이재명 대통령은 28일 엑스(X)에 국민의힘을 향해 “정당하고 합리적인 국정수행을 독재라 비난하기 전에 불법계엄으로 독재를 시도하고 심지어 이를 비호하며 독재를 미화·찬양하고 있는 자신에 대해 반성하기를 권한다”고 직격탄을 날렸다. 지난 26일 공공기관 지방 이전 필요",
+        "pullQuote": "정당하고 합리적인 국정수행을 독재라 비난하기 전에 불법계엄으로 독재를 시도한 자신에 대해 반성하기를 권한다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294053.html",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 국민의힘을 향해 과거 계엄 사태 반성을 촉구했다.",
+          "정당한 국정수행을 독재로 비난하지 말 것을 직격탄으로 지적했다.",
+          "여당의 독선과 무책임이 드러나지 않도록 경계가 필요하다는 주장이다."
+        ],
+        "tags": [
+          "#대통령",
+          "#계엄사태",
+          "#정치갈등",
+          "#국정수행"
+        ],
+        "stance": "대통령과 여당은 과거 위법행위에 대한 책임 있는 성찰로 정치적 신뢰를 회복해야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: President and Ruling Party Must Guard Against Appearing Self-Serving and Irresponsible",
+        "summaryTr": [
+          "President Lee Jae-myung urged the People Power Party to reflect on the past martial law crisis.",
+          "He directly pointed out that legitimate state affairs should not be denounced as dictatorship.",
+          "The argument is that vigilance is necessary to prevent the ruling party's arbitrariness and irresponsibility from being exposed."
+        ],
+        "bodyTr": "President Lee Jae-myung fired a direct shot at the People Power Party on the 28th via X, saying \"Before criticizing legitimate and rational state affairs as dictatorship, I recommend that you reflect on yourselves, who attempted dictatorship through an illegal martial law declaration and even shielded it while beautifying and praising dictatorship.\" On the 26th, the relocation of public institutions to regional areas was deemed necessary",
+        "perspective": "양쪽 다 경고하는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "야당(국민의힘)의 '불법계엄' 책임을 강조하고 현 정부의 '정당한 국정수행'을 옹호하며, 여당의 독선 경계라는 명목으로 실질적으로 보수진영의 과거 위법행위를 비판하는 진보적 프레이밍"
+        }
+      },
+      {
+        "title": "[사설] 트럼프의 불법적 쿠바 공격, 단호히 규탄한다",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "도널드 트럼프 미국 대통령이 ‘드론과 미사일 위험을 제거한다’는 명분을 내세워 쿠바를 공격했다. 현재 국제법 체제에 따르면, 한 나라의 무력 사용이 정당화되는 경우는 유엔 안전보장이사회의 결의를 거쳤거나 먼저 공격을 당한 뒤 반격하는 ‘자위권’을 행사할 때뿐이다. 올",
+        "pullQuote": "한 나라의 무력 사용이 정당화되는 경우는 유엔 안전보장이사회의 결의를 거쳤거나 자위권을 행사할 때뿐이다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294047.html",
+        "gated": false,
+        "summary": [
+          "트럼프 미국 대통령이 쿠바를 무력 공격했다.",
+          "국제법상 무력 사용은 유엔 결의나 자위권만 정당하다.",
+          "사설은 이번 공격이 불법이라며 강하게 규탄한다."
+        ],
+        "tags": [
+          "#트럼프",
+          "#쿠바공격",
+          "#국제법",
+          "#불법무력"
+        ],
+        "stance": "국제법을 위반한 트럼프의 쿠바 공격은 단호히 규탄되어야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Trump's Illegal Cuba Attack Must Be Strongly Condemned",
+        "summaryTr": [
+          "Trump, the U.S. president, launched a military attack on Cuba.",
+          "Under international law, the use of force is justified only by United Nations resolutions or self-defense.",
+          "The editorial strongly condemns the attack as illegal."
+        ],
+        "bodyTr": "U.S. President Donald Trump attacked Cuba on the pretext of \"eliminating drone and missile threats.\" Under the current international law system, a country's use of force is justified only when it has gone through a UN Security Council resolution or when exercising the \"right to self-defense\" in response to an initial attack. Currently",
+        "perspective": "국제법 경찰관 소풍",
+        "leanScore": {
+          "score": 1,
+          "label": "Strongly progressive",
+          "rationale": "미국의 군사 행동을 국제법 위반으로 규탄하고 단호한 비판으로 일관하며, 강대국의 무력 사용에 대한 원칙적 견제라는 진보적 국제주의 입장을 명확히 드러냄."
+        }
+      },
+      {
+        "title": "[사설] 제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "전남 무안국제공항에서 제주항공 여객기 참사가 일어난 지 2년이 됐다. 탑승객 181명 가운데 179명이 숨진 대형 참사였다. 하지만 왜 이토록 많은 사람들이 목숨을 잃게 됐는지, 참사의 책임은 어디에 있는지 등은 아직까지 명확하게 밝혀진 게 없다. 정부가 항공, 철도",
+        "pullQuote": "탑승객 181명 가운데 179명이 숨진 대형 참사였다. 하지만 왜 이토록 많은 사람들이 목숨을 잃게 됐는지 아직까지 명확하게 밝혀진 게 없다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294019.html",
+        "gated": false,
+        "summary": [
+          "제주항공 여객기 참사 2년, 179명 사망했으나 진상 규명 미흡",
+          "정부가 항공·철도 안전 대책을 제시하지 않아 의문 제기",
+          "참사 책임 소재와 원인 규명이 여전히 불명확한 상황"
+        ],
+        "tags": [
+          "#제주항공참사",
+          "#항공안전",
+          "#진상규명",
+          "#무안공항"
+        ],
+        "stance": "정부의 투명한 사고 조사와 책임 규명을 촉구하는 입장",
+        "topic": null,
+        "titleTr": "Editorial: Two Years Since Jeju Air Crash, But Truth Still Remains Unclear",
+        "summaryTr": [
+          "Two years after Jeju Air plane disaster: 179 dead, but investigation into truth remains insufficient",
+          "Questions raised as government fails to present aviation and railway safety measures",
+          "Responsibility and cause of the disaster remain unclear"
+        ],
+        "bodyTr": "Two years have passed since the Jeju Air passenger plane disaster at Muan International Airport in South Jeolla Province. It was a major catastrophe that claimed the lives of 179 out of 181 passengers on board. Yet what remains unclear is why so many people lost their lives and where responsibility for the disaster lies. The government has yet to provide clear answers on these fundamental questions regarding aviation, railways, and other matters.",
+        "perspective": "답답함 계속되는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 투명성 부족과 책임 규명 회피를 비판하며 국가 기관의 안전 책임을 강하게 추궁하는 프레임으로, 권력 감시와 정부 책임 추궁이라는 진보적 성향을 나타냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "대학생 만나고도 탄핵 답정너식 태도 고집하는 與",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "28일 국회에서 조희대 대법원장 탄핵소추에 대한 청년들의 견해를 듣는 토론회가 열렸다. 대학생들의 규탄이 잇따르자 여당 소속 남인순 국회부의장이 마련한 자리다. 두 시간의 토론회는 이견을 대하는 태도를 놓고 청년세대와 집권 여당의 인식 차가 얼마나 큰지를 여실히 보여줬다. 고려대 학생총회를 이끌었던 이지민 전 고려대 총학생회 중앙비상대책위원장은 여당을 향해..",
+      "pullQuote": "두 시간의 토론회는 이견을 대하는 태도를 놓고 청년세대와 집권 여당의 인식 차가 얼마나 큰지를 여실히 보여줬다.",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12244304",
+      "gated": false,
+      "summary": [
+        "국회서 조희대 대법원장 탄핵 관련 청년 토론회 개최",
+        "여당, 대학생들의 규탄에도 답정너식 태도 고집",
+        "세대 간 인식 차이 여실히 드러나"
+      ],
+      "tags": [
+        "#탄핵",
+        "#세대갈등",
+        "#대학생",
+        "#여당"
+      ],
+      "stance": "여당이 청년들의 목소리에 귀 기울이기보다 기존 입장만 고수하는 태도를 비판",
+      "topic": null,
+      "titleTr": "Ruling Party Sticks to Predetermined Impeachment Stance Despite Meeting with University Students",
+      "summaryTr": [
+        "National Assembly Holds Youth Forum on Impeachment of Chief Justice Cho Hee-dae",
+        "Ruling Party Sticks to Predetermined Stance Despite Students' Condemnation",
+        "Generational Gap in Perception Becomes Glaringly Apparent"
+      ],
+      "bodyTr": "A forum was held at the National Assembly on the 28th to hear the views of young people regarding the impeachment of Chief Justice Jo Hee-dae. It was organized by Nam In-soon, the ruling party's deputy speaker of the National Assembly, as university students' condemnations continued. The two-hour forum clearly demonstrated how wide the gap in perception is between the younger generation and the ruling party in power when it comes to their approach to differing opinions. Lee Ji-min, former chairman of the Korea University Student Council's Central Emergency Response Committee, who led the university's student general assembly, directed remarks toward the ruling party...",
+      "perspective": "답정너 비난이 역설적",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "여당의 '답정너식 태도'를 비판하고 청년세대와 집권당의 '인식 차'를 문제시하며, 탄핵 소추에 대한 대학생들의 규탄을 정당성 있는 의견으로 프레이밍하는 진행 방식"
+      }
+    },
+    "editorials": [
+      {
+        "title": "대학생 만나고도 탄핵 답정너식 태도 고집하는 與",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "28일 국회에서 조희대 대법원장 탄핵소추에 대한 청년들의 견해를 듣는 토론회가 열렸다. 대학생들의 규탄이 잇따르자 여당 소속 남인순 국회부의장이 마련한 자리다. 두 시간의 토론회는 이견을 대하는 태도를 놓고 청년세대와 집권 여당의 인식 차가 얼마나 큰지를 여실히 보여줬다. 고려대 학생총회를 이끌었던 이지민 전 고려대 총학생회 중앙비상대책위원장은 여당을 향해..",
+        "pullQuote": "두 시간의 토론회는 이견을 대하는 태도를 놓고 청년세대와 집권 여당의 인식 차가 얼마나 큰지를 여실히 보여줬다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12244304",
+        "gated": false,
+        "summary": [
+          "국회서 조희대 대법원장 탄핵 관련 청년 토론회 개최",
+          "여당, 대학생들의 규탄에도 답정너식 태도 고집",
+          "세대 간 인식 차이 여실히 드러나"
+        ],
+        "tags": [
+          "#탄핵",
+          "#세대갈등",
+          "#대학생",
+          "#여당"
+        ],
+        "stance": "여당이 청년들의 목소리에 귀 기울이기보다 기존 입장만 고수하는 태도를 비판",
+        "topic": null,
+        "titleTr": "Ruling Party Sticks to Predetermined Impeachment Stance Despite Meeting with University Students",
+        "summaryTr": [
+          "National Assembly Holds Youth Forum on Impeachment of Chief Justice Cho Hee-dae",
+          "Ruling Party Sticks to Predetermined Stance Despite Students' Condemnation",
+          "Generational Gap in Perception Becomes Glaringly Apparent"
+        ],
+        "bodyTr": "A forum was held at the National Assembly on the 28th to hear the views of young people regarding the impeachment of Chief Justice Jo Hee-dae. It was organized by Nam In-soon, the ruling party's deputy speaker of the National Assembly, as university students' condemnations continued. The two-hour forum clearly demonstrated how wide the gap in perception is between the younger generation and the ruling party in power when it comes to their approach to differing opinions. Lee Ji-min, former chairman of the Korea University Student Council's Central Emergency Response Committee, who led the university's student general assembly, directed remarks toward the ruling party...",
+        "perspective": "답정너 비난이 역설적",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "여당의 '답정너식 태도'를 비판하고 청년세대와 집권당의 '인식 차'를 문제시하며, 탄핵 소추에 대한 대학생들의 규탄을 정당성 있는 의견으로 프레이밍하는 진행 방식"
+        }
+      },
+      {
+        "title": "日 국민 '韓 호감'이 비호감 첫 역전 … 미래협력 자산으로",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "일본에서 한국을 '좋아한다'는 사람이 '싫어한다'는 사람보다 많아졌다는 조사 결과가 나왔다. 니혼게이자이신문(닛케이)이 지난 10~11월 실시한 여론조사에서 한국에 대해 '좋아한다'고 답한 비율은 39%로, '싫어한다'(36%)는 응답보다 3%포인트 높았다. 호감이 비호감을 앞지른 것은 2018년 조사 시작 이후 처음 있는 일이다. 양국 관계가 최악으로 치..",
+        "pullQuote": "한국에 대해 '좋아한다'고 답한 비율은 39%로, '싫어한다'는 응답보다 3%포인트 높았다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12244305",
+        "gated": false,
+        "summary": [
+          "일본인의 한국 호감도가 처음으로 비호감을 역전했다.",
+          "닛케이 여론조사서 호감 39% vs 비호감 36%로 집계됐다.",
+          "2018년 조사 시작 이후 6년 만에 긍정적 전환점을 맞았다."
+        ],
+        "tags": [
+          "#한일관계",
+          "#여론조사",
+          "#호감도",
+          "#미래협력"
+        ],
+        "stance": "악화된 한일 관계의 전환점으로 미래 협력의 기초를 삼아야 한다.",
+        "topic": null,
+        "titleTr": "Japanese public's favorable view of South Korea turns negative for first time ... shifts to future cooperation asset",
+        "summaryTr": [
+          "Japanese favorability toward Korea has reversed unfavorable sentiment for the first time.",
+          "In the Nikkei poll, favorability was tallied at 39 percent versus unfavorability at 36 percent.",
+          "It marks a positive turning point six years after surveys began in 2018."
+        ],
+        "bodyTr": "A survey has shown that more people in Japan favor Korea than dislike it. In a public opinion poll conducted by Nikkei in October and November, 39 percent of respondents said they \"like\" Korea, surpassing those who answered \"dislike\" at 36 percent by 3 percentage points. This marks the first time favorable sentiment has exceeded unfavorable sentiment since the survey began in 2018. As bilateral relations have deteriorated to their worst...",
+        "perspective": "희미한 봄날씨",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "한일 관계 개선을 '미래협력 자산'으로 프레이밍하며 대화와 협력 강조는 진보적 대외정책 성향을 반영하고, 과거 갈등 극복을 긍정적으로 평가하는 톤이 현재의 적대적 관계 개선을 선호하는 진보 진영과 부합함."
+        }
+      },
+      {
+        "title": "AI 시대 못 따라가는 국교위 존재이유 있나",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "이 정도면 '부실 계획'이라는 비판을 피할 수 없을 것이다. 국가교육위원회가 28일 내놓은 '국가교육발전계획 시안' 얘기다. 국가교육위원회법이 이 계획의 대상이라고 명시한 '대학입학정책'이 빠졌다. 시행령은 '재원의 규모와 확보 방안'까지 담도록 했는데, 규모는 없고 확보 방안은 '법령 및 제도 개선' 같은 원론뿐이다. 국교위는 2022년 9월 출범한 뒤 ..",
+        "pullQuote": "이 정도면 '부실 계획'이라는 비판을 피할 수 없을 것이다.",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12244306",
+        "gated": false,
+        "summary": [
+          "국가교육위원회가 발표한 교육계획안에서 대학입시정책이 빠졌다.",
+          "법정 의무사항인 재원 규모와 확보방안이 구체성 없이 원론만 담았다.",
+          "AI 시대 교육 혁신 필요한데 국교위의 존재이유가 의문스럽다."
+        ],
+        "tags": [
+          "#국가교육위원회",
+          "#교육정책",
+          "#대학입시",
+          "#AI시대"
+        ],
+        "stance": "국교위는 핵심 의무를 외면한 채 실질적 교육개혁을 추진하지 못하고 있다.",
+        "topic": null,
+        "titleTr": "Does the National Education Committee Have a Place in the AI Era?",
+        "summaryTr": [
+          "The national education plan unveiled by the National Education Committee is missing university entrance policies.",
+          "The plan lacks specificity on legally mandated funding scale and securing methods, containing only general principles.",
+          "As educational innovation is necessary in the AI era, questions arise about the National Education Committee's reason for existence."
+        ],
+        "bodyTr": "This much surely cannot escape criticism of being a \"poorly conceived plan.\" This refers to the \"Draft National Education Development Plan\" unveiled by the National Education Committee on the 28th. University admission policy, which the National Education Committee Act explicitly designates as the subject of this plan, has been omitted. The enforcement decree stipulates that the plan should include \"the scale of financial resources and methods for securing them,\" but there is no scale specified, and the methods for securing resources amount to nothing more than general principles such as \"improving laws and systems.\" Since its launch in September 2022, the National Education Committee has..",
+        "perspective": "존재 가치 묻는 중",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부 교육위원회의 계획 부실과 무능을 직접 비판하며 국가 기구의 책임성을 엄격히 추궁하는 진보적 감시 프레임"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언",
+      "pullQuote": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언",
+      "date": "2026-12-28",
+      "sourceUrl": "https://www.hankyung.com/article/2026122866241",
+      "gated": false,
+      "summary": [
+        "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언"
+      ],
+      "tags": [],
+      "stance": "",
+      "topic": null,
+      "titleTr": "Editorial: Trump Claims Chip Control Law Invites China's Taiwan Invasion...Economy and Security in Turmoil",
+      "summaryTr": [
+        "[Editorial] Trump Says \"Chip Control Law Invites Chinese Invasion of Taiwan\"...Wavering Economy and Security, Opinion"
+      ],
+      "bodyTr": "",
+      "perspective": "트럼프 말 곧이듣기",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "미국의 반도체 통제 정책을 비판하고 경제·안보 측면의 부작용을 강조하는 프레이밍으로, 시장경제와 한미동맹 실리 중심의 보수적 관점을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언",
+        "pullQuote": "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.hankyung.com/article/2026122866241",
+        "gated": false,
+        "summary": [
+          "[사설] 트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보, 오피니언"
+        ],
+        "tags": [],
+        "stance": "",
+        "topic": null,
+        "titleTr": "Editorial: Trump Claims Chip Control Law Invites China's Taiwan Invasion...Economy and Security in Turmoil",
+        "summaryTr": [
+          "[Editorial] Trump Says \"Chip Control Law Invites Chinese Invasion of Taiwan\"...Wavering Economy and Security, Opinion"
+        ],
+        "bodyTr": "",
+        "perspective": "트럼프 말 곧이듣기",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "미국의 반도체 통제 정책을 비판하고 경제·안보 측면의 부작용을 강조하는 프레이밍으로, 시장경제와 한미동맹 실리 중심의 보수적 관점을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
