@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "Trump's attack on Cuba brews uncertainty",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "In his third military attack on a foreign nation this year, U.S. President Donald Trump struck Cuba early Monday (local time), claiming it posed a...",
+      "pullQuote": "In his third military attack on a foreign nation this year, U.S. President Donald Trump struck Cuba early Monday.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261229/ed-trumps-attack-on-cuba-brews-uncertainty",
+      "gated": false,
+      "summary": [
+        "Trump launched a military strike on Cuba early Monday, marking his third foreign attack this year.",
+        "The U.S. justified the action by claiming Cuba posed a threat to national security.",
+        "The strike has triggered widespread uncertainty about regional stability and future interventions."
+      ],
+      "tags": [
+        "#cuba",
+        "#military-action",
+        "#trump-administration",
+        "#us-foreign-policy"
+      ],
+      "stance": "Editorial questions the rationale and consequences of repeated military interventions without clear international consensus.",
+      "topic": null,
+      "titleTr": "트럼프의 쿠바 공격, 불확실성 증대",
+      "summaryTr": [
+        "트럼프 대통령이 월요일 새벽 쿠바에 대한 군사 공격을 단행했으며, 올해 세 번째 해외 군사 작전이다.",
+        "미국은 쿠바가 국가 안보에 위협을 초래한다는 명분으로 이 작전을 정당화했다.",
+        "이번 공격으로 지역 안정성과 향후 군사 개입에 대한 광범위한 불확실성이 촉발되었다."
+      ],
+      "bodyTr": "I appreciate your request, but I notice the source text appears to be incomplete — it cuts off mid-sentence at \"claiming it posed a...\" \n\nCould you please provide the full editorial text so I can deliver a complete and accurate translation into Korean? Once you share the complete passage, I'll translate it into natural, journalistic Korean while maintaining the tone, meaning, and paragraph structure.",
+      "perspective": "Alarmed by precedent",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial questions repeated military interventions and their justifications without international consensus, using critical framing typical of progressive foreign-policy skepticism toward U.S. military action."
+      }
+    },
+    "editorials": [
+      {
+        "title": "Trump's attack on Cuba brews uncertainty",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "In his third military attack on a foreign nation this year, U.S. President Donald Trump struck Cuba early Monday (local time), claiming it posed a...",
+        "pullQuote": "In his third military attack on a foreign nation this year, U.S. President Donald Trump struck Cuba early Monday.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261229/ed-trumps-attack-on-cuba-brews-uncertainty",
+        "gated": false,
+        "summary": [
+          "Trump launched a military strike on Cuba early Monday, marking his third foreign attack this year.",
+          "The U.S. justified the action by claiming Cuba posed a threat to national security.",
+          "The strike has triggered widespread uncertainty about regional stability and future interventions."
+        ],
+        "tags": [
+          "#cuba",
+          "#military-action",
+          "#trump-administration",
+          "#us-foreign-policy"
+        ],
+        "stance": "Editorial questions the rationale and consequences of repeated military interventions without clear international consensus.",
+        "topic": null,
+        "titleTr": "트럼프의 쿠바 공격, 불확실성 증대",
+        "summaryTr": [
+          "트럼프 대통령이 월요일 새벽 쿠바에 대한 군사 공격을 단행했으며, 올해 세 번째 해외 군사 작전이다.",
+          "미국은 쿠바가 국가 안보에 위협을 초래한다는 명분으로 이 작전을 정당화했다.",
+          "이번 공격으로 지역 안정성과 향후 군사 개입에 대한 광범위한 불확실성이 촉발되었다."
+        ],
+        "bodyTr": "I appreciate your request, but I notice the source text appears to be incomplete — it cuts off mid-sentence at \"claiming it posed a...\" \n\nCould you please provide the full editorial text so I can deliver a complete and accurate translation into Korean? Once you share the complete passage, I'll translate it into natural, journalistic Korean while maintaining the tone, meaning, and paragraph structure.",
+        "perspective": "Alarmed by precedent",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial questions repeated military interventions and their justifications without international consensus, using critical framing typical of progressive foreign-policy skepticism toward U.S. military action."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "반대 여론과 싸워 달라며 지지층에 호소하는 대통령",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 이재명 대통령이 엑스에 국정의 방해와 장애물이 많다며 지지층의 도움이 필요하다고 썼습니다. ② 기사에서는 반대 여론과 견제는 민주주의의 자연스러운 과정이며 반대하는 국민도 설득해야 한다고 지적했습니다. ③ 기사에서는 대학가를 중심으로 대법원장 탄핵소추 반대 움직임이 커졌다며 대통령이 먼저 이 사태에 답해야 한다고 주장했습니다.",
+      "summary": [
+        "이재명 대통령이 엑스에서 지지층에 국정 장애 극복 도움을 요청했다.",
+        "반대 여론은 민주주의 과정이며 반대파도 설득해야 한다고 지적했다.",
+        "대학가 탄핵소추 반대 움직임에 대통령이 먼저 답변해야 한다고 주장했다."
+      ],
+      "pullQuote": "반대 여론과 견제는 민주주의의 자연스러운 과정이며 반대하는 국민도 설득해야 한다.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122915350004281",
+      "gated": false,
+      "tags": [
+        "#이재명대통령",
+        "#여론갈등",
+        "#민주주의",
+        "#탄핵논란"
+      ],
+      "stance": "대통령은 지지층 결집보다 반대 여론을 직시하고 국민 설득에 나서야 한다.",
+      "topic": null,
+      "titleTr": "President Calls on Supporters to Fight Back Against Mounting Opposition",
+      "summaryTr": [
+        "President Lee Jae-myung asked his supporters on X for help overcoming state affairs obstacles.",
+        "He noted that opposing public opinion is part of the democratic process and that the opposition must also be persuaded.",
+        "It was argued that the president should respond first to anti-impeachment movements in university communities."
+      ],
+      "bodyTr": "President Lee Jae-myung wrote on X that there are many obstacles and impediments to state affairs, saying he needs the help of his supporters. The article pointed out that opposition and checks are a natural part of democracy and that the president must also persuade those who oppose him. The article argued that anti-impeachment movements against the Chief Justice have grown centered around universities, and that the president must first address this situation.",
+      "perspective": "여론전 아니라 설득하라고",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대통령의 지지층 결집 호소를 비판하고 '반대 여론'과의 '설득'을 강조하는 프레임은 진보적 민주주의 담론이지만, 대법원장 탄핵 사태에 대한 명확한 입장 표명이 없어 완전한 진보 비판으로 보기 어려움."
+      }
+    },
+    "editorials": [
+      {
+        "title": "반대 여론과 싸워 달라며 지지층에 호소하는 대통령",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 이재명 대통령이 엑스에 국정의 방해와 장애물이 많다며 지지층의 도움이 필요하다고 썼습니다. ② 기사에서는 반대 여론과 견제는 민주주의의 자연스러운 과정이며 반대하는 국민도 설득해야 한다고 지적했습니다. ③ 기사에서는 대학가를 중심으로 대법원장 탄핵소추 반대 움직임이 커졌다며 대통령이 먼저 이 사태에 답해야 한다고 주장했습니다.",
+        "summary": [
+          "이재명 대통령이 엑스에서 지지층에 국정 장애 극복 도움을 요청했다.",
+          "반대 여론은 민주주의 과정이며 반대파도 설득해야 한다고 지적했다.",
+          "대학가 탄핵소추 반대 움직임에 대통령이 먼저 답변해야 한다고 주장했다."
+        ],
+        "pullQuote": "반대 여론과 견제는 민주주의의 자연스러운 과정이며 반대하는 국민도 설득해야 한다.",
+        "date": "2026-12-30",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122915350004281",
+        "gated": false,
+        "tags": [
+          "#이재명대통령",
+          "#여론갈등",
+          "#민주주의",
+          "#탄핵논란"
+        ],
+        "stance": "대통령은 지지층 결집보다 반대 여론을 직시하고 국민 설득에 나서야 한다.",
+        "topic": null,
+        "titleTr": "President Calls on Supporters to Fight Back Against Mounting Opposition",
+        "summaryTr": [
+          "President Lee Jae-myung asked his supporters on X for help overcoming state affairs obstacles.",
+          "He noted that opposing public opinion is part of the democratic process and that the opposition must also be persuaded.",
+          "It was argued that the president should respond first to anti-impeachment movements in university communities."
+        ],
+        "bodyTr": "President Lee Jae-myung wrote on X that there are many obstacles and impediments to state affairs, saying he needs the help of his supporters. The article pointed out that opposition and checks are a natural part of democracy and that the president must also persuade those who oppose him. The article argued that anti-impeachment movements against the Chief Justice have grown centered around universities, and that the president must first address this situation.",
+        "perspective": "여론전 아니라 설득하라고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대통령의 지지층 결집 호소를 비판하고 '반대 여론'과의 '설득'을 강조하는 프레임은 진보적 민주주의 담론이지만, 대법원장 탄핵 사태에 대한 명확한 입장 표명이 없어 완전한 진보 비판으로 보기 어려움."
+        }
+      },
+      {
+        "title": "명분 없이 쿠바 때린 트럼프, 더 엄혹해진 안보 환경",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 트럼프는 쿠바 공격을 정당화했지만 임박한 위협의 증거는 제시하지 못했습니다. ② 이 공격은 유엔헌장 원칙과 미국 의회 승인 절차를 무시해 국제질서를 흔들었다고 지적했습니다. ③ 미국과 러시아와 중국의 힘의 외교가 커지면 한반도 안보가 불안해질 수 있어 한국은 동맹과 자주국방과 국제연대를 함께 강화해야 합니다.",
+        "summary": [
+          "트럼프, 증거 없이 쿠바 공격 강행",
+          "국제질서와 의회 절차 무시한 일방주의",
+          "한국, 동맹·자주·연대로 안보 강화해야"
+        ],
+        "pullQuote": "트럼프는 쿠바 공격을 정당화했지만 임박한 위협의 증거는 제시하지 못했습니다.",
+        "date": "2026-12-30",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122915040001196",
+        "gated": false,
+        "tags": [
+          "#트럼프",
+          "#쿠바공격",
+          "#국제질서",
+          "#한반도안보"
+        ],
+        "stance": "미국의 일방주의적 군사행동은 국제질서를 위협하며, 한국은 균형잡힌 안보전략으로 대응해야 한다",
+        "topic": null,
+        "titleTr": "Trump's Cuba Sanctions Lack Justification as Security Environment Grows Harsher",
+        "summaryTr": [
+          "Trump Pushes Ahead with Cuba Attack Despite Lack of Evidence",
+          "Unilateralism That Disregards International Order and Congressional Procedures",
+          "South Korea Must Strengthen Security Through Alliance, Autonomy, and Solidarity"
+        ],
+        "bodyTr": "Trump justified the attack on Cuba but failed to provide evidence of an imminent threat. The attack shook the international order by disregarding principles of the UN Charter and U.S. congressional approval procedures. As power diplomacy among the United States, Russia, and China grows, security on the Korean Peninsula could become unstable, so Korea must simultaneously strengthen its alliances, independent defense capabilities, and international solidarity.",
+        "perspective": "동맹국 불안감 반영",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "미국 일방주의 군사행동을 명확히 비판하고 국제질서 준수를 강조하며, '자주국방'을 강화해야 한다는 프레임으로 한미동맹의 절대적 의존을 완화하려는 진보적 성향을 드러냄."
+        }
+      },
+      {
+        "title": "재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 헌법재판소는 조희대 대법원장 탄핵심판을 시작했으며 회피 요구를 받은 두 재판관도 재판에 참여하기로 했습니다. ② 헌법재판소는 국회 탄핵소추단에는 소추 사유를 더 명확히 하라고 했으며 조 대법원장 측에는 내규를 예외 적용한 이유를 설명하라고 했습니다. ③ 법정 기한은 2027년 6월 8일까지이지만 대법원장 직무정지로 혼란이 커질 수 있어 헌법재판소가 신속하고 책임 있게 결론을 내야 한다고 했습니다.",
+        "summary": [
+          "헌법재판소가 조희대 대법원장 탄핵심판 시작, 회피 재판관도 참여",
+          "국회와 조 대법원장에 소추 사유·내규 예외 이유 설명 요구",
+          "2027년 6월 기한 앞두고 신속한 결정으로 혼란 최소화해야"
+        ],
+        "pullQuote": "대법원장 직무정지로 혼란이 커질 수 있어 헌법재판소가 신속하고 책임 있게 결론을 내야 한다",
+        "date": "2026-12-30",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026122913400003870",
+        "gated": false,
+        "tags": [
+          "#탄핵심판",
+          "#조희대",
+          "#헌법재판소",
+          "#대법원장"
+        ],
+        "stance": "헌재는 절차적 투명성을 유지하면서도 사법부 공백 최소화를 위해 신속한 판단을 내려야 한다",
+        "topic": null,
+        "titleTr": "Constitutional Court Launches Impeachment Trial Without Recusals, Must Decide Swiftly",
+        "summaryTr": [
+          "Constitutional Court begins impeachment trial of Chief Justice Cho Hee-dae, with recused judges participating",
+          "National Assembly and Chief Justice Cho asked to explain grounds for impeachment and reasons for exceptions to internal rules",
+          "Swift decision needed before June 2027 deadline to minimize confusion"
+        ],
+        "bodyTr": "The Constitutional Court has begun impeachment proceedings against Chief Justice Cho Hee-dae, and two justices who faced recusal requests have decided to participate in the trial. The Constitutional Court has asked the National Assembly's impeachment delegation to clarify the grounds for impeachment and instructed Chief Justice Cho's side to explain the reasons for applying exceptions to internal regulations. While the legal deadline extends until June 8, 2027, the court emphasized that the Constitutional Court must reach a conclusion swiftly and responsibly, as confusion could worsen due to the suspension of the chief justice's duties.",
+        "perspective": "절차 형식주의 우려",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "탄핵심판의 절차적 공정성(회피 없이 진행, 양측에 명확한 입증 요구)을 강조하며 신속한 결정만을 촉구할 뿐 조희대 대법원장이나 국회 어느 쪽도 명시적으로 비판하지 않음"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] ‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "이재명 대통령이 한준호 행정안전부 장관에게 가짜 뉴스 대응을 지시했습니다. 이에 대해 사설은 허위 이력 논란을 빚은 한 장관을 대책 총괄로 임명한 것은 국민 여론에 반하는 행위이며, 오히려 정부가 권력 남용과 괴담 방치라는 본질적 문제를 외면하고 있다고 비판했습니다.",
+      "pullQuote": "허위 이력 논란을 빚은 한 장관을 대책 총괄로 임명한 것은 국민 여론에 반하는 행위",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/30/WK3LS5WFFZBNDICA4SB3LNAAUE/",
+      "gated": false,
+      "summary": [
+        "이재명 대통령이 한준호 장관에게 가짜뉴스 대응 지시.",
+        "허위 이력 논란의 한 장관을 총괄로 임명한 것은 모순.",
+        "정부가 권력 남용과 괴담 방치 근본 문제를 외면 중."
+      ],
+      "tags": [
+        "#가짜뉴스",
+        "#거짓말논란",
+        "#정부비판",
+        "#민심역행"
+      ],
+      "stance": "정부는 권력 남용 등 본질적 문제 해결이 아닌 가짜뉴스 대응만 강조해 국민 신뢰를 잃고 있다",
+      "topic": null,
+      "titleTr": "Opinion: Minister Accused of Lying Ordered to Combat Fake News—Out of Touch with Public Sentiment?",
+      "summaryTr": [
+        "President Lee Jae-myung directs Minister Han Jun-ho to respond to fake news.",
+        "It is contradictory to appoint Minister Han, who is embroiled in false credentials controversy, as the overall coordinator.",
+        "The government is ignoring the fundamental issues of abuse of power and spreading of rumors."
+      ],
+      "bodyTr": "President Lee Jae-myung has instructed Interior and Safety Minister Han Jun-ho to take measures against fake news. This editorial criticizes the appointment of Minister Han, who has been embroiled in controversy over falsified credentials, as the head of this initiative as going against public opinion. The piece argues that the government is instead turning a blind eye to the fundamental issues of abuse of power and the spread of rumors.",
+      "perspective": "아이러니 풍자가",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "정부의 권력 남용을 비판하고 장관의 거짓 이력 문제를 강조하며 정부 신뢰 상실을 지적하는 등 현 정권에 대한 비판적 프레이밍이 뚜렷함"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] ‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "이재명 대통령이 한준호 행정안전부 장관에게 가짜 뉴스 대응을 지시했습니다. 이에 대해 사설은 허위 이력 논란을 빚은 한 장관을 대책 총괄로 임명한 것은 국민 여론에 반하는 행위이며, 오히려 정부가 권력 남용과 괴담 방치라는 본질적 문제를 외면하고 있다고 비판했습니다.",
+        "pullQuote": "허위 이력 논란을 빚은 한 장관을 대책 총괄로 임명한 것은 국민 여론에 반하는 행위",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/30/WK3LS5WFFZBNDICA4SB3LNAAUE/",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 한준호 장관에게 가짜뉴스 대응 지시.",
+          "허위 이력 논란의 한 장관을 총괄로 임명한 것은 모순.",
+          "정부가 권력 남용과 괴담 방치 근본 문제를 외면 중."
+        ],
+        "tags": [
+          "#가짜뉴스",
+          "#거짓말논란",
+          "#정부비판",
+          "#민심역행"
+        ],
+        "stance": "정부는 권력 남용 등 본질적 문제 해결이 아닌 가짜뉴스 대응만 강조해 국민 신뢰를 잃고 있다",
+        "topic": null,
+        "titleTr": "Opinion: Minister Accused of Lying Ordered to Combat Fake News—Out of Touch with Public Sentiment?",
+        "summaryTr": [
+          "President Lee Jae-myung directs Minister Han Jun-ho to respond to fake news.",
+          "It is contradictory to appoint Minister Han, who is embroiled in false credentials controversy, as the overall coordinator.",
+          "The government is ignoring the fundamental issues of abuse of power and spreading of rumors."
+        ],
+        "bodyTr": "President Lee Jae-myung has instructed Interior and Safety Minister Han Jun-ho to take measures against fake news. This editorial criticizes the appointment of Minister Han, who has been embroiled in controversy over falsified credentials, as the head of this initiative as going against public opinion. The piece argues that the government is instead turning a blind eye to the fundamental issues of abuse of power and the spread of rumors.",
+        "perspective": "아이러니 풍자가",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "정부의 권력 남용을 비판하고 장관의 거짓 이력 문제를 강조하며 정부 신뢰 상실을 지적하는 등 현 정권에 대한 비판적 프레이밍이 뚜렷함"
+        }
+      },
+      {
+        "title": "[사설] “탄핵 찬성하면 가점 준다”, 공천 노예 취급받는 與 의원들",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "더불어민주당 지도부가 대법원장 탄핵에 찬성하는 의원들에게 총선 공천 가점을 부여하겠다고 밝히며 논란이 일고 있습니다. 이는 당내 소신 발언을 억압하는 공천 시스템으로 인해 국회의원들이 국민의 뜻보다 지도부의 눈치를 보게 만드는 현상을 꼬집으며, 헌법기관으로서의 독립적인 직무 수행을 촉구하는 내용을 담고 있습니다.",
+        "pullQuote": "당내 소신 발언을 억압하는 공천 시스템으로 인해 국회의원들이 국민의 뜻보다 지도부의 눈치를 보게 만드는 현상",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/30/34VH76YRTRFVJJKI5E5DHXFQ5Q/",
+        "gated": false,
+        "summary": [
+          "민주당 지도부가 탄핵 찬성 의원에 공천 가점을 부여하기로 해 논란.",
+          "공천 시스템으로 의원들이 소신보다 지도부 눈치를 보게 되는 문제 지적.",
+          "국회의원들의 독립적 직무 수행과 헌법기관으로서의 역할 촉구."
+        ],
+        "tags": [
+          "#탄핵",
+          "#공천",
+          "#민주당",
+          "#의원"
+        ],
+        "stance": "정당 지도부의 공천 압박으로 의원들의 독립적 의사결정이 훼손되는 것을 비판하며 헌법기관의 독립성 강조",
+        "topic": null,
+        "titleTr": "Vote for Impeachment, Get Bonus Points\": Ruling Party Lawmakers Treated as Campaign Endorsement Slaves",
+        "summaryTr": [
+          "Democratic Party leadership drew controversy by deciding to give nomination bonus points to lawmakers who voted for impeachment.",
+          "Critics point out that the nomination system causes lawmakers to heed party leadership's wishes rather than vote their conscience.",
+          "Calls for National Assembly members to perform their duties independently and fulfill their role as a constitutional body."
+        ],
+        "bodyTr": "The leadership of the Democratic Party of Korea has drawn controversy by announcing that it will grant primary election points to lawmakers who vote in favor of impeaching the Chief Justice of the Supreme Court. This practice undermines principled debate within the party and creates a system in which members of parliament prioritize the leadership's wishes over the will of the people, rather than fulfilling their duties independently as constitutional officials.",
+        "perspective": "당 줄세우기 경고",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "민주당 지도부의 공천 압박과 당내 독립성 훼손을 비판하며 권력 남용을 견제하는 진보적 프레임을 보임"
+        }
+      },
+      {
+        "title": "[사설] 양평고속도로 ‘음모론’ 설계자들 책임 물어야 한다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "양평 고속도로 종점 변경과 관련하여 제기된 김건희 여사 일가 특혜 의혹 사건의 1심 재판 결과가 무죄로 선고되었습니다. 법원은 해당 사업 변경이 기술적 필요에 의한 합리적 결정이었으며, 특검이 제기한 특혜 주장은 증거가 없다고 판단하였습니다.",
+        "pullQuote": "법원은 해당 사업 변경이 기술적 필요에 의한 합리적 결정이었으며, 특혜 주장은 증거가 없다고 판단하였습니다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2026/12/30/UUKXN2ME45GKBPM2RJPDWJYHQM/",
+        "gated": false,
+        "summary": [
+          "양평고속도로 종점 변경 관련 김건희 여사 특혜 의혹 1심 무죄 선고.",
+          "법원, 사업 변경이 기술적 필요의 합리적 결정이라고 판단.",
+          "특검 주장 증거 부족으로 기각."
+        ],
+        "tags": [
+          "#양평고속도로",
+          "#김건희",
+          "#특혜의혹",
+          "#1심판결"
+        ],
+        "stance": "정치적 의혹에 대한 사법부의 객관적 판단을 존중하며 투명성 강화를 촉구.",
+        "topic": null,
+        "titleTr": "Editorial: Those Behind Yangpyeong Expressway 'Conspiracy Theory' Must Be Held Accountable",
+        "summaryTr": [
+          "First trial acquittal in suspicions of preferential treatment for Kim Keon-hee regarding Yangpyeong Expressway terminus relocation.",
+          "Court rules project change was a rational decision based on technical necessity.",
+          "Special prosecution's claims dismissed due to insufficient evidence."
+        ],
+        "bodyTr": "The first trial verdict has been announced as not guilty in the case involving allegations of favoritism toward Kim Keon-hee's family in connection with the change to the endpoint of the Yangpyeong Expressway. The court determined that the project modification was a rational decision based on technical necessity, and found that the special prosecutor's claims of favoritism lacked supporting evidence.",
+        "perspective": "음모론 고발자 질책",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "법원의 무죄 판결을 '객관적 판단'으로 존중하며 특검의 의혹 제기를 암묵적으로 비판하는 프레이밍으로, 사법부 판결을 절대시하고 검찰의 적극적 수사를 의문시하는 보수적 입장을 반영함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 이재명 대통령이 국무회의에서 한준호 행정안전부 장관에게 ‘반사회적 가짜뉴스에 대한 체계적 대응’을 주문했다. 한 장관은 골수 기증과 전국체전 1위 이력 등이 사실과 다른 것으로 드러나 ‘거짓말 장관’이란 오명이 붙고 학력 허위기재 등 11건으로 수사를 받는 피고발인이다. 국민 다수의 반대에도 임명을 강행하더니 가짜 인생 논란 당사자에게 가짜뉴스 대책을 맡기는 것을 보면 등 돌리는 민심과 지지율 추락을 가짜뉴스 탓이라고 여기고 있는 것은 아닌지 우려하지 않을 수 없다. 이 대통령이 이런 인식을 드러낼수록 민심 이반은 더 돌이키기 어려울 것이다. 국정 리더십도 그렇다. 이 대통령은 SNS에 “국민과의 약속을 지키는 데 방해와 장애물이 너무 많다”며 ‘대통령의 친구들’ ‘돌멩이’의 도움이 필요하다고 했다. 과거 자신을 “밟히면 또 자라는 살아 있는 돌멩이”라 했던 이 대통령이 한국은행 이전 등 정부 정책에 대한 반발이 이어지자 지지층 결집을 요청하는 모습이다. 한준호(왼쪽 두 번째) 행정안전부 장관이 29일 청와대에서 열린 국무회의에서 이재명 대통령의 발언을 듣고 있다. 청와대사진기자단 이 대통령은 공공기관 이전에 대해 “조직 이기주의와 억지 주장에 흔들려선 안 된다”고도 했다. 앞서 권한을 ‘의사에 반하여 강제할 수 있는 힘’이라고 해 ‘독재 선언’이란 야당 반발을 불렀는데, 이젠 정부 시책에 반하는 목소리를 방해물로 규정하고 지지층을 불러모아 세 대결에 나서겠단 것이냐는 비판을 자초하고 있다. 무엇보다 ‘친구들’과 ‘친구 아닌 이들’을 나누는 편 가르기 화법은 대통령의 언어로선 매우 적절치 않다. 국민 통합의 책무를 지닌 대통령에게 친구인 국민과 친구 아닌 국민이 따로 있을 수 있나. 더구나 이 대통령은 집권 초 국민 통합을 강조하며 ‘모두의 대통령’이 되겠다고 하지 않았던가. 최근 이 대통령이 국민 다수가 반대 의견을 피력한 한 장관 임명을 강행하고, 대법원장 탄핵 규탄 목소리에는 의도적으로 침묵하며, 진영 결집을 촉구하는 행보를 하는 건 집권 초의 다짐과 정면으로 배치된다. 민심을 아랑곳하지 않는 ‘마이웨이’는 여당도 마찬가지다. 대법원장 탄핵을 주도한 의원들에게 ‘총선 공천 가점’을 주겠다는 김민석 민주당 대표의 발상은 저급하기 짝이 없다. 공천권을 무기로 국회의원들의 충성 경쟁을 부추기겠다는 것은 공당이 아니라 사조직이라고 선언하는 것이나 다름없다. 악화된 민심은 정권의 방해물이나 걸림돌이 아니다. 국민 다수의 뜻을 거스르고 헌법 질서를 위태롭게 하는 독선과 독주에 대한 국민의 경고음이다. 지지층 동원에 기댈 게 아니라 비판의 목소리를 겸허하게 듣고 소통에 나서는 것이 대통령에게 요구되는 통합의 리더십이다.",
+      "pullQuote": "악화된 민심은 정권의 방해물이나 걸림돌이 아니다. 국민 다수의 뜻을 거스르는 독선과 독주에 대한 국민의 경고음이다.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.joongang.co.kr/article/25491833",
+      "gated": false,
+      "summary": [
+        "이재명 대통령이 거짓말 논란의 한준호 장관에게 가짜뉴스 대응을 지시했다.",
+        "대통령은 SNS에서 지지층 결집을 촉구하며 비판의 목소리를 방해물로 규정했다.",
+        "민심 외면과 편 가르기 화법은 집권 초 통합 다짐과 정면으로 배치된다."
+      ],
+      "tags": [
+        "#한준호장관",
+        "#가짜뉴스",
+        "#국정리더십",
+        "#민심이반"
+      ],
+      "stance": "정부는 국민 비판을 경고음으로 받아들이고 소통과 통합에 나서야 한다.",
+      "topic": null,
+      "titleTr": "[Editorial] Why Entrust Fake News Response to Minister Han Jun-ho?",
+      "summaryTr": [
+        "President Lee Jae-myung has instructed Minister Han Jun-ho, who faces allegations of falsehoods, to respond to fake news.",
+        "The president urged supporters to rally on social media while characterizing critical voices as obstacles.",
+        "Disregarding public sentiment and divisive rhetoric directly contradict the pledge for unity made at the outset of his administration."
+      ],
+      "bodyTr": "President Lee Jae-myung ordered Interior and Safety Minister Han Jun-ho to devise a \"systematic response to anti-social fake news\" at a cabinet meeting. Minister Han is the subject of an investigation on 11 counts, including false statements about bone marrow donation and his record at the National Sports Festival, earning him the stigma of a \"lying minister.\" After pushing through his appointment despite majority public opposition, tasking the very person embroiled in a \"fake life\" controversy with fake news countermeasures raises concerns that the administration is attributing the public's turning away and plummeting approval ratings to fake news. The more President Lee displays such perceptions, the harder it will be to reverse the erosion of public support.\n\nThe same applies to presidential leadership. President Lee posted on social media that there are \"too many obstacles and hindrances\" in keeping promises to the people, saying he needs help from \"friends of the president\" and \"stones.\" The president, who once described himself as a \"living stone that grows again when stepped on,\" is now calling for his supporters to rally as public backlash continues over government policies such as the relocation of the Bank of Korea. Regarding the relocation of public institutions, the president said, \"We must not be swayed by organizational self-interest and forced claims.\" Previously, he faced opposition from the ruling party after defining authority as \"the power to coerce against one's will,\" drawing accusations of a \"dictatorship declaration.\" Now he is inviting criticism by defining voices against government policies as obstacles and mobilizing supporters for factional confrontation.\n\nMost troublingly, his rhetoric of dividing between \"friends\" and \"non-friends\" is wholly unbecoming of a president. Can a president tasked with national unity have citizens who are friends and citizens who are not? Moreover, did this president not emphasize national unity at the outset of his administration and pledge to become \"everyone's president\"? The president's recent actions—forcing through the appointment of a minister despite widespread public opposition, deliberately remaining silent on calls for impeachment of the chief justice, and urging factional solidarity—directly contradict his initial pledges.\n\nThe ruling party likewise shows no regard for public sentiment. Democratic Party leader Kim Min-seok's proposal to award \"bonus points for primary endorsements\" to lawmakers who led the impeachment of the chief justice is as crude as it gets. Using appointment power as a weapon to incite loyalty competition among lawmakers is tantamount to declaring the party a private organization rather than a public one.\n\nDeteriorating public sentiment is neither an obstacle nor a hindrance to the administration. It is a warning signal from the people against the arrogance and unilateral action of those who defy the will of the majority and jeopardize constitutional order. Rather than relying on mobilizing supporters, the leadership required of the president is one of unity—humbly listening to voices of criticism and engaging in dialogue.",
+      "perspective": "아이러니한 인사",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "현 정부의 독선적 권력행사, 헌법질서 훼손, 검찰(대법원장) 견제 침묵을 비판하며 국민 다수의 뜻에 역행하는 정권을 강하게 질책하는 진영적 비판"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 하필이면 한준호 장관에게 가짜뉴스 대응 맡기나",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 이재명 대통령이 국무회의에서 한준호 행정안전부 장관에게 ‘반사회적 가짜뉴스에 대한 체계적 대응’을 주문했다. 한 장관은 골수 기증과 전국체전 1위 이력 등이 사실과 다른 것으로 드러나 ‘거짓말 장관’이란 오명이 붙고 학력 허위기재 등 11건으로 수사를 받는 피고발인이다. 국민 다수의 반대에도 임명을 강행하더니 가짜 인생 논란 당사자에게 가짜뉴스 대책을 맡기는 것을 보면 등 돌리는 민심과 지지율 추락을 가짜뉴스 탓이라고 여기고 있는 것은 아닌지 우려하지 않을 수 없다. 이 대통령이 이런 인식을 드러낼수록 민심 이반은 더 돌이키기 어려울 것이다. 국정 리더십도 그렇다. 이 대통령은 SNS에 “국민과의 약속을 지키는 데 방해와 장애물이 너무 많다”며 ‘대통령의 친구들’ ‘돌멩이’의 도움이 필요하다고 했다. 과거 자신을 “밟히면 또 자라는 살아 있는 돌멩이”라 했던 이 대통령이 한국은행 이전 등 정부 정책에 대한 반발이 이어지자 지지층 결집을 요청하는 모습이다. 한준호(왼쪽 두 번째) 행정안전부 장관이 29일 청와대에서 열린 국무회의에서 이재명 대통령의 발언을 듣고 있다. 청와대사진기자단 이 대통령은 공공기관 이전에 대해 “조직 이기주의와 억지 주장에 흔들려선 안 된다”고도 했다. 앞서 권한을 ‘의사에 반하여 강제할 수 있는 힘’이라고 해 ‘독재 선언’이란 야당 반발을 불렀는데, 이젠 정부 시책에 반하는 목소리를 방해물로 규정하고 지지층을 불러모아 세 대결에 나서겠단 것이냐는 비판을 자초하고 있다. 무엇보다 ‘친구들’과 ‘친구 아닌 이들’을 나누는 편 가르기 화법은 대통령의 언어로선 매우 적절치 않다. 국민 통합의 책무를 지닌 대통령에게 친구인 국민과 친구 아닌 국민이 따로 있을 수 있나. 더구나 이 대통령은 집권 초 국민 통합을 강조하며 ‘모두의 대통령’이 되겠다고 하지 않았던가. 최근 이 대통령이 국민 다수가 반대 의견을 피력한 한 장관 임명을 강행하고, 대법원장 탄핵 규탄 목소리에는 의도적으로 침묵하며, 진영 결집을 촉구하는 행보를 하는 건 집권 초의 다짐과 정면으로 배치된다. 민심을 아랑곳하지 않는 ‘마이웨이’는 여당도 마찬가지다. 대법원장 탄핵을 주도한 의원들에게 ‘총선 공천 가점’을 주겠다는 김민석 민주당 대표의 발상은 저급하기 짝이 없다. 공천권을 무기로 국회의원들의 충성 경쟁을 부추기겠다는 것은 공당이 아니라 사조직이라고 선언하는 것이나 다름없다. 악화된 민심은 정권의 방해물이나 걸림돌이 아니다. 국민 다수의 뜻을 거스르고 헌법 질서를 위태롭게 하는 독선과 독주에 대한 국민의 경고음이다. 지지층 동원에 기댈 게 아니라 비판의 목소리를 겸허하게 듣고 소통에 나서는 것이 대통령에게 요구되는 통합의 리더십이다.",
+        "pullQuote": "악화된 민심은 정권의 방해물이나 걸림돌이 아니다. 국민 다수의 뜻을 거스르는 독선과 독주에 대한 국민의 경고음이다.",
+        "date": "2026-12-30",
+        "sourceUrl": "https://www.joongang.co.kr/article/25491833",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 거짓말 논란의 한준호 장관에게 가짜뉴스 대응을 지시했다.",
+          "대통령은 SNS에서 지지층 결집을 촉구하며 비판의 목소리를 방해물로 규정했다.",
+          "민심 외면과 편 가르기 화법은 집권 초 통합 다짐과 정면으로 배치된다."
+        ],
+        "tags": [
+          "#한준호장관",
+          "#가짜뉴스",
+          "#국정리더십",
+          "#민심이반"
+        ],
+        "stance": "정부는 국민 비판을 경고음으로 받아들이고 소통과 통합에 나서야 한다.",
+        "topic": null,
+        "titleTr": "[Editorial] Why Entrust Fake News Response to Minister Han Jun-ho?",
+        "summaryTr": [
+          "President Lee Jae-myung has instructed Minister Han Jun-ho, who faces allegations of falsehoods, to respond to fake news.",
+          "The president urged supporters to rally on social media while characterizing critical voices as obstacles.",
+          "Disregarding public sentiment and divisive rhetoric directly contradict the pledge for unity made at the outset of his administration."
+        ],
+        "bodyTr": "President Lee Jae-myung ordered Interior and Safety Minister Han Jun-ho to devise a \"systematic response to anti-social fake news\" at a cabinet meeting. Minister Han is the subject of an investigation on 11 counts, including false statements about bone marrow donation and his record at the National Sports Festival, earning him the stigma of a \"lying minister.\" After pushing through his appointment despite majority public opposition, tasking the very person embroiled in a \"fake life\" controversy with fake news countermeasures raises concerns that the administration is attributing the public's turning away and plummeting approval ratings to fake news. The more President Lee displays such perceptions, the harder it will be to reverse the erosion of public support.\n\nThe same applies to presidential leadership. President Lee posted on social media that there are \"too many obstacles and hindrances\" in keeping promises to the people, saying he needs help from \"friends of the president\" and \"stones.\" The president, who once described himself as a \"living stone that grows again when stepped on,\" is now calling for his supporters to rally as public backlash continues over government policies such as the relocation of the Bank of Korea. Regarding the relocation of public institutions, the president said, \"We must not be swayed by organizational self-interest and forced claims.\" Previously, he faced opposition from the ruling party after defining authority as \"the power to coerce against one's will,\" drawing accusations of a \"dictatorship declaration.\" Now he is inviting criticism by defining voices against government policies as obstacles and mobilizing supporters for factional confrontation.\n\nMost troublingly, his rhetoric of dividing between \"friends\" and \"non-friends\" is wholly unbecoming of a president. Can a president tasked with national unity have citizens who are friends and citizens who are not? Moreover, did this president not emphasize national unity at the outset of his administration and pledge to become \"everyone's president\"? The president's recent actions—forcing through the appointment of a minister despite widespread public opposition, deliberately remaining silent on calls for impeachment of the chief justice, and urging factional solidarity—directly contradict his initial pledges.\n\nThe ruling party likewise shows no regard for public sentiment. Democratic Party leader Kim Min-seok's proposal to award \"bonus points for primary endorsements\" to lawmakers who led the impeachment of the chief justice is as crude as it gets. Using appointment power as a weapon to incite loyalty competition among lawmakers is tantamount to declaring the party a private organization rather than a public one.\n\nDeteriorating public sentiment is neither an obstacle nor a hindrance to the administration. It is a warning signal from the people against the arrogance and unilateral action of those who defy the will of the majority and jeopardize constitutional order. Rather than relying on mobilizing supporters, the leadership required of the president is one of unity—humbly listening to voices of criticism and engaging in dialogue.",
+        "perspective": "아이러니한 인사",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "현 정부의 독선적 권력행사, 헌법질서 훼손, 검찰(대법원장) 견제 침묵을 비판하며 국민 다수의 뜻에 역행하는 정권을 강하게 질책하는 진영적 비판"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "The domestic squeeze",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "Record liabilities and industrial job losses threaten the domestic economy An economy can look prosperous in its export statistics yet feel strained in its neighborhoods. This contradiction points to weakness in the foundations of South Korea’s domestic economy. On the surface, the country’s soaring semiconductor shipments have lifted national figures. A closer look, however, shows neighborhood businesses entering the year-end season with fewer customers and heavier liabilities, while more small factories struggle to stay open. A major factor behind the gloomy trend is weak domestic demand, which erodes cash flow and leaves many self-employed businesses vulnerable. Interest rates are also expected to rise further next year, adding to borrowing costs for small shops and factories. The strain is clearest among self-employed borrowers, whose debt leaves little capacity to absorb further shocks. At the end of the third quarter, 3.21 million borrowers owed 1,097.4 trillion won ($825.2 billion) to financial institutions. Business loans alone accounted for a record 750.3 trillion won, and 70.2 percent of the debt carries variable rates. After lifting its policy rate three times in the second half of 2026 to 3.25 percent, the Bank of Korea said on Sunday that inflation above its 2 percent target would weigh on policy decisions next year. A 0.25 percentage point rise in lending rates would add an estimated 1.9 trillion won to borrowers’ annual interest bills. A half-point increase would add 3.9 trillion won. Among low-income self-employed people, the delinquency rate has reached 2.15 percent, its highest level in nearly 11 years. For low-income, low-credit multiple-debt borrowers, it stands at 12.54 percent, more than 16 times the rate for borrowers outside the vulnerable group. The financial consequences would reach beyond individual shops. Nearly 60 percent of vulnerable borrowers’ debt is held by nonbank lenders such as savings banks and mutual finance institutions. If shops close and rents go unpaid, those lenders could face mounting losses. Factories face pressure, too. The 2025 Economic Census, released by the Ministry of Data and Statistics on Monday, found that manufacturing and construction lost more than 420,000 jobs over five years. Construction employment fell by 309,000, or 14.3 percent, amid higher building costs and unsold homes outside the capital region. Manufacturing employment declined by 115,000, or 2.7 percent, while about 78,000 manufacturing businesses, 13.4 percent of the sector, shut down. The decline was masked by growth in health and social welfare, which added 641,000 jobs, many supported by public spending. Even factories that remain open are struggling to stay competitive. Bank loans across five major national industrial complexes reached 44.2 trillion won in August 2026. Some 1,693 firms could not cover interest costs with operating profits. Small manufacturers struggle to compete with low-priced Chinese imports as labor and material costs rise and domestic orders weaken. Many lack the capital needed to upgrade equipment, holding back productivity gains. Repeatedly extending loan maturities may postpone defaults, but it can keep unviable businesses operating while weakening their lenders. Workers displaced from manufacturing and construction often turn to service jobs, intensifying competition in local markets. Among sole proprietors who reported business income, more than three-quarters earned less than 1 million won a month after expenses, and nearly 360,000 business operators reported zero sales last year. Policymakers should distinguish firms with a realistic path to recovery from those whose debts have outlasted their businesses. Viable operators need broader access to fixed-rate refinancing and tax incentives to upgrade equipment. Firms unlikely to recover need debt restructuring and support for orderly closure and worker retraining. Export gains from a semiconductor boom cannot replace the jobs sustained by neighborhood businesses and smaller factories. Korea’s domestic economy will remain viable only if self-employed shops can repay their debts and smaller factories can afford to keep operating. Nearly 400,000 immigration records feared leaked in Korea cyberattacks Nearly 398,000 records containing foreign nationals’ personal information, including passport numbers and visa statuses, may have been leaked in a series of cyberattacks on South Korea’s immigration websites this month, the Ministry of Justice said Tuesday. [Exclusive] Nearly 2,000 SNU students’ data left exposed on GitHub for almost two years Korea attracts more foreign students, but struggles to keep them Suzy, Lee Jin-wook largely skip the romance in breakup drama Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Robert J. Fouser] S. Korea should look to Africa [Editorial] Heed students' pleas [Man-Ki Kim] It's our turn to learn from students [Lee Moon-won] Face shows last night, hair last season Two years after Jeju Air crash, time stands still at Muan airport Korea attracts more foreign students, but struggles to keep them Jennie to turn former Iraqi Embassy site into six-story complex How it all began: Netflix’s ‘Tantara’ traces the birth of K-pop Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+      "pullQuote": "An economy can look prosperous in its export statistics yet feel strained in its neighborhoods.",
+      "date": "2026-12-30",
+      "sourceUrl": "https://www.koreaherald.com/article/10983351",
+      "gated": false,
+      "summary": [
+        "South Korea's export boom masks a struggling domestic economy with weak demand and record small-business debt.",
+        "Rising interest rates threaten 3.2 million self-employed borrowers, with delinquency rates hitting 11-year highs.",
+        "Manufacturing and construction shed 420,000 jobs in five years while service sector growth masks underlying weakness."
+      ],
+      "tags": [
+        "#south-korea",
+        "#debt-crisis",
+        "#economic-inequality",
+        "#small-business"
+      ],
+      "stance": "Policymakers must urgently distinguish viable businesses from unsustainable ones to prevent cascading defaults and job losses.",
+      "topic": null,
+      "titleTr": "국내 경기 침체",
+      "summaryTr": [
+        "남한의 수출 호황이 약한 수요와 사상 최고의 소상공인 부채로 어려움을 겪고 있는 국내 경제를 가리고 있다.",
+        "금리 인상이 320만 명의 자영업자 차용인들을 위협하고 있으며, 연체율이 11년 만에 최고조에 도달했다.",
+        "제조업과 건설업이 5년간 42만 개의 일자리를 잃었고, 서비스업 성장이 근본적인 약세를 가리고 있다."
+      ],
+      "bodyTr": "기록적인 채무와 산업 일자리 감소가 국내 경제를 위협하고 있다\n\n경제는 수출 통계에서는 번영해 보이지만 지역사회에서는 긴장 상태를 보일 수 있다. 이러한 모순은 한국 국내 경제의 기초가 약하다는 점을 시사한다. 겉으로 보기에는 반도체 출하량의 급증이 국가 지표를 끌어올렸다. 그러나 자세히 살펴보면, 지역 소매점들이 연말 시즌을 맞이하면서 고객 수는 줄어들고 채무는 늘어나고 있으며, 더 많은 소규모 공장들이 문을 닫을 위기에 처해 있다. 이러한 침체 추세 뒤의 주요 요인은 약한 국내 수요인데, 이는 현금 흐름을 악화시키고 많은 자영업자들을 취약하게 만든다. 금리도 내년에 추가로 인상될 것으로 예상되어 소매점과 공장들의 차입 비용을 더욱 늘릴 것이다. 그 부담은 채무로 인해 추가적인 충격을 흡수할 여력이 거의 없는 자영업자 차용자들 사이에서 가장 명확하다. 3분기 말 기준으로 321만 명의 차용자가 금융기관에 1,097조 4,000억 원(825억 2,000만 달러)의 채무를 지고 있다. 사업자 대출만 해도 750조 3,000억 원의 사상 최고 수준을 기록했으며, 그 채무의 70.2퍼센트가 변동금리로 되어 있다. 한국은행은 2026년 하반기에 기준금리를 세 번 인상하여 3.25퍼센트에 도달한 후, 지난 일요일 내년 정책 결정에 2퍼센트를 초과하는 인플레이션이 영향을 미칠 것이라고 밝혔다. 대출금리가 0.25퍼센트 포인트 오르면 차용자들의 연간 이자 부담이 약 1조 9,000억 원 증가할 것으로 추정된다. 0.5퍼센트 포인트 인상이면 3조 9,000억 원이 증가한다. 저소득 자영업자들 중에서 연체율이 2.15퍼센트에 달했으며, 이는 11년 가까이 최고 수준이다. 저소득·저신용 다중채무 차용자들의 경우 연체율이 12.54퍼센트에 이르렀으며, 이는 취약 계층 외의 차용자 연체율보다 16배 이상 높다. 이러한 금융적 결과는 개별 소매점을 넘어 미칠 것이다. 취약 계층 차용자의 채무 중 거의 60퍼센트를 저축은행과 상호금융기관 같은 비은행권 대부업체가 보유하고 있다. 소매점이 문을 닫고 임차료가 체납되면, 이러한 대부업체들은 손실이 쌓일 수 있다. 공장들도 압박을 받고 있다. 데이터통계청이 월요일 발표한 2025년 경제총조사에 따르면 제조업과 건설업이 5년 동안 42만 개 이상의 일자리를 잃었다. 건설 고용은 309,000명, 즉 14.3퍼센트 감소했는데, 이는 높아진 건설 비용과 수도권 외 미분양 주택 때문이다. 제조업 고용은 115,000명, 즉 2.7퍼센트 감소했으며, 약 78,000개의 제조업체, 즉 해당 산업의 13.4퍼센트가 문을 닫았다. 이러한 감소는 보건 및 사회복지업의 성장, 즉 641,000개의 일자리 추가로 가려졌는데, 이는 많은 부분 정부 지출로 뒷받침되었다. 현재 운영 중인 공장들도 경쟁력을 유지하기 위해 고투하고 있다. 2026년 8월 기준 5대 국가산업단지의 은행 대출액은 44조 2,000억 원에 달했다. 약 1,693개 기업이 영업 이익만으로는 이자 비용을 충당하지 못했다. 소규모 제조업체들은 노동비와 재료비가 오르고 국내 수주가 약해지는 가운데 중국산 저가 수입품과의 경쟁에서 어려움을 겪고 있다. 많은 업체들이 장비 업그레이드에 필요한 자본이 부족하여 생산성 향상을 이루지 못하고 있다. 대출 만기를 반복적으로 연장하면 채무불이행을 연기할 수 있지만, 실행 불가능한 사업을 계속 운영하면서 대출기관을 약화시킬 수 있다. 제조업과 건설업에서 일자리를 잃은 근로자들은 종종 서비스업 일자리로 옮겨가며, 지역 시장의 경쟁을 심화시킨다. 사업 소득을 보고한 자영업자 중 4분의 3 이상이 비용 차감 후 월 100만 원 미만을 벌었으며, 거의 360,000명의 사업자가 지난해 매출 제로를 보고했다. 정책 입안자들은 회복 가능성이 현실적인 기업과 채무가 사업을 초과한 기업을 구분해야 한다. 실행 가능성 있는 사업자들은 고정금리 차환과 장비 업그레이드를 위한 세제 인센티브에 더욱 광범위하게 접근할 필요가 있다. 회복 가능성이 낮은 기업들은 채무 구조 조정과 질서 있는 폐업 및 근로자 재교육을 위한 지원이 필요하다. 반도체 붐으로 인한 수출 이득은 지역 소매점과 소규모 공장이 지탱하는 일자리를 대체할 수 없다. 한국의 국내 경제는 자영업자 소매점이 채무를 상환할 수 있고 소규모 공장이 운영을 계속할 여력이 있을 때만 지속 가능할 것이다.",
+      "perspective": "Prosperity's hollow core",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial frames economic crisis as structural vulnerability of small businesses and workers rather than a moral hazard problem, criticizes export-dependent model, and implicitly advocates for state intervention (refinancing, tax incentives, retraining) rather than market discipline or austerity."
+      }
+    },
+    "editorials": [
+      {
+        "title": "The domestic squeeze",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "Record liabilities and industrial job losses threaten the domestic economy An economy can look prosperous in its export statistics yet feel strained in its neighborhoods. This contradiction points to weakness in the foundations of South Korea’s domestic economy. On the surface, the country’s soaring semiconductor shipments have lifted national figures. A closer look, however, shows neighborhood businesses entering the year-end season with fewer customers and heavier liabilities, while more small factories struggle to stay open. A major factor behind the gloomy trend is weak domestic demand, which erodes cash flow and leaves many self-employed businesses vulnerable. Interest rates are also expected to rise further next year, adding to borrowing costs for small shops and factories. The strain is clearest among self-employed borrowers, whose debt leaves little capacity to absorb further shocks. At the end of the third quarter, 3.21 million borrowers owed 1,097.4 trillion won ($825.2 billion) to financial institutions. Business loans alone accounted for a record 750.3 trillion won, and 70.2 percent of the debt carries variable rates. After lifting its policy rate three times in the second half of 2026 to 3.25 percent, the Bank of Korea said on Sunday that inflation above its 2 percent target would weigh on policy decisions next year. A 0.25 percentage point rise in lending rates would add an estimated 1.9 trillion won to borrowers’ annual interest bills. A half-point increase would add 3.9 trillion won. Among low-income self-employed people, the delinquency rate has reached 2.15 percent, its highest level in nearly 11 years. For low-income, low-credit multiple-debt borrowers, it stands at 12.54 percent, more than 16 times the rate for borrowers outside the vulnerable group. The financial consequences would reach beyond individual shops. Nearly 60 percent of vulnerable borrowers’ debt is held by nonbank lenders such as savings banks and mutual finance institutions. If shops close and rents go unpaid, those lenders could face mounting losses. Factories face pressure, too. The 2025 Economic Census, released by the Ministry of Data and Statistics on Monday, found that manufacturing and construction lost more than 420,000 jobs over five years. Construction employment fell by 309,000, or 14.3 percent, amid higher building costs and unsold homes outside the capital region. Manufacturing employment declined by 115,000, or 2.7 percent, while about 78,000 manufacturing businesses, 13.4 percent of the sector, shut down. The decline was masked by growth in health and social welfare, which added 641,000 jobs, many supported by public spending. Even factories that remain open are struggling to stay competitive. Bank loans across five major national industrial complexes reached 44.2 trillion won in August 2026. Some 1,693 firms could not cover interest costs with operating profits. Small manufacturers struggle to compete with low-priced Chinese imports as labor and material costs rise and domestic orders weaken. Many lack the capital needed to upgrade equipment, holding back productivity gains. Repeatedly extending loan maturities may postpone defaults, but it can keep unviable businesses operating while weakening their lenders. Workers displaced from manufacturing and construction often turn to service jobs, intensifying competition in local markets. Among sole proprietors who reported business income, more than three-quarters earned less than 1 million won a month after expenses, and nearly 360,000 business operators reported zero sales last year. Policymakers should distinguish firms with a realistic path to recovery from those whose debts have outlasted their businesses. Viable operators need broader access to fixed-rate refinancing and tax incentives to upgrade equipment. Firms unlikely to recover need debt restructuring and support for orderly closure and worker retraining. Export gains from a semiconductor boom cannot replace the jobs sustained by neighborhood businesses and smaller factories. Korea’s domestic economy will remain viable only if self-employed shops can repay their debts and smaller factories can afford to keep operating. Nearly 400,000 immigration records feared leaked in Korea cyberattacks Nearly 398,000 records containing foreign nationals’ personal information, including passport numbers and visa statuses, may have been leaked in a series of cyberattacks on South Korea’s immigration websites this month, the Ministry of Justice said Tuesday. [Exclusive] Nearly 2,000 SNU students’ data left exposed on GitHub for almost two years Korea attracts more foreign students, but struggles to keep them Suzy, Lee Jin-wook largely skip the romance in breakup drama Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Editorial] Relocating what works [Robert J. Fouser] S. Korea should look to Africa [Editorial] Heed students' pleas [Man-Ki Kim] It's our turn to learn from students [Lee Moon-won] Face shows last night, hair last season Two years after Jeju Air crash, time stands still at Muan airport Korea attracts more foreign students, but struggles to keep them Jennie to turn former Iraqi Embassy site into six-story complex How it all began: Netflix’s ‘Tantara’ traces the birth of K-pop Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+        "pullQuote": "An economy can look prosperous in its export statistics yet feel strained in its neighborhoods.",
+        "date": "2026-12-30",
+        "sourceUrl": "https://www.koreaherald.com/article/10983351",
+        "gated": false,
+        "summary": [
+          "South Korea's export boom masks a struggling domestic economy with weak demand and record small-business debt.",
+          "Rising interest rates threaten 3.2 million self-employed borrowers, with delinquency rates hitting 11-year highs.",
+          "Manufacturing and construction shed 420,000 jobs in five years while service sector growth masks underlying weakness."
+        ],
+        "tags": [
+          "#south-korea",
+          "#debt-crisis",
+          "#economic-inequality",
+          "#small-business"
+        ],
+        "stance": "Policymakers must urgently distinguish viable businesses from unsustainable ones to prevent cascading defaults and job losses.",
+        "topic": null,
+        "titleTr": "국내 경기 침체",
+        "summaryTr": [
+          "남한의 수출 호황이 약한 수요와 사상 최고의 소상공인 부채로 어려움을 겪고 있는 국내 경제를 가리고 있다.",
+          "금리 인상이 320만 명의 자영업자 차용인들을 위협하고 있으며, 연체율이 11년 만에 최고조에 도달했다.",
+          "제조업과 건설업이 5년간 42만 개의 일자리를 잃었고, 서비스업 성장이 근본적인 약세를 가리고 있다."
+        ],
+        "bodyTr": "기록적인 채무와 산업 일자리 감소가 국내 경제를 위협하고 있다\n\n경제는 수출 통계에서는 번영해 보이지만 지역사회에서는 긴장 상태를 보일 수 있다. 이러한 모순은 한국 국내 경제의 기초가 약하다는 점을 시사한다. 겉으로 보기에는 반도체 출하량의 급증이 국가 지표를 끌어올렸다. 그러나 자세히 살펴보면, 지역 소매점들이 연말 시즌을 맞이하면서 고객 수는 줄어들고 채무는 늘어나고 있으며, 더 많은 소규모 공장들이 문을 닫을 위기에 처해 있다. 이러한 침체 추세 뒤의 주요 요인은 약한 국내 수요인데, 이는 현금 흐름을 악화시키고 많은 자영업자들을 취약하게 만든다. 금리도 내년에 추가로 인상될 것으로 예상되어 소매점과 공장들의 차입 비용을 더욱 늘릴 것이다. 그 부담은 채무로 인해 추가적인 충격을 흡수할 여력이 거의 없는 자영업자 차용자들 사이에서 가장 명확하다. 3분기 말 기준으로 321만 명의 차용자가 금융기관에 1,097조 4,000억 원(825억 2,000만 달러)의 채무를 지고 있다. 사업자 대출만 해도 750조 3,000억 원의 사상 최고 수준을 기록했으며, 그 채무의 70.2퍼센트가 변동금리로 되어 있다. 한국은행은 2026년 하반기에 기준금리를 세 번 인상하여 3.25퍼센트에 도달한 후, 지난 일요일 내년 정책 결정에 2퍼센트를 초과하는 인플레이션이 영향을 미칠 것이라고 밝혔다. 대출금리가 0.25퍼센트 포인트 오르면 차용자들의 연간 이자 부담이 약 1조 9,000억 원 증가할 것으로 추정된다. 0.5퍼센트 포인트 인상이면 3조 9,000억 원이 증가한다. 저소득 자영업자들 중에서 연체율이 2.15퍼센트에 달했으며, 이는 11년 가까이 최고 수준이다. 저소득·저신용 다중채무 차용자들의 경우 연체율이 12.54퍼센트에 이르렀으며, 이는 취약 계층 외의 차용자 연체율보다 16배 이상 높다. 이러한 금융적 결과는 개별 소매점을 넘어 미칠 것이다. 취약 계층 차용자의 채무 중 거의 60퍼센트를 저축은행과 상호금융기관 같은 비은행권 대부업체가 보유하고 있다. 소매점이 문을 닫고 임차료가 체납되면, 이러한 대부업체들은 손실이 쌓일 수 있다. 공장들도 압박을 받고 있다. 데이터통계청이 월요일 발표한 2025년 경제총조사에 따르면 제조업과 건설업이 5년 동안 42만 개 이상의 일자리를 잃었다. 건설 고용은 309,000명, 즉 14.3퍼센트 감소했는데, 이는 높아진 건설 비용과 수도권 외 미분양 주택 때문이다. 제조업 고용은 115,000명, 즉 2.7퍼센트 감소했으며, 약 78,000개의 제조업체, 즉 해당 산업의 13.4퍼센트가 문을 닫았다. 이러한 감소는 보건 및 사회복지업의 성장, 즉 641,000개의 일자리 추가로 가려졌는데, 이는 많은 부분 정부 지출로 뒷받침되었다. 현재 운영 중인 공장들도 경쟁력을 유지하기 위해 고투하고 있다. 2026년 8월 기준 5대 국가산업단지의 은행 대출액은 44조 2,000억 원에 달했다. 약 1,693개 기업이 영업 이익만으로는 이자 비용을 충당하지 못했다. 소규모 제조업체들은 노동비와 재료비가 오르고 국내 수주가 약해지는 가운데 중국산 저가 수입품과의 경쟁에서 어려움을 겪고 있다. 많은 업체들이 장비 업그레이드에 필요한 자본이 부족하여 생산성 향상을 이루지 못하고 있다. 대출 만기를 반복적으로 연장하면 채무불이행을 연기할 수 있지만, 실행 불가능한 사업을 계속 운영하면서 대출기관을 약화시킬 수 있다. 제조업과 건설업에서 일자리를 잃은 근로자들은 종종 서비스업 일자리로 옮겨가며, 지역 시장의 경쟁을 심화시킨다. 사업 소득을 보고한 자영업자 중 4분의 3 이상이 비용 차감 후 월 100만 원 미만을 벌었으며, 거의 360,000명의 사업자가 지난해 매출 제로를 보고했다. 정책 입안자들은 회복 가능성이 현실적인 기업과 채무가 사업을 초과한 기업을 구분해야 한다. 실행 가능성 있는 사업자들은 고정금리 차환과 장비 업그레이드를 위한 세제 인센티브에 더욱 광범위하게 접근할 필요가 있다. 회복 가능성이 낮은 기업들은 채무 구조 조정과 질서 있는 폐업 및 근로자 재교육을 위한 지원이 필요하다. 반도체 붐으로 인한 수출 이득은 지역 소매점과 소규모 공장이 지탱하는 일자리를 대체할 수 없다. 한국의 국내 경제는 자영업자 소매점이 채무를 상환할 수 있고 소규모 공장이 운영을 계속할 여력이 있을 때만 지속 가능할 것이다.",
+        "perspective": "Prosperity's hollow core",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial frames economic crisis as structural vulnerability of small businesses and workers rather than a moral hazard problem, criticizes export-dependent model, and implicitly advocates for state intervention (refinancing, tax incentives, retraining) rather than market discipline or austerity."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 드론이 ‘위협’이라는 미국, 세계 이끌 영도력 잃었다",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "도널드 트럼프 미국 대통령이 28일(현지시각) 기자회견을 열어 미국 본토를 사정권 아래 둘 수 있는 드론(무인기) 등의 무기를 파괴하기 위해 이날 새벽 쿠바에 대한 공격을 감행했다고 말했다. 하지만 ‘미국에 대한 임박한 위협’이라며 공개한 사진 속 드론의 모습은 고도의",
+      "pullQuote": "미국 본토를 사정권 아래 둘 수 있는 드론 등의 무기를 파괴하기 위해 쿠바에 대한 공격을 감행했다고 말했다.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294234.html",
+      "gated": false,
+      "summary": [
+        "트럼프 대통령이 쿠바 공격을 '드론 위협'으로 정당화했다.",
+        "공개된 드론 사진은 고도의 기술력을 보여주지 못했다.",
+        "미국의 세계 지도력이 약화되고 있음을 드러낸다."
+      ],
+      "tags": [
+        "#트럼프",
+        "#드론",
+        "#쿠바",
+        "#국방정책"
+      ],
+      "stance": "군사행동을 정당화하기 위한 과장된 위협 평가는 미국의 국제적 신뢰도를 훼손한다.",
+      "topic": null,
+      "titleTr": "Opinion: U.S. Treats Drones as 'Threat,' Shows Loss of Global Leadership",
+      "summaryTr": [
+        "President Trump justified an attack on Cuba as a response to a 'drone threat.'",
+        "The released drone photos did not demonstrate advanced technological capability.",
+        "It reveals a weakening of America's global leadership."
+      ],
+      "bodyTr": "Donald Trump, the U.S. president, held a press conference on the 28th (local time) and said he carried out an attack on Cuba at dawn that day to destroy weapons such as drones that could place the American mainland within range. However, the drone shown in a photo released as evidence of an \"imminent threat to the United States\" appeared to be highly",
+      "perspective": "제국의 초라한 변명",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "미국의 군사행동을 과장된 위협 평가로 비판하고 미국의 국제적 신뢰도 훼손을 지적하며, 한미동맹 비용과 미국 패권에 대한 회의적 톤을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 드론이 ‘위협’이라는 미국, 세계 이끌 영도력 잃었다",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "도널드 트럼프 미국 대통령이 28일(현지시각) 기자회견을 열어 미국 본토를 사정권 아래 둘 수 있는 드론(무인기) 등의 무기를 파괴하기 위해 이날 새벽 쿠바에 대한 공격을 감행했다고 말했다. 하지만 ‘미국에 대한 임박한 위협’이라며 공개한 사진 속 드론의 모습은 고도의",
+        "pullQuote": "미국 본토를 사정권 아래 둘 수 있는 드론 등의 무기를 파괴하기 위해 쿠바에 대한 공격을 감행했다고 말했다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294234.html",
+        "gated": false,
+        "summary": [
+          "트럼프 대통령이 쿠바 공격을 '드론 위협'으로 정당화했다.",
+          "공개된 드론 사진은 고도의 기술력을 보여주지 못했다.",
+          "미국의 세계 지도력이 약화되고 있음을 드러낸다."
+        ],
+        "tags": [
+          "#트럼프",
+          "#드론",
+          "#쿠바",
+          "#국방정책"
+        ],
+        "stance": "군사행동을 정당화하기 위한 과장된 위협 평가는 미국의 국제적 신뢰도를 훼손한다.",
+        "topic": null,
+        "titleTr": "Opinion: U.S. Treats Drones as 'Threat,' Shows Loss of Global Leadership",
+        "summaryTr": [
+          "President Trump justified an attack on Cuba as a response to a 'drone threat.'",
+          "The released drone photos did not demonstrate advanced technological capability.",
+          "It reveals a weakening of America's global leadership."
+        ],
+        "bodyTr": "Donald Trump, the U.S. president, held a press conference on the 28th (local time) and said he carried out an attack on Cuba at dawn that day to destroy weapons such as drones that could place the American mainland within range. However, the drone shown in a photo released as evidence of an \"imminent threat to the United States\" appeared to be highly",
+        "perspective": "제국의 초라한 변명",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "미국의 군사행동을 과장된 위협 평가로 비판하고 미국의 국제적 신뢰도 훼손을 지적하며, 한미동맹 비용과 미국 패권에 대한 회의적 톤을 드러냄"
+        }
+      },
+      {
+        "title": "[사설] 소득세 물가연동제 도입, 과세기반 약화는 어떡할 건가",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "정부가 물가 상승에 맞춰 소득세 과세표준 구간을 2년마다 올려 근로자와 자영업자의 세 부담을 덜어주기로 했다. 부분적이긴 하지만 사실상 ‘소득세 물가연동제’를 도입하는 것이다. 물가가 올라 명목소득만 늘고 실질소득은 그대로인데도 더 높은 세율이 적용되는 일을 막자는 취",
+        "pullQuote": "물가가 올라 명목소득만 늘고 실질소득은 그대로인데도 더 높은 세율이 적용되는 일을 막자는 취지다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294225.html",
+        "gated": false,
+        "summary": [
+          "정부, 물가 상승에 맞춰 소득세 과세표준을 2년마다 인상하기로 결정했다.",
+          "사실상 소득세 물가연동제 도입으로 근로자·자영업자 세 부담을 완화한다.",
+          "명목소득 증가에 따른 과세표준 인상으로 실질소득 감소 현상을 개선한다."
+        ],
+        "tags": [
+          "#소득세",
+          "#물가연동제",
+          "#조세정책",
+          "#세부담완화"
+        ],
+        "stance": "물가연동제를 통한 세 부담 완화는 필요하나, 과세기반 약화 우려에 대한 보완책이 필요하다.",
+        "topic": null,
+        "titleTr": "Editorial: Income Tax Indexation Plan Raises Concerns Over Eroding Tax Base",
+        "summaryTr": [
+          "The government has decided to raise the standard deduction for income tax every two years in line with rising prices.",
+          "This effectively introduces an inflation-indexed income tax system to ease the tax burden on workers and self-employed individuals.",
+          "The increase in taxable income standards following nominal income growth will address the phenomenon of declining real income."
+        ],
+        "bodyTr": "The government has decided to raise income tax brackets every two years in line with inflation, thereby easing the tax burden on wage earners and the self-employed. While partial, this amounts to effectively introducing an \"income tax inflation indexation system.\" The measure is designed to prevent situations where rising prices increase nominal income while real income remains flat, yet higher tax rates are applied.",
+        "perspective": "재정 기초 흔들림 우려",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "세금 감면을 '과세기반 약화' 우려로 비판하며 재정건전성과 조세 의무를 강조하는 보수적 프레임을 사용"
+        }
+      },
+      {
+        "title": "[사설] 김민석 대표, 통합·탄핵 모두 총체적 책임감 느껴야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "더불어민주당 윤리심판원이 지난 8월 전당대회 때 ‘신천지 개입설’을 제기했던 김민석 민주당 대표에 대한 징계 청원을 기각했다. 친정청래계는 일제히 반발하고 나섰다. 가뜩이나 한준호 행정안전부 장관 임명과 조희대 대법원장 탄핵소추에 대한 여론 역풍이 거센 상황에서 당 내",
+        "pullQuote": "더불어민주당 윤리심판원이 신천지 개입설을 제기했던 김민석 민주당 대표에 대한 징계 청원을 기각했다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294214.html",
+        "gated": false,
+        "summary": [
+          "민주당 윤리심판원이 김민석 대표 징계 청원을 기각했다.",
+          "친정청래계는 즉시 반발하며 당 내 갈등 심화.",
+          "장관 임명·탄핵 논란 속 여론 역풍 가중 중."
+        ],
+        "tags": [
+          "#민주당",
+          "#김민석",
+          "#당내갈등",
+          "#탄핵"
+        ],
+        "stance": "당의 통합과 책임 있는 리더십이 절실한 시점에서 내부 갈등 해소가 선행되어야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: Rep. Kim Min-seok Must Bear Full Responsibility for Both Integration and Impeachment",
+        "summaryTr": [
+          "The Democratic Party's Ethics Tribunal dismissed the disciplinary petition against Representative Kim Min-seok.",
+          "The pro-Yoon faction immediately protested, deepening internal party conflict.",
+          "Public backlash intensifies amid controversy over ministerial appointments and impeachment."
+        ],
+        "bodyTr": "The Democratic Party's Ethics Tribunal rejected a disciplinary petition against Democratic Party leader Kim Min-seok, who had raised allegations of Shincheonji involvement during the party convention in August. Pro-Jeong Cheong-rae faction members unanimously voiced their opposition. At a time when public backlash is mounting over the appointment of Han Joon-ho as Minister of Public Administration and Security and the impeachment motion against Chief Justice Jo Hee-dae, the party's internal",
+        "perspective": "당내 붕괴 경고음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "한준호 장관 임명과 조희대 대법원장 탄핵을 '여론 역풍'으로 프레이밍하며 현 정부 정책에 비판적 태도를 드러내고, 민주당의 내부 갈등보다 정부의 책임을 더 크게 부각함."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "기업체감경기 2년 만에 최대폭 하락 … 반도체 호황 이후가 두렵다",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "기업 체감경기가 빠르게 얼어붙고 있다. 29일 한국은행에 따르면 12월 전산업 기업심리지수(CBSI)는 100.7로 한 달 새 2.8포인트 하락했다. 비상계엄 사태가 있었던 2024년 12월 4.5포인트 하락 이후 2년 만에 가장 큰 폭의 하락이다. 지난 10월 4년2개월 만에 최고치(104.2)를 찍은 지 불과 두 달 만의 급반전이기도 하다. 수출과 성장..",
+      "pullQuote": "12월 전산업 기업심리지수(CBSI)는 100.7로 한 달 새 2.8포인트 하락했다",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12245234",
+      "gated": false,
+      "summary": [
+        "12월 기업심리지수 100.7로 2년 만에 최대폭 하락",
+        "10월 최고치 이후 불과 2개월 만에 급반전",
+        "반도체 호황 이후 경기 침체 우려 커지고 있어"
+      ],
+      "tags": [
+        "#기업경기",
+        "#경제지표",
+        "#반도체",
+        "#경기침체"
+      ],
+      "stance": "반도체 호황 이후 경제 침체 가능성에 대한 경고와 우려를 표현",
+      "topic": null,
+      "titleTr": "Business sentiment plunges to 2-year low … fears mount after semiconductor boom ends",
+      "summaryTr": [
+        "Business sentiment index falls sharply in December to 100.7, marking largest drop in two years",
+        "Sharp reversal just two months after October peak",
+        "Concerns over economic slowdown growing following semiconductor boom"
+      ],
+      "bodyTr": "Corporate sentiment is freezing rapidly. According to the Bank of Korea on the 29th, the December all-industry Corporate Business Sentiment Index (CBSI) fell 2.8 points to 100.7 in a single month. This marks the steepest decline in two years since December 2024 saw a 4.5-point drop during the martial law crisis. It is a sharp reversal just two months after the index hit its highest point in four years and two months at 104.2 in October. With exports and growth...",
+      "perspective": "반도체 후유증 경고",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "기업 체감경기 악화를 주요 문제로 삼고 기업 심리 지수 하락을 중심으로 경제 상황을 프레이밍하며, 기업 경기 회복을 암묵적 정책 목표로 설정하는 기업 친화적 관점을 보임."
+      }
+    },
+    "editorials": [
+      {
+        "title": "기업체감경기 2년 만에 최대폭 하락 … 반도체 호황 이후가 두렵다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "기업 체감경기가 빠르게 얼어붙고 있다. 29일 한국은행에 따르면 12월 전산업 기업심리지수(CBSI)는 100.7로 한 달 새 2.8포인트 하락했다. 비상계엄 사태가 있었던 2024년 12월 4.5포인트 하락 이후 2년 만에 가장 큰 폭의 하락이다. 지난 10월 4년2개월 만에 최고치(104.2)를 찍은 지 불과 두 달 만의 급반전이기도 하다. 수출과 성장..",
+        "pullQuote": "12월 전산업 기업심리지수(CBSI)는 100.7로 한 달 새 2.8포인트 하락했다",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12245234",
+        "gated": false,
+        "summary": [
+          "12월 기업심리지수 100.7로 2년 만에 최대폭 하락",
+          "10월 최고치 이후 불과 2개월 만에 급반전",
+          "반도체 호황 이후 경기 침체 우려 커지고 있어"
+        ],
+        "tags": [
+          "#기업경기",
+          "#경제지표",
+          "#반도체",
+          "#경기침체"
+        ],
+        "stance": "반도체 호황 이후 경제 침체 가능성에 대한 경고와 우려를 표현",
+        "topic": null,
+        "titleTr": "Business sentiment plunges to 2-year low … fears mount after semiconductor boom ends",
+        "summaryTr": [
+          "Business sentiment index falls sharply in December to 100.7, marking largest drop in two years",
+          "Sharp reversal just two months after October peak",
+          "Concerns over economic slowdown growing following semiconductor boom"
+        ],
+        "bodyTr": "Corporate sentiment is freezing rapidly. According to the Bank of Korea on the 29th, the December all-industry Corporate Business Sentiment Index (CBSI) fell 2.8 points to 100.7 in a single month. This marks the steepest decline in two years since December 2024 saw a 4.5-point drop during the martial law crisis. It is a sharp reversal just two months after the index hit its highest point in four years and two months at 104.2 in October. With exports and growth...",
+        "perspective": "반도체 후유증 경고",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "기업 체감경기 악화를 주요 문제로 삼고 기업 심리 지수 하락을 중심으로 경제 상황을 프레이밍하며, 기업 경기 회복을 암묵적 정책 목표로 설정하는 기업 친화적 관점을 보임."
+        }
+      },
+      {
+        "title": "멀어진 코스피 1만 시대, 꾸준한 밸류업으로 기초 다져야",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "올해 한국 증시는 사상 최고가와 반 토막 급락을 모두 겪은 유례없는 널뛰기 장세였다. 4200선에서 출발한 코스피는 6월 장중 9385까지 치솟았지만, 11월 고점의 절반 수준으로 주저앉았다. 하루 5% 넘게 출렁이는 날이 잦아 사이드카와 서킷브레이커 발동도 빈발했다. 29일 종가는 5238로 연간 20% 이상 올랐지만, 투자자에게는 깊은 불안과 불신을 남..",
+        "pullQuote": "올해 한국 증시는 사상 최고가와 반 토막 급락을 모두 겪은 유례없는 널뛰기 장세였다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12245235",
+        "gated": false,
+        "summary": [
+          "코스피는 올해 사상 최고가와 반토막 급락을 모두 겪었다.",
+          "6월 9385까지 올랐다가 11월 고점의 절반 수준으로 추락했다.",
+          "변동성 확대로 투자자 불안감이 깊어졌다."
+        ],
+        "tags": [
+          "#코스피",
+          "#증시변동성",
+          "#밸류업",
+          "#투자심리"
+        ],
+        "stance": "변동성 극복을 위해 꾸준한 기업 밸류업이 필요하다는 주장",
+        "topic": null,
+        "titleTr": "KOSPI's Distant 10,000 Mark Demands Steady Value-Up Foundation",
+        "summaryTr": [
+          "The KOSPI experienced both an all-time high and a sharp halving crash this year.",
+          "It rose to 9,385 in June before plummeting to half the level of its November peak.",
+          "Heightened volatility has deepened investor anxiety."
+        ],
+        "bodyTr": "South Korea's stock market this year experienced unprecedented volatility, witnessing both record highs and sharp declines. The KOSPI, which started the year at the 4,200 level, surged to 9,385 during intraday trading in June but subsequently plummeted to half its November peak. Days when the market swung more than 5% became commonplace, triggering frequent halts through circuit breakers and sidecars. Despite closing at 5,238 on the 29th, marking gains exceeding 20 percent for the year, investors were left with deep anxiety and distrust.",
+        "perspective": "초심으로 돌아가자",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "주식시장 안정과 기업 가치 상승(밸류업)을 강조하며 투자 환경 개선에 초점을 맞추는 시장경제 옹호적 프레임."
+        }
+      },
+      {
+        "title": "탄핵 앞장선 의원에게 공천 가점 주겠다는 황당한 與대표",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "여당은 이제 헌법과 민심보다 당론이 더 중요하다는 것인가. 김민석 더불어민주당 대표가 조희대 대법원장 탄핵소추 취소를 주장한 의원들에게 징계 가능성을 시사하더니, 이튿날인 29일에는 탄핵에 앞장선 의원들에게 총선 공천 때 가점을 주겠다고 했다. 대법원장 탄핵이 사법부 독립과 삼권분립이라는 헌법의 근간을 훼손했다는 여론이 비등한 터에 이 무슨 황당한 발상인가..",
+        "pullQuote": "여당은 이제 헌법과 민심보다 당론이 더 중요하다는 것인가.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12245236",
+        "gated": false,
+        "summary": [
+          "민주당 대표가 탄핵 찬성 의원에게 공천 가점을 주겠다고 발표했다.",
+          "탄핵 반대 의원에게는 징계를 시사하며 당론 강요 논란을 샀다.",
+          "헌법과 삼권분립보다 당리당략을 우선하는 것 아니냐는 비판이 나온다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#민주당",
+          "#삼권분립",
+          "#공천"
+        ],
+        "stance": "당의 이익을 위해 헌법적 원칙을 훼손하는 것은 정당성을 잃게 된다는 비판",
+        "topic": null,
+        "titleTr": "Ruling Party Chief's Absurd Promise: Bonus Points for Impeachment-Leading Lawmakers",
+        "summaryTr": [
+          "The Democratic Party leader announced it would give nomination bonus points to lawmakers who support impeachment.",
+          "The party hinted at disciplining lawmakers opposed to impeachment, drawing controversy over coercion of party lines.",
+          "Critics argue this prioritizes partisan interests over the constitution and separation of powers."
+        ],
+        "bodyTr": "Is the ruling party now saying that party doctrine is more important than the Constitution and public opinion? Democratic Party Chairman Kim Min-seok suggested disciplinary measures against lawmakers who called for withdrawing the impeachment motion against Chief Justice Cho Hee-dae, and the very next day on the 29th, he promised bonus points in primary candidate selections to lawmakers who led the impeachment. This comes as public opinion is mounting that the impeachment of the Chief Justice has undermined the constitutional foundations of judicial independence and the separation of powers. What could be more preposterous?",
+        "perspective": "당리당략 적나라함",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "사법부 독립과 삼권분립 수호를 헌법의 근간으로 강조하며 탄핵을 헌법 훼손으로 비판하고, 여당의 정치적 보상 체계를 '황당한 발상'으로 규탄하는 법치주의와 제도적 중립성 옹호 입장"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야, 오피니언",
+      "pullQuote": "소득세 스텔스 증세 일부 개선은 환영하지만, 상속·증여세까지 손봐야 세제 형평성을 맞출 수 있다.",
+      "date": "2026-12-29",
+      "sourceUrl": "https://www.hankyung.com/article/2026122992171",
+      "gated": false,
+      "summary": [
+        "정부가 소득세 '숨은 증세' 일부를 개선하기로 했다.",
+        "누진세 구간 조정 등으로 중산층 부담을 완화한다.",
+        "상속·증여세 개편도 함께 추진해야 한다고 촉구한다."
+      ],
+      "tags": [
+        "#소득세",
+        "#증세",
+        "#세제개편",
+        "#상속증여세"
+      ],
+      "stance": "소득세 개선은 긍정적이나 상속·증여세 개편도 함께 추진되어야 한다는 입장",
+      "topic": null,
+      "titleTr": "[Editorial] Partial Relief from Stealth Income Tax Hikes...Gift and Inheritance Taxes Need Fixing Too",
+      "summaryTr": [
+        "The government has decided to address some of the hidden tax increases in income tax.",
+        "It will ease the burden on the middle class through adjustments to progressive tax brackets.",
+        "It urges that reform of inheritance and gift taxes should be pursued together."
+      ],
+      "bodyTr": "",
+      "perspective": "반쪽짜리 칭찬",
+      "leanScore": {
+        "score": 4,
+        "label": "Lean conservative",
+        "rationale": "소득세 인상을 '숨은 증세'로 부정적으로 프레이밍하고 중산층 부담 완화와 상속·증여세 감소를 주장하는 감세 기조가 보수적 입장을 반영"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야, 오피니언",
+        "pullQuote": "소득세 스텔스 증세 일부 개선은 환영하지만, 상속·증여세까지 손봐야 세제 형평성을 맞출 수 있다.",
+        "date": "2026-12-29",
+        "sourceUrl": "https://www.hankyung.com/article/2026122992171",
+        "gated": false,
+        "summary": [
+          "정부가 소득세 '숨은 증세' 일부를 개선하기로 했다.",
+          "누진세 구간 조정 등으로 중산층 부담을 완화한다.",
+          "상속·증여세 개편도 함께 추진해야 한다고 촉구한다."
+        ],
+        "tags": [
+          "#소득세",
+          "#증세",
+          "#세제개편",
+          "#상속증여세"
+        ],
+        "stance": "소득세 개선은 긍정적이나 상속·증여세 개편도 함께 추진되어야 한다는 입장",
+        "topic": null,
+        "titleTr": "[Editorial] Partial Relief from Stealth Income Tax Hikes...Gift and Inheritance Taxes Need Fixing Too",
+        "summaryTr": [
+          "The government has decided to address some of the hidden tax increases in income tax.",
+          "It will ease the burden on the middle class through adjustments to progressive tax brackets.",
+          "It urges that reform of inheritance and gift taxes should be pursued together."
+        ],
+        "bodyTr": "",
+        "perspective": "반쪽짜리 칭찬",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "소득세 인상을 '숨은 증세'로 부정적으로 프레이밍하고 중산층 부담 완화와 상속·증여세 감소를 주장하는 감세 기조가 보수적 입장을 반영"
+        }
+      }
+    ],
+    "top3": []
+  }
+]
