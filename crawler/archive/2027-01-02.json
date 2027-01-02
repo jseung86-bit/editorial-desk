@@ -1,0 +1,902 @@
+[
+  {
+    "id": "koreatimes",
+    "name": "The Korea Times",
+    "nameEn": "The Korea Times",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreatimes.co.kr",
+    "editorialUrl": "https://www.koreatimes.co.kr/opinion/editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#2E5C8A",
+    "est": 1950,
+    "circulation": "160K",
+    "gated": false,
+    "editorial": {
+      "title": "What it takes to lead a divided nation",
+      "kicker": "The Korea Times · Editorial",
+      "byline": "EDITORIAL",
+      "body": "President Lee Jae Myung vowed on his first day in office to become a leader for everyone, not just one celebrated by his supporters. He placed nati...",
+      "pullQuote": "President Lee Jae Myung vowed to become a leader for everyone, not just one celebrated by his supporters.",
+      "date": "2026-12-31",
+      "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261231/ed-what-it-takes-to-lead-a-divided-nation",
+      "gated": false,
+      "summary": [
+        "President Lee Jae Myung pledges to lead all citizens, not just supporters.",
+        "Bridging national divisions requires inclusive governance and unity.",
+        "Leadership demands transcending partisan lines to serve the entire nation."
+      ],
+      "tags": [
+        "#leadership",
+        "#political-unity",
+        "#divided-nation",
+        "#governance"
+      ],
+      "stance": "Inclusive leadership is essential for healing a fractured political landscape.",
+      "topic": null,
+      "titleTr": "분열된 국가를 이끌기 위해 필요한 것",
+      "summaryTr": [
+        "이재명 대통령 당선인이 지지자뿐 아니라 모든 국민을 이끌겠다고 다짐했다.",
+        "국론 분열을 극복하기 위해서는 포용적 국정 운영과 단합이 필요하다.",
+        "지도자는 당파적 선을 초월해 국민 전체를 섬기는 책임을 져야 한다."
+      ],
+      "bodyTr": "I'd be happy to help translate this editorial into Korean, but it appears the text was cut off mid-sentence. Could you please provide the complete editorial body text? The excerpt ends at \"He placed nati...\" which seems incomplete.\n\nOnce you provide the full text, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure.",
+      "perspective": "Unity theater, skepticism optional",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "The editorial focuses on generic appeals to unity and inclusive leadership without critiquing specific policies, actors, or ideological positions from either left or right."
+      }
+    },
+    "editorials": [
+      {
+        "title": "What it takes to lead a divided nation",
+        "kicker": "The Korea Times · Editorial",
+        "byline": "EDITORIAL",
+        "body": "President Lee Jae Myung vowed on his first day in office to become a leader for everyone, not just one celebrated by his supporters. He placed nati...",
+        "pullQuote": "President Lee Jae Myung vowed to become a leader for everyone, not just one celebrated by his supporters.",
+        "date": "2026-12-31",
+        "sourceUrl": "https://www.koreatimes.co.kr/opinion/editorial/20261231/ed-what-it-takes-to-lead-a-divided-nation",
+        "gated": false,
+        "summary": [
+          "President Lee Jae Myung pledges to lead all citizens, not just supporters.",
+          "Bridging national divisions requires inclusive governance and unity.",
+          "Leadership demands transcending partisan lines to serve the entire nation."
+        ],
+        "tags": [
+          "#leadership",
+          "#political-unity",
+          "#divided-nation",
+          "#governance"
+        ],
+        "stance": "Inclusive leadership is essential for healing a fractured political landscape.",
+        "topic": null,
+        "titleTr": "분열된 국가를 이끌기 위해 필요한 것",
+        "summaryTr": [
+          "이재명 대통령 당선인이 지지자뿐 아니라 모든 국민을 이끌겠다고 다짐했다.",
+          "국론 분열을 극복하기 위해서는 포용적 국정 운영과 단합이 필요하다.",
+          "지도자는 당파적 선을 초월해 국민 전체를 섬기는 책임을 져야 한다."
+        ],
+        "bodyTr": "I'd be happy to help translate this editorial into Korean, but it appears the text was cut off mid-sentence. Could you please provide the complete editorial body text? The excerpt ends at \"He placed nati...\" which seems incomplete.\n\nOnce you provide the full text, I'll translate it into natural, journalistic Korean while preserving the tone, meaning, and paragraph structure.",
+        "perspective": "Unity theater, skepticism optional",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "The editorial focuses on generic appeals to unity and inclusive leadership without critiquing specific policies, actors, or ideological positions from either left or right."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankook",
+    "name": "한국일보",
+    "nameEn": "The Hankook Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankookilbo.com",
+    "editorialUrl": "https://www.hankookilbo.com/news/opinion/editorial",
+    "lean": "중도",
+    "leanEn": "Centrist",
+    "leanColor": "#4A6B52",
+    "est": 1954,
+    "circulation": "280K",
+    "gated": false,
+    "editorial": {
+      "title": "로비스트 양성화 추진, 영향력 비대화 없도록",
+      "kicker": "한국일보 · 사설",
+      "byline": "사설",
+      "body": "① 국민권익위원회는 음성적 대관활동을 규제하려고 로비규제법 제정안을 마련했습니다. ② 법안은 로비스트 등록과 분기별 활동 보고 및 5년마다 등록 갱신을 의무로 정했습니다. ③ 정부는 투명성 강화 효과를 기대하지만 대기업 영향력 확대 우려에 대한 대책도 마련해야 합니다.",
+      "summary": [
+        "국민권익위, 로비스트 등록제 법안 추진으로 음성적 대관활동 규제",
+        "분기별 활동보고와 5년 갱신으로 투명성 강화 목표",
+        "대기업 영향력 확대 우려에 대한 보완책 필요"
+      ],
+      "pullQuote": "로비스트 등록과 분기별 활동 보고 및 5년마다 등록 갱신을 의무로 정했습니다.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.hankookilbo.com/news/article/A2026123115030005718",
+      "gated": false,
+      "tags": [
+        "#로비규제",
+        "#투명성",
+        "#대관활동",
+        "#정책규제"
+      ],
+      "stance": "로비 양성화는 필요하나, 대기업 영향력 비대화 방지 방안이 함께 강화되어야 함",
+      "topic": null,
+      "titleTr": "Push to Legalize Lobbying Without Inflating Special Interest Power",
+      "summaryTr": [
+        "Anti-Corruption and Civil Rights Commission pushes for lobbyist registration system to regulate behind-the-scenes lobbying activities",
+        "Aims to enhance transparency through quarterly activity reports and five-year renewal requirements",
+        "Additional measures needed to address concerns about expanding influence of large corporations"
+      ],
+      "bodyTr": "The Anti-Corruption and Civil Rights Commission has prepared a bill to regulate illicit lobbying activities. The proposed legislation mandates the registration of lobbyists, quarterly activity reports, and renewal of registration every five years. While the government expects the measure to enhance transparency, it must also address concerns about expanded influence by large corporations.",
+      "perspective": "투명성 포장된 타협",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "대기업 영향력 확대를 우려하며 규제 강화를 강조하는 진보적 프레이밍으로, 투명성 강화를 통한 권력 견제 논리를 제시"
+      }
+    },
+    "editorials": [
+      {
+        "title": "로비스트 양성화 추진, 영향력 비대화 없도록",
+        "kicker": "한국일보 · 사설",
+        "byline": "사설",
+        "body": "① 국민권익위원회는 음성적 대관활동을 규제하려고 로비규제법 제정안을 마련했습니다. ② 법안은 로비스트 등록과 분기별 활동 보고 및 5년마다 등록 갱신을 의무로 정했습니다. ③ 정부는 투명성 강화 효과를 기대하지만 대기업 영향력 확대 우려에 대한 대책도 마련해야 합니다.",
+        "summary": [
+          "국민권익위, 로비스트 등록제 법안 추진으로 음성적 대관활동 규제",
+          "분기별 활동보고와 5년 갱신으로 투명성 강화 목표",
+          "대기업 영향력 확대 우려에 대한 보완책 필요"
+        ],
+        "pullQuote": "로비스트 등록과 분기별 활동 보고 및 5년마다 등록 갱신을 의무로 정했습니다.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.hankookilbo.com/news/article/A2026123115030005718",
+        "gated": false,
+        "tags": [
+          "#로비규제",
+          "#투명성",
+          "#대관활동",
+          "#정책규제"
+        ],
+        "stance": "로비 양성화는 필요하나, 대기업 영향력 비대화 방지 방안이 함께 강화되어야 함",
+        "topic": null,
+        "titleTr": "Push to Legalize Lobbying Without Inflating Special Interest Power",
+        "summaryTr": [
+          "Anti-Corruption and Civil Rights Commission pushes for lobbyist registration system to regulate behind-the-scenes lobbying activities",
+          "Aims to enhance transparency through quarterly activity reports and five-year renewal requirements",
+          "Additional measures needed to address concerns about expanding influence of large corporations"
+        ],
+        "bodyTr": "The Anti-Corruption and Civil Rights Commission has prepared a bill to regulate illicit lobbying activities. The proposed legislation mandates the registration of lobbyists, quarterly activity reports, and renewal of registration every five years. While the government expects the measure to enhance transparency, it must also address concerns about expanded influence by large corporations.",
+        "perspective": "투명성 포장된 타협",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "대기업 영향력 확대를 우려하며 규제 강화를 강조하는 진보적 프레이밍으로, 투명성 강화를 통한 권력 견제 논리를 제시"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "chosun",
+    "name": "조선일보",
+    "nameEn": "The Chosun Ilbo",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.chosun.com",
+    "editorialUrl": "https://www.chosun.com/opinion/editorial/",
+    "lean": "보수",
+    "leanEn": "Conservative",
+    "leanColor": "#B8342B",
+    "est": 1920,
+    "circulation": "1.2M",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 외환위기 30년, 일찍 터뜨린 ‘샴페인의 저주’ 잊지 말아야",
+      "kicker": "조선일보 · 사설",
+      "byline": "사설 · 논설위원실",
+      "body": "IMF 외환위기 30년을 맞아 과거의 경제적 과오를 반면교사 삼아 현 경제 상황을 진단함. 반도체 의존도가 심화된 수출 구조와 가파르게 상승한 국가 채무 비율 등 잠재적 위험 요인을 지적하며, 재정 건전성 확보와 산업 구조 개편을 통해 미래 경제 위기에 대비해야 함을 강조함.",
+      "pullQuote": "반도체 의존도가 심화된 수출 구조와 가파르게 상승한 국가 채무 비율 등 잠재적 위험 요인을 직시해야 한다.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.chosun.com/opinion/editorial/2027/01/02/H2IIT3XVYJC2JFLB6SHFW6NCBU/",
+      "gated": false,
+      "summary": [
+        "IMF 외환위기 30년, 과거의 경제적 과오를 교훈삼아야 한다.",
+        "반도체 의존도와 국가 채무 비율 상승이 잠재적 위험 요인이다.",
+        "재정 건전성과 산업 구조 개편으로 미래 위기에 대비해야 한다."
+      ],
+      "tags": [
+        "#외환위기",
+        "#경제위기대비",
+        "#산업구조개편",
+        "#재정건전성"
+      ],
+      "stance": "과거 IMF 위기의 교훈을 바탕으로 현재의 구조적 문제를 개선하고 선제적으로 경제 위기에 대비해야 한다는 주장",
+      "topic": null,
+      "titleTr": "Editorial: Three Decades After Currency Crisis, Don't Forget the 'Champagne Curse' We Popped Too Early",
+      "summaryTr": [
+        "Thirty years after the IMF foreign exchange crisis, we must learn from past economic mistakes.",
+        "Rising semiconductor dependence and national debt ratios pose potential risk factors.",
+        "We must prepare for future crises through fiscal soundness and industrial restructuring."
+      ],
+      "bodyTr": "As South Korea marks 30 years since the IMF foreign exchange crisis, this editorial takes lessons from past economic mistakes to diagnose the current economic situation. It points to potential risk factors including a deepening export structure dependent on semiconductors and a sharply rising national debt ratio. The piece emphasizes the need to prepare for future economic crises by securing fiscal soundness and restructuring industrial composition.",
+      "perspective": "과거 반복 강박증",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "구조적 경제 문제 진단과 재정 건전성 강조로 좌우 모두에 수용 가능한 중도적 위기 관리론을 제시하며, 특정 집단(재벌, 노조, 기업) 비판이나 옹호 없이 거시적 경제 정책에만 초점."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 외환위기 30년, 일찍 터뜨린 ‘샴페인의 저주’ 잊지 말아야",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "IMF 외환위기 30년을 맞아 과거의 경제적 과오를 반면교사 삼아 현 경제 상황을 진단함. 반도체 의존도가 심화된 수출 구조와 가파르게 상승한 국가 채무 비율 등 잠재적 위험 요인을 지적하며, 재정 건전성 확보와 산업 구조 개편을 통해 미래 경제 위기에 대비해야 함을 강조함.",
+        "pullQuote": "반도체 의존도가 심화된 수출 구조와 가파르게 상승한 국가 채무 비율 등 잠재적 위험 요인을 직시해야 한다.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2027/01/02/H2IIT3XVYJC2JFLB6SHFW6NCBU/",
+        "gated": false,
+        "summary": [
+          "IMF 외환위기 30년, 과거의 경제적 과오를 교훈삼아야 한다.",
+          "반도체 의존도와 국가 채무 비율 상승이 잠재적 위험 요인이다.",
+          "재정 건전성과 산업 구조 개편으로 미래 위기에 대비해야 한다."
+        ],
+        "tags": [
+          "#외환위기",
+          "#경제위기대비",
+          "#산업구조개편",
+          "#재정건전성"
+        ],
+        "stance": "과거 IMF 위기의 교훈을 바탕으로 현재의 구조적 문제를 개선하고 선제적으로 경제 위기에 대비해야 한다는 주장",
+        "topic": null,
+        "titleTr": "Editorial: Three Decades After Currency Crisis, Don't Forget the 'Champagne Curse' We Popped Too Early",
+        "summaryTr": [
+          "Thirty years after the IMF foreign exchange crisis, we must learn from past economic mistakes.",
+          "Rising semiconductor dependence and national debt ratios pose potential risk factors.",
+          "We must prepare for future crises through fiscal soundness and industrial restructuring."
+        ],
+        "bodyTr": "As South Korea marks 30 years since the IMF foreign exchange crisis, this editorial takes lessons from past economic mistakes to diagnose the current economic situation. It points to potential risk factors including a deepening export structure dependent on semiconductors and a sharply rising national debt ratio. The piece emphasizes the need to prepare for future economic crises by securing fiscal soundness and restructuring industrial composition.",
+        "perspective": "과거 반복 강박증",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "구조적 경제 문제 진단과 재정 건전성 강조로 좌우 모두에 수용 가능한 중도적 위기 관리론을 제시하며, 특정 집단(재벌, 노조, 기업) 비판이나 옹호 없이 거시적 경제 정책에만 초점."
+        }
+      },
+      {
+        "title": "[사설] 국민 70% “北 무력 도발 가능성” 근거 없는 불안 아니다",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "서울대와 본지가 실시한 여론조사에서 국민 71%가 북한의 도발 가능성을 우려함. 김정은의 적대 기조와 한미 동맹의 균열이 국민의 안보 불안을 가중하고 있음. 정부는 안보 위협을 과소평가하지 말고 실질적인 대책을 마련해야 함.",
+        "pullQuote": "국민의 안보 불안은 근거 없는 우려가 아니며, 정부는 실질적인 대책을 마련해야 한다.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2027/01/02/3THAGAEN4BGLVKOWLP4GULADKE/",
+        "gated": false,
+        "summary": [
+          "국민 71%가 북한 도발 가능성에 우려",
+          "김정은 적대 기조와 한미동맹 균열이 불안 심화",
+          "정부는 안보 위협을 과소평가하지 말아야 함"
+        ],
+        "tags": [
+          "#북한도발",
+          "#안보불안",
+          "#국방정책",
+          "#한미동맹"
+        ],
+        "stance": "국민 불안의 근거를 인정하고 정부의 선제적 안보 대응을 촉구",
+        "topic": null,
+        "titleTr": "Editorial: 70% of Public Fears North Korean Military Provocation—and Their Concerns Are Not Unfounded",
+        "summaryTr": [
+          "71% of citizens concerned about possibility of North Korean provocation",
+          "Kim Jong Un's hostile stance and cracks in South Korea-US alliance deepen anxiety",
+          "Government must not underestimate security threats"
+        ],
+        "bodyTr": "A survey conducted jointly by Seoul National University and this newspaper found that 71 percent of citizens are concerned about the possibility of North Korean provocation. Kim Jong-un's hostile stance and fissures in the South Korea-U.S. alliance are compounding public anxiety over security. The government must not underestimate security threats and should devise substantive countermeasures.",
+        "perspective": "불안감 대변인 역할",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "북한 도발 우려를 국민 불안의 정당한 근거로 인정하고 정부의 '선제적 안보 대응'을 촉구하는 것은 강경한 대북 정책과 안보 우선주의를 옹호하는 보수적 프레임."
+        }
+      },
+      {
+        "title": "[사설] “탄핵 싸움에 모든 걸 걸자” 與 대표부터 ‘모든 것’ 걸기를",
+        "kicker": "조선일보 · 사설",
+        "byline": "사설 · 논설위원실",
+        "body": "더불어민주당 김민석 대표가 조희대 대법원장 탄핵을 주장하며 당 차원의 총력 대응을 독려함. 그러나 여론은 탄핵에 부정적이며, 김 대표가 탄핵 실패 시 책임을 지지 않겠다는 입장을 밝혀 정치적 책임론과 거취 문제에 대한 비판이 제기되고 있음.",
+        "pullQuote": "탄핵 싸움에 모든 것을 걸라는 주장이 나오는 가운데, 실패 시 책임을 지지 않겠다는 입장은 모순적",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.chosun.com/opinion/editorial/2027/01/02/7ZQRS3ERSBAMNJYXTVU65L2GKE/",
+        "gated": false,
+        "summary": [
+          "민주당 김민석 대표, 조희대 대법원장 탄핵 총력 대응 촉구",
+          "여론은 탄핵에 부정적, 국민 지지 기반 약한 상황",
+          "탄핵 실패 책임 회피 논란으로 정치적 책임성 의문 제기"
+        ],
+        "tags": [
+          "#탄핵",
+          "#대법원장",
+          "#민주당",
+          "#정치책임"
+        ],
+        "stance": "탄핵 추진 전에 여론 수렴과 정치적 책임을 명확히 하는 것이 선행되어야 함",
+        "topic": null,
+        "titleTr": "[Editorial] \"Let's Stake Everything on the Impeachment Fight\" — Ruling Party Leader Puts Everything on the Line First",
+        "summaryTr": [
+          "Democratic Party leader Kim Min-seok urges all-out response to impeachment of Chief Justice Cho Hee-dae",
+          "Public opinion remains negative on impeachment, with weak foundation of popular support",
+          "Political accountability questioned as controversy over evading responsibility for impeachment failure emerges"
+        ],
+        "bodyTr": "Democratic Party Representative Kim Min-seok has called for the impeachment of Chief Justice Jo Hee-dae and urged an all-out party response. However, public opinion is negative toward the impeachment, and with Rep. Kim taking a position that he will not take responsibility if the impeachment fails, criticism is mounting over political accountability and questions about his political future.",
+        "perspective": "도박꾼의 허세",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "법치와 정치적 책임성을 강조하며 여당의 탄핵 추진을 무분별한 권력 투쟁으로 비판하는 프레임은 보수 진영의 제도 안정성과 책임 있는 정치 운영을 중시하는 입장을 반영"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "joongang",
+    "name": "중앙일보",
+    "nameEn": "The JoongAng",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.joongang.co.kr",
+    "editorialUrl": "https://www.joongang.co.kr/opinion",
+    "lean": "중도보수",
+    "leanEn": "Center-Right",
+    "leanColor": "#1F4B8E",
+    "est": 1965,
+    "circulation": "720K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+      "kicker": null,
+      "byline": "사설",
+      "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+      "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용이자 삼권분립의 기초를 허무는 일이다.",
+      "date": "2026-12-11",
+      "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+      "gated": false,
+      "summary": [
+        "민주당이 조희대 대법원장 탄핵안을 국회에서 가결시켰다.",
+        "편집진은 이를 헌법적 근거 부족의 정치적 보복이라 비판한다.",
+        "사법부 독립이 훼손되고 국가 주요 사건 판단이 지연될 우려가 크다."
+      ],
+      "tags": [
+        "#탄핵",
+        "#사법부독립",
+        "#삼권분립",
+        "#헌법"
+      ],
+      "stance": "사법부 독립을 훼손하는 정치적 탄핵을 강력히 비판하고 헌법재판소의 신속하고 공정한 심리를 촉구한다.",
+      "topic": null,
+      "titleTr": "Editorial: December 10, 2026—Democracy Itself Impeached",
+      "summaryTr": [
+        "The Democratic Party passed an impeachment bill against Chief Justice Jo Hee-dae in the National Assembly.",
+        "The editorial board criticizes this as political retaliation lacking constitutional grounds.",
+        "There is grave concern that judicial independence will be compromised and decisions on major state cases will be delayed."
+      ],
+      "bodyTr": "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae through its majority in the National Assembly plenary session yesterday. While an impeachment motion against a chief justice was previously proposed in 1985 under the leadership of the New Democratic Republican Party but rejected in a plenary vote, this is the first time such a motion has been approved in constitutional history. Under constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues that this concerns the constitutional responsibility of an individual head of the judiciary rather than judicial independence. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual, but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nWhile impeachment is indeed an authority granted by our constitution to the legislature, and a chief justice, being a public official, has no special reason to be exempted from impeachment, constitutional law as established by the Constitutional Court requires that concrete violations of the constitution and laws be proven, and that such violations be serious enough to warrant removal from office. However, the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards.\n\nThe Democratic Party pointed to the unusually expedited remand of President Lee Jae-myung's electoral law violation case before the presidential election. While the conduct of trials is fundamentally within the discretion of the judicial panel, the law specifically provides that electoral law violations must be tried expeditiously. At that time, the president's trial had been delayed for over two years in violation of such provisions, so expediting the appellate review cannot be deemed illegal. The claim that no unconstitutionality was declared when martial law was proclaimed is equally absurd. There is no obligation for the chief justice to declare an unconstitutionality judgment, and failure to do so cannot constitute a constitutional violation. The issues of delayed justice appointments and refusal to resubmit are matters involving conflicting constitutional interpretations, and one cannot definitively declare unconstitutionality based on the opposing interpretation. The remaining reasons—refusal to attend National Assembly hearings and execution of operational expenses—are matters hardly worth mentioning. Even within the Democratic Party, there were considerable doubts about the likelihood of the impeachment being upheld for these reasons. Ultimately, the Democratic Party's expedited passage of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly displayed their dissatisfaction with the decision made during the presidential election to remand the Lee administration's case. To impeach the head of the judiciary because a ruling was displeasing or because he did not follow the president's will regarding personnel appointments constitutes an abuse of authority, and moreover, it destroys the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes commonplace, can judicial independence truly be protected? This is precisely why international organizations and figures, including the International Association of Judges and the UN special rapporteur on the independence of judges and lawyers, have expressed concerns that this threatens judicial independence and the rule of law.\n\nChief Justice Cho's suspension of duties is likely to result in judicial administrative and trial vacancies. Full court proceedings of the Supreme Court require the participation of at least ten justices, but currently one seat is vacant and the justice serving concurrently as director of the Court Administration does not participate in trials. Beyond Chief Justice Cho's suspension of duties, if recusal or disqualification circumstances arise related to specific cases, there is a possibility that major national cases could stall due to the lack of a quorum for final judgment.\n\nAs a prolonged vacancy in the chief justice position continues, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their lives fairly and promptly. Particularly, since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the constitutional opportunity to make judgment on the anti-democratic abuse of power by the National Assembly majority could disappear altogether. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible, guided solely by the constitution, laws, and reason, without wavering under political pressure, and reach a conclusion.",
+      "perspective": "헌법 수호 비상",
+      "leanScore": {
+        "score": 5,
+        "label": "Strongly conservative",
+        "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 훼손'으로 표현하며 사법부 독립과 법치주의 수호를 절대가치로 프레이밍하고, 탄핵 사유들을 일관되게 법적 근거 부족으로 격하하며 여당을 정치적 보복으로 비판하는 강한 보수적 입장을 드러냈다."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 2026년 12월 10일, 민주주의가 탄핵 당했다",
+        "kicker": null,
+        "byline": "사설",
+        "body": "입력 업데이트 종합 26면 더불어민주당이 어제 국회 본회의에서 조희대 대법원장에 대한 탄핵소추안을 다수 의석의 힘으로 통과시켰다. 대법원장 탄핵안은 1985년 신한민주당 주도로 발의됐었다가 본회의 표결에서 부결된 적이 있으나 가결된 것은 헌정 사상 이번이 처음이다. 헌법 규정에 따라 조 대법원장의 직무는 정지된다. 민주당은 재판 독립의 문제가 아니라 사법부 수장 개인의 헌법적 책임을 묻는 것이라고 주장한다. 그러나 민주당이 무너뜨린 것은 조 대법원장 개인이 아니라 민주주의와 헌법 질서의 가치다. 역사는 2026년 12월 10일을 사법부 독립과 민주주의가 탄핵당한 날로 기록할 것이다. 10일 국회 본회의장에서 조희대 대법원장의 탄핵소추안 표결이 진행되고 있는 가운데 국민의힘 의원들이 항의하며 피켓 시위를 하고 있다. 연합뉴스 탄핵소추는 우리 헌법이 입법부에 부여한 권한이 맞다. 대법원장 역시 공직자이기 때문에 그 대상에서 제외된다고 볼 특별한 이유는 없다. 그러나 헌법재판소가 확립한 법리에 따르면 구체적인 헌법·법률 위반이 입증돼야 한다. 또 그 위반 정도가 파면이 필요할 정도로 중대해야 한다. 하지만 민주당이 조 대법원장 탄핵 사유로 꼽은 내용들은 이에 부합하지 않는다. 민주당은 대선 전 이재명 대통령 공직선거법 위반 사건을 이례적으로 조기 파기환송한 것을 사유로 들었다. 기본적으로 재판의 진행은 재판부의 재량인데, 선거법 위반에 한해서는 신속하게 재판해야 한다고 법으로 규정하고 있다. 당시 이 대통령의 재판은 그런 규정에 반해 2년 넘게 지연되고 있던 터라 상고심을 신속하게 한 것이 위법이 될 수 없다. 비상계엄 선포 당시 위헌 선언을 하지 않았다는 사유도 어이가 없다. 대법원장이 위헌 판단을 표명해야 할 의무도 없고, 그것을 하지 않았다고 헌법 위반이 될 수도 없다. 대법관 제청 지연과 재제청 거부 문제는 헌법 해석이 상충하는 사안인데, 반대편의 해석을 들어 위헌이라 단정할 수 없다. 국회 증인 출석 거부와 업무추진비 집행 등 나머지 사유는 굳이 거론할 필요조차 없는 사안이다. 그런 이유로 민주당 내부에서도 탄핵이 인용될 가능성에 대해 회의적인 의견도 적지 않았다. 결국 민주당이 탄핵소추안을 속전속결로 강행처리한 것은 정치적 의도에 따른 것이라고밖에 볼 수 없다. 민주당 인사들은 이 대통령 사건을 파기환송했던 대선 당시 결정에 대한 불만을 노골적으로 드러내 왔다. 판결이 마음에 들지 않는다는 이유로, 혹은 인사권을 놓고 대통령의 의지를 따르지 않았다고 사법부 수장을 탄핵하는 것은 오히려 권한 남용에 해당한다. 나아가 헌법이 정한 삼권분립의 기초를 허무는 일이다. 사법부 수장을 탄핵하는 일이 아무렇지 않게 벌어질 경우 재판의 독립이 과연 지켜질 수 있겠는가. 그러니 국제법관협회와 유엔 법관·변호사 독립성 특별보고관 등 해외 인사·단체까지 사법부 독립과 법치주의를 위협할 수 있다고 우려하는 것 아니겠는가. 조 대법원장의 직무정지는 사법 행정과 재판 공백으로 이어질 가능성이 크다. 대법원 전원합의체 심리를 위해선 최소 10명 이상의 대법관이 참여해야 하는데, 현재 1석이 공석이고 법원행정처장을 겸임하는 대법관은 재판에 관여하지 않는다. 조 대법원장의 직무정지에 더해 특정 사건 관련 대법관 제척·기피 사유라도 발생하면 정족수 미달로 국가적 주요 사건의 최종 판단이 멈출 가능성이 있다. 조희대 대법원장이 10일 오후 대법원에서 국회 탄핵안 통과에 따른 대국민 입장 발표를 하고 있다. 뉴스1 대법원장 공백 사태가 길어질수록 피해는 고스란히 국민에게 돌아가게 될 것이다. 국민이 필요한 것은 정치적 공방이 아니라 삶의 문제와 관련한 분쟁을 사법부가 공정하고 빠르게 해결해 주는 일이다. 특히 조 대법원장의 잔여 임기가 오는 6월이기 때문에 헌법재판소가 심리를 지연하면 국회 다수당의 반민주적 횡포에 대한 헌법적 판단 기회 자체가 사라질 수 있다. 그런 만큼 헌법재판소는 정치적 외풍에 흔들림 없이 오직 헌법과 법률, 그리고 양식에 따라 최대한 신속하게 심리해 결론을 내야 할 것이다.",
+        "pullQuote": "판결이 마음에 들지 않는다는 이유로 사법부 수장을 탄핵하는 것은 권한 남용이자 삼권분립의 기초를 허무는 일이다.",
+        "date": "2026-12-11",
+        "sourceUrl": "https://www.joongang.co.kr/article/25486599?ac=vt",
+        "gated": false,
+        "summary": [
+          "민주당이 조희대 대법원장 탄핵안을 국회에서 가결시켰다.",
+          "편집진은 이를 헌법적 근거 부족의 정치적 보복이라 비판한다.",
+          "사법부 독립이 훼손되고 국가 주요 사건 판단이 지연될 우려가 크다."
+        ],
+        "tags": [
+          "#탄핵",
+          "#사법부독립",
+          "#삼권분립",
+          "#헌법"
+        ],
+        "stance": "사법부 독립을 훼손하는 정치적 탄핵을 강력히 비판하고 헌법재판소의 신속하고 공정한 심리를 촉구한다.",
+        "topic": null,
+        "titleTr": "Editorial: December 10, 2026—Democracy Itself Impeached",
+        "summaryTr": [
+          "The Democratic Party passed an impeachment bill against Chief Justice Jo Hee-dae in the National Assembly.",
+          "The editorial board criticizes this as political retaliation lacking constitutional grounds.",
+          "There is grave concern that judicial independence will be compromised and decisions on major state cases will be delayed."
+        ],
+        "bodyTr": "The Democratic Party passed an impeachment motion against Supreme Court Chief Justice Cho Hee-dae through its majority in the National Assembly plenary session yesterday. While an impeachment motion against a chief justice was previously proposed in 1985 under the leadership of the New Democratic Republican Party but rejected in a plenary vote, this is the first time such a motion has been approved in constitutional history. Under constitutional provisions, Chief Justice Cho's duties have been suspended. The Democratic Party argues that this concerns the constitutional responsibility of an individual head of the judiciary rather than judicial independence. However, what the Democratic Party has undermined is not Chief Justice Cho as an individual, but the values of democracy and constitutional order. History will record December 10, 2026, as the day judicial independence and democracy were impeached.\n\nWhile impeachment is indeed an authority granted by our constitution to the legislature, and a chief justice, being a public official, has no special reason to be exempted from impeachment, constitutional law as established by the Constitutional Court requires that concrete violations of the constitution and laws be proven, and that such violations be serious enough to warrant removal from office. However, the reasons cited by the Democratic Party for impeaching Chief Justice Cho do not meet these standards.\n\nThe Democratic Party pointed to the unusually expedited remand of President Lee Jae-myung's electoral law violation case before the presidential election. While the conduct of trials is fundamentally within the discretion of the judicial panel, the law specifically provides that electoral law violations must be tried expeditiously. At that time, the president's trial had been delayed for over two years in violation of such provisions, so expediting the appellate review cannot be deemed illegal. The claim that no unconstitutionality was declared when martial law was proclaimed is equally absurd. There is no obligation for the chief justice to declare an unconstitutionality judgment, and failure to do so cannot constitute a constitutional violation. The issues of delayed justice appointments and refusal to resubmit are matters involving conflicting constitutional interpretations, and one cannot definitively declare unconstitutionality based on the opposing interpretation. The remaining reasons—refusal to attend National Assembly hearings and execution of operational expenses—are matters hardly worth mentioning. Even within the Democratic Party, there were considerable doubts about the likelihood of the impeachment being upheld for these reasons. Ultimately, the Democratic Party's expedited passage of the impeachment motion can only be seen as driven by political intent. Democratic Party figures have openly displayed their dissatisfaction with the decision made during the presidential election to remand the Lee administration's case. To impeach the head of the judiciary because a ruling was displeasing or because he did not follow the president's will regarding personnel appointments constitutes an abuse of authority, and moreover, it destroys the foundation of separation of powers established by the constitution. If impeaching the head of the judiciary becomes commonplace, can judicial independence truly be protected? This is precisely why international organizations and figures, including the International Association of Judges and the UN special rapporteur on the independence of judges and lawyers, have expressed concerns that this threatens judicial independence and the rule of law.\n\nChief Justice Cho's suspension of duties is likely to result in judicial administrative and trial vacancies. Full court proceedings of the Supreme Court require the participation of at least ten justices, but currently one seat is vacant and the justice serving concurrently as director of the Court Administration does not participate in trials. Beyond Chief Justice Cho's suspension of duties, if recusal or disqualification circumstances arise related to specific cases, there is a possibility that major national cases could stall due to the lack of a quorum for final judgment.\n\nAs a prolonged vacancy in the chief justice position continues, the damage will fall squarely on the people. What the people need is not political disputes but for the judiciary to resolve disputes related to their lives fairly and promptly. Particularly, since Chief Justice Cho's remaining term ends in June, if the Constitutional Court delays proceedings, the constitutional opportunity to make judgment on the anti-democratic abuse of power by the National Assembly majority could disappear altogether. Accordingly, the Constitutional Court must proceed with deliberations as swiftly as possible, guided solely by the constitution, laws, and reason, without wavering under political pressure, and reach a conclusion.",
+        "perspective": "헌법 수호 비상",
+        "leanScore": {
+          "score": 5,
+          "label": "Strongly conservative",
+          "rationale": "민주당의 탄핵을 '민주주의 탄핵', '권한 남용', '삼권분립 훼손'으로 표현하며 사법부 독립과 법치주의 수호를 절대가치로 프레이밍하고, 탄핵 사유들을 일관되게 법적 근거 부족으로 격하하며 여당을 정치적 보복으로 비판하는 강한 보수적 입장을 드러냈다."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "heraldcorp",
+    "name": "The Korea Herald",
+    "nameEn": "The Korea Herald",
+    "lang": "en",
+    "country": "KR",
+    "url": "https://www.koreaherald.com",
+    "editorialUrl": "https://www.koreaherald.com/Opinion/Editorial",
+    "lean": "Center",
+    "leanEn": "Center",
+    "leanColor": "#00653A",
+    "est": 1953,
+    "circulation": "140K",
+    "gated": false,
+    "editorial": {
+      "title": "A dangerous precedent",
+      "kicker": "The Korea Herald · Editorial",
+      "byline": "EDITORIAL",
+      "body": "US strike on Cuba and Pyongyang's nuclear demands leave Seoul strategically cornered The most dangerous export of a military strike may be the precedent it sets. When Washington claims a right to use force against a perceived threat in its hemisphere, governments elsewhere may invoke the same rationale. For South Korea, two developments in the final days of 2026 underscored the danger: the Dec. 28 US airstrike on Havana and Kim Jong-un’s defiant address in Pyongyang the following day. US President Donald Trump’s Cuba operation was his third foreign military intervention in 2026, after Venezuela and Iran. US forces used F-35s to strike four warehouses at Havana’s naval shipyard, which Washington said were linked to drone and missile programs. But the Trump administration offered little evidence of an imminent threat to the US mainland and proceeded without congressional authorization, days before a Democratic-controlled Congress takes office on Jan. 3. By claiming the right to police its sphere of influence under the “Donroe Doctrine,” Washington weakens the international norm against using force to alter the status quo. Beijing could point to the US action to justify coercion against Taiwan. The precedent is all the more troubling given doubts about Washington’s commitment to Asian security. At a Dec. 18 meeting with President Lee Jae Myung, Trump raised the possibility of withdrawing US troops from South Korea. The attacks on Venezuela, Iran and Cuba have given Kim Jong-un fresh material for an argument he has long used to justify North Korea’s nuclear buildup: that nuclear weapons are indispensable to protecting its sovereignty. In his Dec. 29 address to the Supreme People’s Assembly, Kim condemned the Cuba strike and ruled out denuclearization. He disclosed that North Korea had deployed mobile and silo-based ICBM systems in three directions in 2026. Two new strategic missile units are to become combat-ready with mobile ICBMs this month. Kim’s offer to Washington came with conditions. He said he still had “good feelings” toward Trump and that better relations were possible if the US respected North Korea’s status and abandoned its hostile policy. He made clear that any talks would require Washington to recognize North Korea as a nuclear weapons state. He also pledged closer ties with Beijing following his first state visit to China in December and reaffirmed alignment with Moscow. Kim’s message to Seoul was unequivocal: Pyongyang will reject South Korea unconditionally. His two-track approach leaves an opening for Trump while shutting the door on Seoul. That divide raises the danger of “Korea passing.” Keen to claim a foreign policy success, Trump could trade sanctions relief or tacit recognition of North Korea’s nuclear status for a freeze on its long-range missile program. Such a deal might reduce the threat to the US mainland but leave South Korea exposed to the North’s existing nuclear forces. The Lee administration’s bid to serve as a “pacemaker” for US-North Korea talks is understandable. Yet Seoul cannot support talks that exclude it and proceed on Pyongyang’s terms, with denuclearization off the table. It must insist that any deal preserve extended deterrence and address the threats it faces. That task will grow harder as Trump demands higher defense contributions from Seoul and a wider regional role for US Forces Korea, potentially in a Taiwan contingency or a prolonged Middle East conflict. Seoul should set clear conditions with the White House and work with the incoming US Congress to prevent a bilateral bargain from weakening its security. It should strengthen its own defenses and work with Japan and the European Union to uphold international rules against aggression. The precedent set in Cuba could be invoked far beyond the Caribbean; Seoul must ensure it does not become the basis for a deal made over its head. What is the state for in the age of AI? Korea's technological transformation offers window into evolving responsibilitiesof governments in ensuring innovation serves society The Year of the Red Sheep is here. But what does it mean? After 50 years of questioning, adoptee artist finds family who never stopped searching Rain defends Myanmar New Year's Eve performance amid political backlash Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Man-Ki Kim] It's our turn to learn from students [Editorial] Heed students' pleas [Editorial] The domestic squeeze [Editorial] Impartiality in doubt [Editorial] A dangerous precedent The Year of the Red Sheep is here. But what does it mean? [Everywhere] After 50 years of questioning, adoptee artist finds family who never stopped searching What is the state for in the age of AI? Shinsegae chief attends Trump’s New Year’s Eve party at Mar-a-Lago Rain defends Myanmar New Year's Eve performance amid political backlash",
+      "pullQuote": "By claiming the right to police its sphere of influence, Washington weakens international norms against force.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.koreaherald.com/article/10985654",
+      "gated": false,
+      "summary": [
+        "US military strikes on Cuba set a dangerous precedent that rivals like China could exploit against Taiwan.",
+        "Kim Jong-un rejected denuclearization and strengthened ties with Beijing and Moscow, closing doors to Seoul.",
+        "South Korea risks being sidelined as Trump pursues bilateral talks with North Korea on terms excluding it."
+      ],
+      "tags": [
+        "#korea-security",
+        "#us-foreign-policy",
+        "#nuclear-proliferation",
+        "#geopolitics"
+      ],
+      "stance": "Seoul must resist being bypassed in US-North Korea negotiations and insist on conditions protecting its security.",
+      "topic": null,
+      "titleTr": "위험한 선례",
+      "summaryTr": [
+        "미국의 쿠바 군사 공격은 중국 같은 라이벌 국가가 대만을 상대로 악용할 수 있는 위험한 선례를 남겼다.",
+        "김정은이 비핵화를 거부하고 베이징과 모스크바와의 관계를 강화하면서 서울과의 대화의 문을 닫아버렸다.",
+        "트럼프가 남한을 배제한 채 북한과의 양자 협상을 추진하면서 남한이 소외될 위험에 처해 있다."
+      ],
+      "bodyTr": "미국의 쿠바 공격과 평양의 핵 요구, 서울을 전략적 교착 상태로 몰아\n\n군사 공격의 가장 위험한 수출품은 선례이다. 워싱턴이 자신의 반구 내 위협으로 여겨지는 대상에 무력을 사용할 권리를 주장할 때, 다른 곳의 정부들도 같은 논리를 들어댈 수 있다. 남한에게 2026년 말의 두 가지 사건은 그 위험을 뚜렷이 보여주었다: 12월 28일 하바나에 대한 미국의 공습과 그 다음날 평양에서 김정은이 펼친 강경한 연설이다.\n\n도널드 트럼프 미국 대통령의 쿠바 작전은 2026년 베네수엘라와 이란에 이은 세 번째 해외 군사 개입이었다. 미군은 F-35를 동원해 하바나 해군 조선소의 네 개 창고를 공격했으며, 워싱턴은 이 창고들이 무인기 및 미사일 프로그램과 연결되어 있다고 주장했다. 하지만 트럼프 행정부는 미국 본토에 대한 임박한 위협에 대한 증거를 거의 제시하지 않았으며, 민주당이 장악한 의회가 1월 3일 공식 출범하기 불과 며칠 전에 의회의 승인 없이 행동했다. 워싱턴이 \"먼로 독트린\" 하에서 자신의 영향력 범주를 경찰할 권리를 주장함으로써 현상 변경을 위해 무력을 사용하는 것에 반대하는 국제 규범을 약화시킨다. 베이징은 이 미국의 행동을 지적하며 대만에 대한 강압을 정당화할 수 있다. 이러한 선례가 특히 우려스러운 이유는 아시아 안보에 대한 워싱턴의 공약이 의심받고 있기 때문이다. 12월 18일 이재명 대통령과의 회담에서 트럼프는 남한에서의 미군 철수 가능성을 제기했다.\n\n베네수엘라, 이란, 쿠바에 대한 공격은 김정은이 북한의 핵 확대를 정당화하기 위해 오랫동안 사용해온 주장에 새로운 근거를 제공했다: 핵무기가 주권 보호에 불가결하다는 주장이다. 12월 29일 최고인민회의에서의 연설에서 김정은은 쿠바 공격을 비난하고 비핵화를 배제했다. 북한이 2026년 이동식 및 사일로 기반 대륙간탄도미사일(ICBM) 체계를 세 방향에 배치했다고 공개했다. 새로운 두 개의 전략 미사일 부대가 이번 달 이동식 ICBM으로 전력화될 예정이다.\n\n워싱턴에 대한 김정은의 제안은 조건이 붙어 있었다. 그는 여전히 트럼프에 대해 \"좋은 감정\"을 갖고 있으며, 미국이 북한의 지위를 존중하고 적대 정책을 포기한다면 더 나은 관계가 가능하다고 말했다. 그는 모든 협상이 워싱턴의 북한 핵보유국 인정을 요구할 것임을 명확히 했다. 또한 12월 중국 첫 국빈 방문 이후 베이징과의 관계 강화를 약속했으며 모스크바와의 일치를 재확인했다.\n\n서울에 대한 김정은의 메시지는 명확했다: 평양은 남한을 무조건 거부할 것이다. 그의 양방향 접근은 트럼프에게는 길을 열어두면서 서울에는 문을 닫는다. 이러한 분열은 \"코리아 패싱\"의 위험을 높인다. 외교적 성과를 주장하고자 열심인 트럼프는 장거리 미사일 프로그램 동결에 대한 제재 완화나 북한의 핵 지위에 대한 암묵적 인정으로 거래할 수 있다. 그러한 거래는 미국 본토에 대한 위협을 줄일 수 있지만 남한을 북한의 기존 핵전력에 노출시킬 것이다.\n\n이 정부가 미북 협상의 \"중재자\" 역할을 하려는 노력은 이해할 수 있다. 그러나 서울은 자신을 배제하고 평양의 조건에 따라 진행되며 비핵화가 테이블에서 벗어난 협상을 지지할 수 없다. 어떤 거래든 확장 억지력을 유지하고 자신이 직면한 위협을 다루도록 주장해야 한다. 트럼프가 서울에 더 높은 방위 기여를 요구하고 주한미군의 더 넓은 지역적 역할을 요구함에 따라, 특히 대만 유사시나 장기간의 중동 분쟁에서 이 과제는 더욱 어려워질 것이다.\n\n서울은 백악관과 명확한 조건을 설정하고 미국의 새로운 의회와 협력하여 양국 간 거래가 자신의 안보를 약화시키지 않도록 해야 한다. 자신의 방위력을 강화하고 일본 및 유럽연합과 협력하여 침략에 반대하는 국제 규범을 지지해야 한다. 쿠바에서 설정된 선례는 카리브해 훨씬 너머에서도 인용될 수 있다. 서울은 그것이 자신의 머리 위에서 합의되는 근거가 되지 않도록 해야 한다.",
+      "perspective": "unilateralist blowback anxiety",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "Editorial criticizes US military interventionism and unilateral force without congressional authorization, questions Washington's commitment to Asian security and the risk of 'Korea passing,' and frames concerns about great-power spheres of influence—all characteristic progressive framing that contests US-led security architecture."
+      }
+    },
+    "editorials": [
+      {
+        "title": "A dangerous precedent",
+        "kicker": "The Korea Herald · Editorial",
+        "byline": "EDITORIAL",
+        "body": "US strike on Cuba and Pyongyang's nuclear demands leave Seoul strategically cornered The most dangerous export of a military strike may be the precedent it sets. When Washington claims a right to use force against a perceived threat in its hemisphere, governments elsewhere may invoke the same rationale. For South Korea, two developments in the final days of 2026 underscored the danger: the Dec. 28 US airstrike on Havana and Kim Jong-un’s defiant address in Pyongyang the following day. US President Donald Trump’s Cuba operation was his third foreign military intervention in 2026, after Venezuela and Iran. US forces used F-35s to strike four warehouses at Havana’s naval shipyard, which Washington said were linked to drone and missile programs. But the Trump administration offered little evidence of an imminent threat to the US mainland and proceeded without congressional authorization, days before a Democratic-controlled Congress takes office on Jan. 3. By claiming the right to police its sphere of influence under the “Donroe Doctrine,” Washington weakens the international norm against using force to alter the status quo. Beijing could point to the US action to justify coercion against Taiwan. The precedent is all the more troubling given doubts about Washington’s commitment to Asian security. At a Dec. 18 meeting with President Lee Jae Myung, Trump raised the possibility of withdrawing US troops from South Korea. The attacks on Venezuela, Iran and Cuba have given Kim Jong-un fresh material for an argument he has long used to justify North Korea’s nuclear buildup: that nuclear weapons are indispensable to protecting its sovereignty. In his Dec. 29 address to the Supreme People’s Assembly, Kim condemned the Cuba strike and ruled out denuclearization. He disclosed that North Korea had deployed mobile and silo-based ICBM systems in three directions in 2026. Two new strategic missile units are to become combat-ready with mobile ICBMs this month. Kim’s offer to Washington came with conditions. He said he still had “good feelings” toward Trump and that better relations were possible if the US respected North Korea’s status and abandoned its hostile policy. He made clear that any talks would require Washington to recognize North Korea as a nuclear weapons state. He also pledged closer ties with Beijing following his first state visit to China in December and reaffirmed alignment with Moscow. Kim’s message to Seoul was unequivocal: Pyongyang will reject South Korea unconditionally. His two-track approach leaves an opening for Trump while shutting the door on Seoul. That divide raises the danger of “Korea passing.” Keen to claim a foreign policy success, Trump could trade sanctions relief or tacit recognition of North Korea’s nuclear status for a freeze on its long-range missile program. Such a deal might reduce the threat to the US mainland but leave South Korea exposed to the North’s existing nuclear forces. The Lee administration’s bid to serve as a “pacemaker” for US-North Korea talks is understandable. Yet Seoul cannot support talks that exclude it and proceed on Pyongyang’s terms, with denuclearization off the table. It must insist that any deal preserve extended deterrence and address the threats it faces. That task will grow harder as Trump demands higher defense contributions from Seoul and a wider regional role for US Forces Korea, potentially in a Taiwan contingency or a prolonged Middle East conflict. Seoul should set clear conditions with the White House and work with the incoming US Congress to prevent a bilateral bargain from weakening its security. It should strengthen its own defenses and work with Japan and the European Union to uphold international rules against aggression. The precedent set in Cuba could be invoked far beyond the Caribbean; Seoul must ensure it does not become the basis for a deal made over its head. What is the state for in the age of AI? Korea's technological transformation offers window into evolving responsibilitiesof governments in ensuring innovation serves society The Year of the Red Sheep is here. But what does it mean? After 50 years of questioning, adoptee artist finds family who never stopped searching Rain defends Myanmar New Year's Eve performance amid political backlash Living in Korea? Don't fall for these quick-cash scams Can foreigners vote in Korea? Your rights explained Survive & Thrive Freezing in Korea? Here's where to warm up Survive & Thrive Survive & Thrive A guide to living in South Korea for those new to the country The Ultrarich Lifestyle of the ultrarich World Class Conversations with education leaders shaping learning in Korea and beyond AtoZ into Korean Mind Decoding the Korean psyche through keywords [Man-Ki Kim] It's our turn to learn from students [Editorial] Heed students' pleas [Editorial] The domestic squeeze [Editorial] Impartiality in doubt [Editorial] A dangerous precedent The Year of the Red Sheep is here. But what does it mean? [Everywhere] After 50 years of questioning, adoptee artist finds family who never stopped searching What is the state for in the age of AI? Shinsegae chief attends Trump’s New Year’s Eve party at Mar-a-Lago Rain defends Myanmar New Year's Eve performance amid political backlash",
+        "pullQuote": "By claiming the right to police its sphere of influence, Washington weakens international norms against force.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.koreaherald.com/article/10985654",
+        "gated": false,
+        "summary": [
+          "US military strikes on Cuba set a dangerous precedent that rivals like China could exploit against Taiwan.",
+          "Kim Jong-un rejected denuclearization and strengthened ties with Beijing and Moscow, closing doors to Seoul.",
+          "South Korea risks being sidelined as Trump pursues bilateral talks with North Korea on terms excluding it."
+        ],
+        "tags": [
+          "#korea-security",
+          "#us-foreign-policy",
+          "#nuclear-proliferation",
+          "#geopolitics"
+        ],
+        "stance": "Seoul must resist being bypassed in US-North Korea negotiations and insist on conditions protecting its security.",
+        "topic": null,
+        "titleTr": "위험한 선례",
+        "summaryTr": [
+          "미국의 쿠바 군사 공격은 중국 같은 라이벌 국가가 대만을 상대로 악용할 수 있는 위험한 선례를 남겼다.",
+          "김정은이 비핵화를 거부하고 베이징과 모스크바와의 관계를 강화하면서 서울과의 대화의 문을 닫아버렸다.",
+          "트럼프가 남한을 배제한 채 북한과의 양자 협상을 추진하면서 남한이 소외될 위험에 처해 있다."
+        ],
+        "bodyTr": "미국의 쿠바 공격과 평양의 핵 요구, 서울을 전략적 교착 상태로 몰아\n\n군사 공격의 가장 위험한 수출품은 선례이다. 워싱턴이 자신의 반구 내 위협으로 여겨지는 대상에 무력을 사용할 권리를 주장할 때, 다른 곳의 정부들도 같은 논리를 들어댈 수 있다. 남한에게 2026년 말의 두 가지 사건은 그 위험을 뚜렷이 보여주었다: 12월 28일 하바나에 대한 미국의 공습과 그 다음날 평양에서 김정은이 펼친 강경한 연설이다.\n\n도널드 트럼프 미국 대통령의 쿠바 작전은 2026년 베네수엘라와 이란에 이은 세 번째 해외 군사 개입이었다. 미군은 F-35를 동원해 하바나 해군 조선소의 네 개 창고를 공격했으며, 워싱턴은 이 창고들이 무인기 및 미사일 프로그램과 연결되어 있다고 주장했다. 하지만 트럼프 행정부는 미국 본토에 대한 임박한 위협에 대한 증거를 거의 제시하지 않았으며, 민주당이 장악한 의회가 1월 3일 공식 출범하기 불과 며칠 전에 의회의 승인 없이 행동했다. 워싱턴이 \"먼로 독트린\" 하에서 자신의 영향력 범주를 경찰할 권리를 주장함으로써 현상 변경을 위해 무력을 사용하는 것에 반대하는 국제 규범을 약화시킨다. 베이징은 이 미국의 행동을 지적하며 대만에 대한 강압을 정당화할 수 있다. 이러한 선례가 특히 우려스러운 이유는 아시아 안보에 대한 워싱턴의 공약이 의심받고 있기 때문이다. 12월 18일 이재명 대통령과의 회담에서 트럼프는 남한에서의 미군 철수 가능성을 제기했다.\n\n베네수엘라, 이란, 쿠바에 대한 공격은 김정은이 북한의 핵 확대를 정당화하기 위해 오랫동안 사용해온 주장에 새로운 근거를 제공했다: 핵무기가 주권 보호에 불가결하다는 주장이다. 12월 29일 최고인민회의에서의 연설에서 김정은은 쿠바 공격을 비난하고 비핵화를 배제했다. 북한이 2026년 이동식 및 사일로 기반 대륙간탄도미사일(ICBM) 체계를 세 방향에 배치했다고 공개했다. 새로운 두 개의 전략 미사일 부대가 이번 달 이동식 ICBM으로 전력화될 예정이다.\n\n워싱턴에 대한 김정은의 제안은 조건이 붙어 있었다. 그는 여전히 트럼프에 대해 \"좋은 감정\"을 갖고 있으며, 미국이 북한의 지위를 존중하고 적대 정책을 포기한다면 더 나은 관계가 가능하다고 말했다. 그는 모든 협상이 워싱턴의 북한 핵보유국 인정을 요구할 것임을 명확히 했다. 또한 12월 중국 첫 국빈 방문 이후 베이징과의 관계 강화를 약속했으며 모스크바와의 일치를 재확인했다.\n\n서울에 대한 김정은의 메시지는 명확했다: 평양은 남한을 무조건 거부할 것이다. 그의 양방향 접근은 트럼프에게는 길을 열어두면서 서울에는 문을 닫는다. 이러한 분열은 \"코리아 패싱\"의 위험을 높인다. 외교적 성과를 주장하고자 열심인 트럼프는 장거리 미사일 프로그램 동결에 대한 제재 완화나 북한의 핵 지위에 대한 암묵적 인정으로 거래할 수 있다. 그러한 거래는 미국 본토에 대한 위협을 줄일 수 있지만 남한을 북한의 기존 핵전력에 노출시킬 것이다.\n\n이 정부가 미북 협상의 \"중재자\" 역할을 하려는 노력은 이해할 수 있다. 그러나 서울은 자신을 배제하고 평양의 조건에 따라 진행되며 비핵화가 테이블에서 벗어난 협상을 지지할 수 없다. 어떤 거래든 확장 억지력을 유지하고 자신이 직면한 위협을 다루도록 주장해야 한다. 트럼프가 서울에 더 높은 방위 기여를 요구하고 주한미군의 더 넓은 지역적 역할을 요구함에 따라, 특히 대만 유사시나 장기간의 중동 분쟁에서 이 과제는 더욱 어려워질 것이다.\n\n서울은 백악관과 명확한 조건을 설정하고 미국의 새로운 의회와 협력하여 양국 간 거래가 자신의 안보를 약화시키지 않도록 해야 한다. 자신의 방위력을 강화하고 일본 및 유럽연합과 협력하여 침략에 반대하는 국제 규범을 지지해야 한다. 쿠바에서 설정된 선례는 카리브해 훨씬 너머에서도 인용될 수 있다. 서울은 그것이 자신의 머리 위에서 합의되는 근거가 되지 않도록 해야 한다.",
+        "perspective": "unilateralist blowback anxiety",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "Editorial criticizes US military interventionism and unilateral force without congressional authorization, questions Washington's commitment to Asian security and the risk of 'Korea passing,' and frames concerns about great-power spheres of influence—all characteristic progressive framing that contests US-led security architecture."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hani",
+    "name": "한겨레",
+    "nameEn": "The Hankyoreh",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hani.co.kr",
+    "editorialUrl": "https://www.hani.co.kr/arti/opinion/editorial",
+    "lean": "진보",
+    "leanEn": "Progressive",
+    "leanColor": "#1f7a52",
+    "est": 1988,
+    "circulation": "240K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 새해 벽두 미 보호무역 공세, ‘대미 흑자’ 이면의 실상 적극 알려야",
+      "kicker": "한겨레 · 사설",
+      "byline": "사설",
+      "body": "새해 벽두부터 미국의 보호무역 행보가 예사롭지 않다. 도널드 트럼프 미국 대통령은 중국산 자동차 수입과 미국 내 생산을 15년간 금지하는 법안에 서명한 데 이어 캐나다산 자동차와 자동차 부품의 관세를 대폭 올린다고 발표했다. 정제 구리에 대해서도 15% 관세를 물리기로",
+      "pullQuote": "도널드 트럼프 미국 대통령은 중국산 자동차 수입과 미국 내 생산을 15년간 금지하는 법안에 서명했다.",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294697.html",
+      "gated": false,
+      "summary": [
+        "트럼프 대통령, 중국산 자동차 15년 수입금지 법안에 서명했다.",
+        "캐나다산 자동차·부품 관세 대폭 인상과 정제 구리 15% 관세 부과 예고.",
+        "새해부터 미국의 보호무역 공세가 본격화되고 있다."
+      ],
+      "tags": [
+        "#보호무역",
+        "#트럼프",
+        "#자동차관세",
+        "#미국정책"
+      ],
+      "stance": "미국의 보호주의 강화에 대응하여 국내 산업과 대미 흑자의 실상을 국제사회에 적극 알려야 한다.",
+      "topic": null,
+      "titleTr": "Editorial: As U.S. Protectionism Looms at Year's Start, Korea Must Highlight the Reality Behind Its Trade Surplus with America",
+      "summaryTr": [
+        "President Trump signed legislation banning imports of Chinese-made automobiles for 15 years.",
+        "Canada announced sharp increases in tariffs on automobiles and auto parts, as well as a 15% tariff on refined copper.",
+        "Starting this new year, the United States is ramping up its protectionist trade offensive in earnest."
+      ],
+      "bodyTr": "The United States' protectionist moves are unusually aggressive from the start of the new year. US President Donald Trump signed legislation banning Chinese automobile imports and domestic production for 15 years, and subsequently announced a significant increase in tariffs on Canadian automobiles and auto parts. He also decided to impose a 15% tariff on refined copper.",
+      "perspective": "무역전쟁 경보음",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "미국의 보호주의 정책을 비판하고 한국 산업 보호를 위해 대미 흑자 실상을 알릴 것을 주장하는 국가 산업 방어 논리로, 기업-국가 협력과 미국 일방주의 견제 프레임을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 새해 벽두 미 보호무역 공세, ‘대미 흑자’ 이면의 실상 적극 알려야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "새해 벽두부터 미국의 보호무역 행보가 예사롭지 않다. 도널드 트럼프 미국 대통령은 중국산 자동차 수입과 미국 내 생산을 15년간 금지하는 법안에 서명한 데 이어 캐나다산 자동차와 자동차 부품의 관세를 대폭 올린다고 발표했다. 정제 구리에 대해서도 15% 관세를 물리기로",
+        "pullQuote": "도널드 트럼프 미국 대통령은 중국산 자동차 수입과 미국 내 생산을 15년간 금지하는 법안에 서명했다.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294697.html",
+        "gated": false,
+        "summary": [
+          "트럼프 대통령, 중국산 자동차 15년 수입금지 법안에 서명했다.",
+          "캐나다산 자동차·부품 관세 대폭 인상과 정제 구리 15% 관세 부과 예고.",
+          "새해부터 미국의 보호무역 공세가 본격화되고 있다."
+        ],
+        "tags": [
+          "#보호무역",
+          "#트럼프",
+          "#자동차관세",
+          "#미국정책"
+        ],
+        "stance": "미국의 보호주의 강화에 대응하여 국내 산업과 대미 흑자의 실상을 국제사회에 적극 알려야 한다.",
+        "topic": null,
+        "titleTr": "Editorial: As U.S. Protectionism Looms at Year's Start, Korea Must Highlight the Reality Behind Its Trade Surplus with America",
+        "summaryTr": [
+          "President Trump signed legislation banning imports of Chinese-made automobiles for 15 years.",
+          "Canada announced sharp increases in tariffs on automobiles and auto parts, as well as a 15% tariff on refined copper.",
+          "Starting this new year, the United States is ramping up its protectionist trade offensive in earnest."
+        ],
+        "bodyTr": "The United States' protectionist moves are unusually aggressive from the start of the new year. US President Donald Trump signed legislation banning Chinese automobile imports and domestic production for 15 years, and subsequently announced a significant increase in tariffs on Canadian automobiles and auto parts. He also decided to impose a 15% tariff on refined copper.",
+        "perspective": "무역전쟁 경보음",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "미국의 보호주의 정책을 비판하고 한국 산업 보호를 위해 대미 흑자 실상을 알릴 것을 주장하는 국가 산업 방어 논리로, 기업-국가 협력과 미국 일방주의 견제 프레임을 드러냄"
+        }
+      },
+      {
+        "title": "[사설] ‘통합’ 다짐한 대통령, 대화·타협 정치 길 터야",
+        "kicker": "한겨레 · 사설",
+        "byline": "사설",
+        "body": "이재명 대통령이 새해 첫날인 1일 신년사를 통해 “저부터 통합과 공존, 포용의 정치를 실천하는 데 앞장서겠다”며 “탈진영·탈이념의 실용적 국정 운영을 구현하겠다”고 다짐했다. 또 경제적 격차를 “공동체의 존립을 위협하는 사회적 재난이자, 개인의 노력만으로는 극복할 수",
+        "pullQuote": "저부터 통합과 공존, 포용의 정치를 실천하는 데 앞장서겠다",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.hani.co.kr/arti/opinion/editorial/1294696.html",
+        "gated": false,
+        "summary": [
+          "이재명 대통령이 신년사에서 통합과 포용의 정치를 실천하겠다고 다짐했다.",
+          "탈진영·탈이념의 실용적 국정 운영을 구현하겠다고 선언했다.",
+          "경제적 격차를 사회적 재난으로 규정하고 해결 의지를 드러냈다."
+        ],
+        "tags": [
+          "#통합정치",
+          "#신년사",
+          "#경제격차",
+          "#국정운영"
+        ],
+        "stance": "대화와 타협의 정치로 국정 양극화를 극복해야 한다는 주장",
+        "topic": null,
+        "titleTr": "Op-Ed: President Must Pave the Way for Dialogue and Compromise Politics to Fulfill Promise of Unity",
+        "summaryTr": [
+          "President Lee Jae-myung pledged in his New Year's address to practice politics of unity and inclusion.",
+          "He declared that he would implement pragmatic state affairs beyond factional and ideological divisions.",
+          "He defined economic disparity as a social disaster and demonstrated his resolve to address it."
+        ],
+        "bodyTr": "President Lee Jae-myung pledged in his New Year's address on January 1st, the first day of the year, to \"take the lead in practicing politics of integration, coexistence, and inclusion,\" and to \"realize practical state governance that transcends partisanship and ideology.\" He also characterized economic disparity as \"a social disaster that threatens the survival of our community and cannot be overcome through individual effort alone.",
+        "perspective": "말은 좋은데 지켜봐야지",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "경제적 격차를 '사회적 재난'으로 규정하고 구조적 해결을 강조하는 프레임은 진보적 불평등 인식을 반영하며, 통합·대화의 명사만으로는 중도성을 확보하기에 충분하지 않음."
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "mk",
+    "name": "매일경제",
+    "nameEn": "Maeil Business News",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.mk.co.kr",
+    "editorialUrl": "https://www.mk.co.kr/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#0f3e87",
+    "est": 1966,
+    "circulation": "600K",
+    "gated": false,
+    "editorial": {
+      "title": "생각 다른 국민 목소리 듣겠다는 李 … 덕담으로 끝나선 안돼",
+      "kicker": "매일경제 · 사설",
+      "byline": "사설",
+      "body": "올해 이재명 대통령 신년사는 5000자, 원고지 25장이 넘는다. 주로 지난해 업적과 새해 정책목표로 채워졌다. \"2026년은 경제와 산업, 외교, 문화 등 여러 분야에서 대체 불가 대한민국의 초석을 쌓은 한 해로 기록될 것\"이라고 의미를 부여했다. 그러면서 \"우리 경제는 살아나고 있는데 왜 내 살림살이는 여전히 팍팍할까\" 같은 절박한 호소를 엄중하게 받아..",
+      "pullQuote": "우리 경제는 살아나고 있는데 왜 내 살림살이는 여전히 팍팍할까",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.mk.co.kr/news/editorial/12247766",
+      "gated": false,
+      "summary": [
+        "이재명 대통령 신년사는 5천 자 분량으로 지난해 업적과 새해 정책을 강조했다.",
+        "2026년을 경제·산업·외교·문화 분야 기초를 다지는 해로 규정했다.",
+        "국민의 '팍팍한 살림살이' 호소를 진지하게 받아들여야 한다는 지적이다."
+      ],
+      "tags": [
+        "#신년사",
+        "#경제",
+        "#국민목소리",
+        "#정책"
+      ],
+      "stance": "덕담 수준의 신년사가 아닌 국민 체감 경제 개선을 위한 실질적 정책 이행이 필요하다.",
+      "topic": null,
+      "titleTr": "Lee Pledges to Listen to Dissenting Voices—More Than Just Words Needed",
+      "summaryTr": [
+        "President Lee Jae-myung's New Year's address, spanning approximately 5,000 characters, emphasized last year's accomplishments and policies for the coming year.",
+        "He defined 2026 as a year to lay the foundation in the economic, industrial, diplomatic, and cultural sectors.",
+        "Experts point out that the government must seriously heed the public's appeals about their struggling livelihoods."
+      ],
+      "bodyTr": "This year's New Year's address by President Lee Jae-myung exceeds 5,000 characters, spanning more than 25 pages of manuscript paper. It was filled primarily with last year's accomplishments and policy goals for the coming year. He gave it significance, saying, \"2026 will be recorded as a year in which we laid irreplaceable foundations for Korea across multiple sectors including the economy, industry, diplomacy, and culture.\" At the same time, he took seriously the desperate plea such as \"our economy is recovering, so why is my household still struggling,\" and...",
+      "perspective": "말뿐 아니라 행동을 봐야지",
+      "leanScore": {
+        "score": 2,
+        "label": "Lean progressive",
+        "rationale": "이재명 대통령의 신년사를 비판하며 국민의 경제적 어려움(내 살림살이 팍팍함)에 더 귀 기울일 것을 촉구하는 프레이밍으로, 체감 경제와 민생 중심의 진보적 관점을 드러냄"
+      }
+    },
+    "editorials": [
+      {
+        "title": "생각 다른 국민 목소리 듣겠다는 李 … 덕담으로 끝나선 안돼",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "올해 이재명 대통령 신년사는 5000자, 원고지 25장이 넘는다. 주로 지난해 업적과 새해 정책목표로 채워졌다. \"2026년은 경제와 산업, 외교, 문화 등 여러 분야에서 대체 불가 대한민국의 초석을 쌓은 한 해로 기록될 것\"이라고 의미를 부여했다. 그러면서 \"우리 경제는 살아나고 있는데 왜 내 살림살이는 여전히 팍팍할까\" 같은 절박한 호소를 엄중하게 받아..",
+        "pullQuote": "우리 경제는 살아나고 있는데 왜 내 살림살이는 여전히 팍팍할까",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12247766",
+        "gated": false,
+        "summary": [
+          "이재명 대통령 신년사는 5천 자 분량으로 지난해 업적과 새해 정책을 강조했다.",
+          "2026년을 경제·산업·외교·문화 분야 기초를 다지는 해로 규정했다.",
+          "국민의 '팍팍한 살림살이' 호소를 진지하게 받아들여야 한다는 지적이다."
+        ],
+        "tags": [
+          "#신년사",
+          "#경제",
+          "#국민목소리",
+          "#정책"
+        ],
+        "stance": "덕담 수준의 신년사가 아닌 국민 체감 경제 개선을 위한 실질적 정책 이행이 필요하다.",
+        "topic": null,
+        "titleTr": "Lee Pledges to Listen to Dissenting Voices—More Than Just Words Needed",
+        "summaryTr": [
+          "President Lee Jae-myung's New Year's address, spanning approximately 5,000 characters, emphasized last year's accomplishments and policies for the coming year.",
+          "He defined 2026 as a year to lay the foundation in the economic, industrial, diplomatic, and cultural sectors.",
+          "Experts point out that the government must seriously heed the public's appeals about their struggling livelihoods."
+        ],
+        "bodyTr": "This year's New Year's address by President Lee Jae-myung exceeds 5,000 characters, spanning more than 25 pages of manuscript paper. It was filled primarily with last year's accomplishments and policy goals for the coming year. He gave it significance, saying, \"2026 will be recorded as a year in which we laid irreplaceable foundations for Korea across multiple sectors including the economy, industry, diplomacy, and culture.\" At the same time, he took seriously the desperate plea such as \"our economy is recovering, so why is my household still struggling,\" and...",
+        "perspective": "말뿐 아니라 행동을 봐야지",
+        "leanScore": {
+          "score": 2,
+          "label": "Lean progressive",
+          "rationale": "이재명 대통령의 신년사를 비판하며 국민의 경제적 어려움(내 살림살이 팍팍함)에 더 귀 기울일 것을 촉구하는 프레이밍으로, 체감 경제와 민생 중심의 진보적 관점을 드러냄"
+        }
+      },
+      {
+        "title": "휘발유 최고가격제 해제 …'가격신호' 누른 정책 비용 컸다",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "정부가 1일부터 휘발유 최고가격제를 해제했다. 중동전쟁 발발로 국제유가가 급등하자 지난해 3월, 1997년 유가 자유화 이후 29년 만에 가격 통제 카드를 꺼내 든 지 294일 만이다. 국제 유가가 배럴당 80~90달러로 안정세를 찾고, 정유사 공급 가능 가격이 정부 상한선(ℓ당 1724원)보다 낮아진 데 따른 것이다. 다만 화물차 운전자와 취약계층을 고려..",
+        "pullQuote": "중동전쟁 발발로 국제유가가 급등하자 지난해 3월, 1997년 유가 자유화 이후 29년 만에 가격 통제 카드를 꺼내 들었다.",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12247765",
+        "gated": false,
+        "summary": [
+          "정부가 294일 만에 휘발유 최고가격제를 해제했다.",
+          "국제유가 안정과 정유사 공급가격 하락이 해제 배경이다.",
+          "1997년 유가 자유화 후 29년 만의 가격 통제였다."
+        ],
+        "tags": [
+          "#휘발유",
+          "#가격제",
+          "#국제유가",
+          "#에너지정책"
+        ],
+        "stance": "가격 통제의 단기적 효과보다 시장신호 왜곡의 장기적 비용이 더 컸음을 지적하는 비판적 입장",
+        "topic": null,
+        "titleTr": "Fuel price cap lifted...costly policy that suppressed market signals",
+        "summaryTr": [
+          "The government lifted the maximum price cap on gasoline after 294 days.",
+          "The move came as international oil prices stabilized and refiners lowered their supply prices.",
+          "It was the first price control measure in 29 years since oil price liberalization in 1997."
+        ],
+        "bodyTr": "The government lifted its gasoline price cap as of the 1st. After international oil prices surged due to the outbreak of war in the Middle East, the government had resorted to price controls for the first time in 29 years since liberalizing oil prices in 1997 last March. It is now ending the measure after 294 days. The move comes as international crude oil prices have stabilized in the 80 to 90 dollar per barrel range, and refinery supply prices have fallen below the government's ceiling of 1,724 won per liter. However, taking into consideration freight truck drivers and vulnerable groups...",
+        "perspective": "늦은 깨달음, 비싼 교훈",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "정부의 가격통제 해제 결정을 합리적 정책으로 프레이밍하며 시장 신호(price signal)를 억제한 정책의 '비용'을 비판하는 시장경제 옹호 입장"
+        }
+      },
+      {
+        "title": "새해 첫날 또 K보너스 띄운 與 … 민도 얕보지 말아야",
+        "kicker": "매일경제 · 사설",
+        "byline": "사설",
+        "body": "김민석 더불어민주당 대표가 또다시 반도체 초과세수의 대국민 환원 계획을 예고했다. 대법원장 탄핵 강행으로 민심이 돌아서는 상황에서 돈 풀기로 국면을 전환하려는 여당의 속내를 모를 국민은 없다. 반성과 대안 마련보다 새해 벽두부터 선심성 정책으로 국민의 양식을 시험하려는 것인가. 김 대표는 1일 신년 인사회에서 흔들림 없는 탄핵 기조를 확인하며 민생 대책으로..",
+        "pullQuote": "대법원장 탄핵 강행으로 민심이 돌아서는 상황에서 돈 풀기로 국면을 전환하려는 여당의 속내",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.mk.co.kr/news/editorial/12247764",
+        "gated": false,
+        "summary": [
+          "여당 대표, 또다시 반도체 초과세수 국민환원 계획 예고",
+          "대법원장 탄핵 강행으로 떨어진 민심을 돈으로 돌리려는 의도",
+          "새해부터 선심성 정책으로 국민의 양식을 시험하려 한다는 비판"
+        ],
+        "tags": [
+          "#여당",
+          "#K보너스",
+          "#탄핵정국",
+          "#민심이반"
+        ],
+        "stance": "반성 없이 포퓰리즘으로 일관하는 여당의 정책 기조를 강하게 비판",
+        "topic": null,
+        "titleTr": "Ruling Party Launches K-Bonus Again on New Year's Day ... Democrats Shouldn't Be Underestimated",
+        "summaryTr": [
+          "Ruling party leader again hints at plan to return semiconductor windfall tax revenues to the public",
+          "Attempt to win back public sentiment lost from pushing ahead with impeachment of Supreme Court chief justice through money",
+          "Criticism that from the new year, the government will test public conscience with populist policies"
+        ],
+        "bodyTr": "Democratic Party leader Kim Min-seok has once again announced plans to return semiconductor windfall tax revenues to the public. It is no secret to the people what lies behind the ruling party's attempt to shift the narrative through money distribution, as public sentiment has turned away following the forceful impeachment of the Chief Justice. Is this an attempt to test the people's judgment from the start of the new year with populist policies rather than reflection and measures to address fundamental issues? At a New Year's greeting event on the first, leader Kim reaffirmed an unwavering stance on impeachment while announcing livelihood measures...",
+        "perspective": "돈으로 때우려는 얍삽함",
+        "leanScore": {
+          "score": 4,
+          "label": "Lean conservative",
+          "rationale": "여당의 '돈 풀기' 정책을 '선심성'으로 비판하고 '국민의 양식을 시험'한다고 프레이밍하며, 재정 지출 확대에 대해 회의적이고 도덕적 해이를 암시하는 보수적 입장을 드러냄"
+        }
+      }
+    ],
+    "top3": []
+  },
+  {
+    "id": "hankyung",
+    "name": "한국경제",
+    "nameEn": "The Korea Economic Daily",
+    "lang": "ko",
+    "country": "KR",
+    "url": "https://www.hankyung.com",
+    "editorialUrl": "https://www.hankyung.com/opinion",
+    "lean": "경제보수",
+    "leanEn": "Pro-business",
+    "leanColor": "#1a5fa8",
+    "est": 1964,
+    "circulation": "400K",
+    "gated": false,
+    "editorial": {
+      "title": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+      "kicker": "한국경제 · 사설",
+      "byline": "사설",
+      "body": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야, 오피니언",
+      "pullQuote": "다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+      "date": "2027-01-01",
+      "sourceUrl": "https://www.hankyung.com/article/2027010152431",
+      "gated": false,
+      "summary": [
+        "기본사회 재구축이 필요한 시점이다.",
+        "정책 추진 전 지속 가능성을 우선 검토해야 한다.",
+        "사회적 기반의 안정성이 근본적 과제다."
+      ],
+      "tags": [
+        "#기본사회",
+        "#지속가능성",
+        "#사회정책",
+        "#사설"
+      ],
+      "stance": "사회 정책은 단기 효과보다 장기적 지속가능성을 우선으로 검토해야 한다는 주장",
+      "topic": null,
+      "titleTr": "Editorial: Reviving 'Basic Society'...Sustainability Must Come First",
+      "summaryTr": [
+        "It is time to rebuild the basic social fabric.",
+        "Sustainability should be prioritized before policy implementation.",
+        "The stability of the social foundation is a fundamental challenge."
+      ],
+      "bodyTr": "",
+      "perspective": "기초부터 다시, 천천히",
+      "leanScore": {
+        "score": 3,
+        "label": "Center",
+        "rationale": "기본사회 재구축과 지속가능성을 강조하되, 특정 정책방향(증세, 규제, 복지 확대 vs 감세, 규제완화)을 명시하지 않아 좌우 어느 쪽도 명확히 옹호하지 않음."
+      }
+    },
+    "editorials": [
+      {
+        "title": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+        "kicker": "한국경제 · 사설",
+        "byline": "사설",
+        "body": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야, 오피니언",
+        "pullQuote": "다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+        "date": "2027-01-01",
+        "sourceUrl": "https://www.hankyung.com/article/2027010152431",
+        "gated": false,
+        "summary": [
+          "기본사회 재구축이 필요한 시점이다.",
+          "정책 추진 전 지속 가능성을 우선 검토해야 한다.",
+          "사회적 기반의 안정성이 근본적 과제다."
+        ],
+        "tags": [
+          "#기본사회",
+          "#지속가능성",
+          "#사회정책",
+          "#사설"
+        ],
+        "stance": "사회 정책은 단기 효과보다 장기적 지속가능성을 우선으로 검토해야 한다는 주장",
+        "topic": null,
+        "titleTr": "Editorial: Reviving 'Basic Society'...Sustainability Must Come First",
+        "summaryTr": [
+          "It is time to rebuild the basic social fabric.",
+          "Sustainability should be prioritized before policy implementation.",
+          "The stability of the social foundation is a fundamental challenge."
+        ],
+        "bodyTr": "",
+        "perspective": "기초부터 다시, 천천히",
+        "leanScore": {
+          "score": 3,
+          "label": "Center",
+          "rationale": "기본사회 재구축과 지속가능성을 강조하되, 특정 정책방향(증세, 규제, 복지 확대 vs 감세, 규제완화)을 명시하지 않아 좌우 어느 쪽도 명확히 옹호하지 않음."
+        }
+      }
+    ],
+    "top3": []
+  }
+]
